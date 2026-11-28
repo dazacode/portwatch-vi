@@ -1,39 +1,39 @@
 {
-  "updated": "2026-11-28T19:20:21.418Z",
+  "updated": "2026-11-28T19:35:22.235Z",
   "baselineAt": "2026-11-26T04:38:24.588Z",
   "coverage": {
     "activity": {
-      "lastCursor": "2026-11-28T19:01:28.000Z",
-      "lastOkAt": "2026-11-28T19:20:21.418Z",
-      "seen": 61250,
-      "events": 2073,
+      "lastCursor": "2026-11-28T19:31:15.000Z",
+      "lastOkAt": "2026-11-28T19:35:22.235Z",
+      "seen": 61500,
+      "events": 2093,
       "errors": 0
     },
     "evidence": {
       "lastCursor": "2026-11-28T16:02:07.000Z",
-      "lastOkAt": "2026-11-28T19:20:21.418Z",
+      "lastOkAt": "2026-11-28T19:35:22.235Z",
       "seen": 52,
       "events": 43,
       "errors": 0
     },
     "milestones": {
       "lastCursor": "2026-11-28T11:10:15.665Z",
-      "lastOkAt": "2026-11-28T19:20:21.418Z",
-      "seen": 15897,
+      "lastOkAt": "2026-11-28T19:35:22.235Z",
+      "seen": 15983,
       "events": 49,
       "errors": 0
     },
     "news": {
-      "lastCursor": "2026-11-28T18:33:34.748Z",
-      "lastOkAt": "2026-11-28T19:20:21.418Z",
-      "seen": 98000,
+      "lastCursor": "2026-11-28T19:11:35.650Z",
+      "lastOkAt": "2026-11-28T19:35:22.235Z",
+      "seen": 98400,
       "events": 60,
       "errors": 0
     },
     "tracker": {
-      "lastCursor": "2026-11-28T07:20:21.418Z",
-      "lastOkAt": "2026-11-28T19:20:21.418Z",
-      "seen": 30548,
+      "lastCursor": "2026-11-28T07:35:22.235Z",
+      "lastOkAt": "2026-11-28T19:35:22.235Z",
+      "seen": 30694,
       "events": 14,
       "errors": 0
     }
@@ -22357,6 +22357,122 @@
         "a claim about the executable or a leak",
         "low confidence"
       ]
+    },
+    {
+      "id": "20261128t192855z-scarab-22838e87",
+      "key": "update|scarab|activity|41571",
+      "kind": "update",
+      "projectId": "scarab",
+      "projectName": "SCARAB",
+      "at": "2026-11-28T19:28:55Z",
+      "detectedAt": "2026-11-28T19:35:22.235Z",
+      "title": "SCARAB pushed 8 commits",
+      "oneLine": "tools: sigdiff, the shader interface oracle",
+      "sources": [
+        {
+          "url": "https://github.com/p-portela/SCARAB/commit/8477d299dbeec794efd7e343505c147591f00f99",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "tools: sigdiff, the shader interface oracle",
+          "at": "2026-11-28T19:24:11Z",
+          "kind": "primary"
+        }
+      ],
+      "fingerprint": {
+        "repo": "p-portela/scarab",
+        "name": "scarab",
+        "words": [
+          "scarab"
+        ],
+        "hash": "8217cfca79099a4a",
+        "projectId": "scarab"
+      },
+      "similar": [],
+      "confidence": {
+        "bucket": "moderate",
+        "score": 1,
+        "reasons": [
+          "the project’s own repository",
+          "a record the pipeline already read"
+        ],
+        "conflict": false
+      },
+      "status": "held",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:6523eef95d42190b5cac3afad028837ae6e06a1104da5da83a001d14c405efd9",
+      "reportId": null,
+      "discordAt": null,
+      "revisions": [
+        {
+          "at": "2026-11-28T19:35:22.235Z",
+          "by": "desk",
+          "note": "The commit line is drawn directly from SCARAB's own repository, which plainly supports the one-line summary and no stored source contradicts it."
+        }
+      ],
+      "heldReasons": [
+        "a rate cap"
+      ],
+      "deskAt": "2026-11-28T19:35:22.235Z"
+    },
+    {
+      "id": "20261128t192800z-victory-lite-538f70b5",
+      "key": "update|victory-lite|activity|41571",
+      "kind": "update",
+      "projectId": "victory-lite",
+      "projectName": "VIctory LITE",
+      "at": "2026-11-28T19:28:00Z",
+      "detectedAt": "2026-11-28T19:35:22.235Z",
+      "title": "VIctory LITE pushed 1 commit",
+      "oneLine": "VIctory LITE v5: 6.9-8 FPS on 4 GB VRAM (-40 ms GPU busy) + safe idle RAM/VRAM trims",
+      "sources": [
+        {
+          "url": "https://github.com/vix0e0e/VIctory-LITE/commit/be4eeeb886c9e9c0b3664d22f396fa30ca3bbf5f",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "VIctory LITE v5: 6.9-8 FPS on 4 GB VRAM (-40 ms GPU busy) + safe idle RAM/VRAM trims",
+          "at": "2026-11-28T19:28:00Z",
+          "kind": "primary"
+        }
+      ],
+      "fingerprint": {
+        "repo": "vix0e0e/victory-lite",
+        "name": "victory lite",
+        "words": [
+          "victory",
+          "lite",
+          "victory-lite"
+        ],
+        "hash": "81677e4449d1b52c",
+        "projectId": "victory-lite"
+      },
+      "similar": [],
+      "confidence": {
+        "bucket": "moderate",
+        "score": 1,
+        "reasons": [
+          "the project’s own repository",
+          "a record the pipeline already read"
+        ],
+        "conflict": false
+      },
+      "status": "held",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:8054a8ec179e25d57d06bd19a0b2fff02d7ad776498b03ecfe93b2148ed30b0e",
+      "reportId": null,
+      "discordAt": null,
+      "revisions": [
+        {
+          "at": "2026-11-28T19:35:22.235Z",
+          "by": "desk",
+          "note": "The only source is the project's own commit message, which merely restates the developer's unverified performance claims and is not an independent confirmation."
+        }
+      ],
+      "heldReasons": [
+        "a rate cap"
+      ],
+      "deskAt": "2026-11-28T19:35:22.235Z"
     }
   ],
   "reports": [
