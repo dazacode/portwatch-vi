@@ -5896,6 +5896,83 @@
         }
       },
       "changes": []
+    },
+    {
+      "effort": {
+        "tier": "watchlist",
+        "verification": "self-reported",
+        "repo": "PossiblyPix/ProjectNeptune",
+        "related": [],
+        "basedOn": [
+          "marvis"
+        ],
+        "highlights": [
+          "Platform: RTX 5070, Ryzen 5 5600, RAM and OS not stated",
+          "8.9 fps median over 7-minute runs at about 9,000 draws a frame",
+          "Own launcher: builds from source, saves, keyboard and mouse, optional DLSS frame generation"
+        ],
+        "blockers": [
+          "Anonymous re-upload: one commit by an unnamed author; the original team's repo isn't known",
+          "CPU-bound: the thread preparing submissions limits the frame while the card waits",
+          "No screenshot or recording, and no outside test reports yet"
+        ],
+        "gta": {
+          "loads": 1,
+          "boots": 1,
+          "menu": 1,
+          "world": 1,
+          "playable": 0.5,
+          "story": 0,
+          "render": 0,
+          "fps": 8.9,
+          "stability": "unknown"
+        },
+        "stats": {
+          "stars": 14,
+          "forks": 4,
+          "openIssues": 0,
+          "createdAt": "2026-11-28T00:39:09Z",
+          "pushedAt": "2026-11-28T00:44:18Z",
+          "archived": false,
+          "missing": false,
+          "commits7d": 1
+        },
+        "assessedAt": "2026-11-28",
+        "assessedBy": "claude",
+        "claims": [],
+        "name": "Project Neptune VI",
+        "branch": "main",
+        "approach": "Compatibility layer",
+        "target": "GTA VI only",
+        "summary": "Project Neptune VI 1.0: a VIctory-based layer with its own launcher, DLSS options and keyboard controls, about 9 fps on a Ryzen 5 5600 and RTX 5070. This repo is an anonymous re-upload of its source; the team behind it isn't named, and it isn't known to be Traffic's Neptune. Self-reported.",
+        "findings": [
+          {
+            "text": "README: on a Ryzen 5 5600 with an RTX 5070, 7-minute runs at about 9,000 draws a frame give 8.9 fps median and 6.1 in the slowest tenth. The thread that prepares submissions is the limit; the card waits on the CPU.",
+            "url": "https://github.com/PossiblyPix/ProjectNeptune/blob/3f5b4d5abf3205e581c5ff47bd660ec9ee2df124/README.md"
+          },
+          {
+            "text": "The repo is a single commit whose author is recorded as 'unknown'. The same 307 files appear in nebb31/ProjectNeptuneVI, which adds a prebuilt victory.exe and a source zip; neither account names the team that wrote it.",
+            "url": "https://github.com/PossiblyPix/ProjectNeptune/commit/3f5b4d5abf3205e581c5ff47bd660ec9ee2df124"
+          },
+          {
+            "text": "Its launcher (C#, Windows and Linux) builds the runtime from source on first start, warms shaders, manages saves and can fetch NVIDIA's signed Streamline DLLs for DLSS and frame generation. Release notes call it Project Neptune VI, built by 'the team'.",
+            "url": "https://github.com/PossiblyPix/ProjectNeptune/blob/3f5b4d5abf3205e581c5ff47bd660ec9ee2df124/launcher/README.md"
+          },
+          {
+            "text": "Its docs specify and test a memory model for bytes the CPU and GPU both write, run on Microsoft's software adapter and on a real card, and record where the layer's copies still differ from it.",
+            "url": "https://github.com/PossiblyPix/ProjectNeptune/blob/3f5b4d5abf3205e581c5ff47bd660ec9ee2df124/docs/unified-memory-tests.md"
+          }
+        ],
+        "findingsSource": "From the repo, read as text, and a file-by-file comparison with nebb31/ProjectNeptuneVI, on 28 November. Nothing was run.",
+        "id": "project-neptune-vi"
+      },
+      "changes": [
+        {
+          "date": "2026-11-28",
+          "kind": "new",
+          "text": "Project Neptune VI joins the watchlist: an anonymous re-upload of a VIctory-based layer with its own launcher, about 9 fps on an RTX 5070. Self-reported."
+        }
+      ]
     }
   ],
   "pick": {
