@@ -553,6 +553,14 @@ describe("pw pick and candidates", () => {
     )
   })
 
+  it("patches the shown name of an upstream project", async () => {
+    expect((await call(["set", "alpha", "name=Alpha (Team)"])).code).toBe(0)
+    const show = json(await call(["show", "alpha", "--json"]))
+    expect(show.data.project.name).toBe("Alpha (Team)")
+    expect((await call(["set", "alpha", "name=upstream"])).code).toBe(0)
+    expect(json(await call(["show", "alpha", "--json"])).data.project.name).not.toBe("Alpha (Team)")
+  })
+
   it("ignores a repo that is not a candidate only with --force", async () => {
     expect((await call(["candidate", "ignore", "lure/repo", "--reason", "A lure."])).code).toBe(2)
     expect((await readOverrides()).ignored ?? []).toEqual([])

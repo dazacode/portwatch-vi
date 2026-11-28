@@ -161,7 +161,7 @@ const FIELDS = {
 
 /** Upstream owns `id`, `name`, `repo`, `branch`, `stats` and the private-build fields; the rest patch. */
 export const PATCH_FIELDS = new Set(
-  Object.keys(FIELDS).filter((f) => !['id', 'name', 'repo', 'branch', 'evidence', 'avatar', 'byline', 'approach', 'target', 'nuked', 'publicLater', 'stats', 'goalProof'].includes(f))
+  Object.keys(FIELDS).filter((f) => !['id', 'repo', 'branch', 'evidence', 'avatar', 'byline', 'approach', 'target', 'nuked', 'publicLater', 'stats', 'goalProof'].includes(f))
 );
 
 export const ADDED_FIELDS = new Set(Object.keys(FIELDS));

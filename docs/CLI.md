@@ -132,7 +132,8 @@ Values:
 
 An added project also takes `repo`, `branch`, `basedOn`, `related`, `evidence`, `publicLater`,
 `avatar`, `byline`, `approach`, `target`, `nuked`, `stats`, `name` and `id`. `stats`, `id`, `repo`
-and `branch` are upstream-owned on a tracked project and cannot be patched.
+and `branch` are upstream-owned on a tracked project and cannot be patched. `name` can be patched, for a
+shown name such as "DexNom (Whiplash)"; links and change lines still match on the id.
 
 ## Projects only we publish
 
