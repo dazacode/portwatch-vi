@@ -1692,11 +1692,11 @@
         "tier": "tracked",
         "approach": "Compatibility layer",
         "target": "GTA VI only",
-        "summary": "XSEmu, Zortos's runner for Xbox Series games on XCL, is now public as zortos293/XSEmu, with a launcher that can also run other builds. Its own latest run reached GTA VI's world at 1.3 fps, with no picture published. Testers reach the title screen at 3-6 fps, and most runs then crash. Self-reported.",
+        "summary": "XSEmu, Zortos's Windows launcher for Xbox Series games, came out as 0.2.0 on 28 Nov with his own XCL-based runner, XSEmu Core, built in. The launcher can also install other builds, such as VIctory-NVIDIA. Its own core reaches GTA VI's title screen at 3-6 fps for testers, and the world at 1.3 fps in Zortos's run. Self-reported.",
         "highlights": [
           "Outside testers reach GTA VI's title screen at 3-6 fps, and its setup screen (issues 30 and 18)",
           "Its play-134b run reached the world: 1.3 fps median, no lost device (commit ad95d45)",
-          "Public under GPL-3.0; the launcher also hosts VIctory-based runners such as cool_fox"
+          "Released 28 Nov as v0.2.0: a launcher with Core inside that installs VIctory-based runners, moves saves and warms shaders"
         ],
         "blockers": [
           "Most testers' runs crash: lost devices on NVIDIA and AMD, memory growing past 100 GB",
@@ -1760,15 +1760,27 @@
           {
             "text": "Zortos says XSEmu's official release is at 21:00 UTC+1 on 28 Nov, after QA, and that the latest NVIDIA forks are being added to it.",
             "url": "https://x.com/Zortosdev/status/2126443456687968652"
+          },
+          {
+            "text": "XSEmu 0.2.0, released 28 Nov, is the first full release after three test builds: the launcher with XSEmu Core inside, built from the tagged source by the repo's release workflow. Its notes credit the GPL code it took from CGBJ and the VIctory forks.",
+            "url": "https://github.com/zortos293/XSEmu/releases/tag/v0.2.0"
+          },
+          {
+            "text": "Zortos's release thread calls XSEmu an experimental Xbox Series emulator whose game compatibility varies, and asks testers to report their GPU, runner and how far they got.",
+            "url": "https://x.com/Zortosdev/status/2126770575779533098"
+          },
+          {
+            "text": "His walkthrough video covers Quick Start, choosing a runner, building a compatible GitHub fork, moving saves and warming shaders. It shows the launcher, not a measured game run.",
+            "url": "https://youtu.be/Q3aXoAC2XXs"
           }
         ],
-        "findingsSource": "From the repo, its issues and releases, read as text, and the linked posts, on 28 November. The earlier stream findings are from 25 November.",
+        "findingsSource": "Video title and the thread describing it, 28 Nov.",
         "stats": {
           "stars": 986,
           "forks": 65,
           "openIssues": 20,
           "createdAt": "2026-11-23T12:57:17Z",
-          "pushedAt": "2026-11-28T18:17:46Z",
+          "pushedAt": "2026-11-28T20:27:56Z",
           "archived": false,
           "missing": false,
           "commits7d": 53
@@ -6226,6 +6238,37 @@
     "crbns/victory-tapin"
   ],
   "news": [
+    {
+      "id": "2026-11-28-xsemu-0-2-0-released",
+      "date": "2026-11-28",
+      "category": "Port",
+      "title": "XSEmu 0.2.0 is out: a launcher for the community builds",
+      "dek": "Zortos's launcher bundles his own runner and installs others like VIctory-NVIDIA; his own core still stops near GTA VI's title screen.",
+      "body": [
+        "Zortos released XSEmu 0.2.0 on 28 November, the first full release after three test builds. It is a Windows launcher with his own runner, XSEmu Core, in one download. The launcher keeps a library of game folders, installs other community builds as runners on request, warms up shaders and moves saves between them.",
+        "XSEmu Core itself is still behind the leading builds. Testers on GitHub reach GTA VI's title screen at 3 to 6 fps, and most of their runs then crash. Zortos's latest run reached the world at 1.3 fps, with no picture published. The faster builds the launcher can install, such as VIctory-NVIDIA, are scored on our board in their own right.",
+        "The download is an unsigned, prebuilt app, and Windows Defender flagged an earlier build. Get it only from the project's GitHub releases. Zortos also says several memecoins use the XSEmu name and that he receives rewards from one of them. XSEmu needs no token, and we don't link any."
+      ],
+      "sources": [
+        {
+          "outlet": "GitHub",
+          "title": "XSEmu 0.2.0 release",
+          "url": "https://github.com/zortos293/XSEmu/releases/tag/v0.2.0"
+        },
+        {
+          "outlet": "X",
+          "title": "Zortos's release thread",
+          "url": "https://x.com/Zortosdev/status/2126770575779533098"
+        },
+        {
+          "outlet": "GitHub",
+          "title": "XSEmu issue 30: title screen at 3-6 fps",
+          "url": "https://github.com/zortos293/XSEmu/issues/30"
+        }
+      ],
+      "image": null,
+      "by": "claude"
+    },
     {
       "id": "2026-11-26-gta-vi-multiplayer-shown-on-pc-on-a-private-fork",
       "date": "2026-11-26",
