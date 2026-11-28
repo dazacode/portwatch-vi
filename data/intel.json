@@ -1,39 +1,39 @@
 {
-  "updated": "2026-11-28T14:50:23.123Z",
+  "updated": "2026-11-28T15:05:19.210Z",
   "baselineAt": "2026-11-26T04:38:24.588Z",
   "coverage": {
     "activity": {
-      "lastCursor": "2026-11-28T14:31:47.000Z",
-      "lastOkAt": "2026-11-28T14:50:23.123Z",
-      "seen": 56750,
-      "events": 1935,
+      "lastCursor": "2026-11-28T15:01:32.000Z",
+      "lastOkAt": "2026-11-28T15:05:19.210Z",
+      "seen": 57000,
+      "events": 1951,
       "errors": 0
     },
     "evidence": {
       "lastCursor": "2026-11-28T10:48:06.000Z",
-      "lastOkAt": "2026-11-28T14:50:23.123Z",
+      "lastOkAt": "2026-11-28T15:05:19.210Z",
       "seen": 50,
       "events": 41,
       "errors": 0
     },
     "milestones": {
       "lastCursor": "2026-11-28T11:10:15.665Z",
-      "lastOkAt": "2026-11-28T14:50:23.123Z",
-      "seen": 14349,
+      "lastOkAt": "2026-11-28T15:05:19.210Z",
+      "seen": 14435,
       "events": 49,
       "errors": 0
     },
     "news": {
-      "lastCursor": "2026-11-28T14:25:22.331Z",
-      "lastOkAt": "2026-11-28T14:50:23.123Z",
-      "seen": 90800,
+      "lastCursor": "2026-11-28T14:56:54.141Z",
+      "lastOkAt": "2026-11-28T15:05:19.210Z",
+      "seen": 91200,
       "events": 57,
       "errors": 0
     },
     "tracker": {
-      "lastCursor": "2026-11-28T02:50:23.123Z",
-      "lastOkAt": "2026-11-28T14:50:23.123Z",
-      "seen": 27920,
+      "lastCursor": "2026-11-28T03:05:19.210Z",
+      "lastOkAt": "2026-11-28T15:05:19.210Z",
+      "seen": 28066,
       "events": 14,
       "errors": 0
     }
@@ -20546,10 +20546,17 @@
       "chain": "sha256:f01e49fd60f1d365a738df9aea1f244bd36a560838326889b817bcbab63e6a0d",
       "reportId": null,
       "discordAt": null,
-      "revisions": [],
+      "revisions": [
+        {
+          "at": "2026-11-28T15:05:19.210Z",
+          "by": "desk",
+          "note": "The only source is the project’s own GitHub entry with no excerpt, so it is primary but not independent and too thin to plainly verify the one-line update."
+        }
+      ],
       "heldReasons": [
         "a rate cap"
-      ]
+      ],
+      "deskAt": "2026-11-28T15:05:19.210Z"
     },
     {
       "id": "20261128t125655z-tuxbox-6b06d925",
@@ -21606,6 +21613,63 @@
         "a rate cap"
       ],
       "deskAt": "2026-11-28T14:35:23.950Z"
+    },
+    {
+      "id": "20261128t145525z-dirtemu-ffa8660f",
+      "key": "update|dirtemu|activity|41571",
+      "kind": "update",
+      "projectId": "dirtemu",
+      "projectName": "dirtemu",
+      "at": "2026-11-28T14:55:25Z",
+      "detectedAt": "2026-11-28T15:05:19.210Z",
+      "title": "dirtemu pushed 1 commit",
+      "oneLine": "Improve Polaris shader translation and bound frame resource preparation",
+      "sources": [
+        {
+          "url": "https://github.com/itkomarov/dirtemu/commit/80c1b003eaeffc2f23ba3d95d98bdc8f5ce79b06",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "Improve Polaris shader translation and bound frame resource preparation",
+          "at": "2026-11-28T14:55:25Z",
+          "kind": "primary"
+        }
+      ],
+      "fingerprint": {
+        "repo": "itkomarov/dirtemu",
+        "name": "dirtemu",
+        "words": [
+          "dirtemu"
+        ],
+        "hash": "0d25c15f55f84100",
+        "projectId": "dirtemu"
+      },
+      "similar": [],
+      "confidence": {
+        "bucket": "moderate",
+        "score": 1,
+        "reasons": [
+          "the project’s own repository",
+          "a record the pipeline already read"
+        ],
+        "conflict": false
+      },
+      "status": "held",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:cf8563045d340dd3fe538ca2cdc45c54232e3886620dc6e44499bc68417ad6d3",
+      "reportId": null,
+      "discordAt": null,
+      "revisions": [
+        {
+          "at": "2026-11-28T15:05:19.210Z",
+          "by": "desk",
+          "note": "The project's GitHub commit title directly and plainly supports the one-line update, with no conflicting source present."
+        }
+      ],
+      "heldReasons": [
+        "a rate cap"
+      ],
+      "deskAt": "2026-11-28T15:05:19.210Z"
     }
   ],
   "reports": [
