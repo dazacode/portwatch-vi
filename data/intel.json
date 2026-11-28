@@ -1,39 +1,39 @@
 {
-  "updated": "2026-11-28T18:20:21.224Z",
+  "updated": "2026-11-28T18:35:58.463Z",
   "baselineAt": "2026-11-26T04:38:24.588Z",
   "coverage": {
     "activity": {
       "lastCursor": "2026-11-28T18:01:35.000Z",
-      "lastOkAt": "2026-11-28T18:20:21.224Z",
-      "seen": 60250,
+      "lastOkAt": "2026-11-28T18:35:58.463Z",
+      "seen": 60500,
       "events": 2049,
       "errors": 0
     },
     "evidence": {
-      "lastCursor": "2026-11-28T10:48:06.000Z",
-      "lastOkAt": "2026-11-28T18:20:21.224Z",
-      "seen": 50,
-      "events": 41,
+      "lastCursor": "2026-11-28T16:02:07.000Z",
+      "lastOkAt": "2026-11-28T18:35:58.463Z",
+      "seen": 52,
+      "events": 43,
       "errors": 0
     },
     "milestones": {
       "lastCursor": "2026-11-28T11:10:15.665Z",
-      "lastOkAt": "2026-11-28T18:20:21.224Z",
-      "seen": 15553,
+      "lastOkAt": "2026-11-28T18:35:58.463Z",
+      "seen": 15639,
       "events": 49,
       "errors": 0
     },
     "news": {
       "lastCursor": "2026-11-28T17:41:39.544Z",
-      "lastOkAt": "2026-11-28T18:20:21.224Z",
-      "seen": 96400,
+      "lastOkAt": "2026-11-28T18:35:58.463Z",
+      "seen": 96800,
       "events": 59,
       "errors": 0
     },
     "tracker": {
-      "lastCursor": "2026-11-28T06:20:21.224Z",
-      "lastOkAt": "2026-11-28T18:20:21.224Z",
-      "seen": 29964,
+      "lastCursor": "2026-11-28T06:35:58.463Z",
+      "lastOkAt": "2026-11-28T18:35:58.463Z",
+      "seen": 30110,
       "events": 14,
       "errors": 0
     }
@@ -22108,6 +22108,119 @@
         "a rate cap"
       ],
       "deskAt": "2026-11-28T18:06:09.161Z"
+    },
+    {
+      "id": "20261128t160207z-tuxbox-3f569425",
+      "key": "evidence|tuxbox|world|41571",
+      "kind": "evidence",
+      "projectId": "tuxbox",
+      "projectName": "TuxBox",
+      "at": "2026-11-28T16:02:07Z",
+      "detectedAt": "2026-11-28T18:35:58.463Z",
+      "title": "New test evidence on TuxBox — world",
+      "oneLine": "shortly after entering the 3D world",
+      "sources": [
+        {
+          "url": "https://github.com/brcly/TuxBox/issues/403",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "shortly after entering the 3D world",
+          "at": "2026-11-28T16:02:07Z",
+          "kind": "primary",
+          "authorHash": "b4ea8ed6c2d3",
+          "excerpt": "shortly after entering the 3D world"
+        }
+      ],
+      "fingerprint": {
+        "repo": "brcly/tuxbox",
+        "name": "tuxbox",
+        "words": [
+          "tuxbox"
+        ],
+        "hash": "c81ab0a264e008d1",
+        "projectId": "tuxbox"
+      },
+      "similar": [],
+      "confidence": {
+        "bucket": "moderate",
+        "score": 1,
+        "reasons": [
+          "the project’s own repository",
+          "a record the pipeline already read"
+        ],
+        "conflict": false
+      },
+      "status": "held",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:f09188cfa543d4fdab03f3a2c6bc47b013dcca6ee9a7cb64a0093fefff0a6bd8",
+      "reportId": null,
+      "discordAt": null,
+      "revisions": [
+        {
+          "at": "2026-11-28T18:35:58.463Z",
+          "by": "desk",
+          "note": "The only source is the project's own repository — primary but not independent — and its excerpt is a bare fragment identical to the one line, so nothing verifiable about TuxBox is actually stated."
+        }
+      ],
+      "heldReasons": [
+        "a rate cap"
+      ],
+      "deskAt": "2026-11-28T18:35:58.463Z"
+    },
+    {
+      "id": "20261128t155619z-mandy-8c376845",
+      "key": "evidence|mandy|world|41571",
+      "kind": "evidence",
+      "projectId": "mandy",
+      "projectName": "Leonida Continued",
+      "at": "2026-11-28T15:56:19Z",
+      "detectedAt": "2026-11-28T18:35:58.463Z",
+      "title": "New test evidence on Leonida Continued — world",
+      "oneLine": "6.6 fps in the world",
+      "sources": [
+        {
+          "url": "https://github.com/ProjectLeonida/mandy/issues/2578",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "6.6 fps in the world",
+          "at": "2026-11-28T15:56:19Z",
+          "kind": "primary",
+          "authorHash": "3c576455e33f",
+          "excerpt": "6.6 fps in the world"
+        }
+      ],
+      "fingerprint": {
+        "repo": "projectleonida/mandy",
+        "name": "leonida continued",
+        "words": [
+          "leonida",
+          "continued",
+          "mandy"
+        ],
+        "hash": "2a1ca83180988915",
+        "projectId": "mandy"
+      },
+      "similar": [],
+      "confidence": {
+        "bucket": "moderate",
+        "score": 1,
+        "reasons": [
+          "the project’s own repository",
+          "a record the pipeline already read"
+        ],
+        "conflict": false
+      },
+      "status": "held",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:a6e1d223b77301dcde06f0bcbc472d7d7dcef431bc12c32bf294076e5d0247fe",
+      "reportId": null,
+      "discordAt": null,
+      "revisions": [],
+      "heldReasons": [
+        "a rate cap"
+      ]
     }
   ],
   "reports": [
