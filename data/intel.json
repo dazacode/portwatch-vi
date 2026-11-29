@@ -1,39 +1,39 @@
 {
-  "updated": "2026-11-29T06:20:29.049Z",
+  "updated": "2026-11-29T06:35:30.099Z",
   "baselineAt": "2026-11-26T04:38:24.588Z",
   "coverage": {
     "activity": {
       "lastCursor": "2026-11-29T06:00:36.000Z",
-      "lastOkAt": "2026-11-29T06:20:29.049Z",
-      "seen": 72250,
+      "lastOkAt": "2026-11-29T06:35:30.099Z",
+      "seen": 72500,
       "events": 2399,
       "errors": 0
     },
     "evidence": {
-      "lastCursor": "2026-11-29T02:22:56.000Z",
-      "lastOkAt": "2026-11-29T06:20:29.049Z",
-      "seen": 58,
-      "events": 49,
+      "lastCursor": "2026-11-29T04:26:13.000Z",
+      "lastOkAt": "2026-11-29T06:35:30.099Z",
+      "seen": 60,
+      "events": 51,
       "errors": 0
     },
     "milestones": {
       "lastCursor": "2026-11-28T20:41:31.561Z",
-      "lastOkAt": "2026-11-29T06:20:29.049Z",
-      "seen": 19720,
+      "lastOkAt": "2026-11-29T06:35:30.099Z",
+      "seen": 19807,
       "events": 50,
       "errors": 0
     },
     "news": {
       "lastCursor": "2026-11-29T05:58:56.341Z",
-      "lastOkAt": "2026-11-29T06:20:29.049Z",
-      "seen": 115600,
+      "lastOkAt": "2026-11-29T06:35:30.099Z",
+      "seen": 116000,
       "events": 62,
       "errors": 0
     },
     "tracker": {
       "lastCursor": "2026-11-29T00:00:00.000Z",
-      "lastOkAt": "2026-11-29T06:20:29.049Z",
-      "seen": 37050,
+      "lastOkAt": "2026-11-29T06:35:30.099Z",
+      "seen": 37198,
       "events": 17,
       "errors": 0
     }
@@ -25197,6 +25197,65 @@
         "a rate cap"
       ],
       "deskAt": "2026-11-29T06:06:57.335Z"
+    },
+    {
+      "id": "20261129t032429z-xcl-63abb3bc",
+      "key": "evidence|xcl|world|41572",
+      "kind": "evidence",
+      "projectId": "xcl",
+      "projectName": "XCL",
+      "at": "2026-11-29T03:24:29Z",
+      "detectedAt": "2026-11-29T06:35:30.099Z",
+      "title": "New test evidence on XCL — world",
+      "oneLine": "the retail title loses the device at the world entry on every build since the nvidia-dev merge",
+      "sources": [
+        {
+          "url": "https://github.com/xcl-dev/xcl/issues/3277",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "the retail title loses the device at the world entry on every build since the nvidia-dev merge",
+          "at": "2026-11-29T03:24:29Z",
+          "kind": "primary",
+          "authorHash": "607e09bc888f",
+          "excerpt": "the retail title loses the device at the world entry on every build since the nvidia-dev merge"
+        }
+      ],
+      "fingerprint": {
+        "repo": "xcl-dev/xcl",
+        "name": "xcl",
+        "words": [
+          "xcl"
+        ],
+        "hash": "263a00a1a1528b1a",
+        "projectId": "xcl"
+      },
+      "similar": [],
+      "confidence": {
+        "bucket": "moderate",
+        "score": 1,
+        "reasons": [
+          "the project’s own repository",
+          "a record the pipeline already read"
+        ],
+        "conflict": false
+      },
+      "status": "held",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:77e1d2655af6ea39305446c4d652edc15cdb5c2c1aedc4c91f05995605f722dc",
+      "reportId": null,
+      "discordAt": null,
+      "revisions": [
+        {
+          "at": "2026-11-29T06:35:30.099Z",
+          "by": "desk",
+          "note": "The only stored source is the project’s own repository repeating the claim, so it is primary but not independent and too thin to publish."
+        }
+      ],
+      "heldReasons": [
+        "a rate cap"
+      ],
+      "deskAt": "2026-11-29T06:35:30.099Z"
     }
   ],
   "reports": [
