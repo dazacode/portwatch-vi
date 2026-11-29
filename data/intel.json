@@ -1,39 +1,39 @@
 {
-  "updated": "2026-11-29T16:20:27.629Z",
+  "updated": "2026-11-29T16:36:37.913Z",
   "baselineAt": "2026-11-26T04:38:24.588Z",
   "coverage": {
     "activity": {
-      "lastCursor": "2026-11-29T16:00:48.000Z",
-      "lastOkAt": "2026-11-29T16:20:27.629Z",
-      "seen": 82250,
-      "events": 2689,
+      "lastCursor": "2026-11-29T16:31:03.000Z",
+      "lastOkAt": "2026-11-29T16:36:37.913Z",
+      "seen": 82500,
+      "events": 2707,
       "errors": 0
     },
     "evidence": {
       "lastCursor": "2026-11-29T12:55:28.000Z",
-      "lastOkAt": "2026-11-29T16:20:27.629Z",
+      "lastOkAt": "2026-11-29T16:36:37.913Z",
       "seen": 64,
       "events": 55,
       "errors": 0
     },
     "milestones": {
-      "lastCursor": "2026-11-29T04:20:27.629Z",
-      "lastOkAt": "2026-11-29T16:20:27.629Z",
-      "seen": 23200,
+      "lastCursor": "2026-11-29T04:36:37.913Z",
+      "lastOkAt": "2026-11-29T16:36:37.913Z",
+      "seen": 23287,
       "events": 50,
       "errors": 0
     },
     "news": {
-      "lastCursor": "2026-11-29T15:56:30.642Z",
-      "lastOkAt": "2026-11-29T16:20:27.629Z",
-      "seen": 131600,
+      "lastCursor": "2026-11-29T16:08:46.000Z",
+      "lastOkAt": "2026-11-29T16:36:37.913Z",
+      "seen": 132000,
       "events": 64,
       "errors": 0
     },
     "tracker": {
-      "lastCursor": "2026-11-29T04:20:27.629Z",
-      "lastOkAt": "2026-11-29T16:20:27.629Z",
-      "seen": 42970,
+      "lastCursor": "2026-11-29T04:36:37.913Z",
+      "lastOkAt": "2026-11-29T16:36:37.913Z",
+      "seen": 43118,
       "events": 17,
       "errors": 0
     }
@@ -27880,10 +27880,17 @@
       "chain": "sha256:c4fa6d7965ad84d1908efcbab180a9fae50a25151c5328184106ae71b812dc11",
       "reportId": null,
       "discordAt": null,
-      "revisions": [],
+      "revisions": [
+        {
+          "at": "2026-11-29T16:36:37.913Z",
+          "by": "desk",
+          "note": "The only source is the project's own repository with an empty excerpt, so the claim rests on a single non-independent primary source that is too thin to publish."
+        }
+      ],
       "heldReasons": [
         "a rate cap"
-      ]
+      ],
+      "deskAt": "2026-11-29T16:36:37.913Z"
     },
     {
       "id": "20261129t152303z-scripthook-vi-9137db16",
@@ -28031,6 +28038,56 @@
       "sensitive": false,
       "audit": null,
       "chain": "sha256:6e39b395c9c78c69ab2d003df5b04e48d4fb32bd2c26bd8c348568884ed10683",
+      "reportId": null,
+      "discordAt": null,
+      "revisions": [],
+      "heldReasons": [
+        "a rate cap"
+      ]
+    },
+    {
+      "id": "20261129t162942z-americaslauncher-04e0c722",
+      "key": "update|americaslauncher|activity|41573",
+      "kind": "update",
+      "projectId": "americaslauncher",
+      "projectName": "AmericasLauncher",
+      "at": "2026-11-29T16:29:42Z",
+      "detectedAt": "2026-11-29T16:36:37.913Z",
+      "title": "AmericasLauncher pushed 4 commits",
+      "oneLine": "v1.9.7: 1-Click-Play, renamable Custom Runners, bottom-anchored nav, Save/Mods soon",
+      "sources": [
+        {
+          "url": "https://github.com/isaac-btw/AmericasLauncher/commit/26e19f5458344a02f0c506a9d923ad8f2e94e295",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "v1.9.7: 1-Click-Play, renamable Custom Runners, bottom-anchored nav, Save/Mods soon",
+          "at": "2026-11-29T16:22:16Z",
+          "kind": "primary"
+        }
+      ],
+      "fingerprint": {
+        "repo": "isaac-btw/americaslauncher",
+        "name": "americaslauncher",
+        "words": [
+          "americaslauncher"
+        ],
+        "hash": "89d04a5af81dc451",
+        "projectId": "americaslauncher"
+      },
+      "similar": [],
+      "confidence": {
+        "bucket": "moderate",
+        "score": 1,
+        "reasons": [
+          "the project’s own repository",
+          "a record the pipeline already read"
+        ],
+        "conflict": false
+      },
+      "status": "held",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:838b74395649078a45025f044e9cd3f12810f83c654d6e416e0ebf9057899e44",
       "reportId": null,
       "discordAt": null,
       "revisions": [],
