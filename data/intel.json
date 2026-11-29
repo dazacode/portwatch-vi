@@ -1,39 +1,39 @@
 {
-  "updated": "2026-11-29T18:20:26.946Z",
+  "updated": "2026-11-29T18:36:06.620Z",
   "baselineAt": "2026-11-26T04:38:24.588Z",
   "coverage": {
     "activity": {
       "lastCursor": "2026-11-29T18:01:38.000Z",
-      "lastOkAt": "2026-11-29T18:20:26.946Z",
-      "seen": 84250,
+      "lastOkAt": "2026-11-29T18:36:06.620Z",
+      "seen": 84500,
       "events": 2756,
       "errors": 0
     },
     "evidence": {
-      "lastCursor": "2026-11-29T12:55:28.000Z",
-      "lastOkAt": "2026-11-29T18:20:26.946Z",
-      "seen": 64,
-      "events": 55,
+      "lastCursor": "2026-11-29T18:18:23.000Z",
+      "lastOkAt": "2026-11-29T18:36:06.620Z",
+      "seen": 66,
+      "events": 57,
       "errors": 0
     },
     "milestones": {
-      "lastCursor": "2026-11-29T06:20:26.946Z",
-      "lastOkAt": "2026-11-29T18:20:26.946Z",
-      "seen": 23896,
+      "lastCursor": "2026-11-29T06:36:06.620Z",
+      "lastOkAt": "2026-11-29T18:36:06.620Z",
+      "seen": 23983,
       "events": 50,
       "errors": 0
     },
     "news": {
       "lastCursor": "2026-11-29T17:49:18.041Z",
-      "lastOkAt": "2026-11-29T18:20:26.946Z",
-      "seen": 134800,
+      "lastOkAt": "2026-11-29T18:36:06.620Z",
+      "seen": 135200,
       "events": 65,
       "errors": 0
     },
     "tracker": {
-      "lastCursor": "2026-11-29T06:20:26.946Z",
-      "lastOkAt": "2026-11-29T18:20:26.946Z",
-      "seen": 44154,
+      "lastCursor": "2026-11-29T06:36:06.620Z",
+      "lastOkAt": "2026-11-29T18:36:06.620Z",
+      "seen": 44302,
       "events": 17,
       "errors": 0
     }
@@ -28257,6 +28257,127 @@
         "low confidence"
       ],
       "deskAt": "2026-11-29T18:05:21.646Z"
+    },
+    {
+      "id": "20261129t181823z-leonida-continued-57646b41",
+      "key": "evidence|leonida-continued|boots|41573",
+      "kind": "evidence",
+      "projectId": "leonida-continued",
+      "projectName": "Leonida Continued",
+      "at": "2026-11-29T18:18:23Z",
+      "detectedAt": "2026-11-29T18:36:06.620Z",
+      "title": "New test evidence on Leonida Continued — boots",
+      "oneLine": "the intro cutscene runs at 12 to 13 FPS",
+      "sources": [
+        {
+          "url": "https://github.com/ProjectLeonida/mandy/issues/2621",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "the intro cutscene runs at 12 to 13 FPS",
+          "at": "2026-11-29T18:18:23Z",
+          "kind": "outside",
+          "authorHash": "ae39b7566e6c",
+          "excerpt": "the intro cutscene runs at 12 to 13 FPS"
+        }
+      ],
+      "fingerprint": {
+        "repo": "ubiquitarianism/leonida",
+        "name": "leonida continued",
+        "words": [
+          "leonida",
+          "continued",
+          "leonida-continued"
+        ],
+        "hash": "07e0fc75e0786677",
+        "projectId": "leonida-continued"
+      },
+      "similar": [],
+      "confidence": {
+        "bucket": "moderate",
+        "score": 1,
+        "reasons": [
+          "1 outside source",
+          "a record the pipeline already read"
+        ],
+        "conflict": false
+      },
+      "status": "held",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:1d55bfe76912a557805d8ec803b3f3cdd9a3ce00b917785e37f0d8176506e628",
+      "reportId": null,
+      "discordAt": null,
+      "revisions": [
+        {
+          "at": "2026-11-29T18:36:06.620Z",
+          "by": "desk",
+          "note": "A single source that merely restates the FPS figure verbatim provides no test detail or corroboration, and if it is the project's own GitHub repository it is not independent."
+        }
+      ],
+      "heldReasons": [
+        "a rate cap"
+      ],
+      "deskAt": "2026-11-29T18:36:06.620Z"
+    },
+    {
+      "id": "20261129t164320z-marvis-d50cb0c1",
+      "key": "evidence|marvis|boots|41573",
+      "kind": "evidence",
+      "projectId": "marvis",
+      "projectName": "VIctory",
+      "at": "2026-11-29T16:43:20Z",
+      "detectedAt": "2026-11-29T18:36:06.620Z",
+      "title": "New test evidence on VIctory — boots",
+      "oneLine": "With the warning silenced, the title runs into the intro",
+      "sources": [
+        {
+          "url": "https://github.com/Marvisak/VIctory/issues/3851",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "With the warning silenced, the title runs into the intro",
+          "at": "2026-11-29T16:43:20Z",
+          "kind": "primary",
+          "authorHash": "d2da57a47982",
+          "excerpt": "With the warning silenced, the title runs into the intro"
+        }
+      ],
+      "fingerprint": {
+        "repo": "marvisak/victory",
+        "name": "victory",
+        "words": [
+          "victory",
+          "marvis"
+        ],
+        "hash": "55703612825046b5",
+        "projectId": "marvis"
+      },
+      "similar": [],
+      "confidence": {
+        "bucket": "moderate",
+        "score": 1,
+        "reasons": [
+          "the project’s own repository",
+          "a record the pipeline already read"
+        ],
+        "conflict": false
+      },
+      "status": "held",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:81077f34868cf21a51f1f4ce38f03168ca0b62eae1d8f594a440cf730e14bc49",
+      "reportId": null,
+      "discordAt": null,
+      "revisions": [
+        {
+          "at": "2026-11-29T18:36:06.620Z",
+          "by": "desk",
+          "note": "The only stored source is the project’s own repository and merely repeats the one-line claim without independent corroboration or added detail."
+        }
+      ],
+      "heldReasons": [
+        "a rate cap"
+      ],
+      "deskAt": "2026-11-29T18:36:06.620Z"
     }
   ],
   "reports": [
