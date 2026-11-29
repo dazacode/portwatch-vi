@@ -1,39 +1,39 @@
 {
-  "updated": "2026-11-29T14:50:24.121Z",
+  "updated": "2026-11-29T15:05:22.905Z",
   "baselineAt": "2026-11-26T04:38:24.588Z",
   "coverage": {
     "activity": {
-      "lastCursor": "2026-11-29T14:31:03.000Z",
-      "lastOkAt": "2026-11-29T14:50:24.121Z",
-      "seen": 80750,
-      "events": 2647,
+      "lastCursor": "2026-11-29T15:01:08.000Z",
+      "lastOkAt": "2026-11-29T15:05:22.905Z",
+      "seen": 81000,
+      "events": 2664,
       "errors": 0
     },
     "evidence": {
       "lastCursor": "2026-11-29T09:03:19.000Z",
-      "lastOkAt": "2026-11-29T14:50:24.121Z",
+      "lastOkAt": "2026-11-29T15:05:22.905Z",
       "seen": 62,
       "events": 53,
       "errors": 0
     },
     "milestones": {
-      "lastCursor": "2026-11-29T02:50:24.121Z",
-      "lastOkAt": "2026-11-29T14:50:24.121Z",
-      "seen": 22678,
+      "lastCursor": "2026-11-29T03:05:22.905Z",
+      "lastOkAt": "2026-11-29T15:05:22.905Z",
+      "seen": 22765,
       "events": 50,
       "errors": 0
     },
     "news": {
       "lastCursor": "2026-11-29T14:27:22.141Z",
-      "lastOkAt": "2026-11-29T14:50:24.121Z",
-      "seen": 129200,
+      "lastOkAt": "2026-11-29T15:05:22.905Z",
+      "seen": 129600,
       "events": 63,
       "errors": 0
     },
     "tracker": {
-      "lastCursor": "2026-11-29T02:50:24.121Z",
-      "lastOkAt": "2026-11-29T14:50:24.121Z",
-      "seen": 42082,
+      "lastCursor": "2026-11-29T03:05:22.905Z",
+      "lastOkAt": "2026-11-29T15:05:22.905Z",
+      "seen": 42230,
       "events": 17,
       "errors": 0
     }
@@ -27028,10 +27028,17 @@
       "chain": "sha256:e9df4586b491af35cbdae600a68c666983c490521520cf5ba76bb0f69c70706a",
       "reportId": null,
       "discordAt": null,
-      "revisions": [],
+      "revisions": [
+        {
+          "at": "2026-11-29T15:05:22.905Z",
+          "by": "desk",
+          "note": "The project’s own GitHub repository directly supports the pull request title and port description, with no conflicting source present."
+        }
+      ],
       "heldReasons": [
         "a rate cap"
-      ]
+      ],
+      "deskAt": "2026-11-29T15:05:22.905Z"
     },
     {
       "id": "20261129t122834z-anyxboxx-3c618ba7",
@@ -27405,6 +27412,56 @@
       "revisions": [],
       "heldReasons": [
         "low confidence"
+      ]
+    },
+    {
+      "id": "20261129t144325z-native-victory-macos-17882115",
+      "key": "update|native-victory-macos|activity|41573",
+      "kind": "update",
+      "projectId": "native-victory-macos",
+      "projectName": "Native-Victory-macOS",
+      "at": "2026-11-29T14:43:25Z",
+      "detectedAt": "2026-11-29T15:05:22.905Z",
+      "title": "Native-Victory-macOS opened pull request #302",
+      "oneLine": "shader: read the console wave's first active lane on split waves in one 2-barrier exchange (#254)",
+      "sources": [
+        {
+          "url": "https://github.com/LakshanSivakumar/Native-Victory-macOS/pull/302",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "shader: read the console wave's first active lane on split waves in one 2-barrier exchange (#254)",
+          "at": "2026-11-29T14:43:25Z",
+          "kind": "primary"
+        }
+      ],
+      "fingerprint": {
+        "repo": "lakshansivakumar/native-victory-macos",
+        "name": "native-victory-macos",
+        "words": [
+          "native-victory-macos"
+        ],
+        "hash": "8335c00c596106d0",
+        "projectId": "native-victory-macos"
+      },
+      "similar": [],
+      "confidence": {
+        "bucket": "moderate",
+        "score": 1,
+        "reasons": [
+          "the project’s own repository",
+          "a record the pipeline already read"
+        ],
+        "conflict": false
+      },
+      "status": "held",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:1c187444904631e7ad4519be87fd436f07d57d444a736eb43262aedd095ca6ce",
+      "reportId": null,
+      "discordAt": null,
+      "revisions": [],
+      "heldReasons": [
+        "a rate cap"
       ]
     }
   ],
