@@ -1,39 +1,39 @@
 {
-  "updated": "2026-11-29T08:20:23.405Z",
+  "updated": "2026-11-29T08:35:20.939Z",
   "baselineAt": "2026-11-26T04:38:24.588Z",
   "coverage": {
     "activity": {
-      "lastCursor": "2026-11-29T08:01:37.000Z",
-      "lastOkAt": "2026-11-29T08:20:23.405Z",
-      "seen": 74250,
-      "events": 2444,
+      "lastCursor": "2026-11-29T08:31:09.000Z",
+      "lastOkAt": "2026-11-29T08:35:20.939Z",
+      "seen": 74500,
+      "events": 2463,
       "errors": 0
     },
     "evidence": {
       "lastCursor": "2026-11-29T04:26:13.000Z",
-      "lastOkAt": "2026-11-29T08:20:23.405Z",
+      "lastOkAt": "2026-11-29T08:35:20.939Z",
       "seen": 60,
       "events": 51,
       "errors": 0
     },
     "milestones": {
       "lastCursor": "2026-11-28T20:41:31.561Z",
-      "lastOkAt": "2026-11-29T08:20:23.405Z",
-      "seen": 20416,
+      "lastOkAt": "2026-11-29T08:35:20.939Z",
+      "seen": 20503,
       "events": 50,
       "errors": 0
     },
     "news": {
-      "lastCursor": "2026-11-29T07:56:19.641Z",
-      "lastOkAt": "2026-11-29T08:20:23.405Z",
-      "seen": 118800,
+      "lastCursor": "2026-11-29T08:29:02.544Z",
+      "lastOkAt": "2026-11-29T08:35:20.939Z",
+      "seen": 119200,
       "events": 62,
       "errors": 0
     },
     "tracker": {
       "lastCursor": "2026-11-29T00:00:00.000Z",
-      "lastOkAt": "2026-11-29T08:20:23.405Z",
-      "seen": 38234,
+      "lastOkAt": "2026-11-29T08:35:20.939Z",
+      "seen": 38382,
       "events": 17,
       "errors": 0
     }
@@ -24020,12 +24020,17 @@
           "at": "2026-11-29T01:50:23.001Z",
           "by": "desk",
           "note": "The only stored source is the project’s own GitHub item with no excerpt, so it is primary but not independent and too thin to plainly verify the one-line claim."
+        },
+        {
+          "at": "2026-11-29T08:35:20.939Z",
+          "by": "desk",
+          "note": "The project’s own GitHub pull request is a primary source whose title directly supports the one-line update, and no stored source contradicts it."
         }
       ],
       "heldReasons": [
         "a rate cap"
       ],
-      "deskAt": "2026-11-29T01:50:23.001Z"
+      "deskAt": "2026-11-29T08:35:20.939Z"
     },
     {
       "id": "20261129t004720z-i95-gta6-pc-launcher-dfed6fa6",
@@ -25373,6 +25378,56 @@
         "a rate cap"
       ],
       "deskAt": "2026-11-29T07:05:21.191Z"
+    },
+    {
+      "id": "20261129t081707z-victory-nvidia-hybrid-a62a2a53",
+      "key": "update|victory-nvidia-hybrid|activity|41572",
+      "kind": "update",
+      "projectId": "victory-nvidia-hybrid",
+      "projectName": "VIctory-NVIDIA-Hybrid",
+      "at": "2026-11-29T08:17:07Z",
+      "detectedAt": "2026-11-29T08:35:20.939Z",
+      "title": "VIctory-NVIDIA-Hybrid opened pull request #69",
+      "oneLine": "Port the clean shader/GPU/HLE fixes from cool_fox 42b95b99..bb42a6b7",
+      "sources": [
+        {
+          "url": "https://github.com/Bebrik229/VIctory-NVIDIA-Hybrid/pull/69",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "Port the clean shader/GPU/HLE fixes from cool_fox 42b95b99..bb42a6b7",
+          "at": "2026-11-29T08:17:07Z",
+          "kind": "primary"
+        }
+      ],
+      "fingerprint": {
+        "repo": "bebrik229/victory-nvidia-hybrid",
+        "name": "victory-nvidia-hybrid",
+        "words": [
+          "victory-nvidia-hybrid"
+        ],
+        "hash": "0105128094c20df0",
+        "projectId": "victory-nvidia-hybrid"
+      },
+      "similar": [],
+      "confidence": {
+        "bucket": "moderate",
+        "score": 1,
+        "reasons": [
+          "the project’s own repository",
+          "a record the pipeline already read"
+        ],
+        "conflict": false
+      },
+      "status": "held",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:b2d71cefbe4b9eacd12708fded82433cb31cd6387bf6ca2f3fc63547b0b829a0",
+      "reportId": null,
+      "discordAt": null,
+      "revisions": [],
+      "heldReasons": [
+        "a rate cap"
+      ]
     }
   ],
   "reports": [
