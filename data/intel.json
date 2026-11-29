@@ -1,39 +1,39 @@
 {
-  "updated": "2026-11-29T15:20:22.967Z",
+  "updated": "2026-11-29T15:35:39.154Z",
   "baselineAt": "2026-11-26T04:38:24.588Z",
   "coverage": {
     "activity": {
       "lastCursor": "2026-11-29T15:01:08.000Z",
-      "lastOkAt": "2026-11-29T15:20:22.967Z",
-      "seen": 81250,
+      "lastOkAt": "2026-11-29T15:35:39.154Z",
+      "seen": 81500,
       "events": 2664,
       "errors": 0
     },
     "evidence": {
-      "lastCursor": "2026-11-29T09:03:19.000Z",
-      "lastOkAt": "2026-11-29T15:20:22.967Z",
-      "seen": 62,
-      "events": 53,
+      "lastCursor": "2026-11-29T12:55:28.000Z",
+      "lastOkAt": "2026-11-29T15:35:39.154Z",
+      "seen": 64,
+      "events": 55,
       "errors": 0
     },
     "milestones": {
-      "lastCursor": "2026-11-29T03:20:22.967Z",
-      "lastOkAt": "2026-11-29T15:20:22.967Z",
-      "seen": 22852,
+      "lastCursor": "2026-11-29T03:35:39.154Z",
+      "lastOkAt": "2026-11-29T15:35:39.154Z",
+      "seen": 22939,
       "events": 50,
       "errors": 0
     },
     "news": {
       "lastCursor": "2026-11-29T14:27:22.141Z",
-      "lastOkAt": "2026-11-29T15:20:22.967Z",
-      "seen": 130000,
+      "lastOkAt": "2026-11-29T15:35:39.154Z",
+      "seen": 130400,
       "events": 63,
       "errors": 0
     },
     "tracker": {
-      "lastCursor": "2026-11-29T03:20:22.967Z",
-      "lastOkAt": "2026-11-29T15:20:22.967Z",
-      "seen": 42378,
+      "lastCursor": "2026-11-29T03:35:39.154Z",
+      "lastOkAt": "2026-11-29T15:35:39.154Z",
+      "seen": 42526,
       "events": 17,
       "errors": 0
     }
@@ -27085,10 +27085,17 @@
       "chain": "sha256:7f3912ffc32569d2d59b5a61bf4faaaf9a39d9cbf74d6c0b2a213ccfe0651337",
       "reportId": null,
       "discordAt": null,
-      "revisions": [],
+      "revisions": [
+        {
+          "at": "2026-11-29T15:35:39.154Z",
+          "by": "desk",
+          "note": "The only support is the project's own pull-request title with an empty excerpt, so the self-reported 2.85x/1.97x benchmark figures are unverified and not independent."
+        }
+      ],
       "heldReasons": [
         "a rate cap"
-      ]
+      ],
+      "deskAt": "2026-11-29T15:35:39.154Z"
     },
     {
       "id": "20261129t122241z-whibwhi-own-0efef641",
@@ -27470,6 +27477,117 @@
         "a rate cap"
       ],
       "deskAt": "2026-11-29T15:20:22.967Z"
+    },
+    {
+      "id": "20261129t125528z-tuxbox-66bb4eb1",
+      "key": "evidence|tuxbox|world|41573",
+      "kind": "evidence",
+      "projectId": "tuxbox",
+      "projectName": "TuxBox",
+      "at": "2026-11-29T12:55:28Z",
+      "detectedAt": "2026-11-29T15:35:39.154Z",
+      "title": "New test evidence on TuxBox — world",
+      "oneLine": "A full run on main reached the world and ended on the title's watchdog.",
+      "sources": [
+        {
+          "url": "https://github.com/brcly/TuxBox/issues/472",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "A full run on main reached the world and ended on the title's watchdog.",
+          "at": "2026-11-29T12:55:28Z",
+          "kind": "primary",
+          "authorHash": "ad13b31c4ba2",
+          "excerpt": "A full run on main reached the world and ended on the title's watchdog."
+        }
+      ],
+      "fingerprint": {
+        "repo": "brcly/tuxbox",
+        "name": "tuxbox",
+        "words": [
+          "tuxbox"
+        ],
+        "hash": "907a36030401c0cd",
+        "projectId": "tuxbox"
+      },
+      "similar": [],
+      "confidence": {
+        "bucket": "moderate",
+        "score": 1,
+        "reasons": [
+          "the project’s own repository",
+          "a record the pipeline already read"
+        ],
+        "conflict": false
+      },
+      "status": "held",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:beedca7fa5ad5eae36540a5ede56956e80cbcf780bec382ef5ca514e9e5f1166",
+      "reportId": null,
+      "discordAt": null,
+      "revisions": [
+        {
+          "at": "2026-11-29T15:35:39.154Z",
+          "by": "desk",
+          "note": "The only stored source is the project’s own repository, which is primary but not independent and provides no corroboration for the claim."
+        }
+      ],
+      "heldReasons": [
+        "a rate cap"
+      ],
+      "deskAt": "2026-11-29T15:35:39.154Z"
+    },
+    {
+      "id": "20261129t113756z-xbox2windows-86785b2d",
+      "key": "evidence|xbox2windows|loads|41572",
+      "kind": "evidence",
+      "projectId": "xbox2windows",
+      "projectName": "Xbox2Windows",
+      "at": "2026-11-29T11:37:56Z",
+      "detectedAt": "2026-11-29T15:35:39.154Z",
+      "title": "New test evidence on Xbox2Windows — loads",
+      "oneLine": "with it off, the same run is clean.",
+      "sources": [
+        {
+          "url": "https://github.com/R0Y00/Xbox2Windows/issues/3451",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "with it off, the same run is clean.",
+          "at": "2026-11-29T11:37:56Z",
+          "kind": "primary",
+          "authorHash": "b9f1c5d344d3",
+          "excerpt": "with it off, the same run is clean."
+        }
+      ],
+      "fingerprint": {
+        "repo": "r0y00/xbox2windows",
+        "name": "xbox2windows",
+        "words": [
+          "xbox2windows"
+        ],
+        "hash": "ac8e0143b800e63f",
+        "projectId": "xbox2windows"
+      },
+      "similar": [],
+      "confidence": {
+        "bucket": "moderate",
+        "score": 1,
+        "reasons": [
+          "the project’s own repository",
+          "a record the pipeline already read"
+        ],
+        "conflict": false
+      },
+      "status": "held",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:032ce1434821905dfda35dda79728f917aadfdc08548634979fcfcae932a9436",
+      "reportId": null,
+      "discordAt": null,
+      "revisions": [],
+      "heldReasons": [
+        "a rate cap"
+      ]
     }
   ],
   "reports": [
