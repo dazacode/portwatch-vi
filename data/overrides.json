@@ -6046,19 +6046,19 @@
           "Graphics presets, save import and backup, automatic updates and Proton support"
         ],
         "blockers": [
-          "No port code of its own: the game's progress comes from CGBJ and VIctory-NVIDIA",
-          "Its site's 96% is self-reported and contradicts its own list of what works",
-          "MID and HIGH repos hold only a README; their source ships inside release zips"
+          "No port code of its own: the game runs on CGBJ's and VIctory-NVIDIA's builds",
+          "The clip's counter reads 38-67 unlabeled and may count Smooth Motion frames; 30 fps is kraithz's figure",
+          "One 102-second clip: no mission, no crash record, not yet reproduced outside its stream"
         ],
         "gta": {
-          "loads": 0,
-          "boots": 0,
-          "menu": 0,
-          "world": 0,
-          "playable": 0,
+          "loads": 1,
+          "boots": 1,
+          "menu": 1,
+          "world": 1,
+          "playable": 1,
           "story": 0,
-          "render": 0,
-          "fps": 0,
+          "render": 0.75,
+          "fps": 30,
           "stability": "unknown"
         },
         "stats": {
@@ -6075,7 +6075,7 @@
         "claims": [],
         "name": "FurrVI",
         "branch": "main",
-        "summary": "FurrVI packages two existing builds behind one Windows launcher: MID runs a frozen, hash-pinned build of CGBJ's cool_fox and HIGH runs TrustNo1's VIctory-NVIDIA with DLSS. It adds an F4 mod menu (VIper trainer and ScriptHook VI), graphics presets, save tools and Proton support. It has no port code of its own, so like other launchers it earns no points; its hosts carry the progress. Its site's 96% is self-reported, and its own list of what works stops at the world loading. The released launcher runs as administrator.",
+        "summary": "FurrVI packages two existing builds behind one Windows launcher: MID runs a frozen, hash-pinned build of CGBJ's cool_fox and HIGH runs TrustNo1's VIctory-NVIDIA with DLSS. It adds an F4 mod menu (VIper trainer and ScriptHook VI), save tools and Proton support. A 102-second recording from its stream, posted by kraithz on 29 Nov, shows a player running and fighting in daylit streets with traffic, shadows and a chat-voted chaos mod, at about 30 fps by kraithz's count. No mission shown; its site's 96% is self-reported and not taken.",
         "findings": [
           {
             "text": "The launcher is a Tauri and React app that runs each tier's own PowerShell script; it checks the MID executable against a pinned SHA-256 and that HIGH has an RTX card, and the released app asks for administrator rights.",
@@ -6096,16 +6096,34 @@
           {
             "text": "Its own site shows 95.7%, self-reported, with story at 100% completion and 28 fps, while its list of what works ends at story mode starting to load the world.",
             "url": "https://www.furrvi.co/"
+          },
+          {
+            "text": "A 102-second recording from FurrVI's stream, posted by kraithz on 29 Nov, shows a player running and fighting in daylit streets with traffic and shadows, and a chaos mod whose effects Rumble chat votes on. kraithz calls it a playable 30 fps port; the on-screen counter, unlabeled, reads 38-67.",
+            "url": "https://x.com/kraithz/status/2127141233189380331"
           }
         ],
         "findingsSource": "From the four repos' READMEs and trees and the project's site, read as text on 30 Nov; no builds were downloaded or run.",
-        "id": "furrvi"
+        "id": "furrvi",
+        "goalProof": {
+          "fps": null,
+          "render": "https://x.com/kraithz/status/2127141233189380331"
+        }
       },
       "changes": [
         {
           "date": "2026-11-30",
           "kind": "new",
           "text": "FurrVI moves from the watchlist into the race at the owner's call; its code is public. No score moves."
+        },
+        {
+          "date": "2026-11-30",
+          "kind": "up",
+          "text": "FurrVI reaches Runnable: kraithz's recording from its stream shows a player in the world at about 30 fps."
+        },
+        {
+          "date": "2026-11-30",
+          "kind": "new",
+          "text": "FurrVI: goalProof.fps changed; score 69.4% → 69.4%, Runnable."
         }
       ]
     }
