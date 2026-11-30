@@ -130,6 +130,10 @@ Values:
   (a 404), or drops it (`repo: null`), a project with a mirror stays in the race, links to the mirror and is not announced as down.
   Set it only after reading the mirror: source only, the same code, no game files.
 
+An added project's `repo` (and any `mirror`) is `owner/name` on GitHub or `codeberg.org/owner/name` on
+Codeberg. Codeberg repos get stars, pushes and takedown checks like GitHub ones; their issues and
+commits aren't harvested yet.
+
 An added project also takes `repo`, `branch`, `basedOn`, `related`, `evidence`, `publicLater`,
 `avatar`, `byline`, `approach`, `target`, `nuked`, `stats`, `name` and `id`. `stats`, `id`, `repo`
 and `branch` are upstream-owned on a tracked project and cannot be patched. `name` can be patched, for a

@@ -1,6 +1,7 @@
 // Field parsing and the rules the editor playbook sets. Values arrive as strings from the shell.
 import { STABILITY, TRACKS } from '../../../lib/scoring.mjs';
 import { PROOF_KEYS } from '../../../lib/stages.mjs';
+import { isRepo } from '../../../lib/repo.mjs';
 import { invalid } from './errors.mjs';
 
 const LADDER = ['loads', 'boots', 'menu', 'world', 'playable'];
@@ -119,7 +120,7 @@ const FIELDS = {
   provenOn: string(200, { nullable: true }),
   mirror: (raw) => {
     if (raw === 'null') return null;
-    if (!/^[\w.-]+\/[\w.-]+$/.test(raw)) throw invalid('mirror looks like "owner/name": a fork or mirror that keeps the code public, or null.');
+    if (!isRepo(raw)) throw invalid('mirror looks like "owner/name" (GitHub) or "codeberg.org/owner/name": a fork or mirror that keeps the code public, or null.');
     return raw;
   },
   findings: findingList,
@@ -128,7 +129,7 @@ const FIELDS = {
   name: string(80),
   repo: (raw) => {
     if (raw === 'null') return null;
-    if (!/^[\w.-]+\/[\w.-]+$/.test(raw)) throw invalid('repo looks like "owner/name", or null for a private build.');
+    if (!isRepo(raw)) throw invalid('repo looks like "owner/name" (GitHub) or "codeberg.org/owner/name", or null for a private build.');
     return raw;
   },
   branch: string(80),

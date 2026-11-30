@@ -8,6 +8,7 @@ import { Goals } from "@/components/goals"
 import { GpuTags } from "@/components/gpu-tags"
 import { ScoreBreakdown } from "@/components/score-breakdown"
 import { ago, utcDay } from "@/lib/format"
+import { forgeNameOfUrl } from "@/lib/repo.mjs"
 import { pageMeta, projectMeta } from "@/lib/seo"
 import { SOURCE } from "@/lib/site"
 import {
@@ -110,7 +111,7 @@ export default async function Page({ params }: Props) {
       <p className="mt-4 flex flex-wrap gap-x-5 text-sm">
         {s.url && (
           <a href={s.url} target="_blank" rel="noreferrer" className="underline underline-offset-4">
-            Code on GitHub
+            Code on {forgeNameOfUrl(s.url)}
           </a>
         )}
         {!s.nuked && s.steps[2] > 0 && (

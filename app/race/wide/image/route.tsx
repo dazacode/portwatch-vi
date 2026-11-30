@@ -1,5 +1,6 @@
 import { ImageResponse } from "next/og"
 import { DIM, INK, NIGHT, ORANGE, Palm, PINK, SUN, shareFonts, TEAL, today } from "@/lib/og-art"
+import { repoUrl } from "@/lib/repo.mjs"
 import { SITE } from "@/lib/site"
 import { getProjects, isGone, type Project } from "@/lib/standings"
 import {
@@ -26,10 +27,10 @@ const SPLIT = 830
 const playable = (p: Project) => p.goals.some((g) => g.key === "smooth" && g.met)
 const short = (name: string, n = 15) => (name.length > n ? `${name.slice(0, n - 1)}…` : name)
 
-/** True only when GitHub plainly says the repo is gone (404) or blocked (451). A timeout says nothing. */
+/** True only when the forge plainly says the repo is gone (404) or blocked (451). A timeout says nothing. */
 async function repoDown(repo: string) {
   try {
-    const res = await fetch(`https://github.com/${repo}`, {
+    const res = await fetch(repoUrl(repo), {
       method: "HEAD",
       signal: AbortSignal.timeout(3000),
     })

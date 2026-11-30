@@ -2,11 +2,13 @@
 // Refreshes the projects only we list. Upstream's scout doesn't know them, so without this their stars
 // would stay as they were, and a takedown would go unnoticed.
 import { readFile, writeFile } from 'node:fs/promises';
-import { makeGitHub } from './lib/core.mjs';
+import { makeForges } from './lib/core.mjs';
+import { forgeName } from '../lib/repo.mjs';
 
 const file = new URL('../data/overrides.json', import.meta.url);
 const overrides = JSON.parse(await readFile(file, 'utf8'));
-const gh = makeGitHub({ token: process.env.GITHUB_TOKEN });
+// GitHub, or Codeberg for a repo written "codeberg.org/owner/name".
+const gh = makeForges({ token: process.env.GITHUB_TOKEN });
 const since = new Date(Date.now() - 7 * 864e5).toISOString();
 
 for (const { effort } of overrides.added) {
@@ -15,7 +17,7 @@ for (const { effort } of overrides.added) {
     const meta = await gh.repo(effort.repo);
     if (meta.missing) {
       effort.stats = { ...effort.stats, missing: true, missingStatus: meta.status };
-      console.log(`${effort.name}: GitHub answered ${meta.status}`);
+      console.log(`${effort.name}: ${forgeName(effort.repo)} answered ${meta.status}`);
       continue;
     }
     if (meta.fullName.toLowerCase() !== effort.repo.toLowerCase()) console.log(`::warning::${effort.repo} is now ${meta.fullName}`);

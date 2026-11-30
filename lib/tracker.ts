@@ -14,6 +14,7 @@ import type { Channel } from "@/lib/live/types"
 import type { Milestone } from "@/lib/milestones"
 import { applyOverrides } from "@/lib/overrides.mjs"
 import { rate } from "@/lib/rating.mjs"
+import { repoUrl } from "@/lib/repo.mjs"
 import { isPrivateBuild, overall, scoreEffort } from "@/lib/scoring.mjs"
 import { goalsOf, stageLabel, stageOf, stageRank } from "@/lib/stages.mjs"
 import { getUpstream } from "@/lib/upstream"
@@ -299,8 +300,8 @@ const evidenceSum = (s: Standing) => s.checks.reduce((sum, c) => sum + c.confide
 /** Where the code can be read: its repo, or the mirror that keeps it public once the repo is gone. */
 export function codeUrl(e: Pick<Effort, "repo" | "nuked" | "stats" | "mirror">) {
   if (!e.repo || e.nuked) return null
-  if (!e.stats.missing) return `https://github.com/${e.repo}`
-  return e.mirror ? `https://github.com/${e.mirror}` : null
+  if (!e.stats.missing) return repoUrl(e.repo)
+  return e.mirror ? repoUrl(e.mirror) : null
 }
 
 /** By our score. Equal scores go by evidence, then the claim, then stars. */

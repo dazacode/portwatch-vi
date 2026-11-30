@@ -9,6 +9,7 @@
 import { readFile, rename, writeFile } from 'node:fs/promises'
 import path from 'node:path'
 import { readTracker } from './lib/tracker.mjs'
+import { isGitHubRepo } from '../lib/repo.mjs'
 import { fingerprintOf } from './lib/intel/fingerprint.mjs'
 
 const arg = (name) => {
@@ -40,7 +41,7 @@ const write = async (file, value) => {
 }
 
 async function readmeOf(repo) {
-  if (!fetchReadmes || !repo) return ''
+  if (!fetchReadmes || !isGitHubRepo(repo)) return ''
   try {
     const res = await fetch(`https://raw.githubusercontent.com/${repo}/HEAD/README.md`, {
       headers: { 'user-agent': 'viportlive-intel', ...(token ? { authorization: `Bearer ${token}` } : {}) },
