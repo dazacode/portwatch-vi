@@ -1,6 +1,7 @@
 // Harvests everything public about the GTA VI PC-port scene: news, discussions, repositories,
 // commits and pull requests. Network calls live here so the script stays a thin loop.
 import { isRelevant, newsFeed, sleep, UA } from './core.mjs';
+import { isGitHubRepo } from '../../lib/repo.mjs';
 
 const DAY = 864e5;
 const NEWS_TTL_DAYS = 21;
@@ -130,13 +131,19 @@ export const storyId = (item) => {
   return `${String(item.date ?? '').slice(0, 10)}-${host}-${title}`.slice(0, 180);
 };
 
+// A title cut at a fixed length can end in half an emoji. JSON.stringify writes that half as an escape
+// (\\ud83d) that Next's JSON loader refuses, which fails the whole site build.
+const LONE_SURROGATE = /[\uD800-\uDBFF](?![\uDC00-\uDFFF])|(?<![\uD800-\uDBFF])[\uDC00-\uDFFF]/g;
+export const wholeText = (s) => String(s ?? '').replace(LONE_SURROGATE, '');
+
 const cleanTitle = (t) =>
   String(t ?? '')
     // The outlet after the last separator. One without spaces is a hyphen in a name, such as Take-Two.
     .replace(/\s+[-|–]\s+[^|–]{2,40}$/, '')
     .replace(/\s+/g, ' ')
     .trim()
-    .slice(0, 200);
+    .slice(0, 200)
+    .replace(LONE_SURROGATE, '');
 
 const validDate = (d, now) => {
   const t = Date.parse(d ?? '');
@@ -159,6 +166,8 @@ export function mergeNews(existing, fresh, { now = Date.now(), cap = NEWS_CAP } 
     .slice(0, cap)
     .map((item) => ({
       ...item,
+      // Stories saved before titles were cut whole are mended here.
+      title: wholeText(item.title),
       id: item.id ?? storyId(item),
       url: item.url ?? item.link,
       category: item.category ?? categoryOf(`${item.title} ${item.text ?? ''}`),
@@ -374,7 +383,8 @@ export async function fetchProjectActivity(token, efforts, previous = {}, log = 
   const errors = [];
   const today = new Date().toISOString().slice(0, 10);
   for (const e of efforts) {
-    if (!e.repo || e.nuked || e.stats?.missing) continue;
+    // GitHub's API only; a Codeberg repo's commits aren't harvested yet.
+    if (!isGitHubRepo(e.repo) || e.nuked || e.stats?.missing) continue;
     const repo = e.repo;
     try {
       const [commitsRaw, pullsRaw] = await Promise.all([
