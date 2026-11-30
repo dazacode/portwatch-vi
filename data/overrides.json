@@ -6022,7 +6022,14 @@
         "summary": "Whiplash is the community team build run by DexNom, with developers behind ZETTROX, AvatarManz, CGBJ, Belobug, VIctory and ZSlayerHQ's runtime. The team announced two official builds, one for AMD and one for NVIDIA, with a launcher and the source code; the first test build was aimed at 28 Nov, US afternoon. None is out yet. Its benchmark claims 11-15 fps on AMD; unverified, so it earns no points until release. It has no coin: a \"WHIPLASH\" token on pump.fun is not theirs.",
         "evidence": "Announcements in its own community server",
         "id": "whiplash",
-        "publicLater": true
+        "publicLater": true,
+        "findings": [
+          {
+            "text": "Whiplash's code went public on Codeberg on 30 Nov (UTC): one repository holding the NVIDIA and AMD runtimes (GPL-3.0, forks of VIctory) and the Windows launcher (MIT). It needs the player's own game files and ships none. Its README calls the 2026-11-29 builds the first test builds for both GPU vendors.",
+            "url": "https://codeberg.org/fheiofhoehio/whipcream"
+          }
+        ],
+        "findingsSource": "The owner's link. A single import commit from a new account; the launcher credits name DexNom, Zettrox, AvatarManz and Belobug's developers."
       },
       "changes": []
     },
