@@ -1,39 +1,39 @@
 {
-  "updated": "2026-11-30T15:20:24.943Z",
+  "updated": "2026-11-30T15:36:32.239Z",
   "baselineAt": "2026-11-26T04:38:24.588Z",
   "coverage": {
     "activity": {
       "lastCursor": "2026-11-30T15:01:13.000Z",
-      "lastOkAt": "2026-11-30T15:20:24.943Z",
-      "seen": 105250,
+      "lastOkAt": "2026-11-30T15:36:32.239Z",
+      "seen": 105500,
       "events": 3323,
       "errors": 0
     },
     "evidence": {
-      "lastCursor": "2026-11-30T12:14:03.000Z",
-      "lastOkAt": "2026-11-30T15:20:24.943Z",
-      "seen": 70,
-      "events": 61,
+      "lastCursor": "2026-11-30T15:24:06.000Z",
+      "lastOkAt": "2026-11-30T15:36:32.239Z",
+      "seen": 72,
+      "events": 63,
       "errors": 0
     },
     "milestones": {
       "lastCursor": "2026-11-30T04:10:24.935Z",
-      "lastOkAt": "2026-11-30T15:20:24.943Z",
-      "seen": 31249,
+      "lastOkAt": "2026-11-30T15:36:32.239Z",
+      "seen": 31337,
       "events": 51,
       "errors": 0
     },
     "news": {
       "lastCursor": "2026-11-30T14:51:02.653Z",
-      "lastOkAt": "2026-11-30T15:20:24.943Z",
-      "seen": 168400,
+      "lastOkAt": "2026-11-30T15:36:32.239Z",
+      "seen": 168800,
       "events": 72,
       "errors": 0
     },
     "tracker": {
-      "lastCursor": "2026-11-30T03:20:24.943Z",
-      "lastOkAt": "2026-11-30T15:20:24.943Z",
-      "seen": 56756,
+      "lastCursor": "2026-11-30T03:36:32.239Z",
+      "lastOkAt": "2026-11-30T15:36:32.239Z",
+      "seen": 56908,
       "events": 21,
       "errors": 0
     }
@@ -33022,10 +33022,17 @@
       "chain": "sha256:9e6fcb64500a246ed33f29b36098800b651d286565a15b1f6e83033ee11362b4",
       "reportId": null,
       "discordAt": null,
-      "revisions": [],
+      "revisions": [
+        {
+          "at": "2026-11-30T15:36:32.239Z",
+          "by": "desk",
+          "note": "The only support is the project's own repository entry with an empty excerpt, which is primary but not independent and too thin to confirm the PR's substance."
+        }
+      ],
       "heldReasons": [
         "a rate cap"
-      ]
+      ],
+      "deskAt": "2026-11-30T15:36:32.239Z"
     },
     {
       "id": "20261130t144415z-dexnom-003f709a",
@@ -33073,10 +33080,17 @@
       "chain": "sha256:b8440ef93c0e66e8146970d88f3135418c6c830124b35de699d976070d655fe4",
       "reportId": null,
       "discordAt": null,
-      "revisions": [],
+      "revisions": [
+        {
+          "at": "2026-11-30T15:36:32.239Z",
+          "by": "desk",
+          "note": "The project’s own GitHub pull request title directly supports the one-line update, and no source contradicts it."
+        }
+      ],
       "heldReasons": [
         "a rate cap"
-      ]
+      ],
+      "deskAt": "2026-11-30T15:36:32.239Z"
     },
     {
       "id": "20261130t143517z-five-star-recomp-e8ca3e30",
@@ -33124,6 +33138,58 @@
       "sensitive": false,
       "audit": null,
       "chain": "sha256:417b9ef52b0a6d5aa8280a1436bc8ff3b9293b5f0c63a50c8eb1f2671b2dd600",
+      "reportId": null,
+      "discordAt": null,
+      "revisions": [],
+      "heldReasons": [
+        "a rate cap"
+      ]
+    },
+    {
+      "id": "20261130t132910z-xcl-712ebfff",
+      "key": "evidence|xcl|world|41575",
+      "kind": "evidence",
+      "projectId": "xcl",
+      "projectName": "XCL",
+      "at": "2026-11-30T13:29:10Z",
+      "detectedAt": "2026-11-30T15:36:32.239Z",
+      "title": "New test evidence on XCL — world",
+      "oneLine": "On NVIDIA, the retail game stops at world load:",
+      "sources": [
+        {
+          "url": "https://github.com/xcl-dev/xcl/issues/3526",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "On NVIDIA, the retail game stops at world load:",
+          "at": "2026-11-30T13:29:10Z",
+          "kind": "primary",
+          "authorHash": "b5163cb970ea",
+          "excerpt": "On NVIDIA, the retail game stops at world load:"
+        }
+      ],
+      "fingerprint": {
+        "repo": "xcl-dev/xcl",
+        "name": "xcl",
+        "words": [
+          "xcl"
+        ],
+        "hash": "147ec327a4519803",
+        "projectId": "xcl"
+      },
+      "similar": [],
+      "confidence": {
+        "bucket": "moderate",
+        "score": 1,
+        "reasons": [
+          "the project’s own repository",
+          "a record the pipeline already read"
+        ],
+        "conflict": false
+      },
+      "status": "held",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:720533fdd384b268a19f743bdb8813990f67f885db09790d74721a5510f3aab3",
       "reportId": null,
       "discordAt": null,
       "revisions": [],
