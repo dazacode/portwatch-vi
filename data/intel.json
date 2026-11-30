@@ -1,39 +1,39 @@
 {
-  "updated": "2026-11-30T22:20:20.608Z",
+  "updated": "2026-11-30T22:35:23.967Z",
   "baselineAt": "2026-11-26T04:38:24.588Z",
   "coverage": {
     "activity": {
-      "lastCursor": "2026-11-30T22:01:21.000Z",
-      "lastOkAt": "2026-11-30T22:20:20.608Z",
-      "seen": 112250,
-      "events": 3503,
+      "lastCursor": "2026-11-30T22:30:49.000Z",
+      "lastOkAt": "2026-11-30T22:35:23.967Z",
+      "seen": 112500,
+      "events": 3517,
       "errors": 0
     },
     "evidence": {
       "lastCursor": "2026-11-30T17:45:41.000Z",
-      "lastOkAt": "2026-11-30T22:20:20.608Z",
+      "lastOkAt": "2026-11-30T22:35:23.967Z",
       "seen": 74,
       "events": 65,
       "errors": 0
     },
     "milestones": {
-      "lastCursor": "2026-11-30T10:20:20.608Z",
-      "lastOkAt": "2026-11-30T22:20:20.608Z",
-      "seen": 33713,
+      "lastCursor": "2026-11-30T10:35:23.967Z",
+      "lastOkAt": "2026-11-30T22:35:23.967Z",
+      "seen": 33801,
       "events": 51,
       "errors": 0
     },
     "news": {
-      "lastCursor": "2026-11-30T21:58:40.000Z",
-      "lastOkAt": "2026-11-30T22:20:20.608Z",
-      "seen": 179600,
-      "events": 76,
+      "lastCursor": "2026-11-30T22:21:53.145Z",
+      "lastOkAt": "2026-11-30T22:35:23.967Z",
+      "seen": 180000,
+      "events": 77,
       "errors": 0
     },
     "tracker": {
-      "lastCursor": "2026-11-30T10:20:20.608Z",
-      "lastOkAt": "2026-11-30T22:20:20.608Z",
-      "seen": 61012,
+      "lastCursor": "2026-11-30T10:35:23.967Z",
+      "lastOkAt": "2026-11-30T22:35:23.967Z",
+      "seen": 61164,
       "events": 21,
       "errors": 0
     }
@@ -33549,12 +33549,17 @@
           "at": "2026-11-30T16:35:23.576Z",
           "by": "desk",
           "note": "The only source is the project's own repository with an empty excerpt, which is primary but not independent and too thin to plainly support the line."
+        },
+        {
+          "at": "2026-11-30T22:35:23.967Z",
+          "by": "desk",
+          "note": "The only stored source is the project's own repository entry with an empty excerpt, so the one line rests on a non-independent source that does not plainly substantiate it."
         }
       ],
       "heldReasons": [
         "a rate cap"
       ],
-      "deskAt": "2026-11-30T16:35:23.576Z"
+      "deskAt": "2026-11-30T22:35:23.967Z"
     },
     {
       "id": "20261130t160826z-scene-490c53f5",
@@ -34247,6 +34252,64 @@
         "low confidence"
       ],
       "deskAt": "2026-11-30T22:06:41.401Z"
+    },
+    {
+      "id": "20261130t221852z-leonida-ca7f9290",
+      "key": "claim|leonida|https://bsky.app/profile/livereadout.bsky.social/post/3n3kr7rpo3m2k|41575",
+      "kind": "claim",
+      "projectId": "leonida",
+      "projectName": "Leonida",
+      "at": "2026-11-30T22:18:52.745Z",
+      "detectedAt": "2026-11-30T22:35:23.967Z",
+      "title": "New claim about Leonida",
+      "oneLine": "Leonida Vulkan reached Stop 32 First World Frame Verified (4,600,000 D3D12 calls).",
+      "sources": [
+        {
+          "url": "https://bsky.app/profile/livereadout.bsky.social/post/3n3kr7rpo3m2k",
+          "host": "bsky.app",
+          "outlet": "Bluesky",
+          "title": "Leonida Vulkan reached Stop 32 First World Frame Verified (4,600,000 D3D12 calls).",
+          "at": "2026-11-30T22:18:52.745Z",
+          "kind": "outside",
+          "authorHash": "4ed485c714",
+          "excerpt": "Leonida Vulkan reached Stop 32 First World Frame Verified (4,600,000 D3D12 calls)."
+        }
+      ],
+      "fingerprint": {
+        "repo": "itsnotrexed/leonida",
+        "name": "leonida",
+        "words": [
+          "leonida"
+        ],
+        "hash": "7841eeb52a8f356f",
+        "projectId": "leonida"
+      },
+      "similar": [],
+      "confidence": {
+        "bucket": "low",
+        "score": 1,
+        "reasons": [
+          "1 outside source"
+        ],
+        "conflict": false
+      },
+      "status": "held",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:c320f23f9c3ad591ee1278a3782182e3a6be1c43d52d0421874d0388acd2cae1",
+      "reportId": null,
+      "discordAt": null,
+      "revisions": [
+        {
+          "at": "2026-11-30T22:35:23.967Z",
+          "by": "desk",
+          "note": "The only support is a single Bluesky post, and a social post alone is too weak to verify a specific technical milestone like this."
+        }
+      ],
+      "heldReasons": [
+        "low confidence"
+      ],
+      "deskAt": "2026-11-30T22:35:23.967Z"
     }
   ],
   "reports": [
