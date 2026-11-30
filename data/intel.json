@@ -1,39 +1,39 @@
 {
-  "updated": "2026-11-30T16:50:31.920Z",
+  "updated": "2026-11-30T17:05:29.993Z",
   "baselineAt": "2026-11-26T04:38:24.588Z",
   "coverage": {
     "activity": {
-      "lastCursor": "2026-11-30T16:31:37.000Z",
-      "lastOkAt": "2026-11-30T16:50:31.920Z",
-      "seen": 106750,
-      "events": 3356,
+      "lastCursor": "2026-11-30T17:02:07.000Z",
+      "lastOkAt": "2026-11-30T17:05:29.993Z",
+      "seen": 107000,
+      "events": 3373,
       "errors": 0
     },
     "evidence": {
       "lastCursor": "2026-11-30T15:24:06.000Z",
-      "lastOkAt": "2026-11-30T16:50:31.920Z",
+      "lastOkAt": "2026-11-30T17:05:29.993Z",
       "seen": 72,
       "events": 63,
       "errors": 0
     },
     "milestones": {
-      "lastCursor": "2026-11-30T04:50:31.920Z",
-      "lastOkAt": "2026-11-30T16:50:31.920Z",
-      "seen": 31777,
+      "lastCursor": "2026-11-30T05:05:29.993Z",
+      "lastOkAt": "2026-11-30T17:05:29.993Z",
+      "seen": 31865,
       "events": 51,
       "errors": 0
     },
     "news": {
-      "lastCursor": "2026-11-30T16:19:24.000Z",
-      "lastOkAt": "2026-11-30T16:50:31.920Z",
-      "seen": 170800,
+      "lastCursor": "2026-11-30T16:55:39.000Z",
+      "lastOkAt": "2026-11-30T17:05:29.993Z",
+      "seen": 171200,
       "events": 73,
       "errors": 0
     },
     "tracker": {
-      "lastCursor": "2026-11-30T04:50:31.920Z",
-      "lastOkAt": "2026-11-30T16:50:31.920Z",
-      "seen": 57668,
+      "lastCursor": "2026-11-30T05:05:29.993Z",
+      "lastOkAt": "2026-11-30T17:05:29.993Z",
+      "seen": 57820,
       "events": 21,
       "errors": 0
     }
@@ -31424,12 +31424,17 @@
           "at": "2026-11-30T10:05:32.877Z",
           "by": "desk",
           "note": "The item rests on a single outside source and the one-line claim is truncated, so the stored evidence is too thin to publish."
+        },
+        {
+          "at": "2026-11-30T17:05:29.993Z",
+          "by": "desk",
+          "note": "The item rests on a single outside source and the one-line claim is truncated, so the stored evidence is too thin to publish as stated."
         }
       ],
       "heldReasons": [
         "low confidence"
       ],
-      "deskAt": "2026-11-30T10:05:32.877Z"
+      "deskAt": "2026-11-30T17:05:29.993Z"
     },
     {
       "id": "20261130t091946z-marvis-29f01e11",
@@ -31483,12 +31488,17 @@
           "at": "2026-11-30T10:05:32.877Z",
           "by": "desk",
           "note": "A single outside source that merely repeats the headline is thin, and the claim itself is implausible and off-topic for a VIctory tracker, so it cannot be published without independent corroboration."
+        },
+        {
+          "at": "2026-11-30T17:05:29.993Z",
+          "by": "desk",
+          "note": "A single thin outside source asserts a launch and performance figure that no other stored source corroborates, so the one line is not plainly supported."
         }
       ],
       "heldReasons": [
         "low confidence"
       ],
-      "deskAt": "2026-11-30T10:05:32.877Z"
+      "deskAt": "2026-11-30T17:05:29.993Z"
     },
     {
       "id": "20261130t112153z-leonida-c850af71",
@@ -33446,6 +33456,69 @@
         "low confidence"
       ],
       "deskAt": "2026-11-30T16:35:23.576Z"
+    },
+    {
+      "id": "20261130t170009z-whiplash-d1b49ae2",
+      "key": "reference|whiplash|activity|41575",
+      "kind": "duplicate",
+      "projectId": "whiplash",
+      "projectName": "Whiplash",
+      "at": "2026-11-30T17:00:09Z",
+      "detectedAt": "2026-11-30T17:05:29.993Z",
+      "title": "Whiplash may duplicate dexnom",
+      "oneLine": "Free, open-source save editor for GTA VI story mode: PS5 saves through the console's own Data Transfer, no jailbreak, and experimental support for Xbox, VIctory and Whiplash saves. In your browser or",
+      "sources": [
+        {
+          "url": "https://github.com/NotHGM/save-garage",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "NotHGM/save-garage",
+          "at": "2026-11-30T17:00:09Z",
+          "kind": "primary"
+        }
+      ],
+      "fingerprint": {
+        "repo": "codeberg.org/fheiofhoehio/whipcream",
+        "name": "whiplash",
+        "words": [
+          "whiplash"
+        ],
+        "hash": "e6b42c2a3f1625dd",
+        "projectId": "whiplash"
+      },
+      "similar": [
+        {
+          "effortId": "dexnom",
+          "score": 0.78
+        },
+        {
+          "effortId": "dexnom",
+          "score": 0.78
+        },
+        {
+          "effortId": "dexnom",
+          "score": 0.78
+        }
+      ],
+      "confidence": {
+        "bucket": "moderate",
+        "score": 1,
+        "reasons": [
+          "the project’s own repository",
+          "a record the pipeline already read"
+        ],
+        "conflict": false
+      },
+      "status": "held",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:7c884a9eb75b3584c42b37bb31c09da1cb464d408e6435efc5fb0df198779079",
+      "reportId": null,
+      "discordAt": null,
+      "revisions": [],
+      "heldReasons": [
+        "duplicate build reference"
+      ]
     }
   ],
   "reports": [
