@@ -1,39 +1,39 @@
 {
-  "updated": "2026-12-01T10:20:24.473Z",
+  "updated": "2026-12-01T10:36:56.940Z",
   "baselineAt": "2026-11-26T04:38:24.588Z",
   "coverage": {
     "activity": {
-      "lastCursor": "2026-12-01T10:01:34.000Z",
-      "lastOkAt": "2026-12-01T10:20:24.473Z",
-      "seen": 124250,
-      "events": 3752,
+      "lastCursor": "2026-12-01T10:31:50.000Z",
+      "lastOkAt": "2026-12-01T10:36:56.940Z",
+      "seen": 124500,
+      "events": 3765,
       "errors": 0
     },
     "evidence": {
       "lastCursor": "2026-12-01T09:12:23.000Z",
-      "lastOkAt": "2026-12-01T10:20:24.473Z",
+      "lastOkAt": "2026-12-01T10:36:56.940Z",
       "seen": 78,
       "events": 69,
       "errors": 0
     },
     "milestones": {
       "lastCursor": "2026-12-01T09:40:17.056Z",
-      "lastOkAt": "2026-12-01T10:20:24.473Z",
-      "seen": 37996,
+      "lastOkAt": "2026-12-01T10:36:56.940Z",
+      "seen": 38103,
       "events": 70,
       "errors": 0
     },
     "news": {
-      "lastCursor": "2026-12-01T09:37:40.642Z",
-      "lastOkAt": "2026-12-01T10:20:24.473Z",
-      "seen": 198800,
+      "lastCursor": "2026-12-01T10:05:12.944Z",
+      "lastOkAt": "2026-12-01T10:36:56.940Z",
+      "seen": 199200,
       "events": 80,
       "errors": 0
     },
     "tracker": {
       "lastCursor": "2026-12-01T00:00:00.000Z",
-      "lastOkAt": "2026-12-01T10:20:24.473Z",
-      "seen": 68674,
+      "lastOkAt": "2026-12-01T10:36:56.940Z",
+      "seen": 68852,
       "events": 25,
       "errors": 0
     }
@@ -37150,10 +37150,17 @@
       "chain": "sha256:5dfe78bb23964698cd28bec50ca51338d50ce75dcdc335f09918d86619e496cd",
       "reportId": null,
       "discordAt": null,
-      "revisions": [],
+      "revisions": [
+        {
+          "at": "2026-12-01T10:36:56.940Z",
+          "by": "desk",
+          "note": "The only source is the project's own repository with an empty excerpt, so nothing stored plainly substantiates the 76.2% to 88.4% move and it is not independent."
+        }
+      ],
       "heldReasons": [
         "low confidence"
-      ]
+      ],
+      "deskAt": "2026-12-01T10:36:56.940Z"
     },
     {
       "id": "20261201t094017z-doomsday-46098296",
@@ -37914,6 +37921,63 @@
       "heldReasons": [
         "a rate cap"
       ]
+    },
+    {
+      "id": "20261201t101439z-hybridgt-7c4e9d9d",
+      "key": "update|hybridgt|activity|41576",
+      "kind": "update",
+      "projectId": "hybridgt",
+      "projectName": "HybridGt",
+      "at": "2026-12-01T10:14:39Z",
+      "detectedAt": "2026-12-01T10:36:56.940Z",
+      "title": "HybridGt pushed 1 commit",
+      "oneLine": "Runtime patch: the last shader translates (25,694 of 25,694); measured A/B of memory switches",
+      "sources": [
+        {
+          "url": "https://github.com/LowBacon/NonbigR/commit/4f8ba4520af987643d5abeb00c43f5123166de8a",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "Runtime patch: the last shader translates (25,694 of 25,694); measured A/B of memory switches",
+          "at": "2026-12-01T10:14:39Z",
+          "kind": "primary"
+        }
+      ],
+      "fingerprint": {
+        "repo": "lowbacon/hybridgt",
+        "name": "hybridgt",
+        "words": [
+          "hybridgt"
+        ],
+        "hash": "7465aad019ac0c6c",
+        "projectId": "hybridgt"
+      },
+      "similar": [],
+      "confidence": {
+        "bucket": "moderate",
+        "score": 1,
+        "reasons": [
+          "the project’s own repository",
+          "a record the pipeline already read"
+        ],
+        "conflict": false
+      },
+      "status": "held",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:3e6b481d20b77fc1e17a3a6bb4a527eb4d83f1a15a6774d1e32cb42529451e4a",
+      "reportId": null,
+      "discordAt": null,
+      "revisions": [
+        {
+          "at": "2026-12-01T10:36:56.940Z",
+          "by": "desk",
+          "note": "The only stored source is the project’s own repository, which is primary but not independent, and the excerpt is empty so the specific shader and memory-switch claims are not plainly supported."
+        }
+      ],
+      "heldReasons": [
+        "a rate cap"
+      ],
+      "deskAt": "2026-12-01T10:36:56.940Z"
     }
   ],
   "reports": [
