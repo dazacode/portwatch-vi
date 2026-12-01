@@ -1,39 +1,39 @@
 {
-  "updated": "2026-12-01T07:50:23.957Z",
+  "updated": "2026-12-01T08:05:24.542Z",
   "baselineAt": "2026-11-26T04:38:24.588Z",
   "coverage": {
     "activity": {
-      "lastCursor": "2026-12-01T07:30:56.000Z",
-      "lastOkAt": "2026-12-01T07:50:23.957Z",
-      "seen": 121750,
-      "events": 3707,
+      "lastCursor": "2026-12-01T08:01:52.000Z",
+      "lastOkAt": "2026-12-01T08:05:24.542Z",
+      "seen": 122000,
+      "events": 3717,
       "errors": 0
     },
     "evidence": {
       "lastCursor": "2026-12-01T02:02:58.000Z",
-      "lastOkAt": "2026-12-01T07:50:23.957Z",
+      "lastOkAt": "2026-12-01T08:05:24.542Z",
       "seen": 75,
       "events": 66,
       "errors": 0
     },
     "milestones": {
-      "lastCursor": "2026-11-30T19:50:23.957Z",
-      "lastOkAt": "2026-12-01T07:50:23.957Z",
-      "seen": 37057,
+      "lastCursor": "2026-11-30T20:05:24.542Z",
+      "lastOkAt": "2026-12-01T08:05:24.542Z",
+      "seen": 37145,
       "events": 51,
       "errors": 0
     },
     "news": {
-      "lastCursor": "2026-12-01T07:10:51.940Z",
-      "lastOkAt": "2026-12-01T07:50:23.957Z",
-      "seen": 194800,
+      "lastCursor": "2026-12-01T07:43:23.000Z",
+      "lastOkAt": "2026-12-01T08:05:24.542Z",
+      "seen": 195200,
       "events": 80,
       "errors": 0
     },
     "tracker": {
       "lastCursor": "2026-12-01T00:00:00.000Z",
-      "lastOkAt": "2026-12-01T07:50:23.957Z",
-      "seen": 66995,
+      "lastOkAt": "2026-12-01T08:05:24.542Z",
+      "seen": 67156,
       "events": 25,
       "errors": 0
     }
@@ -35184,12 +35184,17 @@
           "at": "2026-12-01T01:36:59.368Z",
           "by": "desk",
           "note": "The only source is the project's own repository with an empty excerpt, so the claim about HLE engine and D3D12 host research is unverified and not independently supported."
+        },
+        {
+          "at": "2026-12-01T08:05:24.542Z",
+          "by": "desk",
+          "note": "The only stored source is the project's own repository with an empty excerpt, so nothing in the record actually substantiates the HLE/D3D12 description and a self-published repo is not independent."
         }
       ],
       "heldReasons": [
         "low confidence"
       ],
-      "deskAt": "2026-12-01T01:36:59.368Z"
+      "deskAt": "2026-12-01T08:05:24.542Z"
     },
     {
       "id": "20261201t005257z-leonida-continued-2f196b93",
@@ -36456,6 +36461,65 @@
         "a claim about the executable or a leak",
         "low confidence"
       ]
+    },
+    {
+      "id": "20261201t073556z-soldsawn-8gb-42988a98",
+      "key": "update|soldsawn-8gb|activity|41576",
+      "kind": "update",
+      "projectId": "soldsawn-8gb",
+      "projectName": "soldsawn 8GB",
+      "at": "2026-12-01T07:35:56Z",
+      "detectedAt": "2026-12-01T08:05:24.542Z",
+      "title": "soldsawn 8GB opened pull request #2",
+      "oneLine": "Shaders: exact cross-half exchange under divergence (VICTORY_EXACT_WAVES)",
+      "sources": [
+        {
+          "url": "https://github.com/soldsawn/victory-nvidia-8gb/pull/2",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "Shaders: exact cross-half exchange under divergence (VICTORY_EXACT_WAVES)",
+          "at": "2026-12-01T07:35:56Z",
+          "kind": "primary"
+        }
+      ],
+      "fingerprint": {
+        "repo": "soldsawn/victory-nvidia-8gb",
+        "name": "soldsawn 8gb",
+        "words": [
+          "soldsawn",
+          "8gb",
+          "soldsawn-8gb"
+        ],
+        "hash": "016544e23ff01019",
+        "projectId": "soldsawn-8gb"
+      },
+      "similar": [],
+      "confidence": {
+        "bucket": "moderate",
+        "score": 1,
+        "reasons": [
+          "the project’s own repository",
+          "a record the pipeline already read"
+        ],
+        "conflict": false
+      },
+      "status": "held",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:07eca3d33b94ab66dd7f268a62c0e868ed9139a2f92c9eb50df30f4d301673bf",
+      "reportId": null,
+      "discordAt": null,
+      "revisions": [
+        {
+          "at": "2026-12-01T08:05:24.542Z",
+          "by": "desk",
+          "note": "The only source is the project’s own repository entry, which is primary but not independent and provides no excerpt confirming the pull request details."
+        }
+      ],
+      "heldReasons": [
+        "a rate cap"
+      ],
+      "deskAt": "2026-12-01T08:05:24.542Z"
     }
   ],
   "reports": [
