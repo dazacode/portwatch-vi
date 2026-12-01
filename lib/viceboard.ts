@@ -207,4 +207,48 @@ export async function getViceRepo(): Promise<{
   }
 }
 
+/** The board's entry for one of our projects: the same id, or its GPU variants (whiplash-amd and
+ * whiplash-nvidia for whiplash) taken together. */
+export function portFor(ports: VicePort[], id: string): VicePort | undefined {
+  const same = ports.find((p) => p.id === id)
+  if (same) return same
+  const parts = ports.filter((p) => p.id.startsWith(`${id}-`))
+  if (parts.length === 0) return undefined
+  const reviews = parts.reduce((n, p) => n + p.reviews, 0)
+  const mean = (pick: (p: VicePort) => number | null) => {
+    const rated = parts.filter((p) => pick(p) !== null && p.reviews > 0)
+    const n = rated.reduce((sum, p) => sum + p.reviews, 0)
+    return n === 0 ? null : rated.reduce((sum, p) => sum + (pick(p) ?? 0) * p.reviews, 0) / n
+  }
+  const issues = new Map<string, number>()
+  for (const p of parts)
+    for (const i of p.issues) issues.set(i.label, (issues.get(i.label) ?? 0) + i.count)
+  const reached = parts
+    .map((p) => p.reached)
+    .filter((r): r is string => r !== null)
+    .sort((a, b) => REACH_ORDER.indexOf(b) - REACH_ORDER.indexOf(a))[0]
+  return {
+    ...parts[0],
+    id,
+    name: parts[0].name.replace(/\s*\(.*\)$/, ""),
+    gpu: parts.length > 1 ? null : parts[0].gpu,
+    playing: parts.reduce((n, p) => n + p.playing, 0),
+    reviews,
+    verdict: mean((p) => p.verdict),
+    avgFps: mean((p) => p.avgFps),
+    reached: reached ?? null,
+    issues: [...issues]
+      .map(([label, count]) => ({ label, count }))
+      .sort((a, b) => b.count - a.count),
+    lastReview:
+      parts
+        .map((p) => p.lastReview)
+        .filter(Boolean)
+        .sort()
+        .at(-1) ?? null,
+    score: null,
+    linux: parts.flatMap((p) => p.linux),
+  }
+}
+
 export const verdictWord = (v: number) => VERDICTS[Math.min(4, Math.max(0, Math.round(v) - 1))]

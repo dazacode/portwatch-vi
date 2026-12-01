@@ -108,6 +108,32 @@ export function parseBuildWatch(source: string): BuildWatchData | null {
   return { updated: date(data.updated), builds: builds.sort((a, b) => b.score - a.score) }
 }
 
+/** Repos that moved, as BuildWatch names them, to the name our record still has. */
+const RENAMED: Record<string, string> = {
+  // The same repo (GitHub id 1469441675): Leonida Continued moved to ProjectLeonida and was renamed.
+  "projectleonida/mandy": "ubiquitarianism/leonida",
+}
+
+const key = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, "")
+
+/** BuildWatch's entry for one of our projects: the same repo, or for a build with no public code, the same name. */
+export function buildFor(
+  builds: BuildWatchBuild[],
+  effort: { id: string; name: string; repo: string | null }
+): BuildWatchBuild | undefined {
+  const repo = effort.repo?.toLowerCase()
+  if (repo) {
+    const same = builds.find((b) => b.repo && (b.repo === repo || RENAMED[b.repo] === repo))
+    if (same) return same
+  }
+  return builds.find(
+    (b) =>
+      !b.repo &&
+      key(b.name).length >= 4 &&
+      (key(effort.id).startsWith(key(b.name)) || key(effort.name).startsWith(key(b.name)))
+  )
+}
+
 /** Their newest data, or null when it can't be read. */
 export async function getBuildWatch(): Promise<BuildWatchData | null> {
   try {

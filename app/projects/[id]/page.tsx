@@ -9,7 +9,7 @@ import { GpuTags } from "@/components/gpu-tags"
 import { OtherTrackers } from "@/components/other-trackers"
 import { ScoreBreakdown } from "@/components/score-breakdown"
 import { TrackerScores } from "@/components/tracker-scores"
-import { BUILDWATCH, getBuildWatch } from "@/lib/buildwatch"
+import { BUILDWATCH, buildFor, getBuildWatch } from "@/lib/buildwatch"
 import { ago, utcDay } from "@/lib/format"
 import { forgeNameOfUrl } from "@/lib/repo.mjs"
 import { pageMeta, projectMeta } from "@/lib/seo"
@@ -23,7 +23,7 @@ import {
   getTracker,
   LADDER,
 } from "@/lib/tracker"
-import { getViceBoard, verdictWord } from "@/lib/viceboard"
+import { getViceBoard, portFor, verdictWord } from "@/lib/viceboard"
 
 export const revalidate = 300
 
@@ -39,14 +39,14 @@ async function getProject(id: string) {
   ])
   const source = await getSourceRecord(id)
   const standing = getStandings(tracker, evidence).find((s) => s.id === id)
-  const repo = tracker.efforts.find((e) => e.id === id)?.repo?.toLowerCase()
+  const effort = tracker.efforts.find((e) => e.id === id)
   return (
     standing && {
       standing,
       evidence: evidence.filter((e) => e.effortId === id),
       activity: activity.projects[id],
-      build: repo ? buildwatch?.builds.find((b) => b.repo === repo) : undefined,
-      port: vice?.ports.find((p) => p.id === id),
+      build: effort && buildwatch ? buildFor(buildwatch.builds, effort) : undefined,
+      port: vice ? portFor(vice.ports, id) : undefined,
       source,
     }
   )
