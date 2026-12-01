@@ -337,29 +337,31 @@
         "gta.render": 0.7,
         "gta.fps": 3,
         "gta.stability": "unknown",
-        "assessedBy": "manual"
+        "assessedBy": "manual",
+        "verification": "self-reported"
       },
       "to": {
-        "summary": "hyphennn's fork of VIctory (formerly victory-gta6), with rendering and speed fixes and an AMD fork pinned in his stream. Its README reports play through the prologue and past the first boat mission at 7-12 fps; the card is lost after 30-50 minutes, cause unknown, and shadowed areas stay black. Self-reported.",
+        "summary": "hyphennn's fork of VIctory (formerly victory-gta6), rebuilt on VIctory-NVIDIA's code with water fixes. BuildWatch measured about 16 fps with ray tracing off and no crashes; the prologue shows rendering faults. Ray tracing, on by default, is far slower.",
         "highlights": [
-          "Pinned in his stream: the code is victory-fork and myokex/victory-amd",
-          "Fixes characters' skin and hair textures that came out without colour",
-          "Depth bounds test, faster defaults and an AMD page-view guard; 8-minute runs mostly hold"
+          "BuildWatch's own test: about 16 fps on an RTX 5050 with ray tracing off, no crashes or freezes",
+          "Built on VIctory-NVIDIA (959dcaf), plus fixes that let the water's own light run on NVIDIA",
+          "The title's ray tests now run on the card's ray-tracing hardware (1 Dec)"
         ],
         "blockers": [
-          "Ray-traced bounce light and shadows still don't run, so shadowed areas are black",
-          "9-12 fps in rooms, 5-6 in heavy outdoor views; the card is lost after 30-50 minutes",
-          "Tested on two machines (RTX 4070, RX 7800 XT); not reproduced by others"
+          "Ray tracing is on by default: 3-6 fps in the open world on an RTX 4070 (README, 1 Dec)",
+          "BuildWatch saw prologue faults: glowing eyes, a near-black face, white speckles; about 13% of draws skipped",
+          "Video memory nearly full on 8 GB cards; the first start after each update rebuilds shaders"
         ],
         "related": [
           "fxceless/victory-gta6",
           "myokex/victory-amd"
         ],
         "gta.render": 0.75,
-        "gta.fps": 7,
-        "assessedAt": "2026-11-26",
-        "gta.stability": "sometimes",
-        "assessedBy": "claude"
+        "gta.fps": 16,
+        "assessedAt": "2026-12-01",
+        "gta.stability": "rarely",
+        "assessedBy": "claude",
+        "verification": "reproduced"
       },
       "changes": [
         {
@@ -412,9 +414,17 @@
           {
             "text": "An outside tester on an RTX 5080 Laptop logged a device loss in the world with 168 command lists that never started; losses came 56 seconds to about 36 minutes in.",
             "url": "https://github.com/fxceless/victory-fork/issues/1038"
+          },
+          {
+            "text": "BuildWatch ran it through its own test (results of 29 Nov) with ray tracing off: about 16 fps on average, 17 in the prologue and 12 in the open world under load, with no crashes or freezes. The prologue went past the cell into the prison corridors. Faults there: glowing eyes in cutscenes, a near-black hoodie and face, white speckles in the bar scene, and about 13% of draws skipped. Their marks: graphics 63%, stability 80%, story 5%.",
+            "url": "https://buildwatch.online/"
+          },
+          {
+            "text": "README, 1 Dec: since 27 Nov the fork is VIctory-NVIDIA's tree at 959dcaf plus water fixes, with ray tracing on by default; the title's ray tests now run on the card's ray-tracing hardware. On an RTX 4070 the open world then runs at 3-6 fps; its default-path figures at night are 9-11 standing and 4-7 driving. One session lost the card at 13.6 minutes; after a fix, a 20-minute one ran clean.",
+            "url": "https://github.com/fxceless/victory-fork/blob/3136794ac/README.md"
           }
         ],
-        "findingsSource": "From the public READMEs and commits of both pinned repos, 25 November, and the stream."
+        "findingsSource": "From the fork's README, 1 Dec 2026"
       }
     },
     {
@@ -916,6 +926,11 @@
           "date": "2026-11-26",
           "kind": "up",
           "text": "Plays past the first boat mission at 7-12 fps; the card is lost after 30-50 minutes"
+        },
+        {
+          "date": "2026-12-01",
+          "kind": "up",
+          "text": "hyphennn rises: BuildWatch's own test measured about 16 fps (ray tracing off) and no crashes, and reproduced it running. Rendering stays 0.75 and story 0.1 for the owner; the test saw prologue faults and stopped in the prison corridors."
         }
       ]
     },
@@ -1446,6 +1461,88 @@
           "date": "2026-12-01",
           "kind": "up",
           "text": "Summary reworded so it survives the PortWatch filter (it showed blank)"
+        }
+      ]
+    },
+    {
+      "id": "victory-nvidia",
+      "from": {
+        "findings": null,
+        "findingsSource": null
+      },
+      "to": {
+        "findings": [
+          {
+            "text": "BuildWatch ran it through its own test (results of 29 Nov): 21 fps and no crashes, with a clean open world under DLSS. It also logged freezes of 5 s or more under load, a frame rate that keeps dropping and video memory nearly full on 8 GB, and rates the prologue's rendering broken in the latest build. Their marks: graphics 80%, stability 64%.",
+            "url": "https://buildwatch.online/"
+          }
+        ],
+        "findingsSource": "BuildWatch benchmark, 29 Nov 2026, RTX 5050 8 GB / 16 GB RAM"
+      }
+    },
+    {
+      "id": "kelvaroq",
+      "from": {
+        "findings": null,
+        "findingsSource": null
+      },
+      "to": {
+        "findings": [
+          {
+            "text": "BuildWatch ran the public build through its own test (results of 29 Nov), with its early memory layer (VICTORY_UMA) on and off: about 4 fps in both the prologue and the open world, no crashes or freezes, and it fits in 8 GB of video memory. The picture stayed black in gameplay in all three runs; only the opening title card showed. Their marks: graphics 0%, stability 80%, story 10%.",
+            "url": "https://buildwatch.online/"
+          }
+        ],
+        "findingsSource": "BuildWatch benchmark, 29 Nov 2026, RTX 5050 8 GB / 16 GB RAM"
+      }
+    },
+    {
+      "id": "victory-nvidia",
+      "from": {
+        "goalProof.fps": null,
+        "blockers": [
+          "No ray tracing by default; switching it on gives about 3 fps and a broken picture",
+          "Stutters, worst on a first run while shaders compile; frame generation needs an RTX 40 or later",
+          "Mostly foxhound's code; its release exe is unsigned and can't be checked against the source, so build it yourself"
+        ]
+      },
+      "to": {
+        "goalProof.fps": "https://buildwatch.online/",
+        "blockers": [
+          "No ray tracing by default; switching it on gives about 3 fps and a broken picture",
+          "Stutters and 5 s freezes under load; BuildWatch found the prologue's picture broken in the latest build",
+          "Mostly foxhound's code; its release exe is unsigned and can't be checked against the source, so build it yourself"
+        ]
+      },
+      "changes": [
+        {
+          "date": "2026-12-01",
+          "kind": "up",
+          "text": "VIctory-NVIDIA: BuildWatch measured 21 fps on an RTX 5050, so its 20 fps check has an outside source. Their freezes and broken prologue picture are noted; stability and rendering are left to the owner."
+        }
+      ]
+    },
+    {
+      "id": "kelvaroq",
+      "from": {
+        "blockers": [
+          "CPU submission and synchronization remain the main bottleneck",
+          "Missing shader pipelines, 7% dropped draws and VRAM pressure remain",
+          "One-session stability evidence and two-platform performance measurements are limited"
+        ]
+      },
+      "to": {
+        "blockers": [
+          "CPU submission and synchronization remain the main bottleneck",
+          "Missing shader pipelines, 7% dropped draws and VRAM pressure remain",
+          "BuildWatch's RTX 5050 test: black screen in gameplay in three runs, about 4 fps"
+        ]
+      },
+      "changes": [
+        {
+          "date": "2026-12-01",
+          "kind": "up",
+          "text": "Kelvaroq: BuildWatch's test found a black screen in gameplay at about 4 fps. Values kept (fps 10, rendering 0.25); a cut is left to the owner."
         }
       ]
     }
@@ -2687,32 +2784,32 @@
     {
       "effort": {
         "tier": "tracked",
-        "verification": "self-reported",
-        "repo": "ubiquitarianism/leonida",
+        "verification": "reproduced",
+        "repo": "ProjectLeonida/mandy",
         "related": [],
         "basedOn": [
           "leonida"
         ],
         "highlights": [
-          "Boots past the launch movie, first-run pages and start prompt into the world load",
-          "Runs on native Windows and on Linux through Proton, on three test PCs",
-          "All 26,503 shaders translate and pass validation; their output isn't checked"
+          "BuildWatch's own test: about 18 fps on an RTX 5050 (Series S profile, DLSS), no crashes",
+          "Open world from a save: driving, phone, map, weapon wheel and saving work (README)",
+          "DLSS and frame generation, a launcher, mods, and keyboard, mouse and pad support"
         ],
         "blockers": [
-          "No world frame verified yet on any test machine; nothing playable",
-          "NotRexed left; maintained by new hands from a new account",
-          "Upstream lists the repo as a copy of the original"
+          "Story progress not measured; BuildWatch's run went into the prologue's prison corridors",
+          "Picture faults: one-frame flashes, flickering plants, darker water; ray-traced light only estimated",
+          "NotRexed left; upstream lists the repo as a copy of the original"
         ],
         "gta": {
           "loads": 1,
           "boots": 1,
-          "menu": 0.5,
-          "world": 0,
-          "playable": 0,
+          "menu": 1,
+          "world": 1,
+          "playable": 1,
           "story": 0,
-          "render": 0,
-          "fps": 0,
-          "stability": "unknown"
+          "render": 0.75,
+          "fps": 18,
+          "stability": "rarely"
         },
         "stats": {
           "archived": false,
@@ -2724,14 +2821,14 @@
           "missing": false,
           "commits7d": 100
         },
-        "assessedAt": "2026-11-26",
+        "assessedAt": "2026-12-01",
         "assessedBy": "claude",
         "claims": [],
         "name": "Leonida Continued",
         "branch": "main",
         "approach": "Static recompilation",
         "target": "GTA VI only",
-        "summary": "Leonida back from the dead: a community continuation that keeps NotRexed's full history, started minutes after the original repo went offline on Nov 23. GTA VI now boots through its launch movie, first-run pages and start prompt and loads into the world, but no world frame has been seen. NotRexed isn't involved. Self-reported.",
+        "summary": "Leonida carried on with its full history, now at ProjectLeonida/mandy. Its own Direct3D 12 runtime, grown from VIctory, plays GTA VI in the open world; BuildWatch's test measured about 18 fps with a clean picture and no crashes.",
         "id": "leonida-continued",
         "findings": [
           {
@@ -2757,11 +2854,28 @@
           {
             "text": "Issue 2147 (25 November): on an NVIDIA Volta card under Wine, the retail boot stops on a breakpoint instruction after about 1,653 Direct3D 12 calls, with no world frame.",
             "url": "https://github.com/ubiquitarianism/leonida/issues/2147"
+          },
+          {
+            "text": "BuildWatch ran it (as \"mandy\") through its own test (results of 1 Dec) on the Series S profile with DLSS Quality, no frame generation and no ray tracing: about 18 fps on average, 20 in the prologue (peaks of 34) and 16 in the open world (peaks of 22). No crashes, one freeze of 5 s or more; the prologue plays on into the prison corridors. Clean picture: correct faces and clothing in cutscenes, a well-lit prison, a sharp open world. About 3% of draws skipped and video memory nearly full on 8 GB. Their marks: graphics 83%, stability 75%.",
+            "url": "https://buildwatch.online/"
+          },
+          {
+            "text": "README, 1 Dec: playable in the open world on its own Direct3D 12 runtime (leonida.exe), grown from VIctory and its forks. From a loaded save, walking, driving, the phone, HUD, map, weapon wheel, pause menu, sound and saving work. The maintainer measures 16-18 fps on an RTX 4060 Ti (Series X profile) and 14-16 on an RX 6800. How far the story plays and how long a session lasts aren't measured.",
+            "url": "https://github.com/ProjectLeonida/mandy/blob/3bf2844a5/README.md#where-it-stands"
           }
         ],
-        "findingsSource": "From the continuation's public README, docs, commits and issues, and GitHub's API, 26 November. Code not built or run."
+        "findingsSource": "From the repo's README, 1 Dec 2026",
+        "goalProof": {
+          "render": "https://buildwatch.online/"
+        }
       },
-      "changes": []
+      "changes": [
+        {
+          "date": "2026-12-01",
+          "kind": "new",
+          "text": "Leonida Continued reaches Runnable: BuildWatch's own test played it at about 18 fps with a clean picture and no crashes, as its README now reports for the open world."
+        }
+      ]
     },
     {
       "effort": {
