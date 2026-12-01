@@ -6229,7 +6229,7 @@
     {
       "effort": {
         "tier": "tracked",
-        "verification": "self-reported",
+        "verification": "reproduced",
         "repo": "codeberg.org/fheiofhoehio/whipcream",
         "related": [],
         "basedOn": [
@@ -6246,19 +6246,19 @@
           "Team includes the developers of ZETTROX, AvatarManz, CGBJ, Belobug and VIctory"
         ],
         "blockers": [
-          "No run shown yet: no recording or outside report of GTA VI on these builds",
-          "11-15 fps on AMD is the team's own benchmark claim, unverified",
+          "BuildWatch's run shows it in game at about 12 fps, but not a player in control",
+          "Their run (29 Nov) came before the Codeberg release and doesn't name the build or its card",
           "Unofficial builds and a \"WHIPLASH\" crypto coin are circulating; neither is the team's"
         ],
         "gta": {
-          "loads": 0,
-          "boots": 0,
-          "menu": 0,
-          "world": 0,
+          "loads": 1,
+          "boots": 1,
+          "menu": 1,
+          "world": 1,
           "playable": 0,
           "story": 0,
           "render": 0,
-          "fps": 0,
+          "fps": 12,
           "stability": "unknown"
         },
         "stats": {
@@ -6271,11 +6271,11 @@
           "missing": false,
           "commits7d": 1
         },
-        "assessedAt": "2026-11-30",
+        "assessedAt": "2026-12-01",
         "assessedBy": "claude",
         "claims": [],
         "name": "Whiplash",
-        "summary": "Whiplash is the community team build run by DexNom, with developers behind ZETTROX, AvatarManz, CGBJ, Belobug, VIctory and ZSlayerHQ's runtime. Its code went public on Codeberg on 30 Nov: an NVIDIA and an AMD runtime, both forks of VIctory under GPL-3.0, and an MIT launcher; the README calls the 2026-11-29 builds the first test builds. Its benchmark claims 11-15 fps on AMD; unverified, so it earns no points until a run is shown. It has no coin: a \"WHIPLASH\" token on pump.fun is not theirs.",
+        "summary": "Whiplash is the community team build run by DexNom, with developers behind ZETTROX, AvatarManz, CGBJ, Belobug, VIctory and ZSlayerHQ's runtime. Its code is public on Codeberg: NVIDIA and AMD runtimes, both forks of VIctory under GPL-3.0, and an MIT launcher. BuildWatch lists a run of it in its own test: in game at about 12 fps, without saying what was played. It has no coin: a \"WHIPLASH\" token on pump.fun is not theirs.",
         "evidence": "Announcements in its own community server",
         "id": "whiplash",
         "publicLater": false,
@@ -6283,9 +6283,13 @@
           {
             "text": "Whiplash's code went public on Codeberg on 30 Nov (UTC): one repository holding the NVIDIA and AMD runtimes (GPL-3.0, forks of VIctory) and the Windows launcher (MIT). It needs the player's own game files and ships none. Its README calls the 2026-11-29 builds the first test builds for both GPU vendors.",
             "url": "https://codeberg.org/fheiofhoehio/whipcream"
+          },
+          {
+            "text": "BuildWatch lists Whiplash as run through its own test (results of 29 Nov): status In-Game, about 12 fps, graphics 90%, stability 80%. The listing names no card, scene or build, and its notes are the team's targets (1:1 with the Series X, 1440p native, ray tracing) plus two terse cons: low fps and not ready.",
+            "url": "https://buildwatch.online/"
           }
         ],
-        "findingsSource": "The owner's link. A single import commit from a new account; the launcher credits name DexNom, Zettrox, AvatarManz and Belobug's developers.",
+        "findingsSource": "BuildWatch benchmark, 29 Nov 2026 (card not named)",
         "branch": "main"
       },
       "changes": [
@@ -6293,6 +6297,11 @@
           "date": "2026-11-30",
           "kind": "new",
           "text": "Whiplash's code went public on Codeberg; it joins the race at 0% until a run is shown."
+        },
+        {
+          "date": "2026-12-01",
+          "kind": "new",
+          "text": "Whiplash reaches In the world: BuildWatch's own test lists it in game at about 12 fps. No player control is described yet, so Runnable waits."
         }
       ]
     },
@@ -6397,6 +6406,531 @@
           "text": "FurrVI: goalProof.fps changed; score 69.4% → 69.4%, Runnable."
         }
       ]
+    },
+    {
+      "effort": {
+        "tier": "tracked",
+        "verification": "reproduced",
+        "repo": "eikkapine/victory-amd",
+        "related": [],
+        "basedOn": [
+          "marvis",
+          "razda4a-xen"
+        ],
+        "highlights": [
+          "BuildWatch's test: 27 fps on average on an RX 9070 XT, 37 in the prologue, 20 in the open world",
+          "No crashes or freezes in BuildWatch's test; fits in 16 GB of video memory",
+          "Launcher detects the hardware, warms shaders, and adds FSR 4, frame generation and ultrawide"
+        ],
+        "blockers": [
+          "Open world drops to 11-14 fps for long stretches on an RX 9070 XT",
+          "AMD only: NVIDIA and Intel cards aren't supported",
+          "Series X profile is heavier, with stretched panels on damaged cars; story progress not reported"
+        ],
+        "gta": {
+          "loads": 1,
+          "boots": 1,
+          "menu": 1,
+          "world": 1,
+          "playable": 1,
+          "story": 0,
+          "render": 0.75,
+          "fps": 27,
+          "stability": "rarely"
+        },
+        "stats": {
+          "stars": 726,
+          "forks": 115,
+          "openIssues": 65,
+          "createdAt": "2026-11-27T13:53:26Z",
+          "pushedAt": "2026-11-30T22:24:54Z",
+          "archived": false,
+          "missing": false,
+          "commits7d": 22
+        },
+        "assessedAt": "2026-12-01",
+        "assessedBy": "claude",
+        "claims": [],
+        "name": "VIctory-AMD (eikkapine)",
+        "branch": "main",
+        "approach": "Compatibility layer",
+        "target": "GTA VI only",
+        "summary": "An AMD Radeon fork of VIctory (RX 6000 to 9000) with a one-click launcher, FSR 4 and frame generation. BuildWatch's own test ran it at 27 fps on average on an RX 9070 XT with no crashes; the open world is slower.",
+        "id": "victory-amd-eikkapine",
+        "findings": [
+          {
+            "text": "BuildWatch ran it through its own test (v2026.11.30.4, results of 30 Nov) with FSR 4 upscaling and no frame generation: 27 fps on average, 37 in the prologue (peaks of 55) and 20 in the open world (peaks of 47), dropping to 11-14 for long stretches there. No crashes or freezes; it fits in 16 GB of video memory. Their marks: graphics 85%, stability 80%.",
+            "url": "https://buildwatch.online/"
+          }
+        ],
+        "findingsSource": "BuildWatch benchmark, 30 Nov 2026, RX 9070 XT / Ryzen 7 9800X3D",
+        "goalProof": {
+          "fps": "https://buildwatch.online/"
+        }
+      },
+      "changes": [
+        {
+          "date": "2026-12-01",
+          "kind": "up",
+          "text": "VIctory-AMD (eikkapine): BuildWatch measured 27 fps on an RX 9070 XT, an outside source for the 20 fps check."
+        }
+      ]
+    },
+    {
+      "effort": {
+        "tier": "tracked",
+        "verification": "reproduced",
+        "repo": "monte-alt/vesper",
+        "related": [],
+        "basedOn": [],
+        "highlights": [
+          "BuildWatch's test: about 38 fps on an RX 9070 XT, no crashes or freezes",
+          "Clean, well-lit picture, best indoors; the prologue plays into the prison corridors",
+          "Portable launcher, shader and pipeline warming, and its own 7-scene benchmark"
+        ],
+        "blockers": [
+          "About 3 fps on NVIDIA cards; NVIDIA support is still on its roadmap",
+          "About 11% of draws skipped; grass turns purple in one open-world area",
+          "README says clean-room, BuildWatch says built on VIctory; story progress not reported"
+        ],
+        "gta": {
+          "loads": 1,
+          "boots": 1,
+          "menu": 1,
+          "world": 1,
+          "playable": 1,
+          "story": 0,
+          "render": 0.75,
+          "fps": 38,
+          "stability": "rarely"
+        },
+        "stats": {
+          "stars": 82,
+          "forks": 13,
+          "openIssues": 18,
+          "createdAt": "2026-11-27T22:14:32Z",
+          "pushedAt": "2026-12-01T03:46:41Z",
+          "archived": false,
+          "missing": false,
+          "commits7d": 62
+        },
+        "assessedAt": "2026-12-01",
+        "assessedBy": "claude",
+        "claims": [],
+        "name": "Vesper",
+        "branch": "main",
+        "approach": "Compatibility layer",
+        "target": "GTA VI only",
+        "summary": "A Rust Direct3D 12 runtime for Xbox Series games, tuned for AMD RDNA 4, with a portable launcher and a 7-scene benchmark. BuildWatch's own test ran GTA VI at about 38 fps on an RX 9070 XT with no crashes; NVIDIA gets about 3 fps.",
+        "id": "vesper",
+        "findings": [
+          {
+            "text": "BuildWatch ran it through its own test (results of 29 Nov): about 38 fps on an RX 9070 XT, no crashes or freezes, and a clean, well-lit picture, best indoors; the prologue plays into the prison corridors. About 11% of draws were skipped and grass turned purple in one open-world area. They put it at about 3 fps on NVIDIA. The 20 fps on their card is their estimate for lower-end AMD PCs, not a measurement. Their marks: graphics 90%, stability 80%.",
+            "url": "https://buildwatch.online/"
+          }
+        ],
+        "findingsSource": "BuildWatch benchmark, 29 Nov 2026, RX 9070 XT / Ryzen 7 9800X3D",
+        "goalProof": {
+          "fps": "https://buildwatch.online/"
+        }
+      },
+      "changes": [
+        {
+          "date": "2026-12-01",
+          "kind": "up",
+          "text": "Vesper: BuildWatch measured about 38 fps on an RX 9070 XT, an outside source for the 20 fps check."
+        }
+      ]
+    },
+    {
+      "effort": {
+        "tier": "tracked",
+        "verification": "reproduced",
+        "repo": "ReTerryDavis/ReVIctory",
+        "related": [],
+        "basedOn": [
+          "marvis",
+          "victory-gta6",
+          "dexnom",
+          "belobug",
+          "victory-amd"
+        ],
+        "highlights": [
+          "BuildWatch's test: about 37 fps on an RX 9070 XT (40 in the prologue, 35.5 in the open world)",
+          "Clean picture: correct faces and clothing in cutscenes; only about 2% of draws skipped",
+          "README: streaming without freezes, TV and phone audio, ray tracing at about 15 fps"
+        ],
+        "blockers": [
+          "Not tested on NVIDIA cards; developed with 64 GB of RAM and a 16 GB card",
+          "Story progress not reported; BuildWatch's run reached the prison corridors",
+          "README reports gray texture flashes, vanishing props and black car bodies"
+        ],
+        "gta": {
+          "loads": 1,
+          "boots": 1,
+          "menu": 1,
+          "world": 1,
+          "playable": 1,
+          "story": 0,
+          "render": 0.75,
+          "fps": 37,
+          "stability": "rarely"
+        },
+        "stats": {
+          "stars": 235,
+          "forks": 32,
+          "openIssues": 1,
+          "createdAt": "2026-11-27T20:34:18Z",
+          "pushedAt": "2026-11-30T05:52:09Z",
+          "archived": false,
+          "missing": false,
+          "commits7d": 100
+        },
+        "assessedAt": "2026-12-01",
+        "assessedBy": "claude",
+        "claims": [],
+        "name": "ReVIctory",
+        "branch": "main",
+        "approach": "Compatibility layer",
+        "target": "GTA VI only",
+        "summary": "A VIctory fork developed on an RX 9070 XT, with FSR 4, frame generation and a launcher. BuildWatch's own test ran it at about 37 fps on that card with a clean picture and no drops, freezes or crashes. Not tested on NVIDIA.",
+        "id": "revictory",
+        "findings": [
+          {
+            "text": "BuildWatch ran it through its own test (results of 29 Nov) with the game's own upscaling and no frame generation: about 37 fps on average, 40 in the prologue and 35.5 in the open world, with no drops, freezes or crashes. Clean picture at full size in both saves, correct faces and clothing in cutscenes, about 2% of draws skipped; the prologue plays into the prison corridors. The 19 fps on their card is their estimate for lower-end AMD PCs. Their marks: graphics 86%, stability 80%.",
+            "url": "https://buildwatch.online/"
+          }
+        ],
+        "findingsSource": "BuildWatch benchmark, 29 Nov 2026, RX 9070 XT / Ryzen 7 9800X3D",
+        "goalProof": {
+          "fps": "https://buildwatch.online/"
+        }
+      },
+      "changes": [
+        {
+          "date": "2026-12-01",
+          "kind": "up",
+          "text": "ReVIctory: BuildWatch measured about 37 fps on an RX 9070 XT, an outside source for the 20 fps check."
+        }
+      ]
+    },
+    {
+      "effort": {
+        "tier": "tracked",
+        "verification": "reproduced",
+        "repo": "readmet3xt-lab/foxhound",
+        "related": [],
+        "basedOn": [
+          "marvis",
+          "victory-gta6",
+          "avatarmanz",
+          "cgbj",
+          "dexnom",
+          "belobug"
+        ],
+        "highlights": [
+          "BuildWatch's test: about 16 fps on an RTX 5050 (Series X, DLSS Quality), no crashes or freezes",
+          "Well-lit open world and prison interiors with DLSS",
+          "README: close to 30 fps over 20 minutes of driving on an RTX 4070 SUPER (self-reported)"
+        ],
+        "blockers": [
+          "Faces and heads not drawn on some mid-range PCs; the player has no head",
+          "First starts sit on a blank loading screen while about 60,000 pipelines build",
+          "No ray tracing; video memory nearly full on 8 GB cards"
+        ],
+        "gta": {
+          "loads": 1,
+          "boots": 1,
+          "menu": 1,
+          "world": 1,
+          "playable": 1,
+          "story": 0,
+          "render": 0.5,
+          "fps": 16,
+          "stability": "rarely"
+        },
+        "stats": {
+          "stars": 2109,
+          "forks": 310,
+          "openIssues": 186,
+          "createdAt": "2026-11-26T21:26:45Z",
+          "pushedAt": "2026-12-01T02:44:41Z",
+          "archived": false,
+          "missing": false,
+          "commits7d": 66
+        },
+        "assessedAt": "2026-12-01",
+        "assessedBy": "claude",
+        "claims": [],
+        "name": "foxhound",
+        "branch": "main",
+        "approach": "Compatibility layer",
+        "target": "GTA VI only",
+        "summary": "An NVIDIA RTX fork of VIctory with DLSS, frame generation, a launcher and an F1 menu; VIctory-NVIDIA builds on it. BuildWatch's own test ran it at about 16 fps on an RTX 5050 with no crashes, but faces and heads weren't drawn.",
+        "id": "foxhound",
+        "findings": [
+          {
+            "text": "BuildWatch ran release v0.8.2, built from source, through its own test (results of 30 Nov) on the Series X profile with DLSS Quality and no frame generation: about 16 fps, no crashes or freezes, a well-lit open world and prison, and the prologue plays into the prison corridors. Faces and heads weren't drawn: only eyes, teeth and hair in cutscenes, and no head on the player. Video memory was nearly full on 8 GB. Their marks: graphics 75%, stability 80%.",
+            "url": "https://buildwatch.online/"
+          }
+        ],
+        "findingsSource": "BuildWatch benchmark, 30 Nov 2026, RTX 5050 8 GB / 16 GB RAM"
+      },
+      "changes": []
+    },
+    {
+      "effort": {
+        "tier": "tracked",
+        "verification": "reproduced",
+        "repo": "OBERON-gg/miranda",
+        "related": [],
+        "basedOn": [
+          "victory-nvidia",
+          "marvis"
+        ],
+        "highlights": [
+          "BuildWatch's test: clean picture in the prologue and open world, no broken textures",
+          "About 15 fps in the prologue and 11 in the open world under load on an RTX 5050",
+          "DLSS and frame generation from VIctory-NVIDIA, plus offline shader checks and a frame recorder"
+        ],
+        "blockers": [
+          "Ran out of memory and crashed once in BuildWatch's test",
+          "Frequent frame drops in busy scenes; video memory nearly full on 8 GB cards",
+          "Mostly VIctory-NVIDIA's code; no ray tracing; its README reports black walls in one run"
+        ],
+        "gta": {
+          "loads": 1,
+          "boots": 1,
+          "menu": 1,
+          "world": 1,
+          "playable": 1,
+          "story": 0,
+          "render": 0.75,
+          "fps": 13,
+          "stability": "sometimes"
+        },
+        "stats": {
+          "stars": 60,
+          "forks": 2,
+          "openIssues": 2,
+          "createdAt": "2026-11-28T06:36:50Z",
+          "pushedAt": "2026-11-29T19:20:42Z",
+          "archived": false,
+          "missing": false,
+          "commits7d": 100
+        },
+        "assessedAt": "2026-12-01",
+        "assessedBy": "claude",
+        "claims": [],
+        "name": "Miranda",
+        "branch": "main",
+        "approach": "Compatibility layer",
+        "target": "GTA VI only",
+        "summary": "A fork of VIctory-NVIDIA that keeps its history and adds presenter lock-up fixes, offline shader checks and a frame recorder. BuildWatch's own test found a clean picture at 11-15 fps on an RTX 5050, with one out-of-memory crash.",
+        "id": "miranda",
+        "findings": [
+          {
+            "text": "BuildWatch ran it through its own test (results of 29 Nov): a clean picture in the prologue and the open world with no broken textures, at about 15 fps in the prologue and 11 in the open world under load, with frequent drops in busy scenes. It ran out of memory and crashed once; video memory was nearly full on 8 GB. Their marks: graphics 84%, stability 71%.",
+            "url": "https://buildwatch.online/"
+          }
+        ],
+        "findingsSource": "BuildWatch benchmark, 29 Nov 2026, RTX 5050 8 GB / 16 GB RAM"
+      },
+      "changes": []
+    },
+    {
+      "effort": {
+        "tier": "tracked",
+        "verification": "reproduced",
+        "repo": "PastiiJay/klbf-lab",
+        "related": [],
+        "basedOn": [
+          "marvis",
+          "victory-nvidia",
+          "foxhound"
+        ],
+        "highlights": [
+          "BuildWatch's test: very clean picture, correct faces and clothing, a properly lit open world",
+          "No crashes or freezes; only about 2% of draws skipped, and it fits in 8 GB",
+          "README: the prologue and the first mission played from a new game in a 77-minute session"
+        ],
+        "blockers": [
+          "About 7-8 fps on an RTX 5050, with frequent short drops (up to 20 in the open world)",
+          "The first start builds about 88,000 pipelines, around 40 minutes",
+          "Upstream lists it as a credited fork not yet separated from victory-fork's work"
+        ],
+        "gta": {
+          "loads": 1,
+          "boots": 1,
+          "menu": 1,
+          "world": 1,
+          "playable": 1,
+          "story": 0.1,
+          "render": 0.75,
+          "fps": 8,
+          "stability": "rarely"
+        },
+        "stats": {
+          "stars": 533,
+          "forks": 81,
+          "openIssues": 251,
+          "createdAt": "2026-11-25T08:33:02Z",
+          "pushedAt": "2026-12-01T09:20:43Z",
+          "archived": false,
+          "missing": false,
+          "commits7d": 100
+        },
+        "assessedAt": "2026-12-01",
+        "assessedBy": "claude",
+        "claims": [],
+        "name": "KLBF Lab",
+        "branch": "main",
+        "approach": "Compatibility layer",
+        "target": "GTA VI only",
+        "summary": "A VIctory fork with a full launcher, DLSS, FSR and XeSS, presets and a built-in benchmark. BuildWatch's own test found a very clean picture and no crashes at about 7-8 fps on an RTX 5050. Its README reports play past the first boat mission.",
+        "id": "klbf-lab",
+        "findings": [
+          {
+            "text": "BuildWatch ran it, built from source (v26.11.17 branch), through its own test (results of 30 Nov) on Profile S with DLSS Quality and no frame generation: about 7-8 fps on average (up to 20 in the open world), no crashes or freezes, and a very clean picture in both saves, with correct faces, skin and clothing and a properly lit open world. About 2% of draws skipped; it fits in 8 GB. The first start built about 88,000 pipelines, around 40 minutes. Their marks: graphics 98%, stability 80%.",
+            "url": "https://buildwatch.online/"
+          },
+          {
+            "text": "README (status of Lab 35 and 39, on an RX 9070 XT): the player plays from the prison prologue through the second character's first mission into free roam, from a new game, in a 77-minute session without a crash, at about 5.7-7.3 fps. It lists a purple tint on small objects, some deformed faces and magenta plants at night.",
+            "url": "https://github.com/PastiiJay/klbf-lab/blob/3029962fe/README.md"
+          }
+        ],
+        "findingsSource": "From the project's README, 1 Dec 2026"
+      },
+      "changes": []
+    },
+    {
+      "effort": {
+        "tier": "tracked",
+        "verification": "reproduced",
+        "repo": "ImTaneax/VIctory-RTX3050-4gb",
+        "related": [],
+        "basedOn": [
+          "marvis",
+          "victory-nvidia",
+          "foxhound",
+          "whiplash"
+        ],
+        "highlights": [
+          "No crashes or freezes in BuildWatch's test; both saves load in 70-80 seconds",
+          "README: 7-8 fps walking on an RTX 3050 Laptop 4 GB, every change measured",
+          "DLSS on the Series S profile; parts ported from VIctory-NVIDIA, Whiplash-NVIDIA and foxhound"
+        ],
+        "blockers": [
+          "Heads and faces not drawn; the player has no head in the open world",
+          "Black picture for the first 90 seconds; see-through people and black branches later",
+          "About 5 fps on BuildWatch's 8 GB card; its low-memory settings weren't tested there"
+        ],
+        "gta": {
+          "loads": 1,
+          "boots": 1,
+          "menu": 1,
+          "world": 1,
+          "playable": 1,
+          "story": 0,
+          "render": 0.5,
+          "fps": 5,
+          "stability": "rarely"
+        },
+        "stats": {
+          "stars": 50,
+          "forks": 1,
+          "openIssues": 1,
+          "createdAt": "2026-11-30T14:54:09Z",
+          "pushedAt": "2026-12-01T07:08:26Z",
+          "archived": false,
+          "missing": false,
+          "commits7d": 13
+        },
+        "assessedAt": "2026-12-01",
+        "assessedBy": "claude",
+        "claims": [],
+        "name": "VIctory-RTX3050-4gb",
+        "branch": "main",
+        "approach": "Compatibility layer",
+        "target": "GTA VI only",
+        "summary": "A VIctory fork tuned for 4 GB NVIDIA laptops with 16 GB of RAM. BuildWatch's own test ran it without crashing at about 5 fps on an RTX 5050, but heads and faces weren't drawn. Not yet tested on a low-end PC.",
+        "id": "victory-rtx3050-4gb",
+        "findings": [
+          {
+            "text": "BuildWatch ran it through its own test (results of 30 Nov) with the author's DLSS start on the Series S profile (DLSS Quality, no frame generation): about 5 fps on average, 6.2 in the prologue (peaks of 13) and 4.3 in the open world, no crashes or freezes. Heads and faces weren't drawn, the picture stayed black for the first 90 seconds in the world, and people looked see-through later in the prologue. Its low-memory settings don't switch on with an 8 GB card, so its low-end target wasn't tested. Their marks: graphics 70%, stability 80%.",
+            "url": "https://buildwatch.online/"
+          }
+        ],
+        "findingsSource": "BuildWatch benchmark, 30 Nov 2026, RTX 5050 8 GB / 16 GB RAM"
+      },
+      "changes": []
+    },
+    {
+      "effort": {
+        "tier": "tracked",
+        "verification": "self-reported",
+        "repo": "RedLightDOWN/VIvidia",
+        "related": [],
+        "basedOn": [
+          "victory-nvidia",
+          "victory-gta6",
+          "marvis",
+          "dexnom",
+          "belobug"
+        ],
+        "highlights": [
+          "README: 30.7 fps in light scenes, 23.7-26.2 on heavy streets (RTX 4090, 720p, no DLSS)",
+          "Opening cutscenes, street traversal and water run; ray tracing is optional",
+          "All 25,787 runnable shaders translate in its census; one compute shader still panics"
+        ],
+        "blockers": [
+          "Self-reported on one PC; BuildWatch's figure is only an estimate",
+          "CPU-bound: heavy scenes drop to 14-23 fps even on an RTX 4090",
+          "Glitches: black pixels near fog, gray mosaic on water, a black phone, rainbow skin"
+        ],
+        "gta": {
+          "loads": 1,
+          "boots": 1,
+          "menu": 1,
+          "world": 1,
+          "playable": 1,
+          "story": 0,
+          "render": 0.5,
+          "fps": 24,
+          "stability": "unknown"
+        },
+        "stats": {
+          "stars": 3,
+          "forks": 0,
+          "openIssues": 0,
+          "createdAt": "2026-11-28T11:15:29Z",
+          "pushedAt": "2026-11-29T14:53:25Z",
+          "archived": false,
+          "missing": false,
+          "commits7d": 11
+        },
+        "assessedAt": "2026-12-01",
+        "assessedBy": "claude",
+        "claims": [],
+        "name": "VIvidia",
+        "branch": "main",
+        "approach": "Compatibility layer",
+        "target": "GTA VI only",
+        "summary": "An NVIDIA build on VIctory-NVIDIA with its own Wave64-to-Wave32 shader lowering. Its README reports the world at 24-31 fps (14-23 in heavy scenes) on an RTX 4090 at 720p. BuildWatch hasn't run it; its 12 fps is an estimate. Self-reported.",
+        "id": "vividia",
+        "findings": [
+          {
+            "text": "BuildWatch hasn't run it: its listing (30 Nov) is an estimate of about 12 fps on an RTX 5050 8 GB, scaled from the developer's own 24-31 fps on an RTX 4090. It isn't a measurement.",
+            "url": "https://buildwatch.online/"
+          },
+          {
+            "text": "README: on an RTX 4090 with an i9-13900K at native 720p (Series S profile, no DLSS or frame generation), entered from an autosave: 30.7 fps in light scenes, 23.7-26.2 on heavy streets, 14-23 in the heaviest, limited by the CPU. Opening cutscenes, street traversal and water run. Self-reported.",
+            "url": "https://github.com/RedLightDOWN/VIvidia/blob/17303cae3/README.md"
+          }
+        ],
+        "findingsSource": "From the project's README, 29 Nov 2026"
+      },
+      "changes": []
     }
   ],
   "pick": null,
@@ -6429,11 +6963,6 @@
     {
       "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
       "reason": "Malware lure: a 'PowerShell install button' leads to a GitHub Pages site holding a large obfuscated script; fake '48K downloads' and 'Verified' badges on a one-repo account. No code of its own.",
-      "seenAt": "2026-11-28"
-    },
-    {
-      "repo": "monte-alt/vesper",
-      "reason": "README describes a general Xbox Series compatibility and renderer-porting layer, not its own GTA VI effort.",
       "seenAt": "2026-11-28"
     },
     {
@@ -6733,7 +7262,6 @@
     "MacosPorters/betterxen",
     "tiadiff/VIctory-NVIDIA-LowStutter",
     "afredas/Slys",
-    "monte-alt/vesper",
     "hello3928/Project-VI",
     "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
     "kotone-catto/VIctory-Intel-Arc",
