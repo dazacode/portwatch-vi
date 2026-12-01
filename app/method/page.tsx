@@ -109,6 +109,19 @@ export default async function Page() {
             theirs: they don’t change our score.
           </p>
           <p className="mt-2 text-muted-foreground">
+            We also follow{" "}
+            <a
+              href="https://github.com/SuperPlasmaPanda/Leonida-Test-Lab"
+              target="_blank"
+              rel="noreferrer"
+              className="underline underline-offset-4 hover:text-foreground"
+            >
+              Leonida Test Lab
+            </a>
+            , which times every build from the same save with PresentMon. Its leaderboards stay on
+            each tester’s own PC, so there are no shared numbers to show yet.
+          </p>
+          <p className="mt-2 text-muted-foreground">
             The first half of a claim is getting in. Each step needs the one before it.
           </p>
           <dl className="pane mt-4 px-5 py-1 *:last:border-0">

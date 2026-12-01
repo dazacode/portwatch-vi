@@ -8,6 +8,7 @@ import { Goals } from "@/components/goals"
 import { GpuTags } from "@/components/gpu-tags"
 import { OtherTrackers } from "@/components/other-trackers"
 import { ScoreBreakdown } from "@/components/score-breakdown"
+import { TrackerScores } from "@/components/tracker-scores"
 import { BUILDWATCH, getBuildWatch } from "@/lib/buildwatch"
 import { ago, utcDay } from "@/lib/format"
 import { forgeNameOfUrl } from "@/lib/repo.mjs"
@@ -102,39 +103,38 @@ export default async function Page({ params }: Props) {
           <dd className="text-4xl font-extrabold">{s.verified}%</dd>
           <dd className="text-sm">{s.verifiedStage ?? "Nothing yet"}</dd>
         </div>
-        <div>
-          <dt className="text-sm text-muted-foreground">{SOURCE.name}</dt>
-          <dd className="text-4xl font-extrabold">
-            {s.sourceScore === null ? "–" : `${s.sourceScore}%`}
-          </dd>
-          <dd className="text-sm">
-            {s.sourceScore === null
-              ? "Not listed there"
-              : s.sourceScore === s.score
-                ? "The same claim"
-                : "We have newer findings"}
-          </dd>
-        </div>
-        <div>
-          <dt className="text-sm text-muted-foreground">{BUILDWATCH.name}</dt>
-          <dd className="text-4xl font-extrabold">{build ? `${build.score}%` : "–"}</dd>
-          <dd className="text-sm">
-            {!build ? "Not listed there" : build.verified ? "Benchmarked" : "Their estimate"}
-          </dd>
-        </div>
-        <div>
-          <dt className="text-sm text-muted-foreground">Vice Board</dt>
-          <dd className="text-4xl font-extrabold">
-            {port?.verdict == null ? "–" : `${port.verdict.toFixed(1)}/5`}
-          </dd>
-          <dd className="text-sm">
-            {!port
-              ? "Not listed there"
-              : port.verdict == null
-                ? "No reviews yet"
-                : `${verdictWord(port.verdict)}, ${port.reviews} ${port.reviews === 1 ? "review" : "reviews"}`}
-          </dd>
-        </div>
+        <TrackerScores
+          scores={[
+            {
+              name: SOURCE.name,
+              value: s.sourceScore === null ? null : `${s.sourceScore}%`,
+              note:
+                s.sourceScore === null
+                  ? "Not tracked there."
+                  : s.sourceScore === s.score
+                    ? "The same claim as ours."
+                    : "We have newer findings.",
+            },
+            {
+              name: BUILDWATCH.name,
+              value: build ? `${build.score}%` : null,
+              note: !build
+                ? "Not benchmarked there."
+                : build.verified
+                  ? "Benchmarked on their own PC."
+                  : "Their estimate, not benchmarked.",
+            },
+            {
+              name: "Vice Board",
+              value: port?.verdict == null ? null : `${port.verdict.toFixed(1)}/5`,
+              note: !port
+                ? "Not on ViceLauncher's board."
+                : port.verdict == null
+                  ? "On ViceLauncher's board, no reviews yet."
+                  : `${verdictWord(port.verdict)}, from ${port.reviews} ${port.reviews === 1 ? "review" : "reviews"} by ViceLauncher's users.`,
+            },
+          ]}
+        />
       </dl>
       <p className="mt-4 flex flex-wrap gap-x-5 text-sm">
         {s.url && (
