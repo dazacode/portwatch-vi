@@ -139,7 +139,7 @@
           "Fast runs shown only on high-end PCs; its README recommends 64 GB of RAM",
           "No public footage of the story past the opening mission"
         ],
-        "assessedAt": "2026-11-26",
+        "assessedAt": "2026-12-01",
         "assessedBy": "claude",
         "basedOn": [
           "marvis",
@@ -960,7 +960,7 @@
       },
       "to": {
         "gta.fps": 3.5,
-        "assessedAt": "2026-11-26",
+        "assessedAt": "2026-12-01",
         "assessedBy": "claude"
       }
     },
@@ -1093,7 +1093,7 @@
           "Crashes are real: the stream restarts the PC and chat works through repeated crashes",
           "Code is private, so nobody outside can test or reproduce it"
         ],
-        "assessedAt": "2026-11-26",
+        "assessedAt": "2026-12-01",
         "assessedBy": "claude"
       },
       "changes": [
@@ -1280,6 +1280,154 @@
       "to": {
         "name": "DexNom (Whiplash)"
       }
+    },
+    {
+      "id": "victory-nvidia",
+      "from": {
+        "gta.story": 0.8,
+        "assessedAt": "2026-11-27",
+        "assessedBy": "manual"
+      },
+      "to": {
+        "gta.story": 0,
+        "assessedAt": "2026-12-01",
+        "assessedBy": "claude"
+      },
+      "changes": [
+        {
+          "date": "2026-12-01",
+          "kind": "down",
+          "text": "Story 80% → 0: no footage or report names a mission it reached; owner's rating only"
+        }
+      ]
+    },
+    {
+      "id": "cgbj",
+      "from": {
+        "gta.story": 0.8
+      },
+      "to": {
+        "gta.story": 0.1
+      },
+      "changes": [
+        {
+          "date": "2026-12-01",
+          "kind": "down",
+          "text": "Story 80% → Prologue cleared: public footage stops at Gone Fishing, the first mission"
+        }
+      ]
+    },
+    {
+      "id": "dexnom",
+      "from": {
+        "gta.story": 0.5
+      },
+      "to": {
+        "gta.story": 0.25
+      },
+      "changes": [
+        {
+          "date": "2026-12-01",
+          "kind": "down",
+          "text": "Story 50% → First missions: its reports reach Chapter 1's city and missions, nothing later"
+        }
+      ]
+    },
+    {
+      "id": "kelvaroq",
+      "from": {
+        "gta.story": 0.25,
+        "assessedAt": "2026-11-26",
+        "assessedBy": "manual"
+      },
+      "to": {
+        "gta.story": 0.1,
+        "assessedAt": "2026-12-01",
+        "assessedBy": "claude"
+      },
+      "changes": [
+        {
+          "date": "2026-12-01",
+          "kind": "down",
+          "text": "Story First missions → Prologue cleared: an outside playtest reached the first mission, not beyond"
+        }
+      ]
+    },
+    {
+      "id": "notnozy",
+      "from": {
+        "gta.story": 0.8
+      },
+      "to": {
+        "gta.story": 0.1
+      },
+      "changes": [
+        {
+          "date": "2026-12-01",
+          "kind": "down",
+          "text": "Story 80% → Prologue cleared: the stream shows Gone Fishing and nothing later"
+        }
+      ]
+    },
+    {
+      "id": "darkworldhm",
+      "from": {
+        "gta.story": 0.8,
+        "assessedAt": "2026-11-26",
+        "assessedBy": "manual"
+      },
+      "to": {
+        "gta.story": 0.1,
+        "assessedAt": "2026-12-01",
+        "assessedBy": "claude"
+      },
+      "changes": [
+        {
+          "date": "2026-12-01",
+          "kind": "down",
+          "text": "Story 80% → Prologue cleared: the stream shows free roam, no mission past the opening"
+        }
+      ]
+    },
+    {
+      "id": "doomsday",
+      "from": {
+        "gta.story": 0.8,
+        "assessedAt": "2026-11-26",
+        "assessedBy": "manual"
+      },
+      "to": {
+        "gta.story": 0,
+        "assessedAt": "2026-12-01",
+        "assessedBy": "claude"
+      },
+      "changes": [
+        {
+          "date": "2026-12-01",
+          "kind": "down",
+          "text": "Story 80% → 0: no footage or report names a mission it reached; owner's rating only"
+        }
+      ]
+    },
+    {
+      "id": "suri",
+      "from": {
+        "gta.story": 0.8,
+        "assessedAt": "2026-11-26",
+        "assessedBy": "manual"
+      },
+      "to": {
+        "gta.story": 0,
+        "assessedAt": "2026-12-01",
+        "assessedBy": "claude"
+      },
+      "changes": [
+        {
+          "date": "2026-12-01",
+          "kind": "down",
+          "text": "Story 80% → 0: PortWatch only confirmed the prologue"
+        }
+      ]
     }
   ],
   "added": [
@@ -1324,10 +1472,10 @@
         },
         "verification": "self-reported",
         "stats": {},
-        "assessedAt": "2026-11-26",
+        "assessedAt": "2026-12-01",
         "assessedBy": "claude",
         "claims": [],
-        "manualScore": 70,
+        "manualScore": null,
         "findings": [
           {
             "text": "A stream still reads 19.0 fps (52.8 ms, 841 draws, 339 dropped) in a lit interior with Lucia and a second character, on a build titled Flamingo: a peak in a light scene.",
@@ -1385,6 +1533,11 @@
           "date": "2026-11-26",
           "kind": "up",
           "text": "MashedHugo: a 46-second recording of Hugo's stream measures 11.5 fps on the overlay's frame counter, up from 8, facing a corner indoors. Peaks of 23 fps last a second or two; the Playable goal's 20 fps isn't shown."
+        },
+        {
+          "date": "2026-12-01",
+          "kind": "down",
+          "text": "Hand-set 70% dropped: the score now follows its measured values (11.5 fps, prologue only)"
         }
       ]
     },
@@ -6153,18 +6306,7 @@
       ]
     }
   ],
-  "pick": {
-    "id": "whiplash",
-    "at": "2026-11-30",
-    "reason": "Awaiting for the release. Benchmark claims 11-15 fps on AMD",
-    "next": [
-      {
-        "id": "cgbj",
-        "at": "2026-11-30",
-        "reason": "Owner's call: its code went public on 26 Nov, at 25 fps reported on NVIDIA."
-      }
-    ]
-  },
+  "pick": null,
   "ignored": [
     {
       "repo": "Proudnoob4/victory-perf",
