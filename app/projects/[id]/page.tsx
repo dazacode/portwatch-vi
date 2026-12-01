@@ -6,7 +6,9 @@ import { Confidence } from "@/components/confidence"
 import { Container } from "@/components/container"
 import { Goals } from "@/components/goals"
 import { GpuTags } from "@/components/gpu-tags"
+import { OtherTrackers } from "@/components/other-trackers"
 import { ScoreBreakdown } from "@/components/score-breakdown"
+import { BUILDWATCH, getBuildWatch } from "@/lib/buildwatch"
 import { ago, utcDay } from "@/lib/format"
 import { forgeNameOfUrl } from "@/lib/repo.mjs"
 import { pageMeta, projectMeta } from "@/lib/seo"
@@ -19,23 +21,29 @@ import {
   getTracker,
   LADDER,
 } from "@/lib/tracker"
+import { getViceBoard, verdictWord } from "@/lib/viceboard"
 
 export const revalidate = 300
 
 type Props = { params: Promise<{ id: string }> }
 
 async function getProject(id: string) {
-  const [tracker, evidence, activity] = await Promise.all([
+  const [tracker, evidence, activity, buildwatch, vice] = await Promise.all([
     getTracker(),
     getEvidence(),
     getActivity(),
+    getBuildWatch(),
+    getViceBoard(),
   ])
   const standing = getStandings(tracker, evidence).find((s) => s.id === id)
+  const repo = tracker.efforts.find((e) => e.id === id)?.repo?.toLowerCase()
   return (
     standing && {
       standing,
       evidence: evidence.filter((e) => e.effortId === id),
       activity: activity.projects[id],
+      build: repo ? buildwatch?.builds.find((b) => b.repo === repo) : undefined,
+      port: vice?.ports.find((p) => p.id === id),
     }
   )
 }
@@ -62,7 +70,7 @@ const stageName = (key: string) => LADDER.find((m) => m.key === key)?.label ?? k
 export default async function Page({ params }: Props) {
   const project = await getProject((await params).id)
   if (!project) notFound()
-  const { standing: s, evidence, activity } = project
+  const { standing: s, evidence, activity, build, port } = project
   return (
     <Container className="pt-8 wrap-anywhere">
       <Breadcrumb
@@ -107,6 +115,26 @@ export default async function Page({ params }: Props) {
                 : "We have newer findings"}
           </dd>
         </div>
+        <div>
+          <dt className="text-sm text-muted-foreground">{BUILDWATCH.name}</dt>
+          <dd className="text-4xl font-extrabold">{build ? `${build.score}%` : "–"}</dd>
+          <dd className="text-sm">
+            {!build ? "Not listed there" : build.verified ? "Benchmarked" : "Their estimate"}
+          </dd>
+        </div>
+        <div>
+          <dt className="text-sm text-muted-foreground">Vice Board</dt>
+          <dd className="text-4xl font-extrabold">
+            {port?.verdict == null ? "–" : `${port.verdict.toFixed(1)}/5`}
+          </dd>
+          <dd className="text-sm">
+            {!port
+              ? "Not listed there"
+              : port.verdict == null
+                ? "No reviews yet"
+                : `${verdictWord(port.verdict)}, ${port.reviews} ${port.reviews === 1 ? "review" : "reviews"}`}
+          </dd>
+        </div>
       </dl>
       <p className="mt-4 flex flex-wrap gap-x-5 text-sm">
         {s.url && (
@@ -148,6 +176,7 @@ export default async function Page({ params }: Props) {
           </ul>
         </section>
       )}
+      <OtherTrackers build={build} port={port} />
       <div className="mt-10 grid gap-x-12 gap-y-10 lg:grid-cols-2">
         {s.parts.length > 0 && (
           <section>

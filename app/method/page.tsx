@@ -1,4 +1,5 @@
 import { Container } from "@/components/container"
+import { BUILDWATCH } from "@/lib/buildwatch"
 import { SIZES } from "@/lib/milestones"
 import { CLAIM_SHARE } from "@/lib/rating.mjs"
 import { TRACKS } from "@/lib/scoring.mjs"
@@ -7,6 +8,7 @@ import { SOURCE } from "@/lib/site"
 import { GOALS, STEPS } from "@/lib/stages.mjs"
 import { getTracker } from "@/lib/tracker"
 import { VERIFIED_AT, WEIGHTS } from "@/lib/verification.mjs"
+import { VICE } from "@/lib/viceboard"
 
 export const revalidate = 300
 export const metadata = pageMeta(PAGES.method)
@@ -83,6 +85,28 @@ export default async function Page() {
             , checked every minute when someone visits. Where we found something newer, a project’s
             page shows both numbers, and theirs takes over again as soon as they change it. The
             score and the ranking are ours.
+          </p>
+          <p className="mt-2 text-muted-foreground">
+            Two other trackers are read the same way and shown beside ours:{" "}
+            <a
+              href={BUILDWATCH.site}
+              target="_blank"
+              rel="noreferrer"
+              className="underline underline-offset-4 hover:text-foreground"
+            >
+              {BUILDWATCH.name}
+            </a>
+            , which benchmarks builds on its own PC, and the Vice Board of{" "}
+            <a
+              href={VICE.site}
+              target="_blank"
+              rel="noreferrer"
+              className="underline underline-offset-4 hover:text-foreground"
+            >
+              {VICE.name}
+            </a>
+            , where its users say who is playing which build and how it ran. Their numbers are
+            theirs: they don’t change our score.
           </p>
           <p className="mt-2 text-muted-foreground">
             The first half of a claim is getting in. Each step needs the one before it.
