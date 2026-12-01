@@ -8,7 +8,7 @@ import localTracker from "@/data/tracker.json"
 import { loadData } from "@/lib/data"
 import { plainTitle } from "@/lib/format"
 import { type Gpu, gpusOf } from "@/lib/gpu"
-import { hideInActivity, hideInNews, hideInTracker } from "@/lib/hide"
+import { hideInActivity, hideInNews, hideInTracker, isHidden } from "@/lib/hide"
 import { LADDER } from "@/lib/ladder"
 import type { Channel } from "@/lib/live/types"
 import type { Milestone } from "@/lib/milestones"
@@ -196,6 +196,24 @@ export async function getRecords(): Promise<Tracker> {
   return applyOverrides(tracker, overrides).tracker as Tracker
 }
 export const getTracker = async () => hideInTracker(await getRecords())
+/** Upstream's own record of a project, with the fields of it the site otherwise leaves out. */
+export type SourceRecord = Omit<Effort, "gta"> & {
+  gta: Effort["gta"] & { stability?: number | string }
+  highlights: string[]
+  assessedAt?: string
+}
+
+/** Upstream's own record of one project, before our overrides, with the same text hidden as elsewhere. */
+export async function getSourceRecord(id: string): Promise<SourceRecord | null> {
+  const tracker =
+    (await getUpstream()) ?? (await loadData("tracker.json", localTracker as unknown as Tracker))
+  const effort = hideInTracker(tracker).efforts.find((e) => e.id === id) as
+    | (SourceRecord & { highlights?: string[] })
+    | undefined
+  return effort
+    ? { ...effort, highlights: (effort.highlights ?? []).filter((line) => !isHidden(line)) }
+    : null
+}
 export const getMilestones = () => loadData("milestones.json", localMilestones as Milestone[])
 export const getEvidence = async () =>
   (await loadData("evidence.json", localEvidence as unknown as { items: Evidence[] })).items

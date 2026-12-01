@@ -3,6 +3,7 @@ export const SOURCE = {
   name: "PortWatch VI",
   repo: "4lwayz/portwatch-vi",
   url: "https://github.com/4lwayz/portwatch-vi",
+  site: "https://portwatch-vi.xyz/",
 }
 
 /** One page that answers the question, on a domain of its own. Served by /pc-answer. */

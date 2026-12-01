@@ -18,6 +18,7 @@ import {
   type Evidence,
   getActivity,
   getEvidence,
+  getSourceRecord,
   getStandings,
   getTracker,
   LADDER,
@@ -36,6 +37,7 @@ async function getProject(id: string) {
     getBuildWatch(),
     getViceBoard(),
   ])
+  const source = await getSourceRecord(id)
   const standing = getStandings(tracker, evidence).find((s) => s.id === id)
   const repo = tracker.efforts.find((e) => e.id === id)?.repo?.toLowerCase()
   return (
@@ -45,6 +47,7 @@ async function getProject(id: string) {
       activity: activity.projects[id],
       build: repo ? buildwatch?.builds.find((b) => b.repo === repo) : undefined,
       port: vice?.ports.find((p) => p.id === id),
+      source,
     }
   )
 }
@@ -71,7 +74,7 @@ const stageName = (key: string) => LADDER.find((m) => m.key === key)?.label ?? k
 export default async function Page({ params }: Props) {
   const project = await getProject((await params).id)
   if (!project) notFound()
-  const { standing: s, evidence, activity, build, port } = project
+  const { standing: s, evidence, activity, build, port, source } = project
   return (
     <Container className="pt-8 wrap-anywhere">
       <Breadcrumb
@@ -176,7 +179,7 @@ export default async function Page({ params }: Props) {
           </ul>
         </section>
       )}
-      <OtherTrackers build={build} port={port} />
+      <OtherTrackers source={source} sourceScore={s.sourceScore} build={build} port={port} />
       <div className="mt-10 grid gap-x-12 gap-y-10 lg:grid-cols-2">
         {s.parts.length > 0 && (
           <section>
