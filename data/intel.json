@@ -1,39 +1,39 @@
 {
-  "updated": "2026-12-01T10:50:24.019Z",
+  "updated": "2026-12-01T11:05:23.383Z",
   "baselineAt": "2026-11-26T04:38:24.588Z",
   "coverage": {
     "activity": {
-      "lastCursor": "2026-12-01T10:31:50.000Z",
-      "lastOkAt": "2026-12-01T10:50:24.019Z",
-      "seen": 124750,
-      "events": 3765,
+      "lastCursor": "2026-12-01T11:02:10.000Z",
+      "lastOkAt": "2026-12-01T11:05:23.383Z",
+      "seen": 125000,
+      "events": 3779,
       "errors": 0
     },
     "evidence": {
       "lastCursor": "2026-12-01T09:12:23.000Z",
-      "lastOkAt": "2026-12-01T10:50:24.019Z",
+      "lastOkAt": "2026-12-01T11:05:23.383Z",
       "seen": 78,
       "events": 69,
       "errors": 0
     },
     "milestones": {
       "lastCursor": "2026-12-01T09:40:17.056Z",
-      "lastOkAt": "2026-12-01T10:50:24.019Z",
-      "seen": 38210,
+      "lastOkAt": "2026-12-01T11:05:23.383Z",
+      "seen": 38317,
       "events": 70,
       "errors": 0
     },
     "news": {
       "lastCursor": "2026-12-01T10:05:12.944Z",
-      "lastOkAt": "2026-12-01T10:50:24.019Z",
-      "seen": 199600,
+      "lastOkAt": "2026-12-01T11:05:23.383Z",
+      "seen": 200000,
       "events": 80,
       "errors": 0
     },
     "tracker": {
       "lastCursor": "2026-12-01T00:00:00.000Z",
-      "lastOkAt": "2026-12-01T10:50:24.019Z",
-      "seen": 69030,
+      "lastOkAt": "2026-12-01T11:05:23.383Z",
+      "seen": 69208,
       "events": 25,
       "errors": 0
     }
@@ -37318,10 +37318,17 @@
       "chain": "sha256:cb9fd95086dfc4c7c7888a1eb2405800528a2a61018e3387b6d6fb9ac4d33068",
       "reportId": null,
       "discordAt": null,
-      "revisions": [],
+      "revisions": [
+        {
+          "at": "2026-12-01T11:05:23.383Z",
+          "by": "desk",
+          "note": "The only source is the project’s own repository with an empty excerpt, so the 59.8%→73.8% claim is self-published, uncorroborated and too thin to publish."
+        }
+      ],
       "heldReasons": [
         "low confidence"
-      ]
+      ],
+      "deskAt": "2026-12-01T11:05:23.383Z"
     },
     {
       "id": "20261201t094017z-cgbj-4bbd6ab6",
@@ -37992,6 +37999,65 @@
         "a rate cap"
       ],
       "deskAt": "2026-12-01T10:36:56.940Z"
+    },
+    {
+      "id": "20261201t110019z-victory-amd-eikkapine-617d74b6",
+      "key": "update|victory-amd-eikkapine|activity|41576",
+      "kind": "update",
+      "projectId": "victory-amd-eikkapine",
+      "projectName": "VIctory-AMD (eikkapine)",
+      "at": "2026-12-01T11:00:19Z",
+      "detectedAt": "2026-12-01T11:05:23.383Z",
+      "title": "VIctory-AMD (eikkapine) opened pull request #90",
+      "oneLine": "Shaders: the v_mad_u64_u32 carry on its dwords (AMD's compiler gets the i64 compare wrong)",
+      "sources": [
+        {
+          "url": "https://github.com/eikkapine/victory-amd/pull/90",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "Shaders: the v_mad_u64_u32 carry on its dwords (AMD's compiler gets the i64 compare wrong)",
+          "at": "2026-12-01T11:00:19Z",
+          "kind": "primary"
+        }
+      ],
+      "fingerprint": {
+        "repo": "eikkapine/victory-amd",
+        "name": "victory-amd eikkapine",
+        "words": [
+          "victory-amd",
+          "eikkapine",
+          "victory-amd-eikkapine"
+        ],
+        "hash": "8e74f00b60414951",
+        "projectId": "victory-amd-eikkapine"
+      },
+      "similar": [],
+      "confidence": {
+        "bucket": "moderate",
+        "score": 1,
+        "reasons": [
+          "the project’s own repository",
+          "a record the pipeline already read"
+        ],
+        "conflict": false
+      },
+      "status": "held",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:25e2543fa0c5cc1a46199b2fde8bc2c9dab24756c878d04da69306362dbf62bd",
+      "reportId": null,
+      "discordAt": null,
+      "revisions": [
+        {
+          "at": "2026-12-01T11:05:23.383Z",
+          "by": "desk",
+          "note": "The only stored source is the project's own pull-request title with an empty excerpt, so the technical claim about AMD's compiler is thin and unverified beyond the author's own wording."
+        }
+      ],
+      "heldReasons": [
+        "a rate cap"
+      ],
+      "deskAt": "2026-12-01T11:05:23.383Z"
     }
   ],
   "reports": [
