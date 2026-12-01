@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T10:00:18.237Z",
+  "updated": "2026-12-01T10:30:18.335Z",
   "projects": {
     "victory-gta6": {
       "openPrs": 20,
@@ -506,6 +506,39 @@
         {
           "projectId": "marvis",
           "repo": "Marvisak/VIctory",
+          "number": 3935,
+          "title": "Loader: neutralize the watchdog sentinels, keep its reporting",
+          "state": "open",
+          "draft": false,
+          "author": "kotekompotek",
+          "at": "2026-12-01T10:30:37Z",
+          "url": "https://github.com/Marvisak/VIctory/pull/3935"
+        },
+        {
+          "projectId": "marvis",
+          "repo": "Marvisak/VIctory",
+          "number": 3934,
+          "title": "Shaders: accept FSPX heap/sampler-heap/constants root types",
+          "state": "open",
+          "draft": false,
+          "author": "kotekompotek",
+          "at": "2026-12-01T10:30:29Z",
+          "url": "https://github.com/Marvisak/VIctory/pull/3934"
+        },
+        {
+          "projectId": "marvis",
+          "repo": "Marvisak/VIctory",
+          "number": 3933,
+          "title": "GPU: saturate the texture byte accounting against a wild reported size",
+          "state": "open",
+          "draft": false,
+          "author": "kotekompotek",
+          "at": "2026-12-01T10:30:14Z",
+          "url": "https://github.com/Marvisak/VIctory/pull/3933"
+        },
+        {
+          "projectId": "marvis",
+          "repo": "Marvisak/VIctory",
           "number": 3298,
           "title": "Shaders: allow redundant masked v_mov_b32 writes after per-lane descriptor joins (fixes #750)",
           "state": "open",
@@ -689,39 +722,6 @@
           "author": "kotekompotek",
           "at": "2026-12-01T03:24:02Z",
           "url": "https://github.com/Marvisak/VIctory/pull/3924"
-        },
-        {
-          "projectId": "marvis",
-          "repo": "Marvisak/VIctory",
-          "number": 3426,
-          "title": "fix(shader,gpu): add heap slot lookup tables and partial dispatch thread counts",
-          "state": "open",
-          "draft": false,
-          "author": "legayclightning22",
-          "at": "2026-12-01T02:58:12Z",
-          "url": "https://github.com/Marvisak/VIctory/pull/3426"
-        },
-        {
-          "projectId": "marvis",
-          "repo": "Marvisak/VIctory",
-          "number": 3427,
-          "title": "perf(gpu): add coherent texture refresh, invalidation tracking, and frame staging budget",
-          "state": "open",
-          "draft": false,
-          "author": "legayclightning22",
-          "at": "2026-12-01T02:58:05Z",
-          "url": "https://github.com/Marvisak/VIctory/pull/3427"
-        },
-        {
-          "projectId": "marvis",
-          "repo": "Marvisak/VIctory",
-          "number": 3439,
-          "title": "perf(gpu): add opt-in marked heap-slot refresh pass and async texture worker",
-          "state": "open",
-          "draft": false,
-          "author": "legayclightning22",
-          "at": "2026-12-01T02:56:52Z",
-          "url": "https://github.com/Marvisak/VIctory/pull/3439"
         }
       ]
     },
@@ -1230,222 +1230,222 @@
         {
           "projectId": "xcl",
           "repo": "xcl-dev/xcl",
-          "number": 3553,
-          "title": "D3D12.X: hand the title reserved textures with live page tables",
-          "state": "open",
-          "draft": false,
-          "author": "lucsoft",
-          "at": "2026-12-01T10:01:32Z",
-          "url": "https://github.com/xcl-dev/xcl/pull/3553"
-        },
-        {
-          "projectId": "xcl",
-          "repo": "xcl-dev/xcl",
-          "number": 2134,
-          "title": "Recompiler: include RMW destination reads in rdna2::vgpr_uses and sgpr_uses",
-          "state": "open",
-          "draft": false,
-          "author": "Decodere",
-          "at": "2026-12-01T10:00:17Z",
-          "url": "https://github.com/xcl-dev/xcl/pull/2134"
-        },
-        {
-          "projectId": "xcl",
-          "repo": "xcl-dev/xcl",
-          "number": 1480,
-          "title": "D3D12.X: fix XG optimal_mode overflow, BCn UAV bits_per_pixel, and get_texel_offset bounds",
-          "state": "open",
-          "draft": false,
-          "author": "b3IKK",
-          "at": "2026-12-01T10:00:12Z",
-          "url": "https://github.com/xcl-dev/xcl/pull/1480"
-        },
-        {
-          "projectId": "xcl",
-          "repo": "xcl-dev/xcl",
-          "number": 700,
-          "title": "PE loader: skip export ordinals past u32::MAX (#691)",
-          "state": "open",
-          "draft": false,
-          "author": "towiice",
-          "at": "2026-12-01T10:00:09Z",
-          "url": "https://github.com/xcl-dev/xcl/pull/700"
-        },
-        {
-          "projectId": "xcl",
-          "repo": "xcl-dev/xcl",
-          "number": 864,
-          "title": "kernelx: implement XMemIsToolsMemAvailable answering false on retail",
-          "state": "open",
-          "draft": false,
-          "author": "n-romanovich",
-          "at": "2026-12-01T10:00:08Z",
-          "url": "https://github.com/xcl-dev/xcl/pull/864"
-        },
-        {
-          "projectId": "xcl",
-          "repo": "xcl-dev/xcl",
-          "number": 1205,
-          "title": "XGameRuntime: XAsyncGetResult writes 0 into *used while pending",
-          "state": "open",
-          "draft": false,
-          "author": "Longno242",
-          "at": "2026-12-01T10:00:05Z",
-          "url": "https://github.com/xcl-dev/xcl/pull/1205"
-        },
-        {
-          "projectId": "xcl",
-          "repo": "xcl-dev/xcl",
-          "number": 2228,
-          "title": "Direct DXIL: translate ds_permute_b32 as the HLSL path does",
-          "state": "open",
-          "draft": false,
-          "author": "NWProgramming00",
-          "at": "2026-12-01T10:00:03Z",
-          "url": "https://github.com/xcl-dev/xcl/pull/2228"
-        },
-        {
-          "projectId": "xcl",
-          "repo": "xcl-dev/xcl",
-          "number": 2620,
-          "title": "Tests: f32 VOP1 math and bit scans against the CPU on random inputs",
-          "state": "open",
-          "draft": false,
-          "author": "joeypercia",
-          "at": "2026-12-01T10:00:01Z",
-          "url": "https://github.com/xcl-dev/xcl/pull/2620"
-        },
-        {
-          "projectId": "xcl",
-          "repo": "xcl-dev/xcl",
-          "number": 1201,
-          "title": "XGameRuntime: XAsyncGetResultSize writes 0 while the operation is pending",
-          "state": "open",
-          "draft": false,
-          "author": "Longno242",
-          "at": "2026-12-01T09:59:56Z",
-          "url": "https://github.com/xcl-dev/xcl/pull/1201"
-        },
-        {
-          "projectId": "xcl",
-          "repo": "xcl-dev/xcl",
-          "number": 3559,
-          "title": "Tests: a harness for barrier states across submission orders",
+          "number": 3547,
+          "title": "Merge amd-dev into main",
           "state": "open",
           "draft": true,
-          "author": "KDenKC",
-          "at": "2026-12-01T09:59:39Z",
-          "url": "https://github.com/xcl-dev/xcl/pull/3559"
+          "author": "lucsoft",
+          "at": "2026-12-01T10:30:36Z",
+          "url": "https://github.com/xcl-dev/xcl/pull/3547"
         },
         {
           "projectId": "xcl",
           "repo": "xcl-dev/xcl",
-          "number": 3472,
-          "title": "Tests: recording-memory tests leave no fake allocator backing behind",
+          "number": 3514,
+          "title": "D3D12.X: reuse the command objects and readback buffers of texture downloads",
+          "state": "open",
+          "draft": false,
+          "author": "BBareth",
+          "at": "2026-12-01T10:30:06Z",
+          "url": "https://github.com/xcl-dev/xcl/pull/3514"
+        },
+        {
+          "projectId": "xcl",
+          "repo": "xcl-dev/xcl",
+          "number": 3088,
+          "title": "README: document xcl shaders --prepare-corpus",
+          "state": "open",
+          "draft": true,
+          "author": "romeawayfromhome-rgb",
+          "at": "2026-12-01T10:28:01Z",
+          "url": "https://github.com/xcl-dev/xcl/pull/3088"
+        },
+        {
+          "projectId": "xcl",
+          "repo": "xcl-dev/xcl",
+          "number": 3095,
+          "title": "README: document the automatic coherent-window cap (XCL_COHERENT_AUTO_CAP)",
+          "state": "open",
+          "draft": true,
+          "author": "romeawayfromhome-rgb",
+          "at": "2026-12-01T10:27:57Z",
+          "url": "https://github.com/xcl-dev/xcl/pull/3095"
+        },
+        {
+          "projectId": "xcl",
+          "repo": "xcl-dev/xcl",
+          "number": 3106,
+          "title": "README: document XCL_UMA_WINDOWS and XCL_HEAP_WINDOWS",
+          "state": "open",
+          "draft": true,
+          "author": "romeawayfromhome-rgb",
+          "at": "2026-12-01T10:27:53Z",
+          "url": "https://github.com/xcl-dev/xcl/pull/3106"
+        },
+        {
+          "projectId": "xcl",
+          "repo": "xcl-dev/xcl",
+          "number": 3183,
+          "title": "Tests: serialise the stale-blob pipeline test with library builds",
           "state": "open",
           "draft": false,
           "author": "tiagonleal",
-          "at": "2026-12-01T09:59:05Z",
-          "url": "https://github.com/xcl-dev/xcl/pull/3472"
+          "at": "2026-12-01T10:27:15Z",
+          "url": "https://github.com/xcl-dev/xcl/pull/3183"
         },
         {
           "projectId": "xcl",
           "repo": "xcl-dev/xcl",
-          "number": 3466,
-          "title": "D3D12.X: recheck the primary ABI root signature under the cache lock",
+          "number": 3190,
+          "title": "Tests: alloc_pool checks for STATE held by the caller, not by a parallel test",
           "state": "open",
-          "draft": true,
-          "author": "andrewDoing",
-          "at": "2026-12-01T09:58:32Z",
-          "url": "https://github.com/xcl-dev/xcl/pull/3466"
+          "draft": false,
+          "author": "tiagonleal",
+          "at": "2026-12-01T10:27:08Z",
+          "url": "https://github.com/xcl-dev/xcl/pull/3190"
         },
         {
           "projectId": "xcl",
           "repo": "xcl-dev/xcl",
-          "number": 3464,
-          "title": "D3D12.X: sample address trace counts together",
+          "number": 3550,
+          "title": "D3D12.X: download block-compressed texture mip tails",
           "state": "open",
-          "draft": true,
-          "author": "andrewDoing",
-          "at": "2026-12-01T09:58:16Z",
-          "url": "https://github.com/xcl-dev/xcl/pull/3464"
+          "draft": false,
+          "author": "BBareth",
+          "at": "2026-12-01T10:26:47Z",
+          "url": "https://github.com/xcl-dev/xcl/pull/3550"
         },
         {
           "projectId": "xcl",
           "repo": "xcl-dev/xcl",
-          "number": 3462,
-          "title": "README: document XCL_DXC_THREADS",
-          "state": "open",
-          "draft": true,
-          "author": "romeawayfromhome-rgb",
-          "at": "2026-12-01T09:58:00Z",
-          "url": "https://github.com/xcl-dev/xcl/pull/3462"
-        },
-        {
-          "projectId": "xcl",
-          "repo": "xcl-dev/xcl",
-          "number": 3461,
-          "title": "Shaders: preserve runtime prepared-cache activation errors",
-          "state": "open",
-          "draft": true,
-          "author": "andrewDoing",
-          "at": "2026-12-01T09:57:44Z",
-          "url": "https://github.com/xcl-dev/xcl/pull/3461"
-        },
-        {
-          "projectId": "xcl",
-          "repo": "xcl-dev/xcl",
-          "number": 3459,
-          "title": "Recompiler: preserve macro lines across HLSL block comments",
-          "state": "open",
-          "draft": true,
-          "author": "andrewDoing",
-          "at": "2026-12-01T09:57:28Z",
-          "url": "https://github.com/xcl-dev/xcl/pull/3459"
-        },
-        {
-          "projectId": "xcl",
-          "repo": "xcl-dev/xcl",
-          "number": 3457,
-          "title": "xcl-menu: a themed menu for a controller that starts games with xcl run",
-          "state": "open",
-          "draft": true,
-          "author": "ArtuArtaza",
-          "at": "2026-12-01T09:57:11Z",
-          "url": "https://github.com/xcl-dev/xcl/pull/3457"
-        },
-        {
-          "projectId": "xcl",
-          "repo": "xcl-dev/xcl",
-          "number": 3456,
-          "title": "Docs: keep the original author when carrying someone's commits",
+          "number": 3438,
+          "title": "Docs: no code or docs from leaked or NDA-only SDKs",
           "state": "open",
           "draft": false,
           "author": "rafaelfalcao11",
-          "at": "2026-12-01T09:56:55Z",
-          "url": "https://github.com/xcl-dev/xcl/pull/3456"
+          "at": "2026-12-01T10:26:37Z",
+          "url": "https://github.com/xcl-dev/xcl/pull/3438"
         },
         {
           "projectId": "xcl",
           "repo": "xcl-dev/xcl",
-          "number": 3455,
-          "title": "Recompiler: a pixel shader's carry ballot reads its quad lane by lane, not through quadOp",
+          "number": 3352,
+          "title": "kernelx: report the physical memory layout (XMemGetPhysicalMemoryLayout)",
           "state": "open",
           "draft": false,
-          "author": "ArtuArtaza",
-          "at": "2026-12-01T09:56:39Z",
-          "url": "https://github.com/xcl-dev/xcl/pull/3455"
+          "author": "illu0x",
+          "at": "2026-12-01T10:25:51Z",
+          "url": "https://github.com/xcl-dev/xcl/pull/3352"
         },
         {
           "projectId": "xcl",
           "repo": "xcl-dev/xcl",
-          "number": 3454,
-          "title": "README: document XCL_PSO_REBUILD_RECIPES",
+          "number": 3260,
+          "title": "D3D12.X: fix RegisterPagePoolX 64-bit HANDLE write and CreateCommandQueueX (#48) desc layout",
+          "state": "open",
+          "draft": false,
+          "author": "Kalmarv",
+          "at": "2026-12-01T10:25:50Z",
+          "url": "https://github.com/xcl-dev/xcl/pull/3260"
+        },
+        {
+          "projectId": "xcl",
+          "repo": "xcl-dev/xcl",
+          "number": 3209,
+          "title": "Shaders: apply the console's pixel shader export patches",
+          "state": "open",
+          "draft": false,
+          "author": "Eterst",
+          "at": "2026-12-01T10:25:48Z",
+          "url": "https://github.com/xcl-dev/xcl/pull/3209"
+        },
+        {
+          "projectId": "xcl",
+          "repo": "xcl-dev/xcl",
+          "number": 3177,
+          "title": "XGameRuntime: export the XG library's older desc computers and helpers",
           "state": "open",
           "draft": true,
-          "author": "romeawayfromhome-rgb",
-          "at": "2026-12-01T09:56:23Z",
-          "url": "https://github.com/xcl-dev/xcl/pull/3454"
+          "author": "KOLESNiii",
+          "at": "2026-12-01T10:25:46Z",
+          "url": "https://github.com/xcl-dev/xcl/pull/3177"
+        },
+        {
+          "projectId": "xcl",
+          "repo": "xcl-dev/xcl",
+          "number": 3171,
+          "title": "XAudio2: SHAPE contexts have six kinds with their own entry sizes",
+          "state": "open",
+          "draft": true,
+          "author": "KOLESNiii",
+          "at": "2026-12-01T10:25:45Z",
+          "url": "https://github.com/xcl-dev/xcl/pull/3171"
+        },
+        {
+          "projectId": "xcl",
+          "repo": "xcl-dev/xcl",
+          "number": 3161,
+          "title": "D3D12.X: unmodelled console resource and counter-set creators fail visibly",
+          "state": "open",
+          "draft": true,
+          "author": "KOLESNiii",
+          "at": "2026-12-01T10:25:43Z",
+          "url": "https://github.com/xcl-dev/xcl/pull/3161"
+        },
+        {
+          "projectId": "xcl",
+          "repo": "xcl-dev/xcl",
+          "number": 3160,
+          "title": "D3D12.X: derived pipelines ignore hint patches; derived compute is the base",
+          "state": "open",
+          "draft": true,
+          "author": "KOLESNiii",
+          "at": "2026-12-01T10:25:41Z",
+          "url": "https://github.com/xcl-dev/xcl/pull/3160"
+        },
+        {
+          "projectId": "xcl",
+          "repo": "xcl-dev/xcl",
+          "number": 3152,
+          "title": "D3D12.X: console DMA-list methods past CopyTiles run their PC equivalents",
+          "state": "open",
+          "draft": true,
+          "author": "KOLESNiii",
+          "at": "2026-12-01T10:25:39Z",
+          "url": "https://github.com/xcl-dev/xcl/pull/3152"
+        },
+        {
+          "projectId": "xcl",
+          "repo": "xcl-dev/xcl",
+          "number": 3151,
+          "title": "D3D12.X: console pipeline-state streams are parsed with the console's subobject numbers",
+          "state": "open",
+          "draft": true,
+          "author": "KOLESNiii",
+          "at": "2026-12-01T10:25:37Z",
+          "url": "https://github.com/xcl-dev/xcl/pull/3151"
+        },
+        {
+          "projectId": "xcl",
+          "repo": "xcl-dev/xcl",
+          "number": 3148,
+          "title": "kernelx: XMemGetWorkingSetStatistics fills the fast-memory fields",
+          "state": "open",
+          "draft": true,
+          "author": "KOLESNiii",
+          "at": "2026-12-01T10:25:36Z",
+          "url": "https://github.com/xcl-dev/xcl/pull/3148"
+        },
+        {
+          "projectId": "xcl",
+          "repo": "xcl-dev/xcl",
+          "number": 3145,
+          "title": "D3D12.X: a console DispatchX or padding that ends a command signature reaches the PC",
+          "state": "open",
+          "draft": true,
+          "author": "KOLESNiii",
+          "at": "2026-12-01T10:25:34Z",
+          "url": "https://github.com/xcl-dev/xcl/pull/3145"
         }
       ]
     },
@@ -1954,6 +1954,17 @@
         {
           "projectId": "tuxbox",
           "repo": "brcly/TuxBox",
+          "number": 615,
+          "title": "xshader: match the card in every exact division step and f16 dot product",
+          "state": "open",
+          "draft": false,
+          "author": "JohnVonWells",
+          "at": "2026-12-01T10:21:18Z",
+          "url": "https://github.com/brcly/TuxBox/pull/615"
+        },
+        {
+          "projectId": "tuxbox",
+          "repo": "brcly/TuxBox",
           "number": 611,
           "title": "xshader: fill the root constants of rooted vertex and pixel programs",
           "state": "open",
@@ -2159,17 +2170,6 @@
           "author": "NickStallman",
           "at": "2026-12-01T01:12:39Z",
           "url": "https://github.com/brcly/TuxBox/pull/572"
-        },
-        {
-          "projectId": "tuxbox",
-          "repo": "brcly/TuxBox",
-          "number": 573,
-          "title": "xmem: watch single section views by page protection (opt-in, #472)",
-          "state": "open",
-          "draft": false,
-          "author": "NathansDomainSolutions",
-          "at": "2026-12-01T01:01:25Z",
-          "url": "https://github.com/brcly/TuxBox/pull/573"
         }
       ]
     },
@@ -2809,6 +2809,28 @@
         {
           "projectId": "xbox2windows",
           "repo": "R0Y00/Xbox2Windows",
+          "number": 3711,
+          "title": "shader: lower pass-through NGG vertex shaders on the native graphics path",
+          "state": "open",
+          "draft": false,
+          "author": "SimSalabimse",
+          "at": "2026-12-01T10:23:01Z",
+          "url": "https://github.com/R0Y00/Xbox2Windows/pull/3711"
+        },
+        {
+          "projectId": "xbox2windows",
+          "repo": "R0Y00/Xbox2Windows",
+          "number": 3717,
+          "title": "runtime: bind heap view tokens for translated compute (#3023 stage 3, opt-in)",
+          "state": "open",
+          "draft": true,
+          "author": "JB2WIN",
+          "at": "2026-12-01T10:07:31Z",
+          "url": "https://github.com/R0Y00/Xbox2Windows/pull/3717"
+        },
+        {
+          "projectId": "xbox2windows",
+          "repo": "R0Y00/Xbox2Windows",
           "number": 3713,
           "title": "Mesh: lower s_cmp_le_u32, v_cmpx_ne_u32 and v_cmpx_lt_u32 (Part of #3703)",
           "state": "open",
@@ -2963,17 +2985,6 @@
         {
           "projectId": "xbox2windows",
           "repo": "R0Y00/Xbox2Windows",
-          "number": 3711,
-          "title": "shader: lower pass-through NGG vertex shaders on the native graphics path (draft)",
-          "state": "open",
-          "draft": true,
-          "author": "SimSalabimse",
-          "at": "2026-12-01T08:35:40Z",
-          "url": "https://github.com/R0Y00/Xbox2Windows/pull/3711"
-        },
-        {
-          "projectId": "xbox2windows",
-          "repo": "R0Y00/Xbox2Windows",
           "number": 3709,
           "title": "shader: lower v_rcp_iflag_f32 and v_ashrrev_i32 in the mesh frontend",
           "state": "open",
@@ -3014,17 +3025,6 @@
           "author": "lukaslw-lab",
           "at": "2026-12-01T07:32:42Z",
           "url": "https://github.com/R0Y00/Xbox2Windows/pull/3707"
-        },
-        {
-          "projectId": "xbox2windows",
-          "repo": "R0Y00/Xbox2Windows",
-          "number": 3706,
-          "title": "shader: accept an inverted VCC as a mesh lane mask before SAVEEXEC (Part of #3703)",
-          "state": "open",
-          "draft": false,
-          "author": "mumba17",
-          "at": "2026-12-01T07:05:47Z",
-          "url": "https://github.com/R0Y00/Xbox2Windows/pull/3706"
         }
       ]
     },
@@ -11094,6 +11094,24 @@
         {
           "projectId": "hybridgt",
           "repo": "LowBacon/HybridGt",
+          "sha": "4f8ba45",
+          "message": "Runtime patch: the last shader translates (25,694 of 25,694); measured A/B of memory switches",
+          "author": "LowBacon",
+          "at": "2026-12-01T10:14:39Z",
+          "url": "https://github.com/LowBacon/NonbigR/commit/4f8ba4520af987643d5abeb00c43f5123166de8a"
+        },
+        {
+          "projectId": "hybridgt",
+          "repo": "LowBacon/HybridGt",
+          "sha": "0879949",
+          "message": "Hands-free in-game bench, README board from progress.json, every shader translated",
+          "author": "LowBacon",
+          "at": "2026-12-01T09:21:15Z",
+          "url": "https://github.com/LowBacon/NonbigR/commit/0879949addf70ac069df804396418f7db7de305b"
+        },
+        {
+          "projectId": "hybridgt",
+          "repo": "LowBacon/HybridGt",
           "sha": "ee62971",
           "message": "NonbigR 0.4.4: first in-game test of 0.4.x (10.9 fps median with ray tracing on, frame generation off; the card idle, CPU copies the limit); a preload per set of shader-affecting s",
           "author": "LowBacon",
@@ -11207,24 +11225,6 @@
           "author": "LowBacon",
           "at": "2026-11-28T00:03:53Z",
           "url": "https://github.com/LowBacon/NonbigR/commit/6cac122deaba63f1a68bd068727ae22004476241"
-        },
-        {
-          "projectId": "hybridgt",
-          "repo": "LowBacon/HybridGt",
-          "sha": "c9028a5",
-          "message": "0.2.1: fxceless's mouth fix (#927) and the validator fix on the new base (99.6 % validate offline); launcher memory and frame-cap settings",
-          "author": "LowBacon",
-          "at": "2026-11-27T19:30:17Z",
-          "url": "https://github.com/LowBacon/NonbigR/commit/c9028a5936ebc603a420800758d79ba5ddab4129"
-        },
-        {
-          "projectId": "hybridgt",
-          "repo": "LowBacon/HybridGt",
-          "sha": "2272967",
-          "message": "HybridGt 0.2.0: the runtime moves to VIctory-NVIDIA (pepezin-ai, on readmet3xt-lab's foxhound): 14.2 fps median against 5.8, 5.6 GB of graphics memory against 9.2",
-          "author": "LowBacon",
-          "at": "2026-11-27T13:43:04Z",
-          "url": "https://github.com/LowBacon/NonbigR/commit/227296720fd7d32afdb4cbb62055dd1ff134644b"
         }
       ],
       "pulls": []
@@ -12730,6 +12730,24 @@
         {
           "projectId": "leonida-continued",
           "repo": "ProjectLeonida/mandy",
+          "sha": "653f60d",
+          "message": "Merge pull request #2699 from bobcatchris/feat/d3d12-gpu-shadow-avx2-merge",
+          "author": "MoonEyes",
+          "at": "2026-12-01T10:18:41Z",
+          "url": "https://github.com/ProjectLeonida/mandy/commit/653f60d37e2620a778b4e8dc1927f1e7073f1955"
+        },
+        {
+          "projectId": "leonida-continued",
+          "repo": "ProjectLeonida/mandy",
+          "sha": "da56079",
+          "message": "Merge pull request #2689 from bobcatchris/feat/d3d12-gpu-changed-records-avx2",
+          "author": "MoonEyes",
+          "at": "2026-12-01T10:07:51Z",
+          "url": "https://github.com/ProjectLeonida/mandy/commit/da56079c9eef403170074f15a8b1581ad5b4d6df"
+        },
+        {
+          "projectId": "leonida-continued",
+          "repo": "ProjectLeonida/mandy",
           "sha": "3393cee",
           "message": "Merge pull request #2696 from bobcatchris/feat/d3d12-gpu-texback-reuse-before",
           "author": "MoonEyes",
@@ -12843,48 +12861,184 @@
           "author": "MoonEyes",
           "at": "2026-12-01T07:27:52Z",
           "url": "https://github.com/ProjectLeonida/mandy/commit/5df67601226d6c7f5a73aab2bb5df293f7601830"
-        },
-        {
-          "projectId": "leonida-continued",
-          "repo": "ProjectLeonida/mandy",
-          "sha": "9372a4d",
-          "message": "Merge remote-tracking branch 'origin/main' into push/main-1130",
-          "author": "NotRexed",
-          "at": "2026-12-01T07:11:15Z",
-          "url": "https://github.com/ProjectLeonida/mandy/commit/9372a4d4fd3f3bd59415096633b86e509dafcf3a"
-        },
-        {
-          "projectId": "leonida-continued",
-          "repo": "ProjectLeonida/mandy",
-          "sha": "adb8ea4",
-          "message": "Notes: the precompile's notes per executable name, measured",
-          "author": "NotRexed",
-          "at": "2026-12-01T07:11:13Z",
-          "url": "https://github.com/ProjectLeonida/mandy/commit/adb8ea4741c9635597bdf99f8788cc46acbd6c46"
         }
       ],
       "pulls": [
         {
           "projectId": "leonida-continued",
           "repo": "ProjectLeonida/mandy",
-          "number": 1519,
-          "title": "vk_fuzz_run: --pc-tail-ubo under LEONIDA_PC_TAIL_UBO, VK_FUZZ_SKIP_CRASH for driver crashes",
+          "number": 2862,
+          "title": "shader/emit: cache immediate sampler handles in entry block (D3D12-SHADER-SAMPLER-HANDLE-CACHE)",
           "state": "open",
           "draft": false,
-          "author": "whoalin1",
-          "at": "2026-12-01T10:01:34Z",
-          "url": "https://github.com/ProjectLeonida/mandy/pull/1519"
+          "author": "djrolfes",
+          "at": "2026-12-01T10:31:50Z",
+          "url": "https://github.com/ProjectLeonida/mandy/pull/2862"
         },
         {
           "projectId": "leonida-continued",
           "repo": "ProjectLeonida/mandy",
-          "number": 2844,
-          "title": "tools/game_run_summary.py: name device lost and title breakpoint in the END words (GAME-RUN-SUMMARY-END-NAMES)",
+          "number": 2700,
+          "title": "Linux: enable scoped copy and descriptor tracking defaults",
           "state": "open",
           "draft": false,
-          "author": "aznohonza",
-          "at": "2026-12-01T10:01:33Z",
-          "url": "https://github.com/ProjectLeonida/mandy/pull/2844"
+          "author": "snesan821",
+          "at": "2026-12-01T10:30:21Z",
+          "url": "https://github.com/ProjectLeonida/mandy/pull/2700"
+        },
+        {
+          "projectId": "leonida-continued",
+          "repo": "ProjectLeonida/mandy",
+          "number": 347,
+          "title": "MODEL-71: bump rpf9-explorer to af54933, recover 71 fragment candidates",
+          "state": "open",
+          "draft": false,
+          "author": "Tioloff",
+          "at": "2026-12-01T10:30:20Z",
+          "url": "https://github.com/ProjectLeonida/mandy/pull/347"
+        },
+        {
+          "projectId": "leonida-continued",
+          "repo": "ProjectLeonida/mandy",
+          "number": 245,
+          "title": "d3d12_boot_movie_test: drop unused label parameter on present lambda (C4100)",
+          "state": "open",
+          "draft": true,
+          "author": "Andretuta",
+          "at": "2026-12-01T10:30:19Z",
+          "url": "https://github.com/ProjectLeonida/mandy/pull/245"
+        },
+        {
+          "projectId": "leonida-continued",
+          "repo": "ProjectLeonida/mandy",
+          "number": 1956,
+          "title": "repo: ignore a generated navmesh dump and add an editorconfig",
+          "state": "closed",
+          "draft": false,
+          "author": "BubsMcgee",
+          "at": "2026-12-01T10:30:17Z",
+          "url": "https://github.com/ProjectLeonida/mandy/pull/1956"
+        },
+        {
+          "projectId": "leonida-continued",
+          "repo": "ProjectLeonida/mandy",
+          "number": 2772,
+          "title": "gpu-test-results: an RTX 4090 on driver 621.24, clean on both runs",
+          "state": "open",
+          "draft": false,
+          "author": "fiestorra",
+          "at": "2026-12-01T10:30:15Z",
+          "url": "https://github.com/ProjectLeonida/mandy/pull/2772"
+        },
+        {
+          "projectId": "leonida-continued",
+          "repo": "ProjectLeonida/mandy",
+          "number": 2742,
+          "title": "gpu-test-results: RTX 4070 Ti SUPER (Windows 11, driver 621.01)",
+          "state": "open",
+          "draft": false,
+          "author": "KelboLive",
+          "at": "2026-12-01T10:30:13Z",
+          "url": "https://github.com/ProjectLeonida/mandy/pull/2742"
+        },
+        {
+          "projectId": "leonida-continued",
+          "repo": "ProjectLeonida/mandy",
+          "number": 2765,
+          "title": "leonida-gpu: LEONIDA_VRAM_BUDGET_MB sets the card's budget in place of the system's",
+          "state": "open",
+          "draft": false,
+          "author": "ajussak",
+          "at": "2026-12-01T10:29:14Z",
+          "url": "https://github.com/ProjectLeonida/mandy/pull/2765"
+        },
+        {
+          "projectId": "leonida-continued",
+          "repo": "ProjectLeonida/mandy",
+          "number": 2815,
+          "title": "policy: a Rust source file is not data, whatever its size",
+          "state": "open",
+          "draft": false,
+          "author": "fiestorra",
+          "at": "2026-12-01T10:25:36Z",
+          "url": "https://github.com/ProjectLeonida/mandy/pull/2815"
+        },
+        {
+          "projectId": "leonida-continued",
+          "repo": "ProjectLeonida/mandy",
+          "number": 2766,
+          "title": "d3d12: give host sampler heaps every slot the shaders can reach (D3D12-GPU-SAMPLER-HEAP-2048)",
+          "state": "merged",
+          "draft": false,
+          "author": "Kal0s-design",
+          "at": "2026-12-01T10:25:10Z",
+          "url": "https://github.com/ProjectLeonida/mandy/pull/2766"
+        },
+        {
+          "projectId": "leonida-continued",
+          "repo": "ProjectLeonida/mandy",
+          "number": 2861,
+          "title": "shader/opt: extend Module::bounded() to zero-identity Add/Sub and budgeted acyclic Phi (D3D12-SHADER-BOUNDED-EXTENSIONS)",
+          "state": "open",
+          "draft": false,
+          "author": "djrolfes",
+          "at": "2026-12-01T10:24:53Z",
+          "url": "https://github.com/ProjectLeonida/mandy/pull/2861"
+        },
+        {
+          "projectId": "leonida-continued",
+          "repo": "ProjectLeonida/mandy",
+          "number": 2860,
+          "title": "shader/lower: preserve builder_bounds root header size guard when WIDE loads are enabled (D3D12-SHADER-WIDE-BUILDER-BOUNDS)",
+          "state": "open",
+          "draft": false,
+          "author": "djrolfes",
+          "at": "2026-12-01T10:24:47Z",
+          "url": "https://github.com/ProjectLeonida/mandy/pull/2860"
+        },
+        {
+          "projectId": "leonida-continued",
+          "repo": "ProjectLeonida/mandy",
+          "number": 2276,
+          "title": "runtime: print the call chain of a fatal fault",
+          "state": "closed",
+          "draft": false,
+          "author": "OldSalty",
+          "at": "2026-12-01T10:24:14Z",
+          "url": "https://github.com/ProjectLeonida/mandy/pull/2276"
+        },
+        {
+          "projectId": "leonida-continued",
+          "repo": "ProjectLeonida/mandy",
+          "number": 2764,
+          "title": "d3d12: lock-free view publication and shared resource reads on list threads (D3D12-GPU-LIST-LOCK-CONTENTION)",
+          "state": "open",
+          "draft": false,
+          "author": "zmasi",
+          "at": "2026-12-01T10:20:28Z",
+          "url": "https://github.com/ProjectLeonida/mandy/pull/2764"
+        },
+        {
+          "projectId": "leonida-continued",
+          "repo": "ProjectLeonida/mandy",
+          "number": 2789,
+          "title": "d3d12: discard stale pipeline libraries across driver updates and self-heal refused entries (D3D12-PIPELINE-LIBRARY-DRIVER-STAMP)",
+          "state": "open",
+          "draft": false,
+          "author": "zmasi",
+          "at": "2026-12-01T10:20:26Z",
+          "url": "https://github.com/ProjectLeonida/mandy/pull/2789"
+        },
+        {
+          "projectId": "leonida-continued",
+          "repo": "ProjectLeonida/mandy",
+          "number": 2699,
+          "title": "D3D12-GPU-SHADOW-AVX2-MERGE-AND-RUNS: AVX2 fast paths for shadow merge, back_piece, and changed_runs",
+          "state": "merged",
+          "draft": false,
+          "author": "bobcatchris",
+          "at": "2026-12-01T10:18:43Z",
+          "url": "https://github.com/ProjectLeonida/mandy/pull/2699"
         },
         {
           "projectId": "leonida-continued",
@@ -12894,195 +13048,41 @@
           "state": "open",
           "draft": false,
           "author": "TheGeogeo",
-          "at": "2026-12-01T10:01:31Z",
+          "at": "2026-12-01T10:11:46Z",
           "url": "https://github.com/ProjectLeonida/mandy/pull/2817"
         },
         {
           "projectId": "leonida-continued",
           "repo": "ProjectLeonida/mandy",
-          "number": 2816,
-          "title": "ci: a job that runs the d3d12 workspace's tests",
+          "number": 2857,
+          "title": "gpu/pool/small: release pool mutex during CreateHeap block growth (D3D12-POOL-SMALL-GROW-UNLOCKED)",
           "state": "open",
           "draft": false,
-          "author": "fiestorra",
-          "at": "2026-12-01T09:53:44Z",
-          "url": "https://github.com/ProjectLeonida/mandy/pull/2816"
+          "author": "djrolfes",
+          "at": "2026-12-01T10:09:52Z",
+          "url": "https://github.com/ProjectLeonida/mandy/pull/2857"
         },
         {
           "projectId": "leonida-continued",
           "repo": "ProjectLeonida/mandy",
-          "number": 2696,
-          "title": "D3D12-GPU-TEXBACK-REUSE-BEFORE: reuse thread-local before buffer in texback::write",
-          "state": "merged",
-          "draft": false,
-          "author": "bobcatchris",
-          "at": "2026-12-01T09:51:23Z",
-          "url": "https://github.com/ProjectLeonida/mandy/pull/2696"
-        },
-        {
-          "projectId": "leonida-continued",
-          "repo": "ProjectLeonida/mandy",
-          "number": 2855,
-          "title": "d3d12-gpu: drop unused SM 6.6 root signature flags in depth_bounds test",
-          "state": "open",
-          "draft": false,
-          "author": "lixonik",
-          "at": "2026-12-01T09:38:30Z",
-          "url": "https://github.com/ProjectLeonida/mandy/pull/2855"
-        },
-        {
-          "projectId": "leonida-continued",
-          "repo": "ProjectLeonida/mandy",
-          "number": 2695,
-          "title": "D3D12-FORMATS-TEXTURE-FAST-WALK: 1.22x-1.74x faster Layout::detile & tile via pre-divided u32 chunk offsets",
-          "state": "merged",
-          "draft": false,
-          "author": "bobcatchris",
-          "at": "2026-12-01T09:35:22Z",
-          "url": "https://github.com/ProjectLeonida/mandy/pull/2695"
-        },
-        {
-          "projectId": "leonida-continued",
-          "repo": "ProjectLeonida/mandy",
-          "number": 2854,
-          "title": "d3d12-gpu: fix parallel unit test races in watch, descriptor, and pool",
-          "state": "open",
-          "draft": false,
-          "author": "lixonik",
-          "at": "2026-12-01T09:35:14Z",
-          "url": "https://github.com/ProjectLeonida/mandy/pull/2854"
-        },
-        {
-          "projectId": "leonida-continued",
-          "repo": "ProjectLeonida/mandy",
-          "number": 2705,
-          "title": "d3d12: say how many submissions were not yet seen finished when the device went (D3D12-REMOVAL-CONTEXT-IN-AIR)",
-          "state": "merged",
-          "draft": false,
-          "author": "Kal0s-design",
-          "at": "2026-12-01T09:33:24Z",
-          "url": "https://github.com/ProjectLeonida/mandy/pull/2705"
-        },
-        {
-          "projectId": "leonida-continued",
-          "repo": "ProjectLeonida/mandy",
-          "number": 2852,
-          "title": "d3d12-gpu: physical-page writes reach every view heap's texture pass (D3D12-GPU-PAGE-WRITES-PER-HEAP)",
+          "number": 2858,
+          "title": "d3d12-loader: console_insn range checks don't overflow at the top of memory (D3D12-LOADER-CONSOLE-INSN-CHECKED-RANGES)",
           "state": "open",
           "draft": false,
           "author": "Kal0s-design",
-          "at": "2026-12-01T09:33:22Z",
-          "url": "https://github.com/ProjectLeonida/mandy/pull/2852"
+          "at": "2026-12-01T10:09:50Z",
+          "url": "https://github.com/ProjectLeonida/mandy/pull/2858"
         },
         {
           "projectId": "leonida-continued",
           "repo": "ProjectLeonida/mandy",
-          "number": 2853,
-          "title": "scripts: --help answers in the Python and shell entry points",
+          "number": 2856,
+          "title": "hle/xmem: prefer mappable 128 GiB GPU directory range for graphics reservations (D3D12-XMEM-GRAPHICS-37BIT)",
           "state": "open",
           "draft": false,
-          "author": "aznohonza",
-          "at": "2026-12-01T09:30:01Z",
-          "url": "https://github.com/ProjectLeonida/mandy/pull/2853"
-        },
-        {
-          "projectId": "leonida-continued",
-          "repo": "ProjectLeonida/mandy",
-          "number": 2847,
-          "title": "leonida-gpu: the driver's background shader work stays out of the world (D3D12-DRIVER-BACKGROUND-PLAY)",
-          "state": "open",
-          "draft": false,
-          "author": "TheGeogeo",
-          "at": "2026-12-01T09:27:55Z",
-          "url": "https://github.com/ProjectLeonida/mandy/pull/2847"
-        },
-        {
-          "projectId": "leonida-continued",
-          "repo": "ProjectLeonida/mandy",
-          "number": 1447,
-          "title": "GPU test cs_w32_movrels64: s_movrels_b64 (OLD-9913)",
-          "state": "open",
-          "draft": false,
-          "author": "LouisRiverstone",
-          "at": "2026-12-01T09:25:51Z",
-          "url": "https://github.com/ProjectLeonida/mandy/pull/1447"
-        },
-        {
-          "projectId": "leonida-continued",
-          "repo": "ProjectLeonida/mandy",
-          "number": 2851,
-          "title": "d3d12: LEONIDA_TITLE_MEMORY_SCALE tells the title it has more of its console's memory (D3D12-TITLE-MEMORY-SCALE)",
-          "state": "open",
-          "draft": false,
-          "author": "x2Tweek",
-          "at": "2026-12-01T09:23:45Z",
-          "url": "https://github.com/ProjectLeonida/mandy/pull/2851"
-        },
-        {
-          "projectId": "leonida-continued",
-          "repo": "ProjectLeonida/mandy",
-          "number": 2835,
-          "title": "D3D12-SHADER-IR-BUILD-ANALYSE-ONCE: decode instruction fields and effects once",
-          "state": "merged",
-          "draft": false,
-          "author": "bobcatchris",
-          "at": "2026-12-01T09:09:26Z",
-          "url": "https://github.com/ProjectLeonida/mandy/pull/2835"
-        },
-        {
-          "projectId": "leonida-continued",
-          "repo": "ProjectLeonida/mandy",
-          "number": 2656,
-          "title": "warm: report compiler process stack overflows (merzleckeier's branch, opened from a free slot)",
-          "state": "open",
-          "draft": false,
-          "author": "fiestorra",
-          "at": "2026-12-01T08:56:55Z",
-          "url": "https://github.com/ProjectLeonida/mandy/pull/2656"
-        },
-        {
-          "projectId": "leonida-continued",
-          "repo": "ProjectLeonida/mandy",
-          "number": 2836,
-          "title": "d3d12-hle: arrange forgets the slice a page leaves for an unowned one (D3D12-HLE-XMEM-ARRANGE-STALE-OWNER)",
-          "state": "merged",
-          "draft": false,
-          "author": "Kal0s-design",
-          "at": "2026-12-01T08:55:42Z",
-          "url": "https://github.com/ProjectLeonida/mandy/pull/2836"
-        },
-        {
-          "projectId": "leonida-continued",
-          "repo": "ProjectLeonida/mandy",
-          "number": 2392,
-          "title": "make_game: the pipelines stage fills the runtime's own journal with gta6rt --precompile-pipelines (MAKE-GAME-PIPELINES-VIA-RUNTIME)",
-          "state": "open",
-          "draft": false,
-          "author": "qhukz13",
-          "at": "2026-12-01T08:54:50Z",
-          "url": "https://github.com/ProjectLeonida/mandy/pull/2392"
-        },
-        {
-          "projectId": "leonida-continued",
-          "repo": "ProjectLeonida/mandy",
-          "number": 826,
-          "title": "cpu: handle reserved XMem backing during CLZERO emulation",
-          "state": "open",
-          "draft": false,
-          "author": "moffington",
-          "at": "2026-12-01T08:51:08Z",
-          "url": "https://github.com/ProjectLeonida/mandy/pull/826"
-        },
-        {
-          "projectId": "leonida-continued",
-          "repo": "ProjectLeonida/mandy",
-          "number": 2179,
-          "title": "d3d12: rewrite a missed journal file from an empty cache when the seeded one kept its data (RT-JOURNAL-SEEDED-REWRITE)",
-          "state": "open",
-          "draft": false,
-          "author": "Krashgamer",
-          "at": "2026-12-01T08:50:58Z",
-          "url": "https://github.com/ProjectLeonida/mandy/pull/2179"
+          "author": "djrolfes",
+          "at": "2026-12-01T10:09:49Z",
+          "url": "https://github.com/ProjectLeonida/mandy/pull/2856"
         }
       ]
     },
@@ -17375,6 +17375,24 @@
         {
           "projectId": "cool-fox",
           "repo": "lameloball2813-ui/cool-fox",
+          "sha": "9e9a558",
+          "message": "Pelican 1.1.3: the setup's precompile builds every known pipeline",
+          "author": "lameloball2813-ui",
+          "at": "2026-12-01T10:13:25Z",
+          "url": "https://github.com/lameloball2813-ui/pelican/commit/9e9a558f4e78def02db3afe9771767fa5e6b6f46"
+        },
+        {
+          "projectId": "cool-fox",
+          "repo": "lameloball2813-ui/cool-fox",
+          "sha": "04e6380",
+          "message": "Pelican 1.1.2: pipeline waiting off in Pelican's settings (first installs played at 0.2 fps)",
+          "author": "lameloball2813-ui",
+          "at": "2026-12-01T10:04:26Z",
+          "url": "https://github.com/lameloball2813-ui/pelican/commit/04e6380344d4c5bc14999d6dc0213df9ea6225e9"
+        },
+        {
+          "projectId": "cool-fox",
+          "repo": "lameloball2813-ui/cool-fox",
           "sha": "cdbdf9d",
           "message": "Pelican 1.1.1: precompile progress fixed, measured settings written on first precompile",
           "author": "lameloball2813-ui",
@@ -17488,24 +17506,6 @@
           "author": "lameloball2813-ui",
           "at": "2026-11-25T13:42:49Z",
           "url": "https://github.com/lameloball2813-ui/cool-fox/commit/01fa050510979aedf84a9c7442577365a3407404"
-        },
-        {
-          "projectId": "cool-fox",
-          "repo": "lameloball2813-ui/cool-fox",
-          "sha": "ea91460",
-          "message": "Guard original halfword tile from unsafe cross-wave texture aliasing",
-          "author": "lameloball2813-ui",
-          "at": "2026-11-25T13:35:24Z",
-          "url": "https://github.com/lameloball2813-ui/cool-fox/commit/ea9146056f4661dcc1d26914b93b1797651904f3"
-        },
-        {
-          "projectId": "cool-fox",
-          "repo": "lameloball2813-ui/cool-fox",
-          "sha": "9eb6977",
-          "message": "Hoist per-shadow refresh coverage lookups across read runs",
-          "author": "lameloball2813-ui",
-          "at": "2026-11-25T13:35:23Z",
-          "url": "https://github.com/lameloball2813-ui/cool-fox/commit/9eb69776aca6b3d74b996de9a90a7d7c46897bb5"
         }
       ],
       "pulls": []
@@ -18450,178 +18450,13 @@
         {
           "projectId": "victory-nvidia",
           "repo": "trustno1-coder/VIctory-NVIDIA",
-          "number": 4288,
-          "title": "Host memory: the card's memory the driver maps is named in the memory line, and the texture line comes down while the PC is short of commit (VICTORY_TEXTURE_COMMIT_FLOOR_MB)",
-          "state": "open",
-          "draft": false,
-          "author": "Lyrnc",
-          "at": "2026-12-01T10:01:09Z",
-          "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4288"
-        },
-        {
-          "projectId": "victory-nvidia",
-          "repo": "trustno1-coder/VIctory-NVIDIA",
-          "number": 4432,
-          "title": "gpu: honour slot eviction backoff on the aside path and keep fast readback while evicted",
+          "number": 3148,
+          "title": "shader: exact float guard simplification (VICTORY_FLOAT_GUARDS)",
           "state": "open",
           "draft": false,
           "author": "nidea1",
-          "at": "2026-12-01T09:59:43Z",
-          "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4432"
-        },
-        {
-          "projectId": "victory-nvidia",
-          "repo": "trustno1-coder/VIctory-NVIDIA",
-          "number": 4588,
-          "title": "Prompts: show the keys of the active keyboard profile",
-          "state": "open",
-          "draft": false,
-          "author": "tyr0nsur",
-          "at": "2026-12-01T09:59:42Z",
-          "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4588"
-        },
-        {
-          "projectId": "victory-nvidia",
-          "repo": "trustno1-coder/VIctory-NVIDIA",
-          "number": 4190,
-          "title": "victory play: empty lines the F1 menu does not offer leave this release's values",
-          "state": "open",
-          "draft": false,
-          "author": "RustyTheDalek",
-          "at": "2026-12-01T09:56:33Z",
-          "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4190"
-        },
-        {
-          "projectId": "victory-nvidia",
-          "repo": "trustno1-coder/VIctory-NVIDIA",
-          "number": 4713,
-          "title": "pool, ahead: route reused pooled textures through DIRECT aliasing barrier and fence-gate piece rest",
-          "state": "open",
-          "draft": false,
-          "author": "nidea1",
-          "at": "2026-12-01T09:55:48Z",
-          "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4713"
-        },
-        {
-          "projectId": "victory-nvidia",
-          "repo": "trustno1-coder/VIctory-NVIDIA",
-          "number": 4475,
-          "title": "needs-logs: close reports that still have no logs, reopen when logs arrive",
-          "state": "open",
-          "draft": true,
-          "author": "iBooM72",
-          "at": "2026-12-01T09:55:26Z",
-          "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4475"
-        },
-        {
-          "projectId": "victory-nvidia",
-          "repo": "trustno1-coder/VIctory-NVIDIA",
-          "number": 4468,
-          "title": "Issue forms: no blank issues, required checks and links to help (after #2203)",
-          "state": "open",
-          "draft": true,
-          "author": "iBooM72",
-          "at": "2026-12-01T09:55:24Z",
-          "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4468"
-        },
-        {
-          "projectId": "victory-nvidia",
-          "repo": "trustno1-coder/VIctory-NVIDIA",
-          "number": 4806,
-          "title": "GPU: retry a fallback descriptor heap that could not be created",
-          "state": "open",
-          "draft": false,
-          "author": "Jineggegg",
-          "at": "2026-12-01T09:54:07Z",
-          "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4806"
-        },
-        {
-          "projectId": "victory-nvidia",
-          "repo": "trustno1-coder/VIctory-NVIDIA",
-          "number": 4815,
-          "title": "Play defaults: learned pages, late fills, send free first, sweep ahead on — keep the card fed while the submitting thread works",
-          "state": "open",
-          "draft": false,
-          "author": "githubkdskkd",
-          "at": "2026-12-01T09:52:31Z",
-          "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4815"
-        },
-        {
-          "projectId": "victory-nvidia",
-          "repo": "trustno1-coder/VIctory-NVIDIA",
-          "number": 4813,
-          "title": "Direct R32_UINT/SINT <-> R9G9B9E5_SHAREDEXP alias copies by default",
-          "state": "open",
-          "draft": false,
-          "author": "Andreww2009",
-          "at": "2026-12-01T09:46:47Z",
-          "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4813"
-        },
-        {
-          "projectId": "victory-nvidia",
-          "repo": "trustno1-coder/VIctory-NVIDIA",
-          "number": 4812,
-          "title": "Show the skipped pipeline count after preload",
-          "state": "open",
-          "draft": false,
-          "author": "andrewpozdnakov7-jpg",
-          "at": "2026-12-01T09:46:36Z",
-          "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4812"
-        },
-        {
-          "projectId": "victory-nvidia",
-          "repo": "trustno1-coder/VIctory-NVIDIA",
-          "number": 4521,
-          "title": "fix(list): legalise cross-family CopyTextureRegion and guard bounds/self-copy",
-          "state": "open",
-          "draft": false,
-          "author": "Andreww2009",
-          "at": "2026-12-01T09:46:30Z",
-          "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4521"
-        },
-        {
-          "projectId": "victory-nvidia",
-          "repo": "trustno1-coder/VIctory-NVIDIA",
-          "number": 4396,
-          "title": "perf(host): offload landed command-list recycling to victory-late-wait by default",
-          "state": "open",
-          "draft": false,
-          "author": "Andreww2009",
-          "at": "2026-12-01T09:46:28Z",
-          "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4396"
-        },
-        {
-          "projectId": "victory-nvidia",
-          "repo": "trustno1-coder/VIctory-NVIDIA",
-          "number": 4153,
-          "title": "feat(scripts): default VICTORY_DLSS_PRESET=auto on RTX 40/50 in play-rig.ps1",
-          "state": "open",
-          "draft": false,
-          "author": "Andreww2009",
-          "at": "2026-12-01T09:46:25Z",
-          "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4153"
-        },
-        {
-          "projectId": "victory-nvidia",
-          "repo": "trustno1-coder/VIctory-NVIDIA",
-          "number": 4148,
-          "title": "perf(bcpack): reuse thread-local BC6H and BC7 history rings across decode calls",
-          "state": "open",
-          "draft": false,
-          "author": "Andreww2009",
-          "at": "2026-12-01T09:46:23Z",
-          "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4148"
-        },
-        {
-          "projectId": "victory-nvidia",
-          "repo": "trustno1-coder/VIctory-NVIDIA",
-          "number": 4146,
-          "title": "perf(cores,shadow): offload background workers to hybrid E-cores and cap wide_threads for non-SMT P-cores",
-          "state": "open",
-          "draft": false,
-          "author": "Andreww2009",
-          "at": "2026-12-01T09:46:21Z",
-          "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4146"
+          "at": "2026-12-01T10:30:53Z",
+          "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/3148"
         },
         {
           "projectId": "victory-nvidia",
@@ -18631,41 +18466,206 @@
           "state": "open",
           "draft": false,
           "author": "cafeoh",
-          "at": "2026-12-01T09:44:54Z",
+          "at": "2026-12-01T10:29:48Z",
           "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4567"
         },
         {
           "projectId": "victory-nvidia",
           "repo": "trustno1-coder/VIctory-NVIDIA",
-          "number": 2475,
-          "title": "Bench: read the frame line's new \"draws or dispatches\" wording",
+          "number": 4410,
+          "title": "warm: name pipeline library worker threads so preload does not drop pipelines under soft RAM throttle",
           "state": "open",
           "draft": false,
-          "author": "m335671",
-          "at": "2026-12-01T09:43:05Z",
-          "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/2475"
+          "author": "nidea1",
+          "at": "2026-12-01T10:27:50Z",
+          "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4410"
         },
         {
           "projectId": "victory-nvidia",
           "repo": "trustno1-coder/VIctory-NVIDIA",
-          "number": 1944,
-          "title": "Residency: VICTORY_FIRST_UPLOAD_GUARD=1 stops first uploads that keep an 8 GB card past its budget (off by default)",
+          "number": 4827,
+          "title": "Admit first-time texture uploads that reuse existing pool ranges at the dynamic VRAM reserve",
           "state": "open",
           "draft": false,
-          "author": "RomanFama592",
-          "at": "2026-12-01T09:39:05Z",
-          "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/1944"
+          "author": "BitWuehler",
+          "at": "2026-12-01T10:25:57Z",
+          "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4827"
         },
         {
           "projectId": "victory-nvidia",
           "repo": "trustno1-coder/VIctory-NVIDIA",
-          "number": 4796,
-          "title": "Warn on saved F1 menu CLI overrides and add --ignore-menu / --reset-settings",
+          "number": 4694,
+          "title": "Pipelines: a pipeline D3D refuses for memory is tried 6 times, 1 to 16 s apart, then refused for the run (#4127)",
           "state": "open",
           "draft": false,
-          "author": "YounesAH15",
-          "at": "2026-12-01T09:38:23Z",
-          "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4796"
+          "author": "davemathews12",
+          "at": "2026-12-01T10:25:32Z",
+          "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4694"
+        },
+        {
+          "projectId": "victory-nvidia",
+          "repo": "trustno1-coder/VIctory-NVIDIA",
+          "number": 4826,
+          "title": "Ray tracing: a copy out of a builder result page is recorded on the card, behind the builder's dispatches",
+          "state": "open",
+          "draft": false,
+          "author": "cafeoh",
+          "at": "2026-12-01T10:25:20Z",
+          "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4826"
+        },
+        {
+          "projectId": "victory-nvidia",
+          "repo": "trustno1-coder/VIctory-NVIDIA",
+          "number": 4526,
+          "title": "gpu: lazy GPU_OWNED copy-back (PAGE_NOACCESS trap + dedicated COPY-queue readback, VICTORY_GPU_OWNED)",
+          "state": "open",
+          "draft": false,
+          "author": "shiman1901",
+          "at": "2026-12-01T10:25:03Z",
+          "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4526"
+        },
+        {
+          "projectId": "victory-nvidia",
+          "repo": "trustno1-coder/VIctory-NVIDIA",
+          "number": 4825,
+          "title": "Keep the configured preload worker limit when launching",
+          "state": "open",
+          "draft": false,
+          "author": "andrewpozdnakov7-jpg",
+          "at": "2026-12-01T10:24:44Z",
+          "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4825"
+        },
+        {
+          "projectId": "victory-nvidia",
+          "repo": "trustno1-coder/VIctory-NVIDIA",
+          "number": 4744,
+          "title": "One shared DXGI reading of the card's memory (VICTORY_CARD_OWNER=read, off by default)",
+          "state": "open",
+          "draft": false,
+          "author": "Jesper-Andersson",
+          "at": "2026-12-01T10:23:52Z",
+          "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4744"
+        },
+        {
+          "projectId": "victory-nvidia",
+          "repo": "trustno1-coder/VIctory-NVIDIA",
+          "number": 4359,
+          "title": "hle/runtime: fall back on Windows 10 power throttling flags",
+          "state": "open",
+          "draft": false,
+          "author": "TheOriginalF",
+          "at": "2026-12-01T10:20:10Z",
+          "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4359"
+        },
+        {
+          "projectId": "victory-nvidia",
+          "repo": "trustno1-coder/VIctory-NVIDIA",
+          "number": 4288,
+          "title": "Host memory: the card's memory the driver maps is named in the memory line, and the texture line comes down while the PC is short of commit (VICTORY_TEXTURE_COMMIT_FLOOR_MB)",
+          "state": "open",
+          "draft": false,
+          "author": "Lyrnc",
+          "at": "2026-12-01T10:19:08Z",
+          "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4288"
+        },
+        {
+          "projectId": "victory-nvidia",
+          "repo": "trustno1-coder/VIctory-NVIDIA",
+          "number": 4824,
+          "title": "Preserve capture timing when WASAPI flags an unreliable timestamp",
+          "state": "open",
+          "draft": true,
+          "author": "andrewpozdnakov7-jpg",
+          "at": "2026-12-01T10:18:31Z",
+          "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4824"
+        },
+        {
+          "projectId": "victory-nvidia",
+          "repo": "trustno1-coder/VIctory-NVIDIA",
+          "number": 4823,
+          "title": "Honor explicit --all when the used-pipeline list is unreadable",
+          "state": "open",
+          "draft": false,
+          "author": "andrewpozdnakov7-jpg",
+          "at": "2026-12-01T10:17:21Z",
+          "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4823"
+        },
+        {
+          "projectId": "victory-nvidia",
+          "repo": "trustno1-coder/VIctory-NVIDIA",
+          "number": 3854,
+          "title": "Performance: submission sending on its own thread (VICTORY_PERF_NEXT master switch), AVX2 shadow compare/merge (VICTORY_SIMD), refresh diagnostics",
+          "state": "closed",
+          "draft": false,
+          "author": "NICKNAMErutschovkonikovan",
+          "at": "2026-12-01T10:12:04Z",
+          "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/3854"
+        },
+        {
+          "projectId": "victory-nvidia",
+          "repo": "trustno1-coder/VIctory-NVIDIA",
+          "number": 3590,
+          "title": "Ray Reconstruction, GAME SETTINGS in F1 (view lines, hidden settings, weather fix, manual weather), X3D option, VRAM presets, F1 language and help",
+          "state": "closed",
+          "draft": false,
+          "author": "NICKNAMErutschovkonikovan",
+          "at": "2026-12-01T10:12:01Z",
+          "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/3590"
+        },
+        {
+          "projectId": "victory-nvidia",
+          "repo": "trustno1-coder/VIctory-NVIDIA",
+          "number": 4347,
+          "title": "Reflections and stand-in light: fill the tiles the miss program leaves, hold them to the light around (#818 rebased), sky level and night floor",
+          "state": "open",
+          "draft": false,
+          "author": "advxrsary",
+          "at": "2026-12-01T10:11:48Z",
+          "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4347"
+        },
+        {
+          "projectId": "victory-nvidia",
+          "repo": "trustno1-coder/VIctory-NVIDIA",
+          "number": 4785,
+          "title": "Report an unreadable shader book during preload",
+          "state": "open",
+          "draft": true,
+          "author": "andrewpozdnakov7-jpg",
+          "at": "2026-12-01T10:10:52Z",
+          "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4785"
+        },
+        {
+          "projectId": "victory-nvidia",
+          "repo": "trustno1-coder/VIctory-NVIDIA",
+          "number": 4387,
+          "title": "play: keep VICTORY_KEEP_OLD_SHADERS from environment across prepare",
+          "state": "open",
+          "draft": false,
+          "author": "nidea1",
+          "at": "2026-12-01T10:10:23Z",
+          "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4387"
+        },
+        {
+          "projectId": "victory-nvidia",
+          "repo": "trustno1-coder/VIctory-NVIDIA",
+          "number": 2853,
+          "title": "Shaders: a folded program reads the joins of its lane masks (the particle light atlas ran to the loop limit)",
+          "state": "closed",
+          "draft": false,
+          "author": "wutzebaer",
+          "at": "2026-12-01T10:10:00Z",
+          "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/2853"
+        },
+        {
+          "projectId": "victory-nvidia",
+          "repo": "trustno1-coder/VIctory-NVIDIA",
+          "number": 1931,
+          "title": "Warm: a process that ends before it begins a pipeline blames none",
+          "state": "open",
+          "draft": false,
+          "author": "joeypercia",
+          "at": "2026-12-01T10:09:39Z",
+          "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/1931"
         }
       ]
     },
@@ -20857,12 +20857,23 @@
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
+          "number": 157,
+          "title": "core: the compare of the card's copies is recorded beside the submitting thread",
+          "state": "closed",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-01T10:25:38Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/157"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
           "number": 156,
           "title": "core: a submission proves a host copy's range once, not once per flush",
           "state": "open",
           "draft": false,
           "author": "zortos293",
-          "at": "2026-12-01T09:58:40Z",
+          "at": "2026-12-01T10:22:56Z",
           "url": "https://github.com/zortos293/XSEmu/pull/156"
         },
         {
@@ -21062,17 +21073,6 @@
           "author": "zortos293",
           "at": "2026-11-30T21:06:29Z",
           "url": "https://github.com/zortos293/XSEmu/pull/145"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 141,
-          "title": "core: the overlay says why a draw was skipped",
-          "state": "merged",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-11-30T21:05:31Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/141"
         }
       ]
     },
@@ -22145,6 +22145,24 @@
         {
           "projectId": "victory-neo",
           "repo": "KyleS98/VIctory-Neo",
+          "sha": "d87137a",
+          "message": "The hand-back looks while nothing is drawn: a thread of its own makes the look",
+          "author": "Kyle Soderlund",
+          "at": "2026-12-01T10:27:06Z",
+          "url": "https://github.com/KyleS98/VIctory-Neo/commit/d87137a004c41bc03c2094c5dd5c3be1fd25fc32"
+        },
+        {
+          "projectId": "victory-neo",
+          "repo": "KyleS98/VIctory-Neo",
+          "sha": "e23accf",
+          "message": "On NVIDIA cards, max/min/med3 and the legacy product in the card's own forms (from foxhound)",
+          "author": "Kyle Soderlund",
+          "at": "2026-12-01T07:59:06Z",
+          "url": "https://github.com/KyleS98/VIctory-Neo/commit/e23accf98a69c72bbd5c3573a064481db7f13ab0"
+        },
+        {
+          "projectId": "victory-neo",
+          "repo": "KyleS98/VIctory-Neo",
           "sha": "453a309",
           "message": "The cache-file pass says when it is armed and when it finds nothing",
           "author": "Kyle Soderlund",
@@ -22258,27 +22276,20 @@
           "author": "Kyle Soderlund",
           "at": "2026-11-30T09:31:40Z",
           "url": "https://github.com/KyleS98/VIctory-Neo/commit/99c949388714ca6fc7320ad143446981b052afeb"
-        },
-        {
-          "projectId": "victory-neo",
-          "repo": "KyleS98/VIctory-Neo",
-          "sha": "d9d2c3d",
-          "message": "The hand-backs of the game's memory are on by default again, on every PC",
-          "author": "Kyle Soderlund",
-          "at": "2026-11-30T09:31:39Z",
-          "url": "https://github.com/KyleS98/VIctory-Neo/commit/d9d2c3d600338783483d541bfb9dd741bb0a324c"
-        },
-        {
-          "projectId": "victory-neo",
-          "repo": "KyleS98/VIctory-Neo",
-          "sha": "dff99e9",
-          "message": "Frame generation without DLSS: FSR 3 on AMD's own upscaler (play --fsr <mode>)",
-          "author": "Kyle Soderlund",
-          "at": "2026-11-30T09:03:41Z",
-          "url": "https://github.com/KyleS98/VIctory-Neo/commit/dff99e9dc64784c584c02745b73b846d17f45f7d"
         }
       ],
       "pulls": [
+        {
+          "projectId": "victory-neo",
+          "repo": "KyleS98/VIctory-Neo",
+          "number": 41,
+          "title": "[pr-performance] Prepare selected static-sampler mesh pipelines on the playing device",
+          "state": "open",
+          "draft": true,
+          "author": "aboudoux",
+          "at": "2026-12-01T10:16:40Z",
+          "url": "https://github.com/KyleS98/VIctory-Neo/pull/41"
+        },
         {
           "projectId": "victory-neo",
           "repo": "KyleS98/VIctory-Neo",
@@ -22289,17 +22300,6 @@
           "author": "Tristan1019-user",
           "at": "2026-12-01T08:38:15Z",
           "url": "https://github.com/KyleS98/VIctory-Neo/pull/16"
-        },
-        {
-          "projectId": "victory-neo",
-          "repo": "KyleS98/VIctory-Neo",
-          "number": 41,
-          "title": "[pr-performance] Prepare selected static-sampler mesh pipelines on the playing device",
-          "state": "open",
-          "draft": true,
-          "author": "aboudoux",
-          "at": "2026-12-01T08:00:51Z",
-          "url": "https://github.com/KyleS98/VIctory-Neo/pull/41"
         },
         {
           "projectId": "victory-neo",
@@ -26558,6 +26558,39 @@
         {
           "projectId": "foxhound",
           "repo": "readmet3xt-lab/foxhound",
+          "number": 291,
+          "title": "perf(watch): overlap guard_ahead with card_steps and deduplicate copy-span scans",
+          "state": "open",
+          "draft": false,
+          "author": "leixner",
+          "at": "2026-12-01T10:25:59Z",
+          "url": "https://github.com/readmet3xt-lab/foxhound/pull/291"
+        },
+        {
+          "projectId": "foxhound",
+          "repo": "readmet3xt-lab/foxhound",
+          "number": 278,
+          "title": "shader/gpu: link mesh+pixel shaders to prune outputs under DXIL 32 KiB limit",
+          "state": "open",
+          "draft": false,
+          "author": "Texbirds",
+          "at": "2026-12-01T10:25:06Z",
+          "url": "https://github.com/readmet3xt-lab/foxhound/pull/278"
+        },
+        {
+          "projectId": "foxhound",
+          "repo": "readmet3xt-lab/foxhound",
+          "number": 290,
+          "title": "Experimental 8 GiB profile and plan for stable rendering",
+          "state": "open",
+          "draft": true,
+          "author": "Z2VvZ2Vv",
+          "at": "2026-12-01T10:08:15Z",
+          "url": "https://github.com/readmet3xt-lab/foxhound/pull/290"
+        },
+        {
+          "projectId": "foxhound",
+          "repo": "readmet3xt-lab/foxhound",
           "number": 277,
           "title": "Residency: count what the pagefiles can still grow by as commit left (port of VIctory-NVIDIA)",
           "state": "open",
@@ -26631,17 +26664,6 @@
           "author": "westones",
           "at": "2026-12-01T09:17:53Z",
           "url": "https://github.com/readmet3xt-lab/foxhound/pull/284"
-        },
-        {
-          "projectId": "foxhound",
-          "repo": "readmet3xt-lab/foxhound",
-          "number": 278,
-          "title": "shader/gpu: link mesh+pixel shaders to prune outputs under DXIL 32 KiB limit",
-          "state": "open",
-          "draft": false,
-          "author": "Texbirds",
-          "at": "2026-12-01T08:58:53Z",
-          "url": "https://github.com/readmet3xt-lab/foxhound/pull/278"
         },
         {
           "projectId": "foxhound",
@@ -26752,28 +26774,6 @@
           "author": "Yoshi-233",
           "at": "2026-12-01T01:36:35Z",
           "url": "https://github.com/readmet3xt-lab/foxhound/pull/70"
-        },
-        {
-          "projectId": "foxhound",
-          "repo": "readmet3xt-lab/foxhound",
-          "number": 109,
-          "title": "View memory guarded beside the submission's asking",
-          "state": "closed",
-          "draft": false,
-          "author": "mgrein",
-          "at": "2026-12-01T01:36:32Z",
-          "url": "https://github.com/readmet3xt-lab/foxhound/pull/109"
-        },
-        {
-          "projectId": "foxhound",
-          "repo": "readmet3xt-lab/foxhound",
-          "number": 93,
-          "title": "The asking thread runs at the highest priority",
-          "state": "closed",
-          "draft": false,
-          "author": "mgrein",
-          "at": "2026-12-01T01:36:31Z",
-          "url": "https://github.com/readmet3xt-lab/foxhound/pull/93"
         }
       ]
     },
@@ -27525,6 +27525,852 @@
     {
       "projectId": "leonida-continued",
       "repo": "ProjectLeonida/mandy",
+      "number": 2862,
+      "title": "shader/emit: cache immediate sampler handles in entry block (D3D12-SHADER-SAMPLER-HANDLE-CACHE)",
+      "state": "open",
+      "draft": false,
+      "author": "djrolfes",
+      "at": "2026-12-01T10:31:50Z",
+      "url": "https://github.com/ProjectLeonida/mandy/pull/2862"
+    },
+    {
+      "projectId": "victory-nvidia",
+      "repo": "trustno1-coder/VIctory-NVIDIA",
+      "number": 3148,
+      "title": "shader: exact float guard simplification (VICTORY_FLOAT_GUARDS)",
+      "state": "open",
+      "draft": false,
+      "author": "nidea1",
+      "at": "2026-12-01T10:30:53Z",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/3148"
+    },
+    {
+      "projectId": "marvis",
+      "repo": "Marvisak/VIctory",
+      "number": 3935,
+      "title": "Loader: neutralize the watchdog sentinels, keep its reporting",
+      "state": "open",
+      "draft": false,
+      "author": "kotekompotek",
+      "at": "2026-12-01T10:30:37Z",
+      "url": "https://github.com/Marvisak/VIctory/pull/3935"
+    },
+    {
+      "projectId": "xcl",
+      "repo": "xcl-dev/xcl",
+      "number": 3547,
+      "title": "Merge amd-dev into main",
+      "state": "open",
+      "draft": true,
+      "author": "lucsoft",
+      "at": "2026-12-01T10:30:36Z",
+      "url": "https://github.com/xcl-dev/xcl/pull/3547"
+    },
+    {
+      "projectId": "marvis",
+      "repo": "Marvisak/VIctory",
+      "number": 3934,
+      "title": "Shaders: accept FSPX heap/sampler-heap/constants root types",
+      "state": "open",
+      "draft": false,
+      "author": "kotekompotek",
+      "at": "2026-12-01T10:30:29Z",
+      "url": "https://github.com/Marvisak/VIctory/pull/3934"
+    },
+    {
+      "projectId": "leonida-continued",
+      "repo": "ProjectLeonida/mandy",
+      "number": 2700,
+      "title": "Linux: enable scoped copy and descriptor tracking defaults",
+      "state": "open",
+      "draft": false,
+      "author": "snesan821",
+      "at": "2026-12-01T10:30:21Z",
+      "url": "https://github.com/ProjectLeonida/mandy/pull/2700"
+    },
+    {
+      "projectId": "leonida-continued",
+      "repo": "ProjectLeonida/mandy",
+      "number": 347,
+      "title": "MODEL-71: bump rpf9-explorer to af54933, recover 71 fragment candidates",
+      "state": "open",
+      "draft": false,
+      "author": "Tioloff",
+      "at": "2026-12-01T10:30:20Z",
+      "url": "https://github.com/ProjectLeonida/mandy/pull/347"
+    },
+    {
+      "projectId": "leonida-continued",
+      "repo": "ProjectLeonida/mandy",
+      "number": 245,
+      "title": "d3d12_boot_movie_test: drop unused label parameter on present lambda (C4100)",
+      "state": "open",
+      "draft": true,
+      "author": "Andretuta",
+      "at": "2026-12-01T10:30:19Z",
+      "url": "https://github.com/ProjectLeonida/mandy/pull/245"
+    },
+    {
+      "projectId": "leonida-continued",
+      "repo": "ProjectLeonida/mandy",
+      "number": 1956,
+      "title": "repo: ignore a generated navmesh dump and add an editorconfig",
+      "state": "closed",
+      "draft": false,
+      "author": "BubsMcgee",
+      "at": "2026-12-01T10:30:17Z",
+      "url": "https://github.com/ProjectLeonida/mandy/pull/1956"
+    },
+    {
+      "projectId": "leonida-continued",
+      "repo": "ProjectLeonida/mandy",
+      "number": 2772,
+      "title": "gpu-test-results: an RTX 4090 on driver 621.24, clean on both runs",
+      "state": "open",
+      "draft": false,
+      "author": "fiestorra",
+      "at": "2026-12-01T10:30:15Z",
+      "url": "https://github.com/ProjectLeonida/mandy/pull/2772"
+    },
+    {
+      "projectId": "marvis",
+      "repo": "Marvisak/VIctory",
+      "number": 3933,
+      "title": "GPU: saturate the texture byte accounting against a wild reported size",
+      "state": "open",
+      "draft": false,
+      "author": "kotekompotek",
+      "at": "2026-12-01T10:30:14Z",
+      "url": "https://github.com/Marvisak/VIctory/pull/3933"
+    },
+    {
+      "projectId": "leonida-continued",
+      "repo": "ProjectLeonida/mandy",
+      "number": 2742,
+      "title": "gpu-test-results: RTX 4070 Ti SUPER (Windows 11, driver 621.01)",
+      "state": "open",
+      "draft": false,
+      "author": "KelboLive",
+      "at": "2026-12-01T10:30:13Z",
+      "url": "https://github.com/ProjectLeonida/mandy/pull/2742"
+    },
+    {
+      "projectId": "xcl",
+      "repo": "xcl-dev/xcl",
+      "number": 3514,
+      "title": "D3D12.X: reuse the command objects and readback buffers of texture downloads",
+      "state": "open",
+      "draft": false,
+      "author": "BBareth",
+      "at": "2026-12-01T10:30:06Z",
+      "url": "https://github.com/xcl-dev/xcl/pull/3514"
+    },
+    {
+      "projectId": "victory-nvidia",
+      "repo": "trustno1-coder/VIctory-NVIDIA",
+      "number": 4567,
+      "title": "Shaders: revert #2357's integer folds (hair scrambled since v2026.11.30.01) [pr-fix]",
+      "state": "open",
+      "draft": false,
+      "author": "cafeoh",
+      "at": "2026-12-01T10:29:48Z",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4567"
+    },
+    {
+      "projectId": "leonida-continued",
+      "repo": "ProjectLeonida/mandy",
+      "number": 2765,
+      "title": "leonida-gpu: LEONIDA_VRAM_BUDGET_MB sets the card's budget in place of the system's",
+      "state": "open",
+      "draft": false,
+      "author": "ajussak",
+      "at": "2026-12-01T10:29:14Z",
+      "url": "https://github.com/ProjectLeonida/mandy/pull/2765"
+    },
+    {
+      "projectId": "xcl",
+      "repo": "xcl-dev/xcl",
+      "number": 3088,
+      "title": "README: document xcl shaders --prepare-corpus",
+      "state": "open",
+      "draft": true,
+      "author": "romeawayfromhome-rgb",
+      "at": "2026-12-01T10:28:01Z",
+      "url": "https://github.com/xcl-dev/xcl/pull/3088"
+    },
+    {
+      "projectId": "xcl",
+      "repo": "xcl-dev/xcl",
+      "number": 3095,
+      "title": "README: document the automatic coherent-window cap (XCL_COHERENT_AUTO_CAP)",
+      "state": "open",
+      "draft": true,
+      "author": "romeawayfromhome-rgb",
+      "at": "2026-12-01T10:27:57Z",
+      "url": "https://github.com/xcl-dev/xcl/pull/3095"
+    },
+    {
+      "projectId": "xcl",
+      "repo": "xcl-dev/xcl",
+      "number": 3106,
+      "title": "README: document XCL_UMA_WINDOWS and XCL_HEAP_WINDOWS",
+      "state": "open",
+      "draft": true,
+      "author": "romeawayfromhome-rgb",
+      "at": "2026-12-01T10:27:53Z",
+      "url": "https://github.com/xcl-dev/xcl/pull/3106"
+    },
+    {
+      "projectId": "victory-nvidia",
+      "repo": "trustno1-coder/VIctory-NVIDIA",
+      "number": 4410,
+      "title": "warm: name pipeline library worker threads so preload does not drop pipelines under soft RAM throttle",
+      "state": "open",
+      "draft": false,
+      "author": "nidea1",
+      "at": "2026-12-01T10:27:50Z",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4410"
+    },
+    {
+      "projectId": "xcl",
+      "repo": "xcl-dev/xcl",
+      "number": 3183,
+      "title": "Tests: serialise the stale-blob pipeline test with library builds",
+      "state": "open",
+      "draft": false,
+      "author": "tiagonleal",
+      "at": "2026-12-01T10:27:15Z",
+      "url": "https://github.com/xcl-dev/xcl/pull/3183"
+    },
+    {
+      "projectId": "xcl",
+      "repo": "xcl-dev/xcl",
+      "number": 3190,
+      "title": "Tests: alloc_pool checks for STATE held by the caller, not by a parallel test",
+      "state": "open",
+      "draft": false,
+      "author": "tiagonleal",
+      "at": "2026-12-01T10:27:08Z",
+      "url": "https://github.com/xcl-dev/xcl/pull/3190"
+    },
+    {
+      "projectId": "victory-neo",
+      "repo": "KyleS98/VIctory-Neo",
+      "sha": "d87137a",
+      "message": "The hand-back looks while nothing is drawn: a thread of its own makes the look",
+      "author": "Kyle Soderlund",
+      "at": "2026-12-01T10:27:06Z",
+      "url": "https://github.com/KyleS98/VIctory-Neo/commit/d87137a004c41bc03c2094c5dd5c3be1fd25fc32"
+    },
+    {
+      "projectId": "xcl",
+      "repo": "xcl-dev/xcl",
+      "number": 3550,
+      "title": "D3D12.X: download block-compressed texture mip tails",
+      "state": "open",
+      "draft": false,
+      "author": "BBareth",
+      "at": "2026-12-01T10:26:47Z",
+      "url": "https://github.com/xcl-dev/xcl/pull/3550"
+    },
+    {
+      "projectId": "xcl",
+      "repo": "xcl-dev/xcl",
+      "number": 3438,
+      "title": "Docs: no code or docs from leaked or NDA-only SDKs",
+      "state": "open",
+      "draft": false,
+      "author": "rafaelfalcao11",
+      "at": "2026-12-01T10:26:37Z",
+      "url": "https://github.com/xcl-dev/xcl/pull/3438"
+    },
+    {
+      "projectId": "foxhound",
+      "repo": "readmet3xt-lab/foxhound",
+      "number": 291,
+      "title": "perf(watch): overlap guard_ahead with card_steps and deduplicate copy-span scans",
+      "state": "open",
+      "draft": false,
+      "author": "leixner",
+      "at": "2026-12-01T10:25:59Z",
+      "url": "https://github.com/readmet3xt-lab/foxhound/pull/291"
+    },
+    {
+      "projectId": "victory-nvidia",
+      "repo": "trustno1-coder/VIctory-NVIDIA",
+      "number": 4827,
+      "title": "Admit first-time texture uploads that reuse existing pool ranges at the dynamic VRAM reserve",
+      "state": "open",
+      "draft": false,
+      "author": "BitWuehler",
+      "at": "2026-12-01T10:25:57Z",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4827"
+    },
+    {
+      "projectId": "xcl",
+      "repo": "xcl-dev/xcl",
+      "number": 3352,
+      "title": "kernelx: report the physical memory layout (XMemGetPhysicalMemoryLayout)",
+      "state": "open",
+      "draft": false,
+      "author": "illu0x",
+      "at": "2026-12-01T10:25:51Z",
+      "url": "https://github.com/xcl-dev/xcl/pull/3352"
+    },
+    {
+      "projectId": "xcl",
+      "repo": "xcl-dev/xcl",
+      "number": 3260,
+      "title": "D3D12.X: fix RegisterPagePoolX 64-bit HANDLE write and CreateCommandQueueX (#48) desc layout",
+      "state": "open",
+      "draft": false,
+      "author": "Kalmarv",
+      "at": "2026-12-01T10:25:50Z",
+      "url": "https://github.com/xcl-dev/xcl/pull/3260"
+    },
+    {
+      "projectId": "xcl",
+      "repo": "xcl-dev/xcl",
+      "number": 3209,
+      "title": "Shaders: apply the console's pixel shader export patches",
+      "state": "open",
+      "draft": false,
+      "author": "Eterst",
+      "at": "2026-12-01T10:25:48Z",
+      "url": "https://github.com/xcl-dev/xcl/pull/3209"
+    },
+    {
+      "projectId": "xcl",
+      "repo": "xcl-dev/xcl",
+      "number": 3177,
+      "title": "XGameRuntime: export the XG library's older desc computers and helpers",
+      "state": "open",
+      "draft": true,
+      "author": "KOLESNiii",
+      "at": "2026-12-01T10:25:46Z",
+      "url": "https://github.com/xcl-dev/xcl/pull/3177"
+    },
+    {
+      "projectId": "xcl",
+      "repo": "xcl-dev/xcl",
+      "number": 3171,
+      "title": "XAudio2: SHAPE contexts have six kinds with their own entry sizes",
+      "state": "open",
+      "draft": true,
+      "author": "KOLESNiii",
+      "at": "2026-12-01T10:25:45Z",
+      "url": "https://github.com/xcl-dev/xcl/pull/3171"
+    },
+    {
+      "projectId": "xcl",
+      "repo": "xcl-dev/xcl",
+      "number": 3161,
+      "title": "D3D12.X: unmodelled console resource and counter-set creators fail visibly",
+      "state": "open",
+      "draft": true,
+      "author": "KOLESNiii",
+      "at": "2026-12-01T10:25:43Z",
+      "url": "https://github.com/xcl-dev/xcl/pull/3161"
+    },
+    {
+      "projectId": "xcl",
+      "repo": "xcl-dev/xcl",
+      "number": 3160,
+      "title": "D3D12.X: derived pipelines ignore hint patches; derived compute is the base",
+      "state": "open",
+      "draft": true,
+      "author": "KOLESNiii",
+      "at": "2026-12-01T10:25:41Z",
+      "url": "https://github.com/xcl-dev/xcl/pull/3160"
+    },
+    {
+      "projectId": "xcl",
+      "repo": "xcl-dev/xcl",
+      "number": 3152,
+      "title": "D3D12.X: console DMA-list methods past CopyTiles run their PC equivalents",
+      "state": "open",
+      "draft": true,
+      "author": "KOLESNiii",
+      "at": "2026-12-01T10:25:39Z",
+      "url": "https://github.com/xcl-dev/xcl/pull/3152"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 157,
+      "title": "core: the compare of the card's copies is recorded beside the submitting thread",
+      "state": "closed",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-01T10:25:38Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/157"
+    },
+    {
+      "projectId": "xcl",
+      "repo": "xcl-dev/xcl",
+      "number": 3151,
+      "title": "D3D12.X: console pipeline-state streams are parsed with the console's subobject numbers",
+      "state": "open",
+      "draft": true,
+      "author": "KOLESNiii",
+      "at": "2026-12-01T10:25:37Z",
+      "url": "https://github.com/xcl-dev/xcl/pull/3151"
+    },
+    {
+      "projectId": "xcl",
+      "repo": "xcl-dev/xcl",
+      "number": 3148,
+      "title": "kernelx: XMemGetWorkingSetStatistics fills the fast-memory fields",
+      "state": "open",
+      "draft": true,
+      "author": "KOLESNiii",
+      "at": "2026-12-01T10:25:36Z",
+      "url": "https://github.com/xcl-dev/xcl/pull/3148"
+    },
+    {
+      "projectId": "leonida-continued",
+      "repo": "ProjectLeonida/mandy",
+      "number": 2815,
+      "title": "policy: a Rust source file is not data, whatever its size",
+      "state": "open",
+      "draft": false,
+      "author": "fiestorra",
+      "at": "2026-12-01T10:25:36Z",
+      "url": "https://github.com/ProjectLeonida/mandy/pull/2815"
+    },
+    {
+      "projectId": "xcl",
+      "repo": "xcl-dev/xcl",
+      "number": 3145,
+      "title": "D3D12.X: a console DispatchX or padding that ends a command signature reaches the PC",
+      "state": "open",
+      "draft": true,
+      "author": "KOLESNiii",
+      "at": "2026-12-01T10:25:34Z",
+      "url": "https://github.com/xcl-dev/xcl/pull/3145"
+    },
+    {
+      "projectId": "victory-nvidia",
+      "repo": "trustno1-coder/VIctory-NVIDIA",
+      "number": 4694,
+      "title": "Pipelines: a pipeline D3D refuses for memory is tried 6 times, 1 to 16 s apart, then refused for the run (#4127)",
+      "state": "open",
+      "draft": false,
+      "author": "davemathews12",
+      "at": "2026-12-01T10:25:32Z",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4694"
+    },
+    {
+      "projectId": "victory-nvidia",
+      "repo": "trustno1-coder/VIctory-NVIDIA",
+      "number": 4826,
+      "title": "Ray tracing: a copy out of a builder result page is recorded on the card, behind the builder's dispatches",
+      "state": "open",
+      "draft": false,
+      "author": "cafeoh",
+      "at": "2026-12-01T10:25:20Z",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4826"
+    },
+    {
+      "projectId": "leonida-continued",
+      "repo": "ProjectLeonida/mandy",
+      "number": 2766,
+      "title": "d3d12: give host sampler heaps every slot the shaders can reach (D3D12-GPU-SAMPLER-HEAP-2048)",
+      "state": "merged",
+      "draft": false,
+      "author": "Kal0s-design",
+      "at": "2026-12-01T10:25:10Z",
+      "url": "https://github.com/ProjectLeonida/mandy/pull/2766"
+    },
+    {
+      "projectId": "foxhound",
+      "repo": "readmet3xt-lab/foxhound",
+      "number": 278,
+      "title": "shader/gpu: link mesh+pixel shaders to prune outputs under DXIL 32 KiB limit",
+      "state": "open",
+      "draft": false,
+      "author": "Texbirds",
+      "at": "2026-12-01T10:25:06Z",
+      "url": "https://github.com/readmet3xt-lab/foxhound/pull/278"
+    },
+    {
+      "projectId": "victory-nvidia",
+      "repo": "trustno1-coder/VIctory-NVIDIA",
+      "number": 4526,
+      "title": "gpu: lazy GPU_OWNED copy-back (PAGE_NOACCESS trap + dedicated COPY-queue readback, VICTORY_GPU_OWNED)",
+      "state": "open",
+      "draft": false,
+      "author": "shiman1901",
+      "at": "2026-12-01T10:25:03Z",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4526"
+    },
+    {
+      "projectId": "leonida-continued",
+      "repo": "ProjectLeonida/mandy",
+      "number": 2861,
+      "title": "shader/opt: extend Module::bounded() to zero-identity Add/Sub and budgeted acyclic Phi (D3D12-SHADER-BOUNDED-EXTENSIONS)",
+      "state": "open",
+      "draft": false,
+      "author": "djrolfes",
+      "at": "2026-12-01T10:24:53Z",
+      "url": "https://github.com/ProjectLeonida/mandy/pull/2861"
+    },
+    {
+      "projectId": "leonida-continued",
+      "repo": "ProjectLeonida/mandy",
+      "number": 2860,
+      "title": "shader/lower: preserve builder_bounds root header size guard when WIDE loads are enabled (D3D12-SHADER-WIDE-BUILDER-BOUNDS)",
+      "state": "open",
+      "draft": false,
+      "author": "djrolfes",
+      "at": "2026-12-01T10:24:47Z",
+      "url": "https://github.com/ProjectLeonida/mandy/pull/2860"
+    },
+    {
+      "projectId": "victory-nvidia",
+      "repo": "trustno1-coder/VIctory-NVIDIA",
+      "number": 4825,
+      "title": "Keep the configured preload worker limit when launching",
+      "state": "open",
+      "draft": false,
+      "author": "andrewpozdnakov7-jpg",
+      "at": "2026-12-01T10:24:44Z",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4825"
+    },
+    {
+      "projectId": "leonida-continued",
+      "repo": "ProjectLeonida/mandy",
+      "number": 2276,
+      "title": "runtime: print the call chain of a fatal fault",
+      "state": "closed",
+      "draft": false,
+      "author": "OldSalty",
+      "at": "2026-12-01T10:24:14Z",
+      "url": "https://github.com/ProjectLeonida/mandy/pull/2276"
+    },
+    {
+      "projectId": "victory-nvidia",
+      "repo": "trustno1-coder/VIctory-NVIDIA",
+      "number": 4744,
+      "title": "One shared DXGI reading of the card's memory (VICTORY_CARD_OWNER=read, off by default)",
+      "state": "open",
+      "draft": false,
+      "author": "Jesper-Andersson",
+      "at": "2026-12-01T10:23:52Z",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4744"
+    },
+    {
+      "projectId": "xbox2windows",
+      "repo": "R0Y00/Xbox2Windows",
+      "number": 3711,
+      "title": "shader: lower pass-through NGG vertex shaders on the native graphics path",
+      "state": "open",
+      "draft": false,
+      "author": "SimSalabimse",
+      "at": "2026-12-01T10:23:01Z",
+      "url": "https://github.com/R0Y00/Xbox2Windows/pull/3711"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 156,
+      "title": "core: a submission proves a host copy's range once, not once per flush",
+      "state": "open",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-01T10:22:56Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/156"
+    },
+    {
+      "projectId": "tuxbox",
+      "repo": "brcly/TuxBox",
+      "number": 615,
+      "title": "xshader: match the card in every exact division step and f16 dot product",
+      "state": "open",
+      "draft": false,
+      "author": "JohnVonWells",
+      "at": "2026-12-01T10:21:18Z",
+      "url": "https://github.com/brcly/TuxBox/pull/615"
+    },
+    {
+      "projectId": "leonida-continued",
+      "repo": "ProjectLeonida/mandy",
+      "number": 2764,
+      "title": "d3d12: lock-free view publication and shared resource reads on list threads (D3D12-GPU-LIST-LOCK-CONTENTION)",
+      "state": "open",
+      "draft": false,
+      "author": "zmasi",
+      "at": "2026-12-01T10:20:28Z",
+      "url": "https://github.com/ProjectLeonida/mandy/pull/2764"
+    },
+    {
+      "projectId": "leonida-continued",
+      "repo": "ProjectLeonida/mandy",
+      "number": 2789,
+      "title": "d3d12: discard stale pipeline libraries across driver updates and self-heal refused entries (D3D12-PIPELINE-LIBRARY-DRIVER-STAMP)",
+      "state": "open",
+      "draft": false,
+      "author": "zmasi",
+      "at": "2026-12-01T10:20:26Z",
+      "url": "https://github.com/ProjectLeonida/mandy/pull/2789"
+    },
+    {
+      "projectId": "victory-nvidia",
+      "repo": "trustno1-coder/VIctory-NVIDIA",
+      "number": 4359,
+      "title": "hle/runtime: fall back on Windows 10 power throttling flags",
+      "state": "open",
+      "draft": false,
+      "author": "TheOriginalF",
+      "at": "2026-12-01T10:20:10Z",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4359"
+    },
+    {
+      "projectId": "victory-nvidia",
+      "repo": "trustno1-coder/VIctory-NVIDIA",
+      "number": 4288,
+      "title": "Host memory: the card's memory the driver maps is named in the memory line, and the texture line comes down while the PC is short of commit (VICTORY_TEXTURE_COMMIT_FLOOR_MB)",
+      "state": "open",
+      "draft": false,
+      "author": "Lyrnc",
+      "at": "2026-12-01T10:19:08Z",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4288"
+    },
+    {
+      "projectId": "leonida-continued",
+      "repo": "ProjectLeonida/mandy",
+      "number": 2699,
+      "title": "D3D12-GPU-SHADOW-AVX2-MERGE-AND-RUNS: AVX2 fast paths for shadow merge, back_piece, and changed_runs",
+      "state": "merged",
+      "draft": false,
+      "author": "bobcatchris",
+      "at": "2026-12-01T10:18:43Z",
+      "url": "https://github.com/ProjectLeonida/mandy/pull/2699"
+    },
+    {
+      "projectId": "leonida-continued",
+      "repo": "ProjectLeonida/mandy",
+      "sha": "653f60d",
+      "message": "Merge pull request #2699 from bobcatchris/feat/d3d12-gpu-shadow-avx2-merge",
+      "author": "MoonEyes",
+      "at": "2026-12-01T10:18:41Z",
+      "url": "https://github.com/ProjectLeonida/mandy/commit/653f60d37e2620a778b4e8dc1927f1e7073f1955"
+    },
+    {
+      "projectId": "victory-nvidia",
+      "repo": "trustno1-coder/VIctory-NVIDIA",
+      "number": 4824,
+      "title": "Preserve capture timing when WASAPI flags an unreliable timestamp",
+      "state": "open",
+      "draft": true,
+      "author": "andrewpozdnakov7-jpg",
+      "at": "2026-12-01T10:18:31Z",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4824"
+    },
+    {
+      "projectId": "victory-nvidia",
+      "repo": "trustno1-coder/VIctory-NVIDIA",
+      "number": 4823,
+      "title": "Honor explicit --all when the used-pipeline list is unreadable",
+      "state": "open",
+      "draft": false,
+      "author": "andrewpozdnakov7-jpg",
+      "at": "2026-12-01T10:17:21Z",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4823"
+    },
+    {
+      "projectId": "victory-neo",
+      "repo": "KyleS98/VIctory-Neo",
+      "number": 41,
+      "title": "[pr-performance] Prepare selected static-sampler mesh pipelines on the playing device",
+      "state": "open",
+      "draft": true,
+      "author": "aboudoux",
+      "at": "2026-12-01T10:16:40Z",
+      "url": "https://github.com/KyleS98/VIctory-Neo/pull/41"
+    },
+    {
+      "projectId": "hybridgt",
+      "repo": "LowBacon/HybridGt",
+      "sha": "4f8ba45",
+      "message": "Runtime patch: the last shader translates (25,694 of 25,694); measured A/B of memory switches",
+      "author": "LowBacon",
+      "at": "2026-12-01T10:14:39Z",
+      "url": "https://github.com/LowBacon/NonbigR/commit/4f8ba4520af987643d5abeb00c43f5123166de8a"
+    },
+    {
+      "projectId": "cool-fox",
+      "repo": "lameloball2813-ui/cool-fox",
+      "sha": "9e9a558",
+      "message": "Pelican 1.1.3: the setup's precompile builds every known pipeline",
+      "author": "lameloball2813-ui",
+      "at": "2026-12-01T10:13:25Z",
+      "url": "https://github.com/lameloball2813-ui/pelican/commit/9e9a558f4e78def02db3afe9771767fa5e6b6f46"
+    },
+    {
+      "projectId": "victory-nvidia",
+      "repo": "trustno1-coder/VIctory-NVIDIA",
+      "number": 3854,
+      "title": "Performance: submission sending on its own thread (VICTORY_PERF_NEXT master switch), AVX2 shadow compare/merge (VICTORY_SIMD), refresh diagnostics",
+      "state": "closed",
+      "draft": false,
+      "author": "NICKNAMErutschovkonikovan",
+      "at": "2026-12-01T10:12:04Z",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/3854"
+    },
+    {
+      "projectId": "victory-nvidia",
+      "repo": "trustno1-coder/VIctory-NVIDIA",
+      "number": 3590,
+      "title": "Ray Reconstruction, GAME SETTINGS in F1 (view lines, hidden settings, weather fix, manual weather), X3D option, VRAM presets, F1 language and help",
+      "state": "closed",
+      "draft": false,
+      "author": "NICKNAMErutschovkonikovan",
+      "at": "2026-12-01T10:12:01Z",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/3590"
+    },
+    {
+      "projectId": "victory-nvidia",
+      "repo": "trustno1-coder/VIctory-NVIDIA",
+      "number": 4347,
+      "title": "Reflections and stand-in light: fill the tiles the miss program leaves, hold them to the light around (#818 rebased), sky level and night floor",
+      "state": "open",
+      "draft": false,
+      "author": "advxrsary",
+      "at": "2026-12-01T10:11:48Z",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4347"
+    },
+    {
+      "projectId": "leonida-continued",
+      "repo": "ProjectLeonida/mandy",
+      "number": 2817,
+      "title": "scripts: red_green.py --mutate checks that the tests catch the change itself (TEST-RED-GREEN-MUTATION)",
+      "state": "open",
+      "draft": false,
+      "author": "TheGeogeo",
+      "at": "2026-12-01T10:11:46Z",
+      "url": "https://github.com/ProjectLeonida/mandy/pull/2817"
+    },
+    {
+      "projectId": "victory-nvidia",
+      "repo": "trustno1-coder/VIctory-NVIDIA",
+      "number": 4785,
+      "title": "Report an unreadable shader book during preload",
+      "state": "open",
+      "draft": true,
+      "author": "andrewpozdnakov7-jpg",
+      "at": "2026-12-01T10:10:52Z",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4785"
+    },
+    {
+      "projectId": "victory-nvidia",
+      "repo": "trustno1-coder/VIctory-NVIDIA",
+      "number": 4387,
+      "title": "play: keep VICTORY_KEEP_OLD_SHADERS from environment across prepare",
+      "state": "open",
+      "draft": false,
+      "author": "nidea1",
+      "at": "2026-12-01T10:10:23Z",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4387"
+    },
+    {
+      "projectId": "victory-nvidia",
+      "repo": "trustno1-coder/VIctory-NVIDIA",
+      "number": 2853,
+      "title": "Shaders: a folded program reads the joins of its lane masks (the particle light atlas ran to the loop limit)",
+      "state": "closed",
+      "draft": false,
+      "author": "wutzebaer",
+      "at": "2026-12-01T10:10:00Z",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/2853"
+    },
+    {
+      "projectId": "leonida-continued",
+      "repo": "ProjectLeonida/mandy",
+      "number": 2857,
+      "title": "gpu/pool/small: release pool mutex during CreateHeap block growth (D3D12-POOL-SMALL-GROW-UNLOCKED)",
+      "state": "open",
+      "draft": false,
+      "author": "djrolfes",
+      "at": "2026-12-01T10:09:52Z",
+      "url": "https://github.com/ProjectLeonida/mandy/pull/2857"
+    },
+    {
+      "projectId": "leonida-continued",
+      "repo": "ProjectLeonida/mandy",
+      "number": 2858,
+      "title": "d3d12-loader: console_insn range checks don't overflow at the top of memory (D3D12-LOADER-CONSOLE-INSN-CHECKED-RANGES)",
+      "state": "open",
+      "draft": false,
+      "author": "Kal0s-design",
+      "at": "2026-12-01T10:09:50Z",
+      "url": "https://github.com/ProjectLeonida/mandy/pull/2858"
+    },
+    {
+      "projectId": "leonida-continued",
+      "repo": "ProjectLeonida/mandy",
+      "number": 2856,
+      "title": "hle/xmem: prefer mappable 128 GiB GPU directory range for graphics reservations (D3D12-XMEM-GRAPHICS-37BIT)",
+      "state": "open",
+      "draft": false,
+      "author": "djrolfes",
+      "at": "2026-12-01T10:09:49Z",
+      "url": "https://github.com/ProjectLeonida/mandy/pull/2856"
+    },
+    {
+      "projectId": "victory-nvidia",
+      "repo": "trustno1-coder/VIctory-NVIDIA",
+      "number": 1931,
+      "title": "Warm: a process that ends before it begins a pipeline blames none",
+      "state": "open",
+      "draft": false,
+      "author": "joeypercia",
+      "at": "2026-12-01T10:09:39Z",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/1931"
+    },
+    {
+      "projectId": "foxhound",
+      "repo": "readmet3xt-lab/foxhound",
+      "number": 290,
+      "title": "Experimental 8 GiB profile and plan for stable rendering",
+      "state": "open",
+      "draft": true,
+      "author": "Z2VvZ2Vv",
+      "at": "2026-12-01T10:08:15Z",
+      "url": "https://github.com/readmet3xt-lab/foxhound/pull/290"
+    },
+    {
+      "projectId": "leonida-continued",
+      "repo": "ProjectLeonida/mandy",
+      "sha": "da56079",
+      "message": "Merge pull request #2689 from bobcatchris/feat/d3d12-gpu-changed-records-avx2",
+      "author": "MoonEyes",
+      "at": "2026-12-01T10:07:51Z",
+      "url": "https://github.com/ProjectLeonida/mandy/commit/da56079c9eef403170074f15a8b1581ad5b4d6df"
+    },
+    {
+      "projectId": "xbox2windows",
+      "repo": "R0Y00/Xbox2Windows",
+      "number": 3717,
+      "title": "runtime: bind heap view tokens for translated compute (#3023 stage 3, opt-in)",
+      "state": "open",
+      "draft": true,
+      "author": "JB2WIN",
+      "at": "2026-12-01T10:07:31Z",
+      "url": "https://github.com/R0Y00/Xbox2Windows/pull/3717"
+    },
+    {
+      "projectId": "cool-fox",
+      "repo": "lameloball2813-ui/cool-fox",
+      "sha": "04e6380",
+      "message": "Pelican 1.1.2: pipeline waiting off in Pelican's settings (first installs played at 0.2 fps)",
+      "author": "lameloball2813-ui",
+      "at": "2026-12-01T10:04:26Z",
+      "url": "https://github.com/lameloball2813-ui/pelican/commit/04e6380344d4c5bc14999d6dc0213df9ea6225e9"
+    },
+    {
+      "projectId": "leonida-continued",
+      "repo": "ProjectLeonida/mandy",
       "number": 1519,
       "title": "vk_fuzz_run: --pc-tail-ubo under LEONIDA_PC_TAIL_UBO, VK_FUZZ_SKIP_CRASH for driver crashes",
       "state": "open",
@@ -27554,28 +28400,6 @@
       "author": "lucsoft",
       "at": "2026-12-01T10:01:32Z",
       "url": "https://github.com/xcl-dev/xcl/pull/3553"
-    },
-    {
-      "projectId": "leonida-continued",
-      "repo": "ProjectLeonida/mandy",
-      "number": 2817,
-      "title": "scripts: red_green.py --mutate checks that the tests catch the change itself (TEST-RED-GREEN-MUTATION)",
-      "state": "open",
-      "draft": false,
-      "author": "TheGeogeo",
-      "at": "2026-12-01T10:01:31Z",
-      "url": "https://github.com/ProjectLeonida/mandy/pull/2817"
-    },
-    {
-      "projectId": "victory-nvidia",
-      "repo": "trustno1-coder/VIctory-NVIDIA",
-      "number": 4288,
-      "title": "Host memory: the card's memory the driver maps is named in the memory line, and the texture line comes down while the PC is short of commit (VICTORY_TEXTURE_COMMIT_FLOOR_MB)",
-      "state": "open",
-      "draft": false,
-      "author": "Lyrnc",
-      "at": "2026-12-01T10:01:09Z",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4288"
     },
     {
       "projectId": "xcl",
@@ -27708,17 +28532,6 @@
       "author": "tiagonleal",
       "at": "2026-12-01T09:59:05Z",
       "url": "https://github.com/xcl-dev/xcl/pull/3472"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 156,
-      "title": "core: a submission proves a host copy's range once, not once per flush",
-      "state": "open",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-01T09:58:40Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/156"
     },
     {
       "projectId": "xcl",
@@ -27921,17 +28734,6 @@
     {
       "projectId": "leonida-continued",
       "repo": "ProjectLeonida/mandy",
-      "number": 2696,
-      "title": "D3D12-GPU-TEXBACK-REUSE-BEFORE: reuse thread-local before buffer in texback::write",
-      "state": "merged",
-      "draft": false,
-      "author": "bobcatchris",
-      "at": "2026-12-01T09:51:23Z",
-      "url": "https://github.com/ProjectLeonida/mandy/pull/2696"
-    },
-    {
-      "projectId": "leonida-continued",
-      "repo": "ProjectLeonida/mandy",
       "sha": "3393cee",
       "message": "Merge pull request #2696 from bobcatchris/feat/d3d12-gpu-texback-reuse-before",
       "author": "MoonEyes",
@@ -28095,17 +28897,6 @@
     {
       "projectId": "victory-nvidia",
       "repo": "trustno1-coder/VIctory-NVIDIA",
-      "number": 4567,
-      "title": "Shaders: revert #2357's integer folds (hair scrambled since v2026.11.30.01) [pr-fix]",
-      "state": "open",
-      "draft": false,
-      "author": "cafeoh",
-      "at": "2026-12-01T09:44:54Z",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4567"
-    },
-    {
-      "projectId": "victory-nvidia",
-      "repo": "trustno1-coder/VIctory-NVIDIA",
       "number": 2475,
       "title": "Bench: read the frame line's new \"draws or dispatches\" wording",
       "state": "open",
@@ -28250,17 +29041,6 @@
       "author": "danielibabet",
       "at": "2026-12-01T09:33:46Z",
       "url": "https://github.com/Marvisak/VIctory/pull/3312"
-    },
-    {
-      "projectId": "leonida-continued",
-      "repo": "ProjectLeonida/mandy",
-      "number": 2705,
-      "title": "d3d12: say how many submissions were not yet seen finished when the device went (D3D12-REMOVAL-CONTEXT-IN-AIR)",
-      "state": "merged",
-      "draft": false,
-      "author": "Kal0s-design",
-      "at": "2026-12-01T09:33:24Z",
-      "url": "https://github.com/ProjectLeonida/mandy/pull/2705"
     },
     {
       "projectId": "leonida-continued",
@@ -28471,6 +29251,15 @@
       "author": "fxceless",
       "at": "2026-12-01T09:21:16Z",
       "url": "https://github.com/fxceless/victory-fork/commit/597e8fa8f34c3690a1b826cea348d28218cef854"
+    },
+    {
+      "projectId": "hybridgt",
+      "repo": "LowBacon/HybridGt",
+      "sha": "0879949",
+      "message": "Hands-free in-game bench, README board from progress.json, every shader translated",
+      "author": "LowBacon",
+      "at": "2026-12-01T09:21:15Z",
+      "url": "https://github.com/LowBacon/NonbigR/commit/0879949addf70ac069df804396418f7db7de305b"
     },
     {
       "projectId": "zortos",
@@ -28805,17 +29594,6 @@
       "url": "https://github.com/xcl-dev/xcl/pull/2798"
     },
     {
-      "projectId": "foxhound",
-      "repo": "readmet3xt-lab/foxhound",
-      "number": 278,
-      "title": "shader/gpu: link mesh+pixel shaders to prune outputs under DXIL 32 KiB limit",
-      "state": "open",
-      "draft": false,
-      "author": "Texbirds",
-      "at": "2026-12-01T08:58:53Z",
-      "url": "https://github.com/readmet3xt-lab/foxhound/pull/278"
-    },
-    {
       "projectId": "xcl",
       "repo": "xcl-dev/xcl",
       "number": 2797,
@@ -28891,7 +29669,7 @@
       "url": "https://github.com/xcl-dev/xcl/pull/2786"
     },
     {
-      "projectId": "leonida-continued",
+      "projectId": "mandy",
       "repo": "ProjectLeonida/mandy",
       "number": 2656,
       "title": "warm: report compiler process stack overflows (merzleckeier's branch, opened from a free slot)",
@@ -28964,7 +29742,7 @@
       "url": "https://github.com/ProjectLeonida/mandy/commit/76746d35b8a6cd8d426f43431b2fa8e44b63a874"
     },
     {
-      "projectId": "leonida-continued",
+      "projectId": "mandy",
       "repo": "ProjectLeonida/mandy",
       "number": 2836,
       "title": "d3d12-hle: arrange forgets the slice a page leaves for an unowned one (D3D12-HLE-XMEM-ARRANGE-STALE-OWNER)",
@@ -28986,7 +29764,7 @@
       "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4795"
     },
     {
-      "projectId": "leonida-continued",
+      "projectId": "mandy",
       "repo": "ProjectLeonida/mandy",
       "number": 2392,
       "title": "make_game: the pipelines stage fills the runtime's own journal with gta6rt --precompile-pipelines (MAKE-GAME-PIPELINES-VIA-RUNTIME)",
@@ -29043,17 +29821,6 @@
     {
       "projectId": "victory-nvidia",
       "repo": "trustno1-coder/VIctory-NVIDIA",
-      "number": 4785,
-      "title": "Report an unreadable shader book during preload",
-      "state": "open",
-      "draft": true,
-      "author": "andrewpozdnakov7-jpg",
-      "at": "2026-12-01T08:52:27Z",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4785"
-    },
-    {
-      "projectId": "victory-nvidia",
-      "repo": "trustno1-coder/VIctory-NVIDIA",
       "number": 4778,
       "title": "Warm-up: a worker's watchdog wakes when the worker is done, not at its next 500 ms tick (port of readmet3xt-lab/foxhound #98)",
       "state": "open",
@@ -29074,7 +29841,7 @@
       "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4634"
     },
     {
-      "projectId": "leonida-continued",
+      "projectId": "mandy",
       "repo": "ProjectLeonida/mandy",
       "number": 826,
       "title": "cpu: handle reserved XMem backing during CLZERO emulation",
@@ -29096,7 +29863,7 @@
       "url": "https://github.com/ProjectLeonida/mandy/pull/826"
     },
     {
-      "projectId": "leonida-continued",
+      "projectId": "mandy",
       "repo": "ProjectLeonida/mandy",
       "number": 2179,
       "title": "d3d12: rewrite a missed journal file from an empty cache when the seeded one kept its data (RT-JOURNAL-SEEDED-REWRITE)",
@@ -29428,757 +30195,6 @@
       "author": "MoonEyes",
       "at": "2026-12-01T08:39:30Z",
       "url": "https://github.com/ProjectLeonida/mandy/commit/ad7c62edbdee83d511b87ccf8b697925dd0c7af8"
-    },
-    {
-      "projectId": "leonida-continued",
-      "repo": "ubiquitarianism/leonida",
-      "sha": "ad7c62e",
-      "message": "Merge pull request #1524 from jarvixaiassistant-glitch/fix/decode-ds-llvm-parity",
-      "author": "MoonEyes",
-      "at": "2026-12-01T08:39:30Z",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/ad7c62edbdee83d511b87ccf8b697925dd0c7af8"
-    },
-    {
-      "projectId": "yuk1-nvdia-gta6",
-      "repo": "naixue2233/Yuk1-nvdia-gta6",
-      "sha": "4b1d250",
-      "message": "Light: the level gate keeps a 0.02 floor, and the room's floor stays under the gate so a dark room is not made darker",
-      "author": "naixue2233",
-      "at": "2026-12-01T08:38:59Z",
-      "url": "https://github.com/naixue2233/Yuk1-nvdia-gta6/commit/4b1d2500a5add5e2ae2adc03696f6357c798f2e2"
-    },
-    {
-      "projectId": "victory-gta6",
-      "repo": "fxceless/victory-fork",
-      "sha": "3136794",
-      "message": "README: empty pools go back to the card; what is and is not known about the frame rate",
-      "author": "fxceless",
-      "at": "2026-12-01T08:38:26Z",
-      "url": "https://github.com/fxceless/victory-fork/commit/3136794ac9f22516bc82fba0e7f06f3f8b2b39e6"
-    },
-    {
-      "projectId": "victory-neo",
-      "repo": "KyleS98/VIctory-Neo",
-      "number": 16,
-      "title": "[pr-feature] Cap speculative texture heaps under local budget pressure (opt-in)",
-      "state": "closed",
-      "draft": false,
-      "author": "Tristan1019-user",
-      "at": "2026-12-01T08:38:15Z",
-      "url": "https://github.com/KyleS98/VIctory-Neo/pull/16"
-    },
-    {
-      "projectId": "victory-gta6",
-      "repo": "fxceless/victory-fork",
-      "number": 1532,
-      "title": "[pr-feature] Limit speculative texture heaps under low local budget (opt-in)",
-      "state": "closed",
-      "draft": false,
-      "author": "Tristan1019-user",
-      "at": "2026-12-01T08:37:12Z",
-      "url": "https://github.com/fxceless/victory-fork/pull/1532"
-    },
-    {
-      "projectId": "victory-nvidia",
-      "repo": "trustno1-coder/VIctory-NVIDIA",
-      "number": 2730,
-      "title": "Retain original color and depth backing owners per recording list",
-      "state": "closed",
-      "draft": false,
-      "author": "Tristan1019-user",
-      "at": "2026-12-01T08:36:49Z",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/2730"
-    },
-    {
-      "projectId": "mandy",
-      "repo": "ProjectLeonida/mandy",
-      "number": 1253,
-      "title": "Feat/public GitHub metadata export",
-      "state": "open",
-      "draft": false,
-      "author": "NinsonD",
-      "at": "2026-12-01T08:36:34Z",
-      "url": "https://github.com/ProjectLeonida/mandy/pull/1253"
-    },
-    {
-      "projectId": "leonida-continued",
-      "repo": "ubiquitarianism/leonida",
-      "number": 1253,
-      "title": "Feat/public GitHub metadata export",
-      "state": "open",
-      "draft": false,
-      "author": "NinsonD",
-      "at": "2026-12-01T08:36:34Z",
-      "url": "https://github.com/ProjectLeonida/mandy/pull/1253"
-    },
-    {
-      "projectId": "mandy",
-      "repo": "ProjectLeonida/mandy",
-      "number": 2845,
-      "title": "game_run_summary: record the run cgroup's memory peak",
-      "state": "open",
-      "draft": false,
-      "author": "aznohonza",
-      "at": "2026-12-01T08:36:12Z",
-      "url": "https://github.com/ProjectLeonida/mandy/pull/2845"
-    },
-    {
-      "projectId": "leonida-continued",
-      "repo": "ubiquitarianism/leonida",
-      "number": 2845,
-      "title": "game_run_summary: record the run cgroup's memory peak",
-      "state": "open",
-      "draft": false,
-      "author": "aznohonza",
-      "at": "2026-12-01T08:36:12Z",
-      "url": "https://github.com/ProjectLeonida/mandy/pull/2845"
-    },
-    {
-      "projectId": "mandy",
-      "repo": "ProjectLeonida/mandy",
-      "number": 2843,
-      "title": "docs/boot.md: which end a late run ended in, read from the [rt] counters (DOCS-BOOT-WHICH-END)",
-      "state": "open",
-      "draft": false,
-      "author": "aznohonza",
-      "at": "2026-12-01T08:36:11Z",
-      "url": "https://github.com/ProjectLeonida/mandy/pull/2843"
-    },
-    {
-      "projectId": "leonida-continued",
-      "repo": "ubiquitarianism/leonida",
-      "number": 2843,
-      "title": "docs/boot.md: which end a late run ended in, read from the [rt] counters (DOCS-BOOT-WHICH-END)",
-      "state": "open",
-      "draft": false,
-      "author": "aznohonza",
-      "at": "2026-12-01T08:36:11Z",
-      "url": "https://github.com/ProjectLeonida/mandy/pull/2843"
-    },
-    {
-      "projectId": "mandy",
-      "repo": "ProjectLeonida/mandy",
-      "number": 2842,
-      "title": "docs/port_status.md: the measured list-values pair past the world load (DOCS-PORT-STATUS-LIST-VALUES-PAIR)",
-      "state": "open",
-      "draft": false,
-      "author": "aznohonza",
-      "at": "2026-12-01T08:36:10Z",
-      "url": "https://github.com/ProjectLeonida/mandy/pull/2842"
-    },
-    {
-      "projectId": "leonida-continued",
-      "repo": "ubiquitarianism/leonida",
-      "number": 2842,
-      "title": "docs/port_status.md: the measured list-values pair past the world load (DOCS-PORT-STATUS-LIST-VALUES-PAIR)",
-      "state": "open",
-      "draft": false,
-      "author": "aznohonza",
-      "at": "2026-12-01T08:36:10Z",
-      "url": "https://github.com/ProjectLeonida/mandy/pull/2842"
-    },
-    {
-      "projectId": "mandy",
-      "repo": "ProjectLeonida/mandy",
-      "number": 2839,
-      "title": "docs: a Linux + Wine + NVIDIA profile that draws world frames (DOCS-RUNNING-LINUX-WINE-NVIDIA)",
-      "state": "open",
-      "draft": false,
-      "author": "aznohonza",
-      "at": "2026-12-01T08:36:09Z",
-      "url": "https://github.com/ProjectLeonida/mandy/pull/2839"
-    },
-    {
-      "projectId": "leonida-continued",
-      "repo": "ubiquitarianism/leonida",
-      "number": 2839,
-      "title": "docs: a Linux + Wine + NVIDIA profile that draws world frames (DOCS-RUNNING-LINUX-WINE-NVIDIA)",
-      "state": "open",
-      "draft": false,
-      "author": "aznohonza",
-      "at": "2026-12-01T08:36:09Z",
-      "url": "https://github.com/ProjectLeonida/mandy/pull/2839"
-    },
-    {
-      "projectId": "mandy",
-      "repo": "ProjectLeonida/mandy",
-      "number": 2799,
-      "title": "rdna2spirv: quad_any's docstring says partial quads are exact (DOC-QUAD-ANY-PARTIAL)",
-      "state": "open",
-      "draft": false,
-      "author": "aznohonza",
-      "at": "2026-12-01T08:36:08Z",
-      "url": "https://github.com/ProjectLeonida/mandy/pull/2799"
-    },
-    {
-      "projectId": "leonida-continued",
-      "repo": "ubiquitarianism/leonida",
-      "number": 2799,
-      "title": "rdna2spirv: quad_any's docstring says partial quads are exact (DOC-QUAD-ANY-PARTIAL)",
-      "state": "open",
-      "draft": false,
-      "author": "aznohonza",
-      "at": "2026-12-01T08:36:08Z",
-      "url": "https://github.com/ProjectLeonida/mandy/pull/2799"
-    },
-    {
-      "projectId": "victory-nvidia",
-      "repo": "trustno1-coder/VIctory-NVIDIA",
-      "number": 4496,
-      "title": "Shaders: the water's tiled light is folded before the wave-wide branches even past the 126-VGPR cap (VICTORY_WAVE_FOLDED_FIRST), as its wave-wide form leaves dark tiles",
-      "state": "open",
-      "draft": false,
-      "author": "brunofgmag",
-      "at": "2026-12-01T08:35:59Z",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4496"
-    },
-    {
-      "projectId": "xbox2windows",
-      "repo": "R0Y00/Xbox2Windows",
-      "number": 3711,
-      "title": "shader: lower pass-through NGG vertex shaders on the native graphics path (draft)",
-      "state": "open",
-      "draft": true,
-      "author": "SimSalabimse",
-      "at": "2026-12-01T08:35:40Z",
-      "url": "https://github.com/R0Y00/Xbox2Windows/pull/3711"
-    },
-    {
-      "projectId": "victory-nvidia",
-      "repo": "trustno1-coder/VIctory-NVIDIA",
-      "number": 2666,
-      "title": "Descriptor: views past the capped heap are counted and shown (part of #2625)",
-      "state": "open",
-      "draft": false,
-      "author": "unueberlegt",
-      "at": "2026-12-01T08:35:31Z",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/2666"
-    },
-    {
-      "projectId": "victory-nvidia",
-      "repo": "trustno1-coder/VIctory-NVIDIA",
-      "number": 1877,
-      "title": "Draw: a held slot does not walk the pages first (part of #1521)",
-      "state": "open",
-      "draft": false,
-      "author": "unueberlegt",
-      "at": "2026-12-01T08:35:20Z",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/1877"
-    },
-    {
-      "projectId": "xbox2windows",
-      "repo": "R0Y00/Xbox2Windows",
-      "number": 3709,
-      "title": "shader: lower v_rcp_iflag_f32 and v_ashrrev_i32 in the mesh frontend",
-      "state": "open",
-      "draft": false,
-      "author": "mumba17",
-      "at": "2026-12-01T08:34:50Z",
-      "url": "https://github.com/R0Y00/Xbox2Windows/pull/3709"
-    },
-    {
-      "projectId": "yuk1-nvdia-gta6",
-      "repo": "naixue2233/Yuk1-nvdia-gta6",
-      "sha": "89f8c08",
-      "message": "Light: the room's mean leaves out the magenta and violet garbage (NVIDIA's MEAN_CLEAN), hold a night frame to its own level, and let -ExeDir take an absolute path",
-      "author": "naixue2233",
-      "at": "2026-12-01T08:34:37Z",
-      "url": "https://github.com/naixue2233/Yuk1-nvdia-gta6/commit/89f8c084f3c9c1cbb34ae114de6477272fae9fb1"
-    },
-    {
-      "projectId": "leonida-continued",
-      "repo": "ubiquitarianism/leonida",
-      "number": 2705,
-      "title": "d3d12: say how many submissions were not yet seen finished when the device went (D3D12-REMOVAL-CONTEXT-IN-AIR)",
-      "state": "open",
-      "draft": false,
-      "author": "Kal0s-design",
-      "at": "2026-12-01T08:33:53Z",
-      "url": "https://github.com/ProjectLeonida/mandy/pull/2705"
-    },
-    {
-      "projectId": "mandy",
-      "repo": "ProjectLeonida/mandy",
-      "number": 2699,
-      "title": "D3D12-GPU-SHADOW-AVX2-MERGE-AND-RUNS: AVX2 fast paths for shadow merge, back_piece, and changed_runs",
-      "state": "open",
-      "draft": false,
-      "author": "bobcatchris",
-      "at": "2026-12-01T08:33:48Z",
-      "url": "https://github.com/ProjectLeonida/mandy/pull/2699"
-    },
-    {
-      "projectId": "leonida-continued",
-      "repo": "ubiquitarianism/leonida",
-      "number": 2699,
-      "title": "D3D12-GPU-SHADOW-AVX2-MERGE-AND-RUNS: AVX2 fast paths for shadow merge, back_piece, and changed_runs",
-      "state": "open",
-      "draft": false,
-      "author": "bobcatchris",
-      "at": "2026-12-01T08:33:48Z",
-      "url": "https://github.com/ProjectLeonida/mandy/pull/2699"
-    },
-    {
-      "projectId": "mandy",
-      "repo": "ProjectLeonida/mandy",
-      "number": 2689,
-      "title": "D3D12-GPU-CHANGED-RECORDS-AVX2: add AVX2 fast path for 32-byte descriptor changed_records",
-      "state": "open",
-      "draft": false,
-      "author": "bobcatchris",
-      "at": "2026-12-01T08:33:42Z",
-      "url": "https://github.com/ProjectLeonida/mandy/pull/2689"
-    },
-    {
-      "projectId": "leonida-continued",
-      "repo": "ubiquitarianism/leonida",
-      "number": 2689,
-      "title": "D3D12-GPU-CHANGED-RECORDS-AVX2: add AVX2 fast path for 32-byte descriptor changed_records",
-      "state": "open",
-      "draft": false,
-      "author": "bobcatchris",
-      "at": "2026-12-01T08:33:42Z",
-      "url": "https://github.com/ProjectLeonida/mandy/pull/2689"
-    },
-    {
-      "projectId": "leonida-continued",
-      "repo": "ubiquitarianism/leonida",
-      "number": 2696,
-      "title": "D3D12-GPU-TEXBACK-REUSE-BEFORE: reuse thread-local before buffer in texback::write",
-      "state": "open",
-      "draft": false,
-      "author": "bobcatchris",
-      "at": "2026-12-01T08:33:38Z",
-      "url": "https://github.com/ProjectLeonida/mandy/pull/2696"
-    },
-    {
-      "projectId": "xbox2windows",
-      "repo": "R0Y00/Xbox2Windows",
-      "number": 3708,
-      "title": "shader: lower s_not_b32, s_brev_b32 and s_bfe_i32 in the mesh frontend",
-      "state": "open",
-      "draft": false,
-      "author": "mumba17",
-      "at": "2026-12-01T08:33:21Z",
-      "url": "https://github.com/R0Y00/Xbox2Windows/pull/3708"
-    },
-    {
-      "projectId": "xbox2windows",
-      "repo": "R0Y00/Xbox2Windows",
-      "sha": "0d5a8cb",
-      "message": "tests: read SCC after the inverted-VCC complement in the mesh frontend",
-      "author": "Luuk Motz",
-      "at": "2026-12-01T08:31:51Z",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/0d5a8cb21ddfabfa3eebea1c564d281847f752c5"
-    },
-    {
-      "projectId": "leonida-continued",
-      "repo": "ubiquitarianism/leonida",
-      "number": 2767,
-      "title": "mem-probe: the breakdown line says how much of each part is in host memory (RT-MEM-PROBE-HOST-SHARE)",
-      "state": "open",
-      "draft": false,
-      "author": "kawaii-shakal",
-      "at": "2026-12-01T08:31:10Z",
-      "url": "https://github.com/ProjectLeonida/mandy/pull/2767"
-    },
-    {
-      "projectId": "mandy",
-      "repo": "ProjectLeonida/mandy",
-      "number": 2767,
-      "title": "mem-probe: the breakdown line says how much of each part is in host memory (RT-MEM-PROBE-HOST-SHARE)",
-      "state": "open",
-      "draft": false,
-      "author": "kawaii-shakal",
-      "at": "2026-12-01T08:31:10Z",
-      "url": "https://github.com/ProjectLeonida/mandy/pull/2767"
-    },
-    {
-      "projectId": "xcl",
-      "repo": "xcl-dev/xcl",
-      "number": 2631,
-      "title": "D3D12.X: drop shared heap locks during CopyDescriptorsSimple and clamp publish_range to heap bounds",
-      "state": "open",
-      "draft": false,
-      "author": "Decodere",
-      "at": "2026-12-01T08:30:53Z",
-      "url": "https://github.com/xcl-dev/xcl/pull/2631"
-    },
-    {
-      "projectId": "xcl",
-      "repo": "xcl-dev/xcl",
-      "number": 2675,
-      "title": "Clarify required GPU skip modes in README",
-      "state": "open",
-      "draft": false,
-      "author": "luckyteagirl",
-      "at": "2026-12-01T08:30:49Z",
-      "url": "https://github.com/xcl-dev/xcl/pull/2675"
-    },
-    {
-      "projectId": "xcl",
-      "repo": "xcl-dev/xcl",
-      "number": 2630,
-      "title": "D3D12.X: the sparse windows' pool heaps are 4 MiB, so freed runs of tiles go back",
-      "state": "open",
-      "draft": false,
-      "author": "imnicho",
-      "at": "2026-12-01T08:30:37Z",
-      "url": "https://github.com/xcl-dev/xcl/pull/2630"
-    },
-    {
-      "projectId": "xcl",
-      "repo": "xcl-dev/xcl",
-      "number": 2627,
-      "title": "README: document xcl --version",
-      "state": "open",
-      "draft": true,
-      "author": "romeawayfromhome-rgb",
-      "at": "2026-12-01T08:30:21Z",
-      "url": "https://github.com/xcl-dev/xcl/pull/2627"
-    },
-    {
-      "projectId": "xcl",
-      "repo": "xcl-dev/xcl",
-      "number": 2623,
-      "title": "XGameRuntime: forward every IID of a forwarding class through its own clone (#2399)",
-      "state": "open",
-      "draft": false,
-      "author": "kotekompotek",
-      "at": "2026-12-01T08:30:05Z",
-      "url": "https://github.com/xcl-dev/xcl/pull/2623"
-    },
-    {
-      "projectId": "leonida-continued",
-      "repo": "ubiquitarianism/leonida",
-      "number": 2815,
-      "title": "policy: a Rust source file is not data, whatever its size",
-      "state": "open",
-      "draft": false,
-      "author": "fiestorra",
-      "at": "2026-12-01T08:29:54Z",
-      "url": "https://github.com/ProjectLeonida/mandy/pull/2815"
-    },
-    {
-      "projectId": "mandy",
-      "repo": "ProjectLeonida/mandy",
-      "number": 2815,
-      "title": "policy: a Rust source file is not data, whatever its size",
-      "state": "open",
-      "draft": false,
-      "author": "fiestorra",
-      "at": "2026-12-01T08:29:54Z",
-      "url": "https://github.com/ProjectLeonida/mandy/pull/2815"
-    },
-    {
-      "projectId": "victory-nvidia",
-      "repo": "trustno1-coder/VIctory-NVIDIA",
-      "number": 4789,
-      "title": "FSR 3 frame generation from the title's own upscaler, without DLSS (VICTORY_FG_OWN=1)",
-      "state": "open",
-      "draft": false,
-      "author": "AvocadroBro",
-      "at": "2026-12-01T08:29:52Z",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4789"
-    },
-    {
-      "projectId": "five-star-recomp",
-      "repo": "ThatRecompDev/five-star-recomp",
-      "sha": "2dac4bd",
-      "message": "Merge lane-links: wave networks in part-full pixel waves read a running lane in place of an unlaunched partner (tiled lighting). Translation output changes",
-      "author": "ThatRecompDev",
-      "at": "2026-12-01T08:29:50Z",
-      "url": "https://github.com/ThatRecompDev/five-star-recomp/commit/2dac4bd753da66bccdf53bfdb7d7fbe89f79ca84"
-    },
-    {
-      "projectId": "xcl",
-      "repo": "xcl-dev/xcl",
-      "number": 2621,
-      "title": "D3D12.X: preserve extended state in translated graphics PSO streams",
-      "state": "open",
-      "draft": false,
-      "author": "Decodere",
-      "at": "2026-12-01T08:29:49Z",
-      "url": "https://github.com/xcl-dev/xcl/pull/2621"
-    },
-    {
-      "projectId": "xcl",
-      "repo": "xcl-dev/xcl",
-      "number": 2618,
-      "title": "Console CPU instructions: monitorx / mwaitx are rewritten in place at their first fault",
-      "state": "open",
-      "draft": false,
-      "author": "lukastaro",
-      "at": "2026-12-01T08:29:17Z",
-      "url": "https://github.com/xcl-dev/xcl/pull/2618"
-    },
-    {
-      "projectId": "xcl",
-      "repo": "xcl-dev/xcl",
-      "number": 2615,
-      "title": "D3D12.X: a bind never builds a cold pipeline on the title's thread",
-      "state": "open",
-      "draft": false,
-      "author": "iggyvilla",
-      "at": "2026-12-01T08:29:01Z",
-      "url": "https://github.com/xcl-dev/xcl/pull/2615"
-    },
-    {
-      "projectId": "foxhound",
-      "repo": "readmet3xt-lab/foxhound",
-      "number": 257,
-      "title": "GPU: port X-only mesh indirect-dispatch correction",
-      "state": "open",
-      "draft": false,
-      "author": "UncommonDLL",
-      "at": "2026-12-01T08:28:54Z",
-      "url": "https://github.com/readmet3xt-lab/foxhound/pull/257"
-    },
-    {
-      "projectId": "xcl",
-      "repo": "xcl-dev/xcl",
-      "number": 2614,
-      "title": "D3D12.X: preserve replaced driver blobs after stale rejection",
-      "state": "open",
-      "draft": true,
-      "author": "luckyteagirl",
-      "at": "2026-12-01T08:28:45Z",
-      "url": "https://github.com/xcl-dev/xcl/pull/2614"
-    },
-    {
-      "projectId": "victory-nvidia",
-      "repo": "trustno1-coder/VIctory-NVIDIA",
-      "number": 4259,
-      "title": "Input: GTA PC controls and a smoothed mouse camera on the stand-in pad (VICTORY_KBM_GTA=1, opt-in; depends on #4105)",
-      "state": "open",
-      "draft": false,
-      "author": "kongmuqiu",
-      "at": "2026-12-01T08:28:42Z",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4259"
-    },
-    {
-      "projectId": "victory-nvidia",
-      "repo": "trustno1-coder/VIctory-NVIDIA",
-      "number": 4105,
-      "title": "Input: keep the input method out of the title's windows (VICTORY_IME_OFF, on by default)",
-      "state": "open",
-      "draft": false,
-      "author": "kongmuqiu",
-      "at": "2026-12-01T08:28:31Z",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4105"
-    },
-    {
-      "projectId": "xcl",
-      "repo": "xcl-dev/xcl",
-      "number": 3471,
-      "title": "README: document XCL_GPU_AWAKE",
-      "state": "open",
-      "draft": true,
-      "author": "romeawayfromhome-rgb",
-      "at": "2026-12-01T08:28:29Z",
-      "url": "https://github.com/xcl-dev/xcl/pull/3471"
-    },
-    {
-      "projectId": "xcl",
-      "repo": "xcl-dev/xcl",
-      "number": 3522,
-      "title": "D3D12.X: a ray-tracing build's scratch gets window tiles of its own",
-      "state": "open",
-      "draft": false,
-      "author": "Lakanya",
-      "at": "2026-12-01T08:28:28Z",
-      "url": "https://github.com/xcl-dev/xcl/pull/3522"
-    },
-    {
-      "projectId": "xcl",
-      "repo": "xcl-dev/xcl",
-      "number": 2613,
-      "title": "Shaders: warm runtime-selected graphics DXIL variants in --precompile",
-      "state": "open",
-      "draft": false,
-      "author": "Decodere",
-      "at": "2026-12-01T08:28:28Z",
-      "url": "https://github.com/xcl-dev/xcl/pull/2613"
-    },
-    {
-      "projectId": "victory-nvidia",
-      "repo": "trustno1-coder/VIctory-NVIDIA",
-      "number": 4786,
-      "title": "Streamline: break optimal-size ties by render ratio instead of DLAA (#4779)",
-      "state": "open",
-      "draft": false,
-      "author": "dheerajc8073",
-      "at": "2026-12-01T08:28:16Z",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4786"
-    },
-    {
-      "projectId": "xcl",
-      "repo": "xcl-dev/xcl",
-      "number": 2612,
-      "title": "Scripts: reject non-RDNA2 decoder table inputs",
-      "state": "open",
-      "draft": false,
-      "author": "JiyouProt",
-      "at": "2026-12-01T08:28:12Z",
-      "url": "https://github.com/xcl-dev/xcl/pull/2612"
-    },
-    {
-      "projectId": "xcl",
-      "repo": "xcl-dev/xcl",
-      "number": 2605,
-      "title": "Recompiler: match all VOP3 encoding names in ps_masks",
-      "state": "open",
-      "draft": false,
-      "author": "real-alponzo",
-      "at": "2026-12-01T08:27:56Z",
-      "url": "https://github.com/xcl-dev/xcl/pull/2605"
-    },
-    {
-      "projectId": "xcl",
-      "repo": "xcl-dev/xcl",
-      "number": 3549,
-      "title": "D3D12.X: leave uncommitted pages out when publishing a texture download",
-      "state": "open",
-      "draft": false,
-      "author": "BBareth",
-      "at": "2026-12-01T08:27:51Z",
-      "url": "https://github.com/xcl-dev/xcl/pull/3549"
-    },
-    {
-      "projectId": "xbox2windows",
-      "repo": "R0Y00/Xbox2Windows",
-      "number": 3710,
-      "title": "shader: keep a mesh lane limit across a nested CMPX skip that closes at the same restore (Part of #3703)",
-      "state": "open",
-      "draft": false,
-      "author": "mumba17",
-      "at": "2026-12-01T08:27:44Z",
-      "url": "https://github.com/R0Y00/Xbox2Windows/pull/3710"
-    },
-    {
-      "projectId": "victory-nvidia",
-      "repo": "trustno1-coder/VIctory-NVIDIA",
-      "number": 4319,
-      "title": "Lists: new memory made ahead off the list threads, placed constants from the card's scratch pool, and the pools keep what the last second used (residency waits)",
-      "state": "open",
-      "draft": false,
-      "author": "Lyrnc",
-      "at": "2026-12-01T08:27:34Z",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4319"
-    },
-    {
-      "projectId": "victory-gta6",
-      "repo": "fxceless/victory-fork",
-      "sha": "90f62a6",
-      "message": "Native ray tracing: a pool with nothing in it for 120 frames goes back to the card",
-      "author": "fxceless",
-      "at": "2026-12-01T08:26:10Z",
-      "url": "https://github.com/fxceless/victory-fork/commit/90f62a6a3753b2f557672a1ad7a24b153eb73697"
-    },
-    {
-      "projectId": "klbf-lab",
-      "repo": "PastiiJay/klbf-lab",
-      "sha": "3029962",
-      "message": "README: thanks list and community wall refreshed",
-      "author": "PastiiJay2",
-      "at": "2026-12-01T08:26:04Z",
-      "url": "https://github.com/PastiiJay/klbf-lab/commit/3029962fe1e293e829c2f4d6173723fe29eb6ba3"
-    },
-    {
-      "projectId": "klbf-lab",
-      "repo": "PastiiJay/klbf-lab",
-      "sha": "15c00ef",
-      "message": "Missions revision 40: VICTORY_PLACED_ORDER and KLBF_LAZY_COMPARE_MB taken out on AMD (-10 % each on an RX 9070 XT, A-B-A from one save)",
-      "author": "PastiiJay2",
-      "at": "2026-12-01T08:25:34Z",
-      "url": "https://github.com/PastiiJay/klbf-lab/commit/15c00ef7a98324b25ea31c6a3f51f65c510db07a"
-    },
-    {
-      "projectId": "leonida-continued",
-      "repo": "ubiquitarianism/leonida",
-      "number": 2617,
-      "title": "NVIDIA launcher: the water's transmission on by default again",
-      "state": "open",
-      "draft": false,
-      "author": "kurrutako",
-      "at": "2026-12-01T08:24:03Z",
-      "url": "https://github.com/ProjectLeonida/mandy/pull/2617"
-    },
-    {
-      "projectId": "mandy",
-      "repo": "ProjectLeonida/mandy",
-      "number": 2617,
-      "title": "NVIDIA launcher: the water's transmission on by default again",
-      "state": "open",
-      "draft": false,
-      "author": "kurrutako",
-      "at": "2026-12-01T08:24:03Z",
-      "url": "https://github.com/ProjectLeonida/mandy/pull/2617"
-    },
-    {
-      "projectId": "victory-gta6",
-      "repo": "fxceless/victory-fork",
-      "sha": "beb6bc4",
-      "message": "README: the second session with native ray tracing (20 minutes, no error); what holds the frame rate now",
-      "author": "fxceless",
-      "at": "2026-12-01T08:19:28Z",
-      "url": "https://github.com/fxceless/victory-fork/commit/beb6bc4c61c32a753ca85af89ad2650da14ed409"
-    },
-    {
-      "projectId": "tuxbox",
-      "repo": "brcly/TuxBox",
-      "number": 608,
-      "title": "xmem: adopt held private backings on held deferred slots and retry concurrent VEH faults",
-      "state": "open",
-      "draft": false,
-      "author": "DrArroway",
-      "at": "2026-12-01T08:19:20Z",
-      "url": "https://github.com/brcly/TuxBox/pull/608"
-    },
-    {
-      "projectId": "leonida-continued",
-      "repo": "ProjectLeonida/mandy",
-      "sha": "cd73dda",
-      "message": "Merge remote-tracking branch 'origin/main' into push/main-1130",
-      "author": "NotRexed",
-      "at": "2026-12-01T08:18:05Z",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/cd73ddab7b5b3e2bd7c2088ee939b2ce2efc5fc4"
-    },
-    {
-      "projectId": "leonida-continued",
-      "repo": "ubiquitarianism/leonida",
-      "sha": "cd73dda",
-      "message": "Merge remote-tracking branch 'origin/main' into push/main-1130",
-      "author": "NotRexed",
-      "at": "2026-12-01T08:18:05Z",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/cd73ddab7b5b3e2bd7c2088ee939b2ce2efc5fc4"
-    },
-    {
-      "projectId": "leonida-continued",
-      "repo": "ProjectLeonida/mandy",
-      "sha": "10d8223",
-      "message": "Notes: join parts 8 against 4, and legacy multiplies as plain products, measured",
-      "author": "NotRexed",
-      "at": "2026-12-01T08:18:03Z",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/10d8223336a38c1306b5b3afe06a0f23ba188863"
-    },
-    {
-      "projectId": "leonida-continued",
-      "repo": "ubiquitarianism/leonida",
-      "sha": "10d8223",
-      "message": "Notes: join parts 8 against 4, and legacy multiplies as plain products, measured",
-      "author": "NotRexed",
-      "at": "2026-12-01T08:18:03Z",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/10d8223336a38c1306b5b3afe06a0f23ba188863"
-    },
-    {
-      "projectId": "leonida-continued",
-      "repo": "ProjectLeonida/mandy",
-      "sha": "2e822df",
-      "message": "Merge pull request #2803 from thiefyzheng/test/w64-append-consume-barrier",
-      "author": "MoonEyes",
-      "at": "2026-12-01T08:17:52Z",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/2e822df666ad103b82ed088f89338e747c9727c9"
     }
   ],
   "discovered": [
@@ -30186,9 +30202,17 @@
       "repo": "StanixF/GTA6-Engine",
       "description": "Public: HLE engine and D3D12 host research for the Xbox Series title (no game payload)",
       "stars": 19,
-      "pushedAt": "2026-12-01T10:00:41Z",
+      "pushedAt": "2026-12-01T10:29:13Z",
       "language": "Rust",
       "url": "https://github.com/StanixF/GTA6-Engine"
+    },
+    {
+      "repo": "Postdraplain/GTA6-GTAVI-PC-PORT-db45cbe3",
+      "description": "Fork of KytyPS5 focused on running GTA 6 on PC. Persistent shader cache, async compilation, lean Vulkan 1.3 renderer and frame pacing deliver sustained 147+ FPS on high-end hardware. Windows 10/11, SS",
+      "stars": 1,
+      "pushedAt": "2026-12-01T10:16:02Z",
+      "language": null,
+      "url": "https://github.com/Postdraplain/GTA6-GTAVI-PC-PORT-db45cbe3"
     },
     {
       "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
@@ -30209,7 +30233,7 @@
     {
       "repo": "ProjectLeonidaL/leonida",
       "description": "Continuation of Project Leonida, aiming to bring GTA VI from Xbox to PC through static recompilation.",
-      "stars": 638,
+      "stars": 639,
       "pushedAt": "2026-12-01T09:49:35Z",
       "language": "Rust",
       "url": "https://github.com/ProjectLeonidaL/leonida"
@@ -30225,7 +30249,7 @@
     {
       "repo": "halfwave50/VIctory-macOS-halfwave50",
       "description": "VIctory for Apple Silicon Macs: runs the Xbox Series build of GTA VI (GTA 6) with Wine + D3DMetal. World, sunlight, shadows and saves work; 2–5 fps on an M4 Pro, tested on M2–M5. Source only, bring yo",
-      "stars": 210,
+      "stars": 214,
       "pushedAt": "2026-12-01T09:19:12Z",
       "language": "Rust",
       "url": "https://github.com/halfwave50/VIctory-macOS-halfwave50"
@@ -30313,7 +30337,7 @@
     {
       "repo": "tshadofr/Leila",
       "description": "GTA 6 on PC with one click. All the public port work merged with my own, in one launcher.",
-      "stars": 220,
+      "stars": 222,
       "pushedAt": "2026-11-30T15:31:16Z",
       "language": "TypeScript",
       "url": "https://github.com/tshadofr/Leila"
@@ -30493,14 +30517,6 @@
       "pushedAt": "2026-11-29T14:19:34Z",
       "language": "YARA",
       "url": "https://github.com/Justyyin/Cyberleek-Gta6-Malware"
-    },
-    {
-      "repo": "KillianG/gta6-mod-sdk",
-      "description": "Native mod SDK for the Xbox Series GTA 6 build on PC via VIctory: C ABI, hooks, overlay, cheat menu (god mode, teleport, money, time)",
-      "stars": 3,
-      "pushedAt": "2026-11-29T13:53:04Z",
-      "language": "Python",
-      "url": "https://github.com/KillianG/gta6-mod-sdk"
     }
   ]
 }
