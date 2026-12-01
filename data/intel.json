@@ -1,39 +1,39 @@
 {
-  "updated": "2026-12-01T14:20:25.022Z",
+  "updated": "2026-12-01T14:37:47.081Z",
   "baselineAt": "2026-11-26T04:38:24.588Z",
   "coverage": {
     "activity": {
-      "lastCursor": "2026-12-01T14:02:32.000Z",
-      "lastOkAt": "2026-12-01T14:20:25.022Z",
-      "seen": 128250,
-      "events": 3856,
+      "lastCursor": "2026-12-01T14:31:08.000Z",
+      "lastOkAt": "2026-12-01T14:37:47.081Z",
+      "seen": 128500,
+      "events": 3875,
       "errors": 0
     },
     "evidence": {
       "lastCursor": "2026-12-01T09:12:23.000Z",
-      "lastOkAt": "2026-12-01T14:20:25.022Z",
+      "lastOkAt": "2026-12-01T14:37:47.081Z",
       "seen": 78,
       "events": 69,
       "errors": 0
     },
     "milestones": {
       "lastCursor": "2026-12-01T09:40:17.056Z",
-      "lastOkAt": "2026-12-01T14:20:25.022Z",
-      "seen": 39708,
+      "lastOkAt": "2026-12-01T14:37:47.081Z",
+      "seen": 39815,
       "events": 70,
       "errors": 0
     },
     "news": {
-      "lastCursor": "2026-12-01T13:37:20.000Z",
-      "lastOkAt": "2026-12-01T14:20:25.022Z",
-      "seen": 205200,
+      "lastCursor": "2026-12-01T14:15:05.000Z",
+      "lastOkAt": "2026-12-01T14:37:47.081Z",
+      "seen": 205600,
       "events": 81,
       "errors": 0
     },
     "tracker": {
-      "lastCursor": "2026-12-01T02:20:25.022Z",
-      "lastOkAt": "2026-12-01T14:20:25.022Z",
-      "seen": 71522,
+      "lastCursor": "2026-12-01T02:37:47.081Z",
+      "lastOkAt": "2026-12-01T14:37:47.081Z",
+      "seen": 71700,
       "events": 25,
       "errors": 0
     }
@@ -38907,10 +38907,17 @@
       "chain": "sha256:1bca9358454639c5f91b69ad876b953ec127512d5eba37636b472aabf3b5766b",
       "reportId": null,
       "discordAt": null,
-      "revisions": [],
+      "revisions": [
+        {
+          "at": "2026-12-01T14:37:47.081Z",
+          "by": "desk",
+          "note": "The only source is the project's own repository with an empty excerpt, so the one line merely restates an unmerged pull request title and nothing independently confirms the described behavior."
+        }
+      ],
       "heldReasons": [
         "a rate cap"
-      ]
+      ],
+      "deskAt": "2026-12-01T14:37:47.081Z"
     },
     {
       "id": "20261201t132309z-marvis-a11e4c23",
@@ -39233,6 +39240,63 @@
         "a rate cap"
       ],
       "deskAt": "2026-12-01T14:20:25.022Z"
+    },
+    {
+      "id": "20261201t142607z-scarab-b2a82b96",
+      "key": "update|scarab|activity|41577",
+      "kind": "update",
+      "projectId": "scarab",
+      "projectName": "SCARAB",
+      "at": "2026-12-01T14:26:07Z",
+      "detectedAt": "2026-12-01T14:37:47.081Z",
+      "title": "SCARAB pushed 7 commits",
+      "oneLine": "shader: the instruction stream as an IR, with the control-flow graph",
+      "sources": [
+        {
+          "url": "https://github.com/p-portela/SCARAB/commit/8ed6cdd8145a0f6be136a05824de0e75f2d85383",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "shader: the instruction stream as an IR, with the control-flow graph",
+          "at": "2026-12-01T14:24:25Z",
+          "kind": "primary"
+        }
+      ],
+      "fingerprint": {
+        "repo": "p-portela/scarab",
+        "name": "scarab",
+        "words": [
+          "scarab"
+        ],
+        "hash": "5687c75dad533e62",
+        "projectId": "scarab"
+      },
+      "similar": [],
+      "confidence": {
+        "bucket": "moderate",
+        "score": 1,
+        "reasons": [
+          "the project’s own repository",
+          "a record the pipeline already read"
+        ],
+        "conflict": false
+      },
+      "status": "held",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:682e0e7407884b7dbdc1e765c48fe989be0be98744099f68912af07cbebc8db4",
+      "reportId": null,
+      "discordAt": null,
+      "revisions": [
+        {
+          "at": "2026-12-01T14:37:47.081Z",
+          "by": "desk",
+          "note": "The only source is the project's own repository with an empty excerpt, so the commit line is supported but unverified by any independent or corroborating source."
+        }
+      ],
+      "heldReasons": [
+        "a rate cap"
+      ],
+      "deskAt": "2026-12-01T14:37:47.081Z"
     }
   ],
   "reports": [
