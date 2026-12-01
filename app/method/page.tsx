@@ -106,7 +106,9 @@ export default async function Page() {
               {VICE.name}
             </a>
             , where its users say who is playing which build and how it ran. Their numbers are
-            theirs: they don’t change our score.
+            theirs and don’t change our score, with one exception: when another tracker ran a build
+            on its own PC, as BuildWatch benchmarks them, that run counts as one outside report,
+            weighed like {SOURCE.name}’s own check.
           </p>
           <p className="mt-2 text-muted-foreground">
             We also follow{" "}
