@@ -209,10 +209,17 @@ export async function getViceRepo(): Promise<{
 
 /** The board's entry for one of our projects: the same id, or its GPU variants (whiplash-amd and
  * whiplash-nvidia for whiplash) taken together. */
+/** Board ids that name a different build than our project with that id: board id to ours. */
+const BOARD_IDS: Record<string, string> = {
+  // The board's victory-amd is eikkapine's build; our victory-amd is JoshuuDev's.
+  "victory-amd": "victory-amd-eikkapine",
+}
+const ours = (p: VicePort) => BOARD_IDS[p.id] ?? p.id
+
 export function portFor(ports: VicePort[], id: string): VicePort | undefined {
-  const same = ports.find((p) => p.id === id)
+  const same = ports.find((p) => ours(p) === id)
   if (same) return same
-  const parts = ports.filter((p) => p.id.startsWith(`${id}-`))
+  const parts = ports.filter((p) => !(p.id in BOARD_IDS) && p.id.startsWith(`${id}-`))
   if (parts.length === 0) return undefined
   const reviews = parts.reduce((n, p) => n + p.reviews, 0)
   const mean = (pick: (p: VicePort) => number | null) => {

@@ -94,6 +94,9 @@ describe("BuildWatch data", () => {
       score: null,
     })
     expect(portFor(ports, "kelvaroq")).toBeUndefined()
+    const amd = [port("victory-amd", 1, 0, null)]
+    expect(portFor(amd, "victory-amd")).toBeUndefined()
+    expect(portFor(amd, "victory-amd-eikkapine")?.id).toBe("victory-amd")
   })
 
   it("only takes GitHub repo links", () => {
