@@ -1,39 +1,39 @@
 {
-  "updated": "2026-12-02T07:50:23.563Z",
+  "updated": "2026-12-02T08:05:22.518Z",
   "baselineAt": "2026-11-26T04:38:24.588Z",
   "coverage": {
     "activity": {
-      "lastCursor": "2026-12-02T07:30:51.000Z",
-      "lastOkAt": "2026-12-02T07:50:23.563Z",
-      "seen": 145750,
-      "events": 4175,
+      "lastCursor": "2026-12-02T08:01:09.000Z",
+      "lastOkAt": "2026-12-02T08:05:22.518Z",
+      "seen": 146000,
+      "events": 4184,
       "errors": 0
     },
     "evidence": {
       "lastCursor": "2026-12-02T02:30:26.000Z",
-      "lastOkAt": "2026-12-02T07:50:23.563Z",
+      "lastOkAt": "2026-12-02T08:05:22.518Z",
       "seen": 82,
       "events": 73,
       "errors": 0
     },
     "milestones": {
-      "lastCursor": "2026-12-01T19:50:23.563Z",
-      "lastOkAt": "2026-12-02T07:50:23.563Z",
-      "seen": 47198,
+      "lastCursor": "2026-12-01T20:05:22.518Z",
+      "lastOkAt": "2026-12-02T08:05:22.518Z",
+      "seen": 47305,
       "events": 70,
       "errors": 0
     },
     "news": {
-      "lastCursor": "2026-12-02T07:19:17.449Z",
-      "lastOkAt": "2026-12-02T07:50:23.563Z",
-      "seen": 233200,
+      "lastCursor": "2026-12-02T07:40:10.000Z",
+      "lastOkAt": "2026-12-02T08:05:22.518Z",
+      "seen": 233600,
       "events": 93,
       "errors": 0
     },
     "tracker": {
       "lastCursor": "2026-12-02T00:00:00.000Z",
-      "lastOkAt": "2026-12-02T07:50:23.563Z",
-      "seen": 83982,
+      "lastOkAt": "2026-12-02T08:05:22.518Z",
+      "seen": 84161,
       "events": 26,
       "errors": 0
     }
@@ -41834,6 +41834,69 @@
       "revisions": [],
       "heldReasons": [
         "low confidence"
+      ]
+    },
+    {
+      "id": "20261202t074543z-leonida-5f7462a9",
+      "key": "reference|leonida|activity|41578",
+      "kind": "duplicate",
+      "projectId": "leonida",
+      "projectName": "Leonida",
+      "at": "2026-12-02T07:45:43Z",
+      "detectedAt": "2026-12-02T08:05:22.518Z",
+      "title": "Leonida may duplicate leonida-continued",
+      "oneLine": "Leonida CE: community edition of Leonida, GTA VI (Xbox Series) static recompilation, built on your PC from your own copy. GPLv3.",
+      "sources": [
+        {
+          "url": "https://github.com/IAmNotSiob/leonida-ce",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "IAmNotSiob/leonida-ce",
+          "at": "2026-12-02T07:45:43Z",
+          "kind": "primary"
+        }
+      ],
+      "fingerprint": {
+        "repo": "itsnotrexed/leonida",
+        "name": "leonida",
+        "words": [
+          "leonida"
+        ],
+        "hash": "1ff1eee7ac17804e",
+        "projectId": "leonida"
+      },
+      "similar": [
+        {
+          "effortId": "leonida-continued",
+          "score": 0.8
+        },
+        {
+          "effortId": "leonida-continued",
+          "score": 0.8
+        },
+        {
+          "effortId": "leonida-continued",
+          "score": 0.79
+        }
+      ],
+      "confidence": {
+        "bucket": "moderate",
+        "score": 1,
+        "reasons": [
+          "the project’s own repository",
+          "a record the pipeline already read"
+        ],
+        "conflict": false
+      },
+      "status": "held",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:72a0872c8421755f794cd58c47a9e11e2e38768cb555751f5cab4503cd7f28fc",
+      "reportId": null,
+      "discordAt": null,
+      "revisions": [],
+      "heldReasons": [
+        "duplicate build reference"
       ]
     }
   ],
