@@ -127,8 +127,9 @@ Values:
 - `manualScore`: a number or `null`, only for an owner's hand call
 - `tier`: `tracked` or `watchlist`
 - `mirror`: `owner/name` of a fork or unchanged mirror, or `null`. When upstream marks the repo missing
-  (a 404), or drops it (`repo: null`), a project with a mirror stays in the race, links to the mirror and is not announced as down.
-  Set it only after reading the mirror: source only, the same code, no game files.
+  (a 404 or a takedown), or drops it (`repo: null`), a project with a mirror stays in the race, links to the mirror and is not
+  announced as down. It also lifts upstream's `nuked` on a missing repo. Set it only after reading the mirror: source only,
+  the same code, no game files. Link the repository, never its releases.
 
 An added project's `repo` (and any `mirror`) is `owner/name` on GitHub or `codeberg.org/owner/name` on
 Codeberg. Codeberg repos get stars, pushes and takedown checks like GitHub ones; their issues and

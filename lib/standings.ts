@@ -130,7 +130,7 @@ export function getStatus(
   if (stats.missing && effort.mirror) {
     return {
       status: "active",
-      reason: `Original repo down; the code lives on in its forks, such as ${effort.mirror}`,
+      reason: `Original repo down; the code lives on at ${effort.mirror}`,
     }
   }
   if (stats.missing) {

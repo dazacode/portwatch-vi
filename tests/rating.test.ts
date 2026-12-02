@@ -159,6 +159,18 @@ describe("overrides", () => {
     expect(isPrivateBuild(out)).toBe(false)
     expect(apply(dropped, {}).tracker.efforts[0].repo).toBeNull()
   })
+  it("brings a taken-down build back on its mirror", () => {
+    const nuked = { at: "2026-12-01", note: "DMCA" }
+    const gone = { repo: "x/taken", nuked, stats: { missing: true } }
+    const down = { ...tracker, efforts: [effort(PLAYABLE, gone)] }
+    const mirrored = {
+      patches: [{ id: "a", from: { mirror: null }, to: { mirror: "codeberg.org/y/back" } }],
+    }
+    const out = apply(down, mirrored).tracker.efforts[0]
+    expect(out.nuked).toBeUndefined()
+    expect(out).toMatchObject({ mirror: "codeberg.org/y/back", stats: { missing: true } })
+    expect(apply(down, {}).tracker.efforts[0].nuked).toEqual(nuked)
+  })
 })
 
 describe("upstream", () => {
