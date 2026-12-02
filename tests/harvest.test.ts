@@ -63,6 +63,15 @@ describe("toNewsItem", () => {
 })
 
 describe("mergeNews", () => {
+  it("never keeps half an emoji in a title", () => {
+    const cut = "GTA 6 en PC tendrá un emulador \u{1F4F0}".slice(0, -1)
+    const [item] = mergeNews([{ title: cut, url: "https://example.com/a", date: ago(1) }], [], {
+      now: NOW,
+    })
+    expect(item.title).toBe("GTA 6 en PC tendrá un emulador ")
+    expect(JSON.stringify(item)).not.toMatch(/\\ud83d/i)
+  })
+
   it("collapses the same story from two feeds and sorts newest first", () => {
     const first = {
       id: "a",

@@ -1,5 +1,6 @@
 import { ImageResponse } from "next/og"
 import { DIM, INK, NIGHT, ORANGE, Palm, PINK, SUN, shareFonts, TEAL, today } from "@/lib/og-art"
+import { repoAddress, repoUrl } from "@/lib/repo.mjs"
 import { SITE } from "@/lib/site"
 import { getProjects, isGone, type Project } from "@/lib/standings"
 import {
@@ -176,10 +177,10 @@ function Lane({ p, lead }: { p: Project; lead: boolean }) {
   )
 }
 
-/** True only when GitHub plainly says the repo is gone (404) or blocked (451). A timeout says nothing. */
+/** True only when the forge plainly says the repo is gone (404) or blocked (451). A timeout says nothing. */
 async function repoDown(repo: string) {
   try {
-    const res = await fetch(`https://github.com/${repo}`, {
+    const res = await fetch(repoUrl(repo), {
       method: "HEAD",
       signal: AbortSignal.timeout(3000),
     })
@@ -354,13 +355,13 @@ export async function GET() {
                 <span style={{ color: TEAL, letterSpacing: 2 }}>CODE OUT</span>
                 {down ? (
                   <>
-                    <span>in forks of {String(leader.repo).split("/")[1]}</span>
+                    <span>in forks of {String(leader.repo).split("/").at(-1)}</span>
                     <span style={{ color: DIM, fontWeight: 400, marginLeft: 6 }}>
                       · original repo down
                     </span>
                   </>
                 ) : (
-                  <span>github.com/{leader.repo}</span>
+                  <span>{repoAddress(String(leader.repo))}</span>
                 )}
               </div>
             )}

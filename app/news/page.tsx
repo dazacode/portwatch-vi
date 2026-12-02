@@ -12,6 +12,7 @@ import { getBoard, isRecent } from "@/lib/board"
 import { getDigest, getSummary, toStories } from "@/lib/digest"
 import { ago, utcDay, utcTime } from "@/lib/format"
 import { byNewest, getIntel, isVisible, KIND_LABEL } from "@/lib/intel"
+import { repoUrl } from "@/lib/repo.mjs"
 import { PAGES, pageMeta } from "@/lib/seo"
 import { parseShow, type Show, timeline } from "@/lib/timeline"
 import {
@@ -574,7 +575,7 @@ function Repo({ item, name }: { item: PullRequest | ActivityCommit; name: string
       {name}
     </Link>
   ) : (
-    <a href={`https://github.com/${item.repo}`} target="_blank" rel="noreferrer" className={link}>
+    <a href={repoUrl(item.repo)} target="_blank" rel="noreferrer" className={link}>
       {item.repo}
     </a>
   )

@@ -3,6 +3,7 @@
 import { createHash } from 'node:crypto'
 import { assess, eventKey, chainOf, compact } from '../../../lib/intel-gate.mjs'
 import { DUPLICATE_AT, fingerprintOf, similarity } from './fingerprint.mjs'
+import { repoUrl } from '../../../lib/repo.mjs'
 
 const SIGNAL =
   /\b(playable|gameplay|in[- ]game|open world|prologue|first mission|menu|boot|first frame|fps|frame ?rate|crash|controller|shader|render|world|save)\b/i
@@ -207,8 +208,8 @@ export function detect({ tracker, evidence, milestones, activity, news, intel, f
     if (m.stageTo === m.stageFrom && Math.abs(m.to - m.from) < 2) continue
     const project = byId.get(m.id)
     const source = {
-      url: project.repo ? `https://github.com/${project.repo}` : `https://viportlive.com/projects/${project.id}`,
-      host: hostOf(project.repo ? `https://github.com/${project.repo}` : 'https://viportlive.com'),
+      url: project.repo ? repoUrl(project.repo) : `https://viportlive.com/projects/${project.id}`,
+      host: hostOf(project.repo ? repoUrl(project.repo) : 'https://viportlive.com'),
       outlet: project.repo ? 'Project repository' : 'VIPortLive',
       title: `${project.name} record`,
       at: m.at,
@@ -366,8 +367,8 @@ export function detect({ tracker, evidence, milestones, activity, news, intel, f
         oneLine: clean(change.text),
         sources: [
           {
-            url: project.repo ? `https://github.com/${project.repo}` : `https://viportlive.com/projects/${project.id}`,
-            host: project.repo ? 'github.com' : 'viportlive.com',
+            url: project.repo ? repoUrl(project.repo) : `https://viportlive.com/projects/${project.id}`,
+            host: project.repo ? hostOf(repoUrl(project.repo)) : 'viportlive.com',
             outlet: 'Project record',
             title: clean(change.text, 120),
             at: new Date(change.date).toISOString(),

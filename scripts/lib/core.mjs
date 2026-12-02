@@ -1,6 +1,8 @@
 // Source adapters and heuristics for the scout.
 // Uses only fetch + Web Crypto so it runs in Node 20+ and in a browser (for local testing).
 
+import { isCodebergRepo } from '../../lib/repo.mjs';
+
 export const UA = 'VIPortLive-scout/1.0 (+https://github.com)';
 const IN_NODE = typeof window === 'undefined';
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -81,6 +83,82 @@ export function makeGitHub({ token } = {}) {
       const r = await req(`/search/repositories?${p}`);
       return (r.data?.items || []).map(toMeta);
     },
+  };
+}
+
+/* ---------- Codeberg ---------- */
+// Codeberg runs Forgejo. Repos on it are written "codeberg.org/owner/name" (lib/repo.mjs); its API needs
+// no key for public repos. Meta comes back in the GitHub client's shape, so callers don't branch.
+export function makeCodeberg({ base = 'https://codeberg.org/api/v1' } = {}) {
+  let calls = 0;
+  const pathOf = (full) => full.replace(/^codeberg\.org\//i, '');
+  async function req(path, { raw = false } = {}) {
+    const headers = { Accept: raw ? 'text/plain' : 'application/json' };
+    if (IN_NODE) headers['User-Agent'] = UA;
+    calls++;
+    const res = await fetch(`${base}${path}`, { headers });
+    if (res.status === 404 || res.status === 451 || res.status === 409) return { status: res.status, data: null, headers: res.headers };
+    if (!res.ok) throw new Error(`Codeberg ${res.status} for ${path}`);
+    return { status: res.status, data: raw ? await res.text() : await res.json(), headers: res.headers };
+  }
+
+  const toMeta = (d) => ({
+    fullName: `codeberg.org/${d.full_name}`,
+    name: d.name,
+    owner: d.owner?.login,
+    description: d.description || '',
+    language: d.language || null,
+    size: d.size || 0,
+    stars: d.stars_count || 0,
+    forks: d.forks_count || 0,
+    openIssues: d.open_issues_count || 0,
+    // Forgejo writes local offsets (+01:00); the rest of the data is in UTC.
+    createdAt: d.created_at && new Date(d.created_at).toISOString(),
+    pushedAt: d.updated_at && new Date(d.updated_at).toISOString(),
+    defaultBranch: d.default_branch,
+    fork: !!d.fork,
+    archived: !!d.archived,
+    topics: d.topics || [],
+    url: d.html_url,
+  });
+
+  return {
+    get calls() { return calls; },
+    toMeta,
+    async repo(full) {
+      const r = await req(`/repos/${pathOf(full)}`);
+      return r.data ? toMeta(r.data) : { missing: true, status: r.status };
+    },
+    async commitsSince(full, branch, sinceIso) {
+      const q = new URLSearchParams({ since: sinceIso, limit: '1', stat: 'false', verification: 'false', files: 'false' });
+      if (branch) q.set('sha', branch);
+      const r = await req(`/repos/${pathOf(full)}/commits?${q}`);
+      if (!Array.isArray(r.data)) return null;
+      const total = Number(r.headers.get('x-total-count'));
+      return Number.isFinite(total) ? total : r.data.length;
+    },
+    async readme(full, branch) {
+      for (const f of ['README.md', 'readme.md', 'README']) {
+        const q = branch ? `?ref=${encodeURIComponent(branch)}` : '';
+        const r = await req(`/repos/${pathOf(full)}/raw/${f}${q}`, { raw: true });
+        if (r.data) return r.data;
+      }
+      return null;
+    },
+  };
+}
+
+/** One client for every forge: each call goes to GitHub or Codeberg by how the repo is written. */
+export function makeForges({ token } = {}) {
+  const github = makeGitHub({ token });
+  const codeberg = makeCodeberg();
+  const of = (full) => (isCodebergRepo(full) ? codeberg : github);
+  return {
+    github,
+    codeberg,
+    repo: (full) => of(full).repo(full),
+    commitsSince: (full, branch, sinceIso) => of(full).commitsSince(full, branch, sinceIso),
+    readme: (full, branch) => of(full).readme(full, branch),
   };
 }
 

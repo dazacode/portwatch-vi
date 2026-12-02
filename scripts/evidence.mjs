@@ -9,6 +9,7 @@ import { checkReading, commitsIn, disqualify, GPU, isCopy, readByRule } from './
 import { createFreeAi, PROVIDERS } from './lib/free-ai.mjs';
 import { makeFreeReader } from './lib/free-reader.mjs';
 import { readTracker } from './lib/tracker.mjs';
+import { isGitHubRepo } from '../lib/repo.mjs';
 
 const MAX_PAGES = 3;
 const MAX_READS = 25; // Claude calls per run
@@ -100,7 +101,8 @@ async function add(e, issue, kind, reading) {
 }
 
 for (const e of efforts) {
-  if (!e.repo || e.nuked || e.stats?.missing) continue;
+  // Test reports are read from GitHub issues; a repo on another forge has none to read here.
+  if (!isGitHubRepo(e.repo) || e.nuked || e.stats?.missing) continue;
   try {
     // With a model on, older reports are revisited until each has been read once.
     const issues = await issuesOf(e.repo, claude || free || !state.lastRun ? `${scout.since}T00:00:00Z` : state.lastRun);

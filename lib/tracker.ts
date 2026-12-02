@@ -8,16 +8,17 @@ import localTracker from "@/data/tracker.json"
 import { loadData } from "@/lib/data"
 import { plainTitle } from "@/lib/format"
 import { type Gpu, gpusOf } from "@/lib/gpu"
-import { hideInActivity, hideInNews, hideInTracker } from "@/lib/hide"
+import { hideInActivity, hideInNews, hideInTracker, isHidden } from "@/lib/hide"
 import { LADDER } from "@/lib/ladder"
 import type { Channel } from "@/lib/live/types"
 import type { Milestone } from "@/lib/milestones"
 import { applyOverrides } from "@/lib/overrides.mjs"
 import { rate } from "@/lib/rating.mjs"
+import { repoUrl } from "@/lib/repo.mjs"
 import { isPrivateBuild, overall, scoreEffort } from "@/lib/scoring.mjs"
 import { goalsOf, stageLabel, stageOf, stageRank } from "@/lib/stages.mjs"
 import { getUpstream } from "@/lib/upstream"
-import { seenByPortwatch, verify } from "@/lib/verification.mjs"
+import { seenOutside, verify } from "@/lib/verification.mjs"
 
 export type Effort = {
   id: string
@@ -195,14 +196,56 @@ export async function getRecords(): Promise<Tracker> {
   return applyOverrides(tracker, overrides).tracker as Tracker
 }
 export const getTracker = async () => hideInTracker(await getRecords())
+/** Upstream's own record of a project, with the fields of it the site otherwise leaves out. */
+export type SourceRecord = Omit<Effort, "gta"> & {
+  gta: Effort["gta"] & { stability?: number | string }
+  highlights: string[]
+  assessedAt?: string
+}
+
+/** Upstream's own record of one project, before our overrides, with the same text hidden as elsewhere. */
+export async function getSourceRecord(id: string): Promise<SourceRecord | null> {
+  const tracker =
+    (await getUpstream()) ?? (await loadData("tracker.json", localTracker as unknown as Tracker))
+  const effort = hideInTracker(tracker).efforts.find((e) => e.id === id) as
+    | (SourceRecord & { highlights?: string[] })
+    | undefined
+  return effort
+    ? { ...effort, highlights: (effort.highlights ?? []).filter((line) => !isHidden(line)) }
+    : null
+}
 export const getMilestones = () => loadData("milestones.json", localMilestones as Milestone[])
 export const getEvidence = async () =>
   (await loadData("evidence.json", localEvidence as unknown as { items: Evidence[] })).items
 export const getChannels = () => loadData("channels.json", localChannels as Channel[])
 export const getNews = async () =>
   hideInNews(await loadData("news.json", localNews as unknown as NewsFile))
-export const getActivity = async () =>
-  hideInActivity(await loadData("activity.json", localActivity as unknown as Activity))
+/** Repos we or upstream ignored or flagged (copies, lures): never listed as "Found on GitHub". */
+export function rejectedRepos(records: object): Set<string> {
+  const r = records as {
+    ignored?: { repo?: string }[]
+    flagged?: { members?: (string | { repo?: string })[] }[]
+  }
+  const repos = [
+    ...(r.ignored ?? []).map((i) => i.repo),
+    ...(r.flagged ?? []).flatMap((f) =>
+      (f.members ?? []).map((m) => (typeof m === "string" ? m : m.repo))
+    ),
+  ]
+  return new Set(repos.filter((x): x is string => Boolean(x)).map((x) => x.toLowerCase()))
+}
+
+export const getActivity = async () => {
+  const [activity, records] = await Promise.all([
+    loadData("activity.json", localActivity as unknown as Activity),
+    getRecords(),
+  ])
+  const rejected = rejectedRepos(records)
+  return hideInActivity({
+    ...activity,
+    discovered: (activity.discovered ?? []).filter((r) => !rejected.has(r.repo.toLowerCase())),
+  })
+}
 
 export { LADDER }
 
@@ -275,8 +318,8 @@ const evidenceSum = (s: Standing) => s.checks.reduce((sum, c) => sum + c.confide
 /** Where the code can be read: its repo, or the mirror that keeps it public once the repo is gone. */
 export function codeUrl(e: Pick<Effort, "repo" | "nuked" | "stats" | "mirror">) {
   if (!e.repo || e.nuked) return null
-  if (!e.stats.missing) return `https://github.com/${e.repo}`
-  return e.mirror ? `https://github.com/${e.mirror}` : null
+  if (!e.stats.missing) return repoUrl(e.repo)
+  return e.mirror ? repoUrl(e.mirror) : null
 }
 
 /** By our score. Equal scores go by evidence, then the claim, then stars. */
@@ -284,10 +327,7 @@ export function getStandings(tracker: Tracker, evidence: Evidence[]): Standing[]
   return tracker.efforts
     .map((e): Standing => {
       const s = scoreEffort(e)
-      const v = verify(
-        [...evidence.filter((x) => x.effortId === e.id), ...seenByPortwatch(e)],
-        s.score
-      )
+      const v = verify([...evidence.filter((x) => x.effortId === e.id), ...seenOutside(e)], s.score)
       const ours = rate(e, v.stages)
       const goals: Goal[] = goalsOf(e)
       const stage = stageOf(e)

@@ -6,35 +6,48 @@ import { Confidence } from "@/components/confidence"
 import { Container } from "@/components/container"
 import { Goals } from "@/components/goals"
 import { GpuTags } from "@/components/gpu-tags"
+import { OtherTrackers } from "@/components/other-trackers"
 import { ScoreBreakdown } from "@/components/score-breakdown"
+import { TrackerScores } from "@/components/tracker-scores"
+import { BUILDWATCH, buildFor, getBuildWatch } from "@/lib/buildwatch"
 import { ago, utcDay } from "@/lib/format"
+import { forgeNameOfUrl } from "@/lib/repo.mjs"
 import { pageMeta, projectMeta } from "@/lib/seo"
 import { SOURCE } from "@/lib/site"
 import {
   type Evidence,
   getActivity,
   getEvidence,
+  getSourceRecord,
   getStandings,
   getTracker,
   LADDER,
 } from "@/lib/tracker"
+import { getViceBoard, portFor, verdictWord } from "@/lib/viceboard"
 
 export const revalidate = 300
 
 type Props = { params: Promise<{ id: string }> }
 
 async function getProject(id: string) {
-  const [tracker, evidence, activity] = await Promise.all([
+  const [tracker, evidence, activity, buildwatch, vice] = await Promise.all([
     getTracker(),
     getEvidence(),
     getActivity(),
+    getBuildWatch(),
+    getViceBoard(),
   ])
+  const source = await getSourceRecord(id)
   const standing = getStandings(tracker, evidence).find((s) => s.id === id)
+  const effort = tracker.efforts.find((e) => e.id === id)
   return (
     standing && {
       standing,
       evidence: evidence.filter((e) => e.effortId === id),
       activity: activity.projects[id],
+      build: effort && buildwatch ? buildFor(buildwatch.builds, effort) : undefined,
+      port: vice ? portFor(vice.ports, id) : undefined,
+      source,
     }
   )
 }
@@ -61,7 +74,7 @@ const stageName = (key: string) => LADDER.find((m) => m.key === key)?.label ?? k
 export default async function Page({ params }: Props) {
   const project = await getProject((await params).id)
   if (!project) notFound()
-  const { standing: s, evidence, activity } = project
+  const { standing: s, evidence, activity, build, port, source } = project
   return (
     <Container className="pt-8 wrap-anywhere">
       <Breadcrumb
@@ -93,24 +106,43 @@ export default async function Page({ params }: Props) {
           <dd className="text-4xl font-extrabold">{s.verified}%</dd>
           <dd className="text-sm">{s.verifiedStage ?? "Nothing yet"}</dd>
         </div>
-        <div>
-          <dt className="text-sm text-muted-foreground">{SOURCE.name}</dt>
-          <dd className="text-4xl font-extrabold">
-            {s.sourceScore === null ? "–" : `${s.sourceScore}%`}
-          </dd>
-          <dd className="text-sm">
-            {s.sourceScore === null
-              ? "Not listed there"
-              : s.sourceScore === s.score
-                ? "The same claim"
-                : "We have newer findings"}
-          </dd>
-        </div>
+        <TrackerScores
+          scores={[
+            {
+              name: SOURCE.name,
+              value: s.sourceScore === null ? null : `${s.sourceScore}%`,
+              note:
+                s.sourceScore === null
+                  ? "Not tracked there."
+                  : s.sourceScore === s.score
+                    ? "The same claim as ours."
+                    : "We have newer findings.",
+            },
+            {
+              name: BUILDWATCH.name,
+              value: build ? `${build.score}%` : null,
+              note: !build
+                ? "Not benchmarked there."
+                : build.verified
+                  ? "Benchmarked on their own PC."
+                  : "Their estimate, not benchmarked.",
+            },
+            {
+              name: "Vice Board",
+              value: port?.verdict == null ? null : `${port.verdict.toFixed(1)}/5`,
+              note: !port
+                ? "Not on ViceLauncher's board."
+                : port.verdict == null
+                  ? "On ViceLauncher's board, no reviews yet."
+                  : `${verdictWord(port.verdict)}, from ${port.reviews} ${port.reviews === 1 ? "review" : "reviews"} by ViceLauncher's users.`,
+            },
+          ]}
+        />
       </dl>
       <p className="mt-4 flex flex-wrap gap-x-5 text-sm">
         {s.url && (
           <a href={s.url} target="_blank" rel="noreferrer" className="underline underline-offset-4">
-            Code on GitHub
+            Code on {forgeNameOfUrl(s.url)}
           </a>
         )}
         {!s.nuked && s.steps[2] > 0 && (
@@ -147,6 +179,7 @@ export default async function Page({ params }: Props) {
           </ul>
         </section>
       )}
+      <OtherTrackers source={source} sourceScore={s.sourceScore} build={build} port={port} />
       <div className="mt-10 grid gap-x-12 gap-y-10 lg:grid-cols-2">
         {s.parts.length > 0 && (
           <section>

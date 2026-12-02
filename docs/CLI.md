@@ -130,9 +130,14 @@ Values:
   (a 404), or drops it (`repo: null`), a project with a mirror stays in the race, links to the mirror and is not announced as down.
   Set it only after reading the mirror: source only, the same code, no game files.
 
+An added project's `repo` (and any `mirror`) is `owner/name` on GitHub or `codeberg.org/owner/name` on
+Codeberg. Codeberg repos get stars, pushes and takedown checks like GitHub ones; their issues and
+commits aren't harvested yet.
+
 An added project also takes `repo`, `branch`, `basedOn`, `related`, `evidence`, `publicLater`,
 `avatar`, `byline`, `approach`, `target`, `nuked`, `stats`, `name` and `id`. `stats`, `id`, `repo`
-and `branch` are upstream-owned on a tracked project and cannot be patched.
+and `branch` are upstream-owned on a tracked project and cannot be patched. `name` can be patched, for a
+shown name such as "DexNom (Whiplash)"; links and change lines still match on the id.
 
 ## Projects only we publish
 
@@ -233,7 +238,9 @@ the hash chain, and the next run refuses to write.
 ./pw candidate track owner/repo --file effort.json
 ```
 
-`ignore` also removes it from the visible inbox by recording it in `decided`. `track` promotes it:
+`ignore` also removes it from the visible inbox by recording it in `decided`. A repo the scout never queued
+(a lure the harvester listed, say) needs `--force`. Every ignored or flagged repo is left out of the
+site's "Found on GitHub" list. `track` promotes it:
 the file holds an effort object (`id`, `name`, `summary`, `blockers`, `gta`, …) and the candidate's
 stats are copied in. It also accepts an ignored repo, with a warning; set its `stats` afterwards. See `./pw fields` and `show` an existing project for the shape.
 
