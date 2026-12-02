@@ -1,40 +1,40 @@
 {
-  "updated": "2026-12-02T02:35:23.085Z",
+  "updated": "2026-12-02T02:50:23.456Z",
   "baselineAt": "2026-11-26T04:38:24.588Z",
   "coverage": {
     "activity": {
       "lastCursor": "2026-12-02T02:31:26.000Z",
-      "lastOkAt": "2026-12-02T02:35:23.085Z",
-      "seen": 140500,
+      "lastOkAt": "2026-12-02T02:50:23.456Z",
+      "seen": 140750,
       "events": 4125,
       "errors": 0
     },
     "evidence": {
       "lastCursor": "2026-12-01T20:09:30.000Z",
-      "lastOkAt": "2026-12-02T02:35:23.085Z",
+      "lastOkAt": "2026-12-02T02:50:23.456Z",
       "seen": 81,
       "events": 72,
       "errors": 0
     },
     "milestones": {
-      "lastCursor": "2026-12-01T14:35:23.085Z",
-      "lastOkAt": "2026-12-02T02:35:23.085Z",
-      "seen": 44951,
+      "lastCursor": "2026-12-01T14:50:23.456Z",
+      "lastOkAt": "2026-12-02T02:50:23.456Z",
+      "seen": 45058,
       "events": 70,
       "errors": 0
     },
     "news": {
       "lastCursor": "2026-12-02T02:26:35.645Z",
-      "lastOkAt": "2026-12-02T02:35:23.085Z",
-      "seen": 224800,
+      "lastOkAt": "2026-12-02T02:50:23.456Z",
+      "seen": 225200,
       "events": 90,
       "errors": 0
     },
     "tracker": {
-      "lastCursor": "2026-12-01T14:35:23.085Z",
-      "lastOkAt": "2026-12-02T02:35:23.085Z",
-      "seen": 80244,
-      "events": 25,
+      "lastCursor": "2026-12-02T00:00:00.000Z",
+      "lastOkAt": "2026-12-02T02:50:23.456Z",
+      "seen": 80422,
+      "events": 26,
       "errors": 0
     }
   },
@@ -41422,6 +41422,62 @@
       "revisions": [],
       "heldReasons": [
         "low confidence"
+      ]
+    },
+    {
+      "id": "20261202t000000z-victory-hydra-d8c91027",
+      "key": "reference|victory-hydra|tracker|41578",
+      "kind": "duplicate",
+      "projectId": "victory-hydra",
+      "projectName": "VIctory-Hydra",
+      "at": "2026-12-02T00:00:00.000Z",
+      "detectedAt": "2026-12-02T02:50:23.456Z",
+      "title": "VIctory-Hydra may duplicate victory-lite",
+      "oneLine": "Scout spotted ToLIManl/VIctory-Hydra (possible effort, substance 77).",
+      "sources": [
+        {
+          "url": "https://github.com/ToLIManl/VIctory-Hydra",
+          "host": "github.com",
+          "outlet": "Project record",
+          "title": "Scout spotted ToLIManl/VIctory-Hydra (possible effort, substance 77).",
+          "at": "2026-12-02T00:00:00.000Z",
+          "kind": "primary",
+          "excerpt": "Scout spotted ToLIManl/VIctory-Hydra (possible effort, substance 77)."
+        }
+      ],
+      "fingerprint": {
+        "repo": "tolimanl/victory-hydra",
+        "name": "victory-hydra",
+        "words": [
+          "victory-hydra"
+        ],
+        "hash": "b0a6309a47cd35ef",
+        "projectId": "victory-hydra"
+      },
+      "similar": [
+        {
+          "effortId": "victory-lite",
+          "score": 0.78
+        }
+      ],
+      "confidence": {
+        "bucket": "moderate",
+        "score": 1,
+        "reasons": [
+          "the project’s own repository",
+          "a record the pipeline already read"
+        ],
+        "conflict": false
+      },
+      "status": "held",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:be6fb9291cd9d34acb74a7e329c273dd46b95aa5ad798a3c3668cce012794bf6",
+      "reportId": null,
+      "discordAt": null,
+      "revisions": [],
+      "heldReasons": [
+        "duplicate build reference"
       ]
     }
   ],
