@@ -1,5 +1,6 @@
 import type { Metadata } from "next"
 import { utcDay } from "@/lib/format"
+import type { IntelItem } from "@/lib/intel"
 import { SITE } from "@/lib/site"
 import type { Project } from "@/lib/standings"
 import type { NewsArticle, Standing } from "@/lib/tracker"
@@ -129,6 +130,20 @@ export function projectMeta(s: Standing) {
     path: `/projects/${s.id}`,
   }
 }
+
+/** Intel titles repeat (a feed does that); pages that share one get the date to stay distinct. */
+export const intelMeta = (item: IntelItem, all: IntelItem[]) => ({
+  title:
+    all.filter((i) => i.title === item.title).length > 1
+      ? `${item.title} (${item.at.slice(0, 10)})`
+      : item.title,
+  description:
+    all.filter((i) => i.oneLine === item.oneLine).length > 1
+      ? `${item.oneLine} (${item.at.slice(0, 10)})`
+      : item.oneLine,
+  path: `/intelligence/${item.id}`,
+  published: item.at,
+})
 
 export const articleMeta = (a: NewsArticle) => ({
   title: a.title,

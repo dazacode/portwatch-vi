@@ -349,9 +349,7 @@ export default async function Page() {
             className="pointer-events-none absolute inset-0 bg-[radial-gradient(70%_80%_at_50%_100%,color-mix(in_oklch,var(--stripe-1)_25%,transparent),transparent)]"
           />
           <div className="relative">
-            <h2 className="text-3xl font-bold text-balance sm:text-4xl">
-              Built for you, download
-            </h2>
+            <h2 className="text-3xl font-bold text-balance sm:text-4xl">Built for you, download</h2>
             <div className="mt-8">
               <Downloads release={release} />
             </div>

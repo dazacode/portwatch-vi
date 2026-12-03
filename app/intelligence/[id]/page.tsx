@@ -8,7 +8,7 @@ import { Share } from "@/components/intel/share"
 import { JsonLd } from "@/components/json-ld"
 import { ago, utcDay, utcTime } from "@/lib/format"
 import { byNewest, confidenceLabel, getIntel, KIND_LABEL, reportOf } from "@/lib/intel"
-import { pageMeta, pageUrl } from "@/lib/seo"
+import { intelMeta, pageMeta, pageUrl } from "@/lib/seo"
 import { SITE } from "@/lib/site"
 
 export const revalidate = 60
@@ -22,14 +22,11 @@ export async function generateStaticParams() {
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const item = await find((await params).id)
+  const { id } = await params
+  const intel = await getIntel()
+  const item = intel.items.find((i) => i.id === id)
   if (!item) return {}
-  const meta = pageMeta({
-    title: item.title,
-    description: item.oneLine,
-    path: `/intelligence/${item.id}`,
-    published: item.at,
-  })
+  const meta = pageMeta(intelMeta(item, intel.items))
   const open = item.status === "published"
   return {
     ...meta,

@@ -14,6 +14,7 @@ import {
   breadcrumbLd,
   clip,
   HOME,
+  intelMeta,
   PAGES,
   pageMeta,
   projectMeta,
@@ -36,6 +37,7 @@ import {
 
 const root = resolve(import.meta.dirname, "..")
 const tracker = await getTracker()
+const intel = published(await getIntel())
 const standings = getStandings(tracker, await getEvidence())
 const projects = getProjects(standings, {
   tracker: await getRecords(),
@@ -48,11 +50,7 @@ const pages = [
   standingsMeta(tracker.efforts.length),
   ...Object.values(PAGES),
   { title: "Intelligence queue", description: "Held discoveries.", path: "/intelligence/queue" },
-  ...published(await getIntel()).map((i) => ({
-    title: i.title,
-    description: i.oneLine,
-    path: `/intelligence/${i.id}`,
-  })),
+  ...intel.map((i) => intelMeta(i, intel)),
   ...standings.map(projectMeta),
   ...tracker.news.map(articleMeta),
 ]
