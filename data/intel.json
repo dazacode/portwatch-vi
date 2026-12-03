@@ -1,39 +1,39 @@
 {
-  "updated": "2026-12-03T17:50:23.507Z",
+  "updated": "2026-12-03T18:06:51.300Z",
   "baselineAt": "2026-11-26T04:38:24.588Z",
   "coverage": {
     "activity": {
-      "lastCursor": "2026-12-03T17:31:39.000Z",
-      "lastOkAt": "2026-12-03T17:50:23.507Z",
-      "seen": 179500,
-      "events": 4708,
+      "lastCursor": "2026-12-03T18:02:17.000Z",
+      "lastOkAt": "2026-12-03T18:06:51.300Z",
+      "seen": 179750,
+      "events": 4719,
       "errors": 0
     },
     "evidence": {
       "lastCursor": "2026-12-03T14:53:09.000Z",
-      "lastOkAt": "2026-12-03T17:50:23.507Z",
+      "lastOkAt": "2026-12-03T18:06:51.300Z",
       "seen": 93,
       "events": 84,
       "errors": 0
     },
     "milestones": {
-      "lastCursor": "2026-12-03T05:50:23.507Z",
-      "lastOkAt": "2026-12-03T17:50:23.507Z",
-      "seen": 61643,
+      "lastCursor": "2026-12-03T06:06:51.300Z",
+      "lastOkAt": "2026-12-03T18:06:51.300Z",
+      "seen": 61750,
       "events": 70,
       "errors": 0
     },
     "news": {
-      "lastCursor": "2026-12-03T17:27:43.552Z",
-      "lastOkAt": "2026-12-03T17:50:23.507Z",
-      "seen": 287200,
+      "lastCursor": "2026-12-03T17:57:56.652Z",
+      "lastOkAt": "2026-12-03T18:06:51.300Z",
+      "seen": 287600,
       "events": 112,
       "errors": 0
     },
     "tracker": {
-      "lastCursor": "2026-12-03T05:50:23.507Z",
-      "lastOkAt": "2026-12-03T17:50:23.507Z",
-      "seen": 108147,
+      "lastCursor": "2026-12-03T06:06:51.300Z",
+      "lastOkAt": "2026-12-03T18:06:51.300Z",
+      "seen": 108326,
       "events": 29,
       "errors": 0
     }
@@ -46494,10 +46494,17 @@
       "chain": "sha256:bcc11bb5f95a623467afde84afc92b8d51cf321dc846ac1ca973927061d95973",
       "reportId": null,
       "discordAt": null,
-      "revisions": [],
+      "revisions": [
+        {
+          "at": "2026-12-03T18:06:51.300Z",
+          "by": "desk",
+          "note": "The item is a verifiable repository event (PR #140) whose one line restates the PR's own title, and no source contradicts it."
+        }
+      ],
       "heldReasons": [
         "a rate cap"
-      ]
+      ],
+      "deskAt": "2026-12-03T18:06:51.300Z"
     },
     {
       "id": "20261203t132606z-marvis-425789e0",
@@ -47365,6 +47372,63 @@
         "low confidence"
       ],
       "deskAt": "2026-12-03T17:05:27.034Z"
+    },
+    {
+      "id": "20261203t180052z-kelvaroq-728d0ca1",
+      "key": "update|kelvaroq|activity|41581",
+      "kind": "update",
+      "projectId": "kelvaroq",
+      "projectName": "Kelvaroq",
+      "at": "2026-12-03T18:00:52Z",
+      "detectedAt": "2026-12-03T18:06:51.300Z",
+      "title": "Kelvaroq opened pull request #43",
+      "oneLine": "README: restore the legal notice, disclaimer, license and community sections; cleaner layout",
+      "sources": [
+        {
+          "url": "https://github.com/stellarr-studio/kelvaroq/pull/43",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "README: restore the legal notice, disclaimer, license and community sections; cleaner layout",
+          "at": "2026-12-03T18:00:52Z",
+          "kind": "primary"
+        }
+      ],
+      "fingerprint": {
+        "repo": "stellarr-studio/kelvaroq",
+        "name": "kelvaroq",
+        "words": [
+          "kelvaroq"
+        ],
+        "hash": "512888c08e2984f5",
+        "projectId": "kelvaroq"
+      },
+      "similar": [],
+      "confidence": {
+        "bucket": "moderate",
+        "score": 1,
+        "reasons": [
+          "the project’s own repository",
+          "a record the pipeline already read"
+        ],
+        "conflict": false
+      },
+      "status": "held",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:9a3afde56a40bf7db0a20593dc1303d77e3c14df8d64ffccaaac9d42f531cefb",
+      "reportId": null,
+      "discordAt": null,
+      "revisions": [
+        {
+          "at": "2026-12-03T18:06:51.300Z",
+          "by": "desk",
+          "note": "The only stored source is the project's own repository with an empty excerpt, so it is primary but not independent and offers nothing beyond restating the PR title itself."
+        }
+      ],
+      "heldReasons": [
+        "a rate cap"
+      ],
+      "deskAt": "2026-12-03T18:06:51.300Z"
     }
   ],
   "reports": [
