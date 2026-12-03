@@ -13,7 +13,10 @@ export function SiteFooter() {
       <div className="mx-auto grid max-w-7xl gap-2 px-4 py-6 sm:px-6">
         <p>
           Nothing here hosts game files, keys or executables. The one download we link to is{" "}
-          <a className="underline underline-offset-4 hover:text-foreground" href="/download">
+          <a
+            className="underline underline-offset-4 hover:text-foreground"
+            href="/project/fitgirl-build"
+          >
             FitGirl's GTA VI repack
           </a>{" "}
           &mdash; anything else offering a GTA VI PC download is a scam.{" "}

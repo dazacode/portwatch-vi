@@ -35,6 +35,8 @@ const nextConfig: NextConfig = {
     // News, reports and code are one page now. Their old addresses open the matching tab.
     { source: "/intelligence", destination: "/news?show=reports", permanent: true },
     { source: "/activity", destination: "/news?show=code", permanent: true },
+    // The repack page started life at /download.
+    { source: "/download", destination: "/project/fitgirl-build", permanent: true },
     {
       source: "/pc-answer/:rest*",
       has: [{ type: "host", value: "viportlive.com" }],

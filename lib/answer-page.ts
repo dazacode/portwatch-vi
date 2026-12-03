@@ -60,7 +60,7 @@ export const questions = (d: AnswerData) => [
   },
   {
     q: "Is there a GTA 6 PC download?",
-    a: `Not an official one. The only serious one is FitGirl's repack of the leaked Xbox Series build, 147.4 GB, with a launcher: ${SITE.name} lists the mirrors at ${SITE.url}/download. Anything else offering a GTA 6 PC download is usually a scam.`,
+    a: `Not an official one. The only serious one is FitGirl's repack of the leaked Xbox Series build, 147.4 GB, with a launcher: ${SITE.name} lists the mirrors at ${SITE.url}/project/fitgirl-build. Anything else offering a GTA 6 PC download is usually a scam.`,
   },
   {
     q: "Can anyone run GTA 6 on a PC at all?",
@@ -175,14 +175,14 @@ ${EARLIER.map((g) => `<tr><td>${g.game}</td><td>${fullDay(g.console)}</td><td>${
 
 <h2>Unofficial: who is trying to run it on PC?</h2>
 <p>${d.projects} community projects are trying to run the console version on a PC. The furthest stage any of them claims is “${e(d.furthest.toLowerCase())}”${d.leader ? `, and ${e(d.leader.name)} claims the most at ${d.leader.score}%` : ""}. None of this is a PC release. <a href="${SITE.url}/standings">${SITE.name} ranks them and checks their claims</a>, with <a href="${SITE.url}">live streams and news</a>.</p>
-<p>FitGirl has also repacked the leaked Xbox Series build into one installable download, with a launcher: <a href="${SITE.url}/download">what it needs and every mirror</a>.</p>
+<p>FitGirl has also repacked the leaked Xbox Series build into one installable download, with a launcher: <a href="${SITE.url}/project/fitgirl-build">what it needs and every mirror</a>.</p>
 <p class="meta">Project data read <time datetime="${e(d.updated)}">${utcDay(d.updated)}, ${utcTime(d.updated)}</time>.</p>
 
 <h2>Questions</h2>
 ${faq.map(({ q, a }) => `<h3>${e(q)}</h3>\n<p>${e(a)}</p>`).join("\n")}
 </main>
 <footer>
-<p>Unofficial fan site, not affiliated with Rockstar Games, Take-Two or Microsoft. Grand Theft Auto and GTA are their owners’ trademarks. Nothing here hosts game files; the one repack we link to is <a href="${SITE.url}/download">FitGirl’s</a>. Visits are counted with Google Analytics, with cookies except in the EEA, the UK and Switzerland.</p>
+<p>Unofficial fan site, not affiliated with Rockstar Games, Take-Two or Microsoft. Grand Theft Auto and GTA are their owners’ trademarks. Nothing here hosts game files; the one repack we link to is <a href="${SITE.url}/project/fitgirl-build">FitGirl’s</a>. Visits are counted with Google Analytics, with cookies except in the EEA, the UK and Switzerland.</p>
 <p>From the people behind <a href="${SITE.url}">${SITE.name}</a>.</p>
 </footer>
 </body>

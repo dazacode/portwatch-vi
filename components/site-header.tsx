@@ -12,7 +12,7 @@ const NAV = [
   { href: "/", label: "Live" },
   { href: "/standings", label: "Standings" },
   { href: "/news", label: "News" },
-  { href: "/download", label: "Download" },
+  { href: "/project/fitgirl-build", label: "Download" },
   { href: "/can-i-run-it", label: "Can I run it" },
   { href: "/verify", label: "Verify" },
   { href: "/method", label: "Method" },
