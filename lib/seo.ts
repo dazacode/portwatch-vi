@@ -60,7 +60,7 @@ const OG_IMAGE = {
 export const HOME = {
   title: `${SITE.name}: does GTA VI run on PC yet?`,
   description:
-    "An unofficial tracker of the community projects trying to run GTA VI on PC: live streams, standings, commits and news. It hosts no game files.",
+    "An unofficial tracker of the community projects trying to run GTA VI on PC: live streams, standings, commits and news, plus FitGirl's repack and its mirrors.",
 }
 
 export const standingsMeta = (projects: number) => ({
@@ -99,6 +99,12 @@ export const PAGES = {
     description:
       "The free, open-source launcher from VIPortLive. Pick a project from our board, and VILauncher installs the tools, builds it, keeps it updated and starts it with your own game files. Windows, macOS and Linux.",
     path: "/projects/launcher",
+  },
+  download: {
+    title: "GTA VI on PC download: the FitGirl repack, unpacked",
+    description:
+      "How to get FitGirl's repack of the leaked Xbox Series GTA VI build: what it is, what it needs, the install steps, the torrent and every mirror, with direct part links.",
+    path: "/download",
   },
   top20: {
     title: "GTA VI on PC: the top 20 builds",

@@ -71,6 +71,20 @@ export default async function Page() {
         verdict={answer.verdict}
       />
       <Container>
+        <div className="pane mt-10 flex flex-wrap items-center justify-between gap-4 px-5 py-4">
+          <p className="max-w-2xl text-sm">
+            <span className="font-semibold">Want to try it yourself?</span> FitGirl has repacked the
+            leaked Xbox Series build into one installable download, launcher included. Expect a few
+            frames per second, and bring the disk space.
+          </p>
+          <Link
+            href="/download"
+            className="inline-flex h-10 shrink-0 items-center gap-1.5 rounded-full bg-primary px-4 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary/85"
+          >
+            The repack and its mirrors
+          </Link>
+        </div>
+
         <DigestSummary summary={getSummary(digest, feed, tracker)} compact />
 
         <section className="mt-12" aria-labelledby="standings">
