@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T04:30:21.848Z",
+  "updated": "2026-12-03T05:00:16.633Z",
   "projects": {
     "victory-gta6": {
       "openPrs": 20,
@@ -1230,13 +1230,68 @@
         {
           "projectId": "xcl",
           "repo": "xcl-dev/xcl",
+          "number": 3711,
+          "title": "D3D12.X: keep first scale_indirect_pipeline entry alive across races",
+          "state": "closed",
+          "draft": false,
+          "author": "Kalmarv",
+          "at": "2026-12-03T05:00:48Z",
+          "url": "https://github.com/xcl-dev/xcl/pull/3711"
+        },
+        {
+          "projectId": "xcl",
+          "repo": "xcl-dev/xcl",
+          "number": 3748,
+          "title": "Recompiler: split wave64 exchanges every mask by default",
+          "state": "open",
+          "draft": false,
+          "author": "throny",
+          "at": "2026-12-03T04:56:48Z",
+          "url": "https://github.com/xcl-dev/xcl/pull/3748"
+        },
+        {
+          "projectId": "xcl",
+          "repo": "xcl-dev/xcl",
+          "number": 3613,
+          "title": "D3D12.X: system-memory sparse pools (#2987) give back heaps whose tiles are all free",
+          "state": "open",
+          "draft": false,
+          "author": "throny",
+          "at": "2026-12-03T04:45:12Z",
+          "url": "https://github.com/xcl-dev/xcl/pull/3613"
+        },
+        {
+          "projectId": "xcl",
+          "repo": "xcl-dev/xcl",
+          "number": 3656,
+          "title": "Recompiler: direct-DXIL Wave64 native ms_6_6 mesh translator and packed PS ISG1/MS OSG1",
+          "state": "open",
+          "draft": false,
+          "author": "Kalmarv",
+          "at": "2026-12-03T04:41:07Z",
+          "url": "https://github.com/xcl-dev/xcl/pull/3656"
+        },
+        {
+          "projectId": "xcl",
+          "repo": "xcl-dev/xcl",
           "number": 3637,
           "title": "D3D12.X: log PresentX waits that time out; XCL_PRESENT_WAIT_MS",
           "state": "open",
           "draft": false,
           "author": "vasanex",
-          "at": "2026-12-03T04:28:42Z",
+          "at": "2026-12-03T04:39:02Z",
           "url": "https://github.com/xcl-dev/xcl/pull/3637"
+        },
+        {
+          "projectId": "xcl",
+          "repo": "xcl-dev/xcl",
+          "number": 3617,
+          "title": "D3D12.X: keep re-checking small textures in the unwatched upload range",
+          "state": "open",
+          "draft": false,
+          "author": "throny",
+          "at": "2026-12-03T04:35:52Z",
+          "url": "https://github.com/xcl-dev/xcl/pull/3617"
         },
         {
           "projectId": "xcl",
@@ -1329,17 +1384,6 @@
         {
           "projectId": "xcl",
           "repo": "xcl-dev/xcl",
-          "number": 3656,
-          "title": "Recompiler: direct-DXIL Wave64 native ms_6_6 mesh translator and packed PS ISG1/MS OSG1",
-          "state": "open",
-          "draft": false,
-          "author": "Kalmarv",
-          "at": "2026-12-03T03:46:30Z",
-          "url": "https://github.com/xcl-dev/xcl/pull/3656"
-        },
-        {
-          "projectId": "xcl",
-          "repo": "xcl-dev/xcl",
           "number": 3654,
           "title": "Recompiler: outline repeated direct-DXIL helpers into internal functions",
           "state": "open",
@@ -1402,50 +1446,6 @@
           "author": "fromthemoonx",
           "at": "2026-12-03T03:32:07Z",
           "url": "https://github.com/xcl-dev/xcl/pull/2219"
-        },
-        {
-          "projectId": "xcl",
-          "repo": "xcl-dev/xcl",
-          "number": 1113,
-          "title": "D3D12.X: only a title's run reads and writes used-pipelines.txt",
-          "state": "open",
-          "draft": false,
-          "author": "einfachama",
-          "at": "2026-12-03T03:24:48Z",
-          "url": "https://github.com/xcl-dev/xcl/pull/1113"
-        },
-        {
-          "projectId": "xcl",
-          "repo": "xcl-dev/xcl",
-          "number": 3761,
-          "title": "README: document XCL_TEXTURE_PARTS",
-          "state": "open",
-          "draft": true,
-          "author": "romeawayfromhome-rgb",
-          "at": "2026-12-03T03:23:01Z",
-          "url": "https://github.com/xcl-dev/xcl/pull/3761"
-        },
-        {
-          "projectId": "xcl",
-          "repo": "xcl-dev/xcl",
-          "number": 1242,
-          "title": "XGameRuntime: avoid leaking Mount handles in mount_with_ui_async",
-          "state": "open",
-          "draft": false,
-          "author": "b3IKK",
-          "at": "2026-12-03T03:21:59Z",
-          "url": "https://github.com/xcl-dev/xcl/pull/1242"
-        },
-        {
-          "projectId": "xcl",
-          "repo": "xcl-dev/xcl",
-          "number": 3514,
-          "title": "D3D12.X: reuse the command objects and readback buffers of texture downloads",
-          "state": "open",
-          "draft": false,
-          "author": "BBareth",
-          "at": "2026-12-03T03:21:35Z",
-          "url": "https://github.com/xcl-dev/xcl/pull/3514"
         }
       ]
     },
@@ -2683,6 +2683,33 @@
         {
           "projectId": "xbox2windows",
           "repo": "R0Y00/Xbox2Windows",
+          "sha": "9dfe168",
+          "message": "shader: accept wave-uniform readfirstlane in pixel loops (#3904)",
+          "author": "lukaslw-lab",
+          "at": "2026-12-03T04:41:55Z",
+          "url": "https://github.com/R0Y00/Xbox2Windows/commit/9dfe168a0cc85974f4a32ce271b75fbc5f375ec7"
+        },
+        {
+          "projectId": "xbox2windows",
+          "repo": "R0Y00/Xbox2Windows",
+          "sha": "368a045",
+          "message": "shader: lower pixel EXEC masks and scalar lane spills (#3834)",
+          "author": "timbot103",
+          "at": "2026-12-03T04:34:08Z",
+          "url": "https://github.com/R0Y00/Xbox2Windows/commit/368a045df4432203a7bf0c5b75be945e86fd3b55"
+        },
+        {
+          "projectId": "xbox2windows",
+          "repo": "R0Y00/Xbox2Windows",
+          "sha": "d1d727f",
+          "message": "shader: extend lane-local lowering in masked pixel regions (Part of #3814) (#3840)",
+          "author": "timbot103",
+          "at": "2026-12-03T04:32:01Z",
+          "url": "https://github.com/R0Y00/Xbox2Windows/commit/d1d727f14a263b5affe9bfd53c8ef5531136b2b8"
+        },
+        {
+          "projectId": "xbox2windows",
+          "repo": "R0Y00/Xbox2Windows",
           "sha": "226eef0",
           "message": "shader: lower additional mesh SAVEEXEC patterns (Part of #3703) (#3843)",
           "author": "timbot103",
@@ -2787,36 +2814,86 @@
           "author": "timbot103",
           "at": "2026-12-03T01:50:53Z",
           "url": "https://github.com/R0Y00/Xbox2Windows/commit/ade1a7c0bd42ec52f37ce4860bc0520352b4046a"
-        },
-        {
-          "projectId": "xbox2windows",
-          "repo": "R0Y00/Xbox2Windows",
-          "sha": "be5f201",
-          "message": "shader: extend mesh heap and scalar memory proofs (Part of #3703) (#3835)",
-          "author": "timbot103",
-          "at": "2026-12-03T01:48:01Z",
-          "url": "https://github.com/R0Y00/Xbox2Windows/commit/be5f201ea2ab74e12e98109a0b108cec7f75f2b1"
-        },
-        {
-          "projectId": "xbox2windows",
-          "repo": "R0Y00/Xbox2Windows",
-          "sha": "9a12230",
-          "message": "tests: expect the mesh broadcast after a wave-index branch join (#3907)",
-          "author": "lukaslw-lab",
-          "at": "2026-12-03T01:35:59Z",
-          "url": "https://github.com/R0Y00/Xbox2Windows/commit/9a12230a0d40f210c89a56af7a2399424eca9365"
-        },
-        {
-          "projectId": "xbox2windows",
-          "repo": "R0Y00/Xbox2Windows",
-          "sha": "f3ab02f",
-          "message": "shader: lower pixel live-mask alpha kills (Part of #3814) (#3847)",
-          "author": "timbot103",
-          "at": "2026-12-03T00:44:52Z",
-          "url": "https://github.com/R0Y00/Xbox2Windows/commit/f3ab02feec99883710ba9d86d3f999651e41c370"
         }
       ],
       "pulls": [
+        {
+          "projectId": "xbox2windows",
+          "repo": "R0Y00/Xbox2Windows",
+          "number": 3910,
+          "title": "shader: use named register codes in gfx1013_vertex_id.cpp",
+          "state": "open",
+          "draft": false,
+          "author": "Leyukaka",
+          "at": "2026-12-03T05:00:50Z",
+          "url": "https://github.com/R0Y00/Xbox2Windows/pull/3910"
+        },
+        {
+          "projectId": "xbox2windows",
+          "repo": "R0Y00/Xbox2Windows",
+          "number": 3848,
+          "title": "shader: lower whole-quad EXECZ joins in pixel stages (Part of #3814)",
+          "state": "open",
+          "draft": false,
+          "author": "timbot103",
+          "at": "2026-12-03T04:50:26Z",
+          "url": "https://github.com/R0Y00/Xbox2Windows/pull/3848"
+        },
+        {
+          "projectId": "xbox2windows",
+          "repo": "R0Y00/Xbox2Windows",
+          "number": 3874,
+          "title": "runtime: recover the published disk pair after a failed native candidate PSO",
+          "state": "open",
+          "draft": false,
+          "author": "Leyukaka",
+          "at": "2026-12-03T04:49:36Z",
+          "url": "https://github.com/R0Y00/Xbox2Windows/pull/3874"
+        },
+        {
+          "projectId": "xbox2windows",
+          "repo": "R0Y00/Xbox2Windows",
+          "number": 3907,
+          "title": "shader: expect the mesh broadcast after a wave-index branch join",
+          "state": "merged",
+          "draft": false,
+          "author": "lukaslw-lab",
+          "at": "2026-12-03T04:44:27Z",
+          "url": "https://github.com/R0Y00/Xbox2Windows/pull/3907"
+        },
+        {
+          "projectId": "xbox2windows",
+          "repo": "R0Y00/Xbox2Windows",
+          "number": 3904,
+          "title": "shader: accept wave-uniform readfirstlane in pixel loops",
+          "state": "merged",
+          "draft": false,
+          "author": "lukaslw-lab",
+          "at": "2026-12-03T04:44:23Z",
+          "url": "https://github.com/R0Y00/Xbox2Windows/pull/3904"
+        },
+        {
+          "projectId": "xbox2windows",
+          "repo": "R0Y00/Xbox2Windows",
+          "number": 3834,
+          "title": "shader: lower pixel EXEC masks and scalar lane spills (Part of #3814)",
+          "state": "merged",
+          "draft": false,
+          "author": "timbot103",
+          "at": "2026-12-03T04:34:09Z",
+          "url": "https://github.com/R0Y00/Xbox2Windows/pull/3834"
+        },
+        {
+          "projectId": "xbox2windows",
+          "repo": "R0Y00/Xbox2Windows",
+          "number": 3840,
+          "title": "shader: extend lane-local lowering in masked pixel regions (Part of #3814)",
+          "state": "merged",
+          "draft": false,
+          "author": "timbot103",
+          "at": "2026-12-03T04:32:02Z",
+          "url": "https://github.com/R0Y00/Xbox2Windows/pull/3840"
+        },
         {
           "projectId": "xbox2windows",
           "repo": "R0Y00/Xbox2Windows",
@@ -2849,17 +2926,6 @@
           "author": "timbot103",
           "at": "2026-12-03T04:15:19Z",
           "url": "https://github.com/R0Y00/Xbox2Windows/pull/3846"
-        },
-        {
-          "projectId": "xbox2windows",
-          "repo": "R0Y00/Xbox2Windows",
-          "number": 3848,
-          "title": "shader: lower whole-quad EXECZ joins in pixel stages (Part of #3814)",
-          "state": "open",
-          "draft": false,
-          "author": "timbot103",
-          "at": "2026-12-03T04:14:14Z",
-          "url": "https://github.com/R0Y00/Xbox2Windows/pull/3848"
         },
         {
           "projectId": "xbox2windows",
@@ -2970,72 +3036,6 @@
           "author": "tedin7",
           "at": "2026-12-03T03:33:05Z",
           "url": "https://github.com/R0Y00/Xbox2Windows/pull/1939"
-        },
-        {
-          "projectId": "xbox2windows",
-          "repo": "R0Y00/Xbox2Windows",
-          "number": 3802,
-          "title": "gfx2hlsl: support cascaded else-if EXEC narrowing and balanced save tracking",
-          "state": "merged",
-          "draft": false,
-          "author": "Holastor",
-          "at": "2026-12-03T03:30:12Z",
-          "url": "https://github.com/R0Y00/Xbox2Windows/pull/3802"
-        },
-        {
-          "projectId": "xbox2windows",
-          "repo": "R0Y00/Xbox2Windows",
-          "number": 3459,
-          "title": "tests: pin refusals and diagnostics in seven more test files",
-          "state": "open",
-          "draft": false,
-          "author": "Leyukaka",
-          "at": "2026-12-03T02:56:14Z",
-          "url": "https://github.com/R0Y00/Xbox2Windows/pull/3459"
-        },
-        {
-          "projectId": "xbox2windows",
-          "repo": "R0Y00/Xbox2Windows",
-          "number": 3771,
-          "title": "runtime: track queued and CPU fence rewinds via monotonic queue order fence",
-          "state": "open",
-          "draft": false,
-          "author": "R0D4X",
-          "at": "2026-12-03T02:52:01Z",
-          "url": "https://github.com/R0Y00/Xbox2Windows/pull/3771"
-        },
-        {
-          "projectId": "xbox2windows",
-          "repo": "R0Y00/Xbox2Windows",
-          "number": 3767,
-          "title": "startup: stop probing unmapped guest memory from the texture and no-op paths",
-          "state": "open",
-          "draft": false,
-          "author": "Leyukaka",
-          "at": "2026-12-03T02:44:16Z",
-          "url": "https://github.com/R0Y00/Xbox2Windows/pull/3767"
-        },
-        {
-          "projectId": "xbox2windows",
-          "repo": "R0Y00/Xbox2Windows",
-          "number": 3711,
-          "title": "shader: lower pass-through NGG vertex shaders on the native graphics path",
-          "state": "open",
-          "draft": false,
-          "author": "SimSalabimse",
-          "at": "2026-12-03T02:42:57Z",
-          "url": "https://github.com/R0Y00/Xbox2Windows/pull/3711"
-        },
-        {
-          "projectId": "xbox2windows",
-          "repo": "R0Y00/Xbox2Windows",
-          "number": 3836,
-          "title": "shader: lower direct D16 image loads (Part of #3703)",
-          "state": "merged",
-          "draft": false,
-          "author": "timbot103",
-          "at": "2026-12-03T02:23:51Z",
-          "url": "https://github.com/R0Y00/Xbox2Windows/pull/3836"
         }
       ]
     },
@@ -12934,13 +12934,211 @@
         {
           "projectId": "leonida-continued",
           "repo": "ProjectLeonida/mandy",
+          "number": 3251,
+          "title": "Report Git errors when red-green cannot build a side",
+          "state": "open",
+          "draft": false,
+          "author": "merzleckeier",
+          "at": "2026-12-03T05:01:18Z",
+          "url": "https://github.com/ProjectLeonida/mandy/pull/3251"
+        },
+        {
+          "projectId": "leonida-continued",
+          "repo": "ProjectLeonida/mandy",
+          "number": 3291,
+          "title": "d3d12: a ceiling on the time of all of a frame's texture passes, opt-in (D3D12-TEXTURE-FRAME-MS)",
+          "state": "open",
+          "draft": false,
+          "author": "OreoFR",
+          "at": "2026-12-03T05:01:15Z",
+          "url": "https://github.com/ProjectLeonida/mandy/pull/3291"
+        },
+        {
+          "projectId": "leonida-continued",
+          "repo": "ProjectLeonida/mandy",
+          "number": 3294,
+          "title": "Test RDNA legacy MAD lowering without a GPU",
+          "state": "open",
+          "draft": false,
+          "author": "merzleckeier",
+          "at": "2026-12-03T05:01:13Z",
+          "url": "https://github.com/ProjectLeonida/mandy/pull/3294"
+        },
+        {
+          "projectId": "leonida-continued",
+          "repo": "ProjectLeonida/mandy",
+          "number": 3293,
+          "title": "d3d12 translator: a buffer's size through its own handle on AMD (carry of #2698, D3D12-AMD-SIZE-HANDLE-CARRY)",
+          "state": "open",
+          "draft": false,
+          "author": "OreoFR",
+          "at": "2026-12-03T05:01:12Z",
+          "url": "https://github.com/ProjectLeonida/mandy/pull/3293"
+        },
+        {
+          "projectId": "leonida-continued",
+          "repo": "ProjectLeonida/mandy",
+          "number": 3290,
+          "title": "d3d12: high residency priority for memory the card writes, opt-in (D3D12-RESIDENCY-PRIORITY)",
+          "state": "open",
+          "draft": false,
+          "author": "OreoFR",
+          "at": "2026-12-03T05:01:10Z",
+          "url": "https://github.com/ProjectLeonida/mandy/pull/3290"
+        },
+        {
+          "projectId": "leonida-continued",
+          "repo": "ProjectLeonida/mandy",
+          "number": 3213,
+          "title": "Preserve the D3D12 device removal reason in the process exit",
+          "state": "open",
+          "draft": false,
+          "author": "ubiquitarianism",
+          "at": "2026-12-03T05:00:54Z",
+          "url": "https://github.com/ProjectLeonida/mandy/pull/3213"
+        },
+        {
+          "projectId": "leonida-continued",
+          "repo": "ProjectLeonida/mandy",
           "number": 3270,
           "title": "Validate the D3D12 switch catalog header count",
           "state": "open",
           "draft": false,
           "author": "merzleckeier",
-          "at": "2026-12-03T04:30:01Z",
+          "at": "2026-12-03T04:59:15Z",
           "url": "https://github.com/ProjectLeonida/mandy/pull/3270"
+        },
+        {
+          "projectId": "leonida-continued",
+          "repo": "ProjectLeonida/mandy",
+          "number": 3271,
+          "title": "Skip both BC validation test classes when NumPy is absent",
+          "state": "open",
+          "draft": false,
+          "author": "merzleckeier",
+          "at": "2026-12-03T04:58:41Z",
+          "url": "https://github.com/ProjectLeonida/mandy/pull/3271"
+        },
+        {
+          "projectId": "leonida-continued",
+          "repo": "ProjectLeonida/mandy",
+          "number": 2951,
+          "title": "d3d12: attribute residency pressure using active thresholds",
+          "state": "open",
+          "draft": false,
+          "author": "NetZlash",
+          "at": "2026-12-03T04:58:19Z",
+          "url": "https://github.com/ProjectLeonida/mandy/pull/2951"
+        },
+        {
+          "projectId": "leonida-continued",
+          "repo": "ProjectLeonida/mandy",
+          "number": 3001,
+          "title": "D3D12-HLE-AUDIO-CAPTURE-OVERFLOW-AND-HANDLES: fix WAV header/QPC overflows and close process/COM state",
+          "state": "open",
+          "draft": false,
+          "author": "bobcatchris",
+          "at": "2026-12-03T04:58:15Z",
+          "url": "https://github.com/ProjectLeonida/mandy/pull/3001"
+        },
+        {
+          "projectId": "leonida-continued",
+          "repo": "ProjectLeonida/mandy",
+          "number": 3245,
+          "title": "Reject new red-green failures from skipped tests",
+          "state": "open",
+          "draft": false,
+          "author": "merzleckeier",
+          "at": "2026-12-03T04:57:33Z",
+          "url": "https://github.com/ProjectLeonida/mandy/pull/3245"
+        },
+        {
+          "projectId": "leonida-continued",
+          "repo": "ProjectLeonida/mandy",
+          "number": 2896,
+          "title": "d3d12-gpu: clear watch rest state on unmap/free and serialize standing-ask tests",
+          "state": "open",
+          "draft": false,
+          "author": "lixonik",
+          "at": "2026-12-03T04:55:08Z",
+          "url": "https://github.com/ProjectLeonida/mandy/pull/2896"
+        },
+        {
+          "projectId": "leonida-continued",
+          "repo": "ProjectLeonida/mandy",
+          "number": 2930,
+          "title": "ci: less to run on a pull request (CI-LESS-TO-RUN)",
+          "state": "open",
+          "draft": true,
+          "author": "MoonEyes",
+          "at": "2026-12-03T04:55:05Z",
+          "url": "https://github.com/ProjectLeonida/mandy/pull/2930"
+        },
+        {
+          "projectId": "leonida-continued",
+          "repo": "ProjectLeonida/mandy",
+          "number": 2789,
+          "title": "d3d12: discard stale pipeline libraries across driver updates and self-heal refused entries (D3D12-PIPELINE-LIBRARY-DRIVER-STAMP)",
+          "state": "open",
+          "draft": false,
+          "author": "zmasi",
+          "at": "2026-12-03T04:53:25Z",
+          "url": "https://github.com/ProjectLeonida/mandy/pull/2789"
+        },
+        {
+          "projectId": "leonida-continued",
+          "repo": "ProjectLeonida/mandy",
+          "number": 3295,
+          "title": "Test the default frame-generation limit mode",
+          "state": "open",
+          "draft": false,
+          "author": "merzleckeier",
+          "at": "2026-12-03T04:52:18Z",
+          "url": "https://github.com/ProjectLeonida/mandy/pull/3295"
+        },
+        {
+          "projectId": "leonida-continued",
+          "repo": "ProjectLeonida/mandy",
+          "number": 3266,
+          "title": "rdna2spirv: refuse a line with too few operands before lowering (D3D12-TRANSLATOR-MISSING-OPERAND)",
+          "state": "open",
+          "draft": false,
+          "author": "RussianSanta12",
+          "at": "2026-12-03T04:48:10Z",
+          "url": "https://github.com/ProjectLeonida/mandy/pull/3266"
+        },
+        {
+          "projectId": "leonida-continued",
+          "repo": "ProjectLeonida/mandy",
+          "number": 3211,
+          "title": "d3d12/README.md: the RTX 5080 measurements for the Series X 1440p preset and LEONIDA_OUTPUT",
+          "state": "open",
+          "draft": false,
+          "author": "TurboTheTurtle",
+          "at": "2026-12-03T04:45:02Z",
+          "url": "https://github.com/ProjectLeonida/mandy/pull/3211"
+        },
+        {
+          "projectId": "leonida-continued",
+          "repo": "ProjectLeonida/mandy",
+          "number": 3072,
+          "title": "d3d12: read and detile only the written levels of a write-watched texture (D3D12-TEXTURE-DIRTY-MIP-DETILE)",
+          "state": "open",
+          "draft": false,
+          "author": "zmasi",
+          "at": "2026-12-03T04:42:47Z",
+          "url": "https://github.com/ProjectLeonida/mandy/pull/3072"
+        },
+        {
+          "projectId": "leonida-continued",
+          "repo": "ProjectLeonida/mandy",
+          "number": 3289,
+          "title": "Cancel launcher update-list layout when the entries are removed",
+          "state": "closed",
+          "draft": false,
+          "author": "merzleckeier",
+          "at": "2026-12-03T04:41:53Z",
+          "url": "https://github.com/ProjectLeonida/mandy/pull/3289"
         },
         {
           "projectId": "leonida-continued",
@@ -12952,204 +13150,6 @@
           "author": "LouisRiverstone",
           "at": "2026-12-03T04:30:00Z",
           "url": "https://github.com/ProjectLeonida/mandy/pull/3253"
-        },
-        {
-          "projectId": "leonida-continued",
-          "repo": "ProjectLeonida/mandy",
-          "number": 3233,
-          "title": "d3d12 play-nvidia: F1 SAVE AND RESTART keeps -PcGlyphs (D3D12-F1-RESTART-PCGLYPHS)",
-          "state": "open",
-          "draft": false,
-          "author": "LouisRiverstone",
-          "at": "2026-12-03T04:29:59Z",
-          "url": "https://github.com/ProjectLeonida/mandy/pull/3233"
-        },
-        {
-          "projectId": "leonida-continued",
-          "repo": "ProjectLeonida/mandy",
-          "number": 3128,
-          "title": "d3d12: carry #2580 - mesh pipelines draw through compute without mesh shaders (D3D12-MESH-COMPUTE-FALLBACK)",
-          "state": "open",
-          "draft": false,
-          "author": "MoonEyes",
-          "at": "2026-12-03T04:29:58Z",
-          "url": "https://github.com/ProjectLeonida/mandy/pull/3128"
-        },
-        {
-          "projectId": "leonida-continued",
-          "repo": "ProjectLeonida/mandy",
-          "number": 3072,
-          "title": "d3d12: read and detile only the written levels of a write-watched texture (D3D12-TEXTURE-DIRTY-MIP-DETILE)",
-          "state": "open",
-          "draft": false,
-          "author": "zmasi",
-          "at": "2026-12-03T04:29:57Z",
-          "url": "https://github.com/ProjectLeonida/mandy/pull/3072"
-        },
-        {
-          "projectId": "leonida-continued",
-          "repo": "ProjectLeonida/mandy",
-          "number": 3035,
-          "title": "d3d12: title memory windows stay off cards under 12 GB on PCs of 20 GB or more",
-          "state": "open",
-          "draft": false,
-          "author": "Krashgamer",
-          "at": "2026-12-03T04:29:56Z",
-          "url": "https://github.com/ProjectLeonida/mandy/pull/3035"
-        },
-        {
-          "projectId": "leonida-continued",
-          "repo": "ProjectLeonida/mandy",
-          "number": 3031,
-          "title": "d3d12: host lists record into pooled command allocators (D3D12-COMMAND-ALLOCATOR-RING)",
-          "state": "open",
-          "draft": false,
-          "author": "Krashgamer",
-          "at": "2026-12-03T04:29:55Z",
-          "url": "https://github.com/ProjectLeonida/mandy/pull/3031"
-        },
-        {
-          "projectId": "leonida-continued",
-          "repo": "ProjectLeonida/mandy",
-          "number": 3027,
-          "title": "Report Windows shader precompile failures",
-          "state": "open",
-          "draft": false,
-          "author": "Kitrae",
-          "at": "2026-12-03T04:29:54Z",
-          "url": "https://github.com/ProjectLeonida/mandy/pull/3027"
-        },
-        {
-          "projectId": "leonida-continued",
-          "repo": "ProjectLeonida/mandy",
-          "number": 2789,
-          "title": "d3d12: discard stale pipeline libraries across driver updates and self-heal refused entries (D3D12-PIPELINE-LIBRARY-DRIVER-STAMP)",
-          "state": "open",
-          "draft": false,
-          "author": "zmasi",
-          "at": "2026-12-03T04:29:53Z",
-          "url": "https://github.com/ProjectLeonida/mandy/pull/2789"
-        },
-        {
-          "projectId": "leonida-continued",
-          "repo": "ProjectLeonida/mandy",
-          "number": 2834,
-          "title": "d3d12: opt-in RDNA target-barrier, list raw-twin, and wave-32 switches for #2771 / #2770",
-          "state": "open",
-          "draft": false,
-          "author": "zmasi",
-          "at": "2026-12-03T04:29:53Z",
-          "url": "https://github.com/ProjectLeonida/mandy/pull/2834"
-        },
-        {
-          "projectId": "leonida-continued",
-          "repo": "ProjectLeonida/mandy",
-          "number": 2643,
-          "title": "d3d12: separate upload VA from BVH arenas so DLSS FG runs with ray tracing (D3D12-RT-FG-ARENA-VA-STORM)",
-          "state": "open",
-          "draft": false,
-          "author": "zmasi",
-          "at": "2026-12-03T04:29:52Z",
-          "url": "https://github.com/ProjectLeonida/mandy/pull/2643"
-        },
-        {
-          "projectId": "leonida-continued",
-          "repo": "ProjectLeonida/mandy",
-          "number": 3273,
-          "title": "Preserve the updater exit status in the launcher resume path",
-          "state": "closed",
-          "draft": false,
-          "author": "merzleckeier",
-          "at": "2026-12-03T04:29:41Z",
-          "url": "https://github.com/ProjectLeonida/mandy/pull/3273"
-        },
-        {
-          "projectId": "leonida-continued",
-          "repo": "ProjectLeonida/mandy",
-          "number": 3289,
-          "title": "Cancel launcher update-list layout when the entries are removed",
-          "state": "closed",
-          "draft": false,
-          "author": "merzleckeier",
-          "at": "2026-12-03T04:29:24Z",
-          "url": "https://github.com/ProjectLeonida/mandy/pull/3289"
-        },
-        {
-          "projectId": "leonida-continued",
-          "repo": "ProjectLeonida/mandy",
-          "number": 3272,
-          "title": "launcher: follow-ups after #3182 (FG+RT greying, zip to clone, game folder, AMD, clearer choices, clear cache, Controls, FSR 3 files)",
-          "state": "merged",
-          "draft": false,
-          "author": "OreoFR",
-          "at": "2026-12-03T04:28:31Z",
-          "url": "https://github.com/ProjectLeonida/mandy/pull/3272"
-        },
-        {
-          "projectId": "leonida-continued",
-          "repo": "ProjectLeonida/mandy",
-          "number": 3291,
-          "title": "d3d12: a ceiling on the time of all of a frame's texture passes, opt-in (D3D12-TEXTURE-FRAME-MS)",
-          "state": "open",
-          "draft": false,
-          "author": "OreoFR",
-          "at": "2026-12-03T04:28:26Z",
-          "url": "https://github.com/ProjectLeonida/mandy/pull/3291"
-        },
-        {
-          "projectId": "leonida-continued",
-          "repo": "ProjectLeonida/mandy",
-          "number": 2948,
-          "title": "d3d12: log the host adapter selected by the device",
-          "state": "open",
-          "draft": false,
-          "author": "wrexik",
-          "at": "2026-12-03T04:28:08Z",
-          "url": "https://github.com/ProjectLeonida/mandy/pull/2948"
-        },
-        {
-          "projectId": "leonida-continued",
-          "repo": "ProjectLeonida/mandy",
-          "number": 2994,
-          "title": "D3D12-GPU-REPLAY-WORKER-DROP-AND-PACE: close Worker event handle on drop and guard pace duration",
-          "state": "open",
-          "draft": false,
-          "author": "bobcatchris",
-          "at": "2026-12-03T04:24:24Z",
-          "url": "https://github.com/ProjectLeonida/mandy/pull/2994"
-        },
-        {
-          "projectId": "leonida-continued",
-          "repo": "ProjectLeonida/mandy",
-          "number": 3294,
-          "title": "Test RDNA legacy MAD lowering without a GPU",
-          "state": "open",
-          "draft": false,
-          "author": "merzleckeier",
-          "at": "2026-12-03T04:21:37Z",
-          "url": "https://github.com/ProjectLeonida/mandy/pull/3294"
-        },
-        {
-          "projectId": "leonida-continued",
-          "repo": "ProjectLeonida/mandy",
-          "number": 3292,
-          "title": "docs: add Xbox Series OSU1 XVD container overview",
-          "state": "closed",
-          "draft": false,
-          "author": "ByteStalker00",
-          "at": "2026-12-03T04:21:27Z",
-          "url": "https://github.com/ProjectLeonida/mandy/pull/3292"
-        },
-        {
-          "projectId": "leonida-continued",
-          "repo": "ProjectLeonida/mandy",
-          "number": 2915,
-          "title": "d3d12: render targets laid out linearly go back into title memory (black photos)",
-          "state": "open",
-          "draft": false,
-          "author": "kurrutako",
-          "at": "2026-12-03T04:19:33Z",
-          "url": "https://github.com/ProjectLeonida/mandy/pull/2915"
         }
       ]
     },
@@ -20911,6 +20911,42 @@
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
+          "sha": "dcdef43",
+          "message": "gpu: fill placed textures from the title's tiled bytes (#300)",
+          "author": "Zortos",
+          "at": "2026-12-03T04:54:48Z",
+          "url": "https://github.com/zortos293/XSEmu/commit/dcdef4300944400c9f1e14efc50e7211cf6452fe"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "sha": "17859c6",
+          "message": "shader: LDS, the DS instructions on groupshared memory (#296)",
+          "author": "Zortos",
+          "at": "2026-12-03T04:50:46Z",
+          "url": "https://github.com/zortos293/XSEmu/commit/17859c6ebb1bc90a463af3ba8c002d03ecfe8430"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "sha": "99ebd33",
+          "message": "gpu: size textures with the console's xg_xs layout (#298)",
+          "author": "Zortos",
+          "at": "2026-12-03T04:48:14Z",
+          "url": "https://github.com/zortos293/XSEmu/commit/99ebd334e7b4c4c028e17db8d010f74caca8bcc4"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "sha": "f7d83b4",
+          "message": "Launcher: pin runners to their latest releases (#297)",
+          "author": "github-actions[bot]",
+          "at": "2026-12-03T04:35:42Z",
+          "url": "https://github.com/zortos293/XSEmu/commit/f7d83b45d7acdaa7b6bf48628fe58b3ac6113a6e"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
           "sha": "0df6d97",
           "message": "gpu: ExecuteIndirect of a single draw, indexed draw or dispatch (#294)",
           "author": "Zortos",
@@ -21006,45 +21042,86 @@
           "author": "Zortos",
           "at": "2026-12-03T03:29:26Z",
           "url": "https://github.com/zortos293/XSEmu/commit/89bf7050b01d6237ef38b1fdf2852b087befbe03"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "sha": "ba1fdda",
-          "message": "gpu: buffers shaders can write are in UNORDERED_ACCESS for every shader use (#283)",
-          "author": "Zortos",
-          "at": "2026-12-03T03:20:54Z",
-          "url": "https://github.com/zortos293/XSEmu/commit/ba1fdda9111859d1cf04b3c65cbb4d637eb4a4d8"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "sha": "47702d7",
-          "message": "shader: hardware registers: the float mode as the DXIL denormal mode, the flat scratch base (#284)",
-          "author": "Zortos",
-          "at": "2026-12-03T03:11:46Z",
-          "url": "https://github.com/zortos293/XSEmu/commit/47702d7c5adf6600fea7e9cc4f73537872af0d23"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "sha": "bcce4fa",
-          "message": "Core: heap-indexed image loads and stores through the resource remap, checked on WARP (#282)",
-          "author": "Zortos",
-          "at": "2026-12-03T02:54:42Z",
-          "url": "https://github.com/zortos293/XSEmu/commit/bcce4fa1c1c8b9b2ec66c4e8a5e573ded5dee470"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "sha": "b8dfbd8",
-          "message": "gpu: each pipeline's program code in the address directory, its address in b0 (#280)",
-          "author": "Zortos",
-          "at": "2026-12-03T02:43:58Z",
-          "url": "https://github.com/zortos293/XSEmu/commit/b8dfbd8a8a143ec16910ee1d2a4bd4c319a38bcf"
         }
       ],
       "pulls": [
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 299,
+          "title": "shader: ds_swizzle_b32, ds_bpermute_b32 and ds_permute_b32",
+          "state": "open",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-03T05:01:16Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/299"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 302,
+          "title": "kernel: VirtualProtect and ReadFile stand-ins that keep write tracking working",
+          "state": "open",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-03T05:00:58Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/302"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 301,
+          "title": "memory: write tracking for title memory made of section views",
+          "state": "open",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-03T05:00:48Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/301"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 300,
+          "title": "gpu: fill placed textures from the title's tiled bytes",
+          "state": "merged",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-03T04:54:49Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/300"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 296,
+          "title": "shader: LDS, the DS instructions on groupshared memory",
+          "state": "merged",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-03T04:50:47Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/296"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 298,
+          "title": "gpu: size textures with the console's xg_xs layout",
+          "state": "merged",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-03T04:48:14Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/298"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 297,
+          "title": "Pin sandbar to v0.3.1",
+          "state": "merged",
+          "draft": false,
+          "author": "github-actions[bot]",
+          "at": "2026-12-03T04:35:47Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/297"
+        },
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
@@ -21187,83 +21264,6 @@
           "author": "zortos293",
           "at": "2026-12-03T03:29:27Z",
           "url": "https://github.com/zortos293/XSEmu/pull/285"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 283,
-          "title": "gpu: buffers shaders can write are in UNORDERED_ACCESS for every shader use",
-          "state": "merged",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-03T03:20:55Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/283"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 284,
-          "title": "shader: hardware registers: the float mode as the DXIL denormal mode, the flat scratch base",
-          "state": "merged",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-03T03:11:47Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/284"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 284,
-          "title": "shader: hardware registers: the float mode as the DXIL denormal mode, the flat scratch base",
-          "state": "open",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-03T03:01:06Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/284"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 283,
-          "title": "gpu: buffers shaders can write are in UNORDERED_ACCESS for every shader use",
-          "state": "open",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-03T03:00:55Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/283"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 282,
-          "title": "Core: heap-indexed image loads and stores through the resource remap, checked on WARP",
-          "state": "merged",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-03T02:54:42Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/282"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 280,
-          "title": "gpu: each pipeline's program code in the address directory, its address in b0",
-          "state": "merged",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-03T02:43:58Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/280"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 281,
-          "title": "Core: s_getpc_b64 from the code's address in b0",
-          "state": "merged",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-03T02:31:54Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/281"
         }
       ]
     },
@@ -22473,6 +22473,28 @@
         {
           "projectId": "victory-neo",
           "repo": "KyleS98/VIctory-Neo",
+          "number": 123,
+          "title": "[pr-performance] Collect GFX10 instruction words after one bounds check",
+          "state": "open",
+          "draft": true,
+          "author": "avt0m4t48",
+          "at": "2026-12-03T04:59:07Z",
+          "url": "https://github.com/KyleS98/VIctory-Neo/pull/123"
+        },
+        {
+          "projectId": "victory-neo",
+          "repo": "KyleS98/VIctory-Neo",
+          "number": 122,
+          "title": "[pr-performance] Reuse the B-tree lookup during GFX10 decoding",
+          "state": "open",
+          "draft": true,
+          "author": "avt0m4t48",
+          "at": "2026-12-03T04:51:59Z",
+          "url": "https://github.com/KyleS98/VIctory-Neo/pull/122"
+        },
+        {
+          "projectId": "victory-neo",
+          "repo": "KyleS98/VIctory-Neo",
           "number": 121,
           "title": "[pr-performance] Stop startup commit probes when a job caps the process",
           "state": "open",
@@ -22667,28 +22689,6 @@
           "author": "avt0m4t48",
           "at": "2026-12-03T02:59:10Z",
           "url": "https://github.com/KyleS98/VIctory-Neo/pull/106"
-        },
-        {
-          "projectId": "victory-neo",
-          "repo": "KyleS98/VIctory-Neo",
-          "number": 104,
-          "title": "Plan read-back ranges with one scratch vector",
-          "state": "open",
-          "draft": true,
-          "author": "avt0m4t48",
-          "at": "2026-12-03T02:54:13Z",
-          "url": "https://github.com/KyleS98/VIctory-Neo/pull/104"
-        },
-        {
-          "projectId": "victory-neo",
-          "repo": "KyleS98/VIctory-Neo",
-          "number": 103,
-          "title": "Rebuild pending relay write ranges in their destination vectors",
-          "state": "open",
-          "draft": true,
-          "author": "avt0m4t48",
-          "at": "2026-12-03T02:51:27Z",
-          "url": "https://github.com/KyleS98/VIctory-Neo/pull/103"
         }
       ]
     },
@@ -26591,6 +26591,33 @@
         {
           "projectId": "revictory",
           "repo": "ReTerryDavis/ReVIctory",
+          "sha": "40b5f9c",
+          "message": "v0.2.0: DXIL FP16/CSE optimizations, RAM/VRAM cuts, DLSS/Streamline, WIP NVIDIA Wave32 support, and launcher v0.2.0",
+          "author": "zeex64",
+          "at": "2026-12-03T04:48:09Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/40b5f9ccf7109505c555cf5d4fdd41016b78f817"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "sha": "ad297b1",
+          "message": "Incremental front-refresh folding, batched descriptor copies, and lock-free hot-path optimizations",
+          "author": "zeex64",
+          "at": "2026-12-02T10:05:16Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/ad297b1f2a825b727f35689e7dd6dcfed33f7263"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "sha": "ee24708",
+          "message": "Surgical recompilation (29 hot functions), benchmark harness, and GPU/descriptor optimizations",
+          "author": "zeex64",
+          "at": "2026-12-02T04:59:57Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/ee24708fee2c04c5e242e206c6bec288f8ead3b5"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
           "sha": "925ac0a",
           "message": "Ray-tracing GPU/CPU optimizations (unified BVH arena pool, DXIL v11 traversal & global_load coalescing), GPU renderer CPU cuts, and launcher controls",
           "author": "zeex64",
@@ -26695,33 +26722,6 @@
           "author": "zeex64",
           "at": "2026-11-29T09:55:59Z",
           "url": "https://github.com/ReTerryDavis/ReVIctory/commit/adb8a9e2ef47bad9c79f50cb250e1061acf726e3"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "sha": "1f5d33c",
-          "message": "victory.exe without arguments is a launcher",
-          "author": "zeex64",
-          "at": "2026-11-29T09:46:49Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/1f5d33c938575e520c6904bb5915ebb05bfda978"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "sha": "53408c5",
-          "message": "Frame generation: FSR 4's is the default where it is offered (VICTORY_FRAMEGEN_VERSION=3: 3.1)",
-          "author": "zeex64",
-          "at": "2026-11-29T09:25:40Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/53408c52820f9b0bdb23c4e6746bbdad26d9f50e"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "sha": "b7625f3",
-          "message": "Frame generation: FSR 4's where offered, to try (VICTORY_FRAMEGEN_VERSION=4)",
-          "author": "zeex64",
-          "at": "2026-11-29T09:22:50Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/b7625f36344bfaee6ae7c8ad14a43152f8f9d296"
         }
       ],
       "pulls": [
@@ -28258,15 +28258,125 @@
   },
   "feed": [
     {
-      "projectId": "victory-neo",
-      "repo": "KyleS98/VIctory-Neo",
-      "number": 121,
-      "title": "[pr-performance] Stop startup commit probes when a job caps the process",
+      "projectId": "leonida-continued",
+      "repo": "ProjectLeonida/mandy",
+      "number": 3251,
+      "title": "Report Git errors when red-green cannot build a side",
       "state": "open",
-      "draft": true,
-      "author": "avt0m4t48",
-      "at": "2026-12-03T04:30:57Z",
-      "url": "https://github.com/KyleS98/VIctory-Neo/pull/121"
+      "draft": false,
+      "author": "merzleckeier",
+      "at": "2026-12-03T05:01:18Z",
+      "url": "https://github.com/ProjectLeonida/mandy/pull/3251"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 299,
+      "title": "shader: ds_swizzle_b32, ds_bpermute_b32 and ds_permute_b32",
+      "state": "open",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-03T05:01:16Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/299"
+    },
+    {
+      "projectId": "leonida-continued",
+      "repo": "ProjectLeonida/mandy",
+      "number": 3291,
+      "title": "d3d12: a ceiling on the time of all of a frame's texture passes, opt-in (D3D12-TEXTURE-FRAME-MS)",
+      "state": "open",
+      "draft": false,
+      "author": "OreoFR",
+      "at": "2026-12-03T05:01:15Z",
+      "url": "https://github.com/ProjectLeonida/mandy/pull/3291"
+    },
+    {
+      "projectId": "leonida-continued",
+      "repo": "ProjectLeonida/mandy",
+      "number": 3294,
+      "title": "Test RDNA legacy MAD lowering without a GPU",
+      "state": "open",
+      "draft": false,
+      "author": "merzleckeier",
+      "at": "2026-12-03T05:01:13Z",
+      "url": "https://github.com/ProjectLeonida/mandy/pull/3294"
+    },
+    {
+      "projectId": "leonida-continued",
+      "repo": "ProjectLeonida/mandy",
+      "number": 3293,
+      "title": "d3d12 translator: a buffer's size through its own handle on AMD (carry of #2698, D3D12-AMD-SIZE-HANDLE-CARRY)",
+      "state": "open",
+      "draft": false,
+      "author": "OreoFR",
+      "at": "2026-12-03T05:01:12Z",
+      "url": "https://github.com/ProjectLeonida/mandy/pull/3293"
+    },
+    {
+      "projectId": "leonida-continued",
+      "repo": "ProjectLeonida/mandy",
+      "number": 3290,
+      "title": "d3d12: high residency priority for memory the card writes, opt-in (D3D12-RESIDENCY-PRIORITY)",
+      "state": "open",
+      "draft": false,
+      "author": "OreoFR",
+      "at": "2026-12-03T05:01:10Z",
+      "url": "https://github.com/ProjectLeonida/mandy/pull/3290"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 302,
+      "title": "kernel: VirtualProtect and ReadFile stand-ins that keep write tracking working",
+      "state": "open",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-03T05:00:58Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/302"
+    },
+    {
+      "projectId": "leonida-continued",
+      "repo": "ProjectLeonida/mandy",
+      "number": 3213,
+      "title": "Preserve the D3D12 device removal reason in the process exit",
+      "state": "open",
+      "draft": false,
+      "author": "ubiquitarianism",
+      "at": "2026-12-03T05:00:54Z",
+      "url": "https://github.com/ProjectLeonida/mandy/pull/3213"
+    },
+    {
+      "projectId": "xbox2windows",
+      "repo": "R0Y00/Xbox2Windows",
+      "number": 3910,
+      "title": "shader: use named register codes in gfx1013_vertex_id.cpp",
+      "state": "open",
+      "draft": false,
+      "author": "Leyukaka",
+      "at": "2026-12-03T05:00:50Z",
+      "url": "https://github.com/R0Y00/Xbox2Windows/pull/3910"
+    },
+    {
+      "projectId": "xcl",
+      "repo": "xcl-dev/xcl",
+      "number": 3711,
+      "title": "D3D12.X: keep first scale_indirect_pipeline entry alive across races",
+      "state": "closed",
+      "draft": false,
+      "author": "Kalmarv",
+      "at": "2026-12-03T05:00:48Z",
+      "url": "https://github.com/xcl-dev/xcl/pull/3711"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 301,
+      "title": "memory: write tracking for title memory made of section views",
+      "state": "open",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-03T05:00:48Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/301"
     },
     {
       "projectId": "leonida-continued",
@@ -28276,8 +28386,410 @@
       "state": "open",
       "draft": false,
       "author": "merzleckeier",
-      "at": "2026-12-03T04:30:01Z",
+      "at": "2026-12-03T04:59:15Z",
       "url": "https://github.com/ProjectLeonida/mandy/pull/3270"
+    },
+    {
+      "projectId": "victory-neo",
+      "repo": "KyleS98/VIctory-Neo",
+      "number": 123,
+      "title": "[pr-performance] Collect GFX10 instruction words after one bounds check",
+      "state": "open",
+      "draft": true,
+      "author": "avt0m4t48",
+      "at": "2026-12-03T04:59:07Z",
+      "url": "https://github.com/KyleS98/VIctory-Neo/pull/123"
+    },
+    {
+      "projectId": "leonida-continued",
+      "repo": "ProjectLeonida/mandy",
+      "number": 3271,
+      "title": "Skip both BC validation test classes when NumPy is absent",
+      "state": "open",
+      "draft": false,
+      "author": "merzleckeier",
+      "at": "2026-12-03T04:58:41Z",
+      "url": "https://github.com/ProjectLeonida/mandy/pull/3271"
+    },
+    {
+      "projectId": "leonida-continued",
+      "repo": "ProjectLeonida/mandy",
+      "number": 2951,
+      "title": "d3d12: attribute residency pressure using active thresholds",
+      "state": "open",
+      "draft": false,
+      "author": "NetZlash",
+      "at": "2026-12-03T04:58:19Z",
+      "url": "https://github.com/ProjectLeonida/mandy/pull/2951"
+    },
+    {
+      "projectId": "leonida-continued",
+      "repo": "ProjectLeonida/mandy",
+      "number": 3001,
+      "title": "D3D12-HLE-AUDIO-CAPTURE-OVERFLOW-AND-HANDLES: fix WAV header/QPC overflows and close process/COM state",
+      "state": "open",
+      "draft": false,
+      "author": "bobcatchris",
+      "at": "2026-12-03T04:58:15Z",
+      "url": "https://github.com/ProjectLeonida/mandy/pull/3001"
+    },
+    {
+      "projectId": "leonida-continued",
+      "repo": "ProjectLeonida/mandy",
+      "number": 3245,
+      "title": "Reject new red-green failures from skipped tests",
+      "state": "open",
+      "draft": false,
+      "author": "merzleckeier",
+      "at": "2026-12-03T04:57:33Z",
+      "url": "https://github.com/ProjectLeonida/mandy/pull/3245"
+    },
+    {
+      "projectId": "xcl",
+      "repo": "xcl-dev/xcl",
+      "number": 3748,
+      "title": "Recompiler: split wave64 exchanges every mask by default",
+      "state": "open",
+      "draft": false,
+      "author": "throny",
+      "at": "2026-12-03T04:56:48Z",
+      "url": "https://github.com/xcl-dev/xcl/pull/3748"
+    },
+    {
+      "projectId": "leonida-continued",
+      "repo": "ProjectLeonida/mandy",
+      "number": 2896,
+      "title": "d3d12-gpu: clear watch rest state on unmap/free and serialize standing-ask tests",
+      "state": "open",
+      "draft": false,
+      "author": "lixonik",
+      "at": "2026-12-03T04:55:08Z",
+      "url": "https://github.com/ProjectLeonida/mandy/pull/2896"
+    },
+    {
+      "projectId": "leonida-continued",
+      "repo": "ProjectLeonida/mandy",
+      "number": 2930,
+      "title": "ci: less to run on a pull request (CI-LESS-TO-RUN)",
+      "state": "open",
+      "draft": true,
+      "author": "MoonEyes",
+      "at": "2026-12-03T04:55:05Z",
+      "url": "https://github.com/ProjectLeonida/mandy/pull/2930"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 300,
+      "title": "gpu: fill placed textures from the title's tiled bytes",
+      "state": "merged",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-03T04:54:49Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/300"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "sha": "dcdef43",
+      "message": "gpu: fill placed textures from the title's tiled bytes (#300)",
+      "author": "Zortos",
+      "at": "2026-12-03T04:54:48Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/dcdef4300944400c9f1e14efc50e7211cf6452fe"
+    },
+    {
+      "projectId": "leonida-continued",
+      "repo": "ProjectLeonida/mandy",
+      "number": 2789,
+      "title": "d3d12: discard stale pipeline libraries across driver updates and self-heal refused entries (D3D12-PIPELINE-LIBRARY-DRIVER-STAMP)",
+      "state": "open",
+      "draft": false,
+      "author": "zmasi",
+      "at": "2026-12-03T04:53:25Z",
+      "url": "https://github.com/ProjectLeonida/mandy/pull/2789"
+    },
+    {
+      "projectId": "leonida-continued",
+      "repo": "ProjectLeonida/mandy",
+      "number": 3295,
+      "title": "Test the default frame-generation limit mode",
+      "state": "open",
+      "draft": false,
+      "author": "merzleckeier",
+      "at": "2026-12-03T04:52:18Z",
+      "url": "https://github.com/ProjectLeonida/mandy/pull/3295"
+    },
+    {
+      "projectId": "victory-neo",
+      "repo": "KyleS98/VIctory-Neo",
+      "number": 122,
+      "title": "[pr-performance] Reuse the B-tree lookup during GFX10 decoding",
+      "state": "open",
+      "draft": true,
+      "author": "avt0m4t48",
+      "at": "2026-12-03T04:51:59Z",
+      "url": "https://github.com/KyleS98/VIctory-Neo/pull/122"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 296,
+      "title": "shader: LDS, the DS instructions on groupshared memory",
+      "state": "merged",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-03T04:50:47Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/296"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "sha": "17859c6",
+      "message": "shader: LDS, the DS instructions on groupshared memory (#296)",
+      "author": "Zortos",
+      "at": "2026-12-03T04:50:46Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/17859c6ebb1bc90a463af3ba8c002d03ecfe8430"
+    },
+    {
+      "projectId": "xbox2windows",
+      "repo": "R0Y00/Xbox2Windows",
+      "number": 3848,
+      "title": "shader: lower whole-quad EXECZ joins in pixel stages (Part of #3814)",
+      "state": "open",
+      "draft": false,
+      "author": "timbot103",
+      "at": "2026-12-03T04:50:26Z",
+      "url": "https://github.com/R0Y00/Xbox2Windows/pull/3848"
+    },
+    {
+      "projectId": "xbox2windows",
+      "repo": "R0Y00/Xbox2Windows",
+      "number": 3874,
+      "title": "runtime: recover the published disk pair after a failed native candidate PSO",
+      "state": "open",
+      "draft": false,
+      "author": "Leyukaka",
+      "at": "2026-12-03T04:49:36Z",
+      "url": "https://github.com/R0Y00/Xbox2Windows/pull/3874"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 298,
+      "title": "gpu: size textures with the console's xg_xs layout",
+      "state": "merged",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-03T04:48:14Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/298"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "sha": "99ebd33",
+      "message": "gpu: size textures with the console's xg_xs layout (#298)",
+      "author": "Zortos",
+      "at": "2026-12-03T04:48:14Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/99ebd334e7b4c4c028e17db8d010f74caca8bcc4"
+    },
+    {
+      "projectId": "leonida-continued",
+      "repo": "ProjectLeonida/mandy",
+      "number": 3266,
+      "title": "rdna2spirv: refuse a line with too few operands before lowering (D3D12-TRANSLATOR-MISSING-OPERAND)",
+      "state": "open",
+      "draft": false,
+      "author": "RussianSanta12",
+      "at": "2026-12-03T04:48:10Z",
+      "url": "https://github.com/ProjectLeonida/mandy/pull/3266"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "sha": "40b5f9c",
+      "message": "v0.2.0: DXIL FP16/CSE optimizations, RAM/VRAM cuts, DLSS/Streamline, WIP NVIDIA Wave32 support, and launcher v0.2.0",
+      "author": "zeex64",
+      "at": "2026-12-03T04:48:09Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/40b5f9ccf7109505c555cf5d4fdd41016b78f817"
+    },
+    {
+      "projectId": "xcl",
+      "repo": "xcl-dev/xcl",
+      "number": 3613,
+      "title": "D3D12.X: system-memory sparse pools (#2987) give back heaps whose tiles are all free",
+      "state": "open",
+      "draft": false,
+      "author": "throny",
+      "at": "2026-12-03T04:45:12Z",
+      "url": "https://github.com/xcl-dev/xcl/pull/3613"
+    },
+    {
+      "projectId": "leonida-continued",
+      "repo": "ProjectLeonida/mandy",
+      "number": 3211,
+      "title": "d3d12/README.md: the RTX 5080 measurements for the Series X 1440p preset and LEONIDA_OUTPUT",
+      "state": "open",
+      "draft": false,
+      "author": "TurboTheTurtle",
+      "at": "2026-12-03T04:45:02Z",
+      "url": "https://github.com/ProjectLeonida/mandy/pull/3211"
+    },
+    {
+      "projectId": "xbox2windows",
+      "repo": "R0Y00/Xbox2Windows",
+      "number": 3907,
+      "title": "shader: expect the mesh broadcast after a wave-index branch join",
+      "state": "merged",
+      "draft": false,
+      "author": "lukaslw-lab",
+      "at": "2026-12-03T04:44:27Z",
+      "url": "https://github.com/R0Y00/Xbox2Windows/pull/3907"
+    },
+    {
+      "projectId": "xbox2windows",
+      "repo": "R0Y00/Xbox2Windows",
+      "number": 3904,
+      "title": "shader: accept wave-uniform readfirstlane in pixel loops",
+      "state": "merged",
+      "draft": false,
+      "author": "lukaslw-lab",
+      "at": "2026-12-03T04:44:23Z",
+      "url": "https://github.com/R0Y00/Xbox2Windows/pull/3904"
+    },
+    {
+      "projectId": "leonida-continued",
+      "repo": "ProjectLeonida/mandy",
+      "number": 3072,
+      "title": "d3d12: read and detile only the written levels of a write-watched texture (D3D12-TEXTURE-DIRTY-MIP-DETILE)",
+      "state": "open",
+      "draft": false,
+      "author": "zmasi",
+      "at": "2026-12-03T04:42:47Z",
+      "url": "https://github.com/ProjectLeonida/mandy/pull/3072"
+    },
+    {
+      "projectId": "xbox2windows",
+      "repo": "R0Y00/Xbox2Windows",
+      "sha": "9dfe168",
+      "message": "shader: accept wave-uniform readfirstlane in pixel loops (#3904)",
+      "author": "lukaslw-lab",
+      "at": "2026-12-03T04:41:55Z",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/9dfe168a0cc85974f4a32ce271b75fbc5f375ec7"
+    },
+    {
+      "projectId": "leonida-continued",
+      "repo": "ProjectLeonida/mandy",
+      "number": 3289,
+      "title": "Cancel launcher update-list layout when the entries are removed",
+      "state": "closed",
+      "draft": false,
+      "author": "merzleckeier",
+      "at": "2026-12-03T04:41:53Z",
+      "url": "https://github.com/ProjectLeonida/mandy/pull/3289"
+    },
+    {
+      "projectId": "xcl",
+      "repo": "xcl-dev/xcl",
+      "number": 3656,
+      "title": "Recompiler: direct-DXIL Wave64 native ms_6_6 mesh translator and packed PS ISG1/MS OSG1",
+      "state": "open",
+      "draft": false,
+      "author": "Kalmarv",
+      "at": "2026-12-03T04:41:07Z",
+      "url": "https://github.com/xcl-dev/xcl/pull/3656"
+    },
+    {
+      "projectId": "xcl",
+      "repo": "xcl-dev/xcl",
+      "number": 3637,
+      "title": "D3D12.X: log PresentX waits that time out; XCL_PRESENT_WAIT_MS",
+      "state": "open",
+      "draft": false,
+      "author": "vasanex",
+      "at": "2026-12-03T04:39:02Z",
+      "url": "https://github.com/xcl-dev/xcl/pull/3637"
+    },
+    {
+      "projectId": "xcl",
+      "repo": "xcl-dev/xcl",
+      "number": 3617,
+      "title": "D3D12.X: keep re-checking small textures in the unwatched upload range",
+      "state": "open",
+      "draft": false,
+      "author": "throny",
+      "at": "2026-12-03T04:35:52Z",
+      "url": "https://github.com/xcl-dev/xcl/pull/3617"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 297,
+      "title": "Pin sandbar to v0.3.1",
+      "state": "merged",
+      "draft": false,
+      "author": "github-actions[bot]",
+      "at": "2026-12-03T04:35:47Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/297"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "sha": "f7d83b4",
+      "message": "Launcher: pin runners to their latest releases (#297)",
+      "author": "github-actions[bot]",
+      "at": "2026-12-03T04:35:42Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/f7d83b45d7acdaa7b6bf48628fe58b3ac6113a6e"
+    },
+    {
+      "projectId": "xbox2windows",
+      "repo": "R0Y00/Xbox2Windows",
+      "number": 3834,
+      "title": "shader: lower pixel EXEC masks and scalar lane spills (Part of #3814)",
+      "state": "merged",
+      "draft": false,
+      "author": "timbot103",
+      "at": "2026-12-03T04:34:09Z",
+      "url": "https://github.com/R0Y00/Xbox2Windows/pull/3834"
+    },
+    {
+      "projectId": "xbox2windows",
+      "repo": "R0Y00/Xbox2Windows",
+      "sha": "368a045",
+      "message": "shader: lower pixel EXEC masks and scalar lane spills (#3834)",
+      "author": "timbot103",
+      "at": "2026-12-03T04:34:08Z",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/368a045df4432203a7bf0c5b75be945e86fd3b55"
+    },
+    {
+      "projectId": "xbox2windows",
+      "repo": "R0Y00/Xbox2Windows",
+      "number": 3840,
+      "title": "shader: extend lane-local lowering in masked pixel regions (Part of #3814)",
+      "state": "merged",
+      "draft": false,
+      "author": "timbot103",
+      "at": "2026-12-03T04:32:02Z",
+      "url": "https://github.com/R0Y00/Xbox2Windows/pull/3840"
+    },
+    {
+      "projectId": "xbox2windows",
+      "repo": "R0Y00/Xbox2Windows",
+      "sha": "d1d727f",
+      "message": "shader: extend lane-local lowering in masked pixel regions (Part of #3814) (#3840)",
+      "author": "timbot103",
+      "at": "2026-12-03T04:32:01Z",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/d1d727f14a263b5affe9bfd53c8ef5531136b2b8"
+    },
+    {
+      "projectId": "victory-neo",
+      "repo": "KyleS98/VIctory-Neo",
+      "number": 121,
+      "title": "[pr-performance] Stop startup commit probes when a job caps the process",
+      "state": "open",
+      "draft": true,
+      "author": "avt0m4t48",
+      "at": "2026-12-03T04:30:57Z",
+      "url": "https://github.com/KyleS98/VIctory-Neo/pull/121"
     },
     {
       "projectId": "leonida-continued",
@@ -28315,17 +28827,6 @@
     {
       "projectId": "leonida-continued",
       "repo": "ProjectLeonida/mandy",
-      "number": 3072,
-      "title": "d3d12: read and detile only the written levels of a write-watched texture (D3D12-TEXTURE-DIRTY-MIP-DETILE)",
-      "state": "open",
-      "draft": false,
-      "author": "zmasi",
-      "at": "2026-12-03T04:29:57Z",
-      "url": "https://github.com/ProjectLeonida/mandy/pull/3072"
-    },
-    {
-      "projectId": "leonida-continued",
-      "repo": "ProjectLeonida/mandy",
       "number": 3035,
       "title": "d3d12: title memory windows stay off cards under 12 GB on PCs of 20 GB or more",
       "state": "open",
@@ -28355,17 +28856,6 @@
       "author": "Kitrae",
       "at": "2026-12-03T04:29:54Z",
       "url": "https://github.com/ProjectLeonida/mandy/pull/3027"
-    },
-    {
-      "projectId": "leonida-continued",
-      "repo": "ProjectLeonida/mandy",
-      "number": 2789,
-      "title": "d3d12: discard stale pipeline libraries across driver updates and self-heal refused entries (D3D12-PIPELINE-LIBRARY-DRIVER-STAMP)",
-      "state": "open",
-      "draft": false,
-      "author": "zmasi",
-      "at": "2026-12-03T04:29:53Z",
-      "url": "https://github.com/ProjectLeonida/mandy/pull/2789"
     },
     {
       "projectId": "leonida-continued",
@@ -28401,28 +28891,6 @@
       "url": "https://github.com/ProjectLeonida/mandy/pull/3273"
     },
     {
-      "projectId": "xbox2windows",
-      "repo": "R0Y00/Xbox2Windows",
-      "number": 3904,
-      "title": "shader: accept wave-uniform readfirstlane in pixel loops",
-      "state": "open",
-      "draft": false,
-      "author": "lukaslw-lab",
-      "at": "2026-12-03T04:29:37Z",
-      "url": "https://github.com/R0Y00/Xbox2Windows/pull/3904"
-    },
-    {
-      "projectId": "leonida-continued",
-      "repo": "ProjectLeonida/mandy",
-      "number": 3289,
-      "title": "Cancel launcher update-list layout when the entries are removed",
-      "state": "closed",
-      "draft": false,
-      "author": "merzleckeier",
-      "at": "2026-12-03T04:29:24Z",
-      "url": "https://github.com/ProjectLeonida/mandy/pull/3289"
-    },
-    {
       "projectId": "zortos",
       "repo": "zortos293/XSEmu",
       "number": 294,
@@ -28443,17 +28911,6 @@
       "url": "https://github.com/zortos293/XSEmu/commit/0df6d97c0087101ec9f97af0e676d5fbf1ec681b"
     },
     {
-      "projectId": "xcl",
-      "repo": "xcl-dev/xcl",
-      "number": 3637,
-      "title": "D3D12.X: log PresentX waits that time out; XCL_PRESENT_WAIT_MS",
-      "state": "open",
-      "draft": false,
-      "author": "vasanex",
-      "at": "2026-12-03T04:28:42Z",
-      "url": "https://github.com/xcl-dev/xcl/pull/3637"
-    },
-    {
       "projectId": "leonida-continued",
       "repo": "ProjectLeonida/mandy",
       "number": 3272,
@@ -28463,17 +28920,6 @@
       "author": "OreoFR",
       "at": "2026-12-03T04:28:31Z",
       "url": "https://github.com/ProjectLeonida/mandy/pull/3272"
-    },
-    {
-      "projectId": "leonida-continued",
-      "repo": "ProjectLeonida/mandy",
-      "number": 3291,
-      "title": "d3d12: a ceiling on the time of all of a frame's texture passes, opt-in (D3D12-TEXTURE-FRAME-MS)",
-      "state": "open",
-      "draft": false,
-      "author": "OreoFR",
-      "at": "2026-12-03T04:28:26Z",
-      "url": "https://github.com/ProjectLeonida/mandy/pull/3291"
     },
     {
       "projectId": "leonida-continued",
@@ -28615,17 +29061,6 @@
     {
       "projectId": "leonida-continued",
       "repo": "ProjectLeonida/mandy",
-      "number": 3294,
-      "title": "Test RDNA legacy MAD lowering without a GPU",
-      "state": "open",
-      "draft": false,
-      "author": "merzleckeier",
-      "at": "2026-12-03T04:21:37Z",
-      "url": "https://github.com/ProjectLeonida/mandy/pull/3294"
-    },
-    {
-      "projectId": "leonida-continued",
-      "repo": "ProjectLeonida/mandy",
       "number": 3292,
       "title": "docs: add Xbox Series OSU1 XVD container overview",
       "state": "closed",
@@ -28684,28 +29119,6 @@
       "author": "timbot103",
       "at": "2026-12-03T04:15:18Z",
       "url": "https://github.com/R0Y00/Xbox2Windows/commit/0bb85d8f67e1e5d572d478e4719925af289fc523"
-    },
-    {
-      "projectId": "xbox2windows",
-      "repo": "R0Y00/Xbox2Windows",
-      "number": 3848,
-      "title": "shader: lower whole-quad EXECZ joins in pixel stages (Part of #3814)",
-      "state": "open",
-      "draft": false,
-      "author": "timbot103",
-      "at": "2026-12-03T04:14:14Z",
-      "url": "https://github.com/R0Y00/Xbox2Windows/pull/3848"
-    },
-    {
-      "projectId": "xbox2windows",
-      "repo": "R0Y00/Xbox2Windows",
-      "number": 3834,
-      "title": "shader: lower pixel EXEC masks and scalar lane spills (Part of #3814)",
-      "state": "open",
-      "draft": false,
-      "author": "timbot103",
-      "at": "2026-12-03T04:14:08Z",
-      "url": "https://github.com/R0Y00/Xbox2Windows/pull/3834"
     },
     {
       "projectId": "victory-neo",
@@ -28810,17 +29223,6 @@
       "url": "https://github.com/zortos293/XSEmu/commit/425aea559a5040381150f87fac62e9b62bdb706d"
     },
     {
-      "projectId": "xbox2windows",
-      "repo": "R0Y00/Xbox2Windows",
-      "number": 3840,
-      "title": "shader: extend lane-local lowering in masked pixel regions (Part of #3814)",
-      "state": "open",
-      "draft": false,
-      "author": "timbot103",
-      "at": "2026-12-03T04:08:36Z",
-      "url": "https://github.com/R0Y00/Xbox2Windows/pull/3840"
-    },
-    {
       "projectId": "victory-neo",
       "repo": "KyleS98/VIctory-Neo",
       "number": 119,
@@ -28841,17 +29243,6 @@
       "author": "imShangLi",
       "at": "2026-12-03T04:05:10Z",
       "url": "https://github.com/ToLIManl/VIctory-Hydra/pull/33"
-    },
-    {
-      "projectId": "leonida-continued",
-      "repo": "ProjectLeonida/mandy",
-      "number": 3290,
-      "title": "d3d12: high residency priority for memory the card writes, opt-in (D3D12-RESIDENCY-PRIORITY)",
-      "state": "open",
-      "draft": false,
-      "author": "OreoFR",
-      "at": "2026-12-03T04:01:30Z",
-      "url": "https://github.com/ProjectLeonida/mandy/pull/3290"
     },
     {
       "projectId": "xcl",
@@ -29146,17 +29537,6 @@
       "author": "Zortos",
       "at": "2026-12-03T03:46:32Z",
       "url": "https://github.com/zortos293/XSEmu/commit/2ad350a84a8cb7863326dc35b124d011bbd43366"
-    },
-    {
-      "projectId": "xcl",
-      "repo": "xcl-dev/xcl",
-      "number": 3656,
-      "title": "Recompiler: direct-DXIL Wave64 native ms_6_6 mesh translator and packed PS ISG1/MS OSG1",
-      "state": "open",
-      "draft": false,
-      "author": "Kalmarv",
-      "at": "2026-12-03T03:46:30Z",
-      "url": "https://github.com/xcl-dev/xcl/pull/3656"
     },
     {
       "projectId": "leonida-continued",
@@ -30117,17 +30497,6 @@
       "url": "https://github.com/4lwayz/portwatch-vi/pull/426"
     },
     {
-      "projectId": "xcl",
-      "repo": "xcl-dev/xcl",
-      "number": 3748,
-      "title": "Recompiler: split wave64 exchanges every mask by default",
-      "state": "open",
-      "draft": false,
-      "author": "throny",
-      "at": "2026-12-03T02:45:29Z",
-      "url": "https://github.com/xcl-dev/xcl/pull/3748"
-    },
-    {
       "projectId": "leonida-continued",
       "repo": "ProjectLeonida/mandy",
       "sha": "2ab7c60",
@@ -30503,359 +30872,6 @@
       "author": "LouisRiverstone",
       "at": "2026-12-03T02:29:22Z",
       "url": "https://github.com/ProjectLeonida/mandy/pull/3280"
-    },
-    {
-      "projectId": "xcl",
-      "repo": "xcl-dev/xcl",
-      "number": 3700,
-      "title": "D3D12.X: opt-in XCL_HW_RT shadow builder",
-      "state": "open",
-      "draft": false,
-      "author": "Kalmarv",
-      "at": "2026-12-03T02:29:10Z",
-      "url": "https://github.com/xcl-dev/xcl/pull/3700"
-    },
-    {
-      "projectId": "xcl",
-      "repo": "xcl-dev/xcl",
-      "number": 3702,
-      "title": "D3D12.X: Hash dirty chunks from the bytes staged for upload",
-      "state": "merged",
-      "draft": false,
-      "author": "bmjask",
-      "at": "2026-12-03T02:29:01Z",
-      "url": "https://github.com/xcl-dev/xcl/pull/3702"
-    },
-    {
-      "projectId": "victory-neo",
-      "repo": "KyleS98/VIctory-Neo",
-      "number": 96,
-      "title": "Coalesce buffer ranges in their existing vectors",
-      "state": "open",
-      "draft": true,
-      "author": "avt0m4t48",
-      "at": "2026-12-03T02:27:24Z",
-      "url": "https://github.com/KyleS98/VIctory-Neo/pull/96"
-    },
-    {
-      "projectId": "leonida-continued",
-      "repo": "ProjectLeonida/mandy",
-      "sha": "c179023",
-      "message": "d3d12 gameinput: kbm binds read F144/Numpad160 without overflow; leaving a vehicle by hand follows the remap",
-      "author": "OreoFR",
-      "at": "2026-12-03T02:27:23Z",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/c179023f9c0d1df4d55c845eeada9b0bb874501f"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 21,
-      "title": "README: make the launcher's More placeholder not look like a switch",
-      "state": "open",
-      "draft": false,
-      "author": "wagney",
-      "at": "2026-12-03T02:27:20Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/21"
-    },
-    {
-      "projectId": "whibwhi-own",
-      "repo": "ExCorvus/whibwhi-own",
-      "sha": "e057bee",
-      "message": "The record of what was done and found: the present's planes laid from inside out, in the port",
-      "author": "whiwhi",
-      "at": "2026-12-03T02:27:06Z",
-      "url": "https://github.com/ExCorvus/whibwhi-own/commit/e057beea31f3c92dc570ceaf07d998b642fc6f0f"
-    },
-    {
-      "projectId": "xcl",
-      "repo": "xcl-dev/xcl",
-      "number": 3727,
-      "title": "D3D12.X: newer-layout console list and allocator slot fixes (#126/#127, #148)",
-      "state": "open",
-      "draft": false,
-      "author": "Kalmarv",
-      "at": "2026-12-03T02:27:04Z",
-      "url": "https://github.com/xcl-dev/xcl/pull/3727"
-    },
-    {
-      "projectId": "whibwhi-own",
-      "repo": "ExCorvus/whibwhi-own",
-      "sha": "061d39a",
-      "message": "The graphics library of the weave: the present's planes are laid from inside out, plane 0 at the bottom and plane 1 over it",
-      "author": "whiwhi",
-      "at": "2026-12-03T02:26:57Z",
-      "url": "https://github.com/ExCorvus/whibwhi-own/commit/061d39ac8a2e6aca78e74b7fee5e4a9dd8dc1bce"
-    },
-    {
-      "projectId": "xcl",
-      "repo": "xcl-dev/xcl",
-      "number": 2143,
-      "title": "Tests: verify direct DXIL vs HLSL parity for FLAT, GLOBAL, SCRATCH ops",
-      "state": "merged",
-      "draft": false,
-      "author": "HumanlyDev",
-      "at": "2026-12-03T02:26:30Z",
-      "url": "https://github.com/xcl-dev/xcl/pull/2143"
-    },
-    {
-      "projectId": "xcl",
-      "repo": "xcl-dev/xcl",
-      "sha": "395405e",
-      "message": "Merge pull request #2143 from HumanlyDev/tests/gpu-dxil-flat-global-scratch-parity",
-      "author": "throny",
-      "at": "2026-12-03T02:26:29Z",
-      "url": "https://github.com/xcl-dev/xcl/commit/395405e4c0ed814afde0610a724dc96a3af329de"
-    },
-    {
-      "projectId": "xcl",
-      "repo": "xcl-dev/xcl",
-      "number": 2644,
-      "title": "Scripts: match smoke report headers on their own lines",
-      "state": "merged",
-      "draft": false,
-      "author": "luckyteagirl",
-      "at": "2026-12-03T02:26:25Z",
-      "url": "https://github.com/xcl-dev/xcl/pull/2644"
-    },
-    {
-      "projectId": "xcl",
-      "repo": "xcl-dev/xcl",
-      "sha": "166bb8b",
-      "message": "Merge pull request #2644 from luckyteagirl/codex/smoke-header-line",
-      "author": "throny",
-      "at": "2026-12-03T02:26:24Z",
-      "url": "https://github.com/xcl-dev/xcl/commit/166bb8b51cdf219f998be8d6faeb3236788ed02c"
-    },
-    {
-      "projectId": "xcl",
-      "repo": "xcl-dev/xcl",
-      "number": 2674,
-      "title": "Ignore whitespace in RDNA2 instruction flags",
-      "state": "merged",
-      "draft": false,
-      "author": "luckyteagirl",
-      "at": "2026-12-03T02:26:20Z",
-      "url": "https://github.com/xcl-dev/xcl/pull/2674"
-    },
-    {
-      "projectId": "xcl",
-      "repo": "xcl-dev/xcl",
-      "sha": "034ab21",
-      "message": "Merge pull request #2674 from luckyteagirl/codex/rdna2-flags-xml-whitespace",
-      "author": "throny",
-      "at": "2026-12-03T02:26:16Z",
-      "url": "https://github.com/xcl-dev/xcl/commit/034ab21633a11de55b313e22d8695d8f91f94922"
-    },
-    {
-      "projectId": "xcl",
-      "repo": "xcl-dev/xcl",
-      "number": 3701,
-      "title": "Textures: Detile volume mips directly into pitched upload memory",
-      "state": "merged",
-      "draft": false,
-      "author": "bmjask",
-      "at": "2026-12-03T02:26:10Z",
-      "url": "https://github.com/xcl-dev/xcl/pull/3701"
-    },
-    {
-      "projectId": "xcl",
-      "repo": "xcl-dev/xcl",
-      "sha": "f89900f",
-      "message": "Merge pull request #3701 from bmjask/perf/volume-pitched-upload",
-      "author": "throny",
-      "at": "2026-12-03T02:26:08Z",
-      "url": "https://github.com/xcl-dev/xcl/commit/f89900f6dfdaaba7d15cf9974a451cfb8585bba4"
-    },
-    {
-      "projectId": "xcl",
-      "repo": "xcl-dev/xcl",
-      "sha": "d8f680a",
-      "message": "Merge pull request #3702 from bmjask/perf/sparse-stage-hash",
-      "author": "throny",
-      "at": "2026-12-03T02:26:03Z",
-      "url": "https://github.com/xcl-dev/xcl/commit/d8f680a49fad4fa6e26f752a3a2b3a72daaec349"
-    },
-    {
-      "projectId": "xcl",
-      "repo": "xcl-dev/xcl",
-      "number": 3662,
-      "title": "D3D12.X: hook XboxBvhBuilder builds and ask for every range whole in GPU views",
-      "state": "open",
-      "draft": false,
-      "author": "Kalmarv",
-      "at": "2026-12-03T02:25:44Z",
-      "url": "https://github.com/xcl-dev/xcl/pull/3662"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 20,
-      "title": "Fix CI's first failures: the warm test's /kept label and the workspace's clippy errors",
-      "state": "open",
-      "draft": false,
-      "author": "wagney",
-      "at": "2026-12-03T02:25:43Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/20"
-    },
-    {
-      "projectId": "foxhound",
-      "repo": "readmet3xt-lab/foxhound",
-      "number": 528,
-      "title": "Guard the write summary against partially published journal batches",
-      "state": "open",
-      "draft": false,
-      "author": "tavochivix",
-      "at": "2026-12-03T02:25:14Z",
-      "url": "https://github.com/readmet3xt-lab/foxhound/pull/528"
-    },
-    {
-      "projectId": "xcl",
-      "repo": "xcl-dev/xcl",
-      "number": 2684,
-      "title": "Resolve relative game path in smoke runs",
-      "state": "open",
-      "draft": false,
-      "author": "luckyteagirl",
-      "at": "2026-12-03T02:24:52Z",
-      "url": "https://github.com/xcl-dev/xcl/pull/2684"
-    },
-    {
-      "projectId": "xcl",
-      "repo": "xcl-dev/xcl",
-      "number": 2685,
-      "title": "Accept spaced tiling table terminators",
-      "state": "open",
-      "draft": false,
-      "author": "luckyteagirl",
-      "at": "2026-12-03T02:24:41Z",
-      "url": "https://github.com/xcl-dev/xcl/pull/2685"
-    },
-    {
-      "projectId": "xcl",
-      "repo": "xcl-dev/xcl",
-      "number": 2686,
-      "title": "Ignore rotated runtime reports",
-      "state": "open",
-      "draft": false,
-      "author": "luckyteagirl",
-      "at": "2026-12-03T02:24:38Z",
-      "url": "https://github.com/xcl-dev/xcl/pull/2686"
-    },
-    {
-      "projectId": "whibwhi-own",
-      "repo": "ExCorvus/whibwhi-own",
-      "sha": "0bf13b5",
-      "message": "The list of filed port starts: the start of 03:17 on 2026-12-03",
-      "author": "whiwhi",
-      "at": "2026-12-03T02:23:55Z",
-      "url": "https://github.com/ExCorvus/whibwhi-own/commit/0bf13b50bf2b74893bfc802e00f62c507982f099"
-    },
-    {
-      "projectId": "whibwhi-own",
-      "repo": "ExCorvus/whibwhi-own",
-      "sha": "e08631b",
-      "message": "The weave's log of the port start of 03:17 on 2026-12-03",
-      "author": "whiwhi",
-      "at": "2026-12-03T02:23:55Z",
-      "url": "https://github.com/ExCorvus/whibwhi-own/commit/e08631b702e2dd14ef076f12c7610ff6cd2df611"
-    },
-    {
-      "projectId": "whibwhi-own",
-      "repo": "ExCorvus/whibwhi-own",
-      "sha": "2e11a69",
-      "message": "What the port start of 03:17 on 2026-12-03 shows: the large screen surfaces hold a solid picture while the intro plays, and she sees black",
-      "author": "whiwhi",
-      "at": "2026-12-03T02:23:54Z",
-      "url": "https://github.com/ExCorvus/whibwhi-own/commit/2e11a69418c6e7e2c17f1d57e2ee589b93fee9d5"
-    },
-    {
-      "projectId": "whibwhi-own",
-      "repo": "ExCorvus/whibwhi-own",
-      "sha": "cc3566b",
-      "message": "The record of what was done and found: the start of 03:17, the large surfaces hold a picture and the window is black",
-      "author": "whiwhi",
-      "at": "2026-12-03T02:23:54Z",
-      "url": "https://github.com/ExCorvus/whibwhi-own/commit/cc3566bb02f747dd86a21377fa9cbd4764671182"
-    },
-    {
-      "projectId": "xbox2windows",
-      "repo": "R0Y00/Xbox2Windows",
-      "number": 3836,
-      "title": "shader: lower direct D16 image loads (Part of #3703)",
-      "state": "merged",
-      "draft": false,
-      "author": "timbot103",
-      "at": "2026-12-03T02:23:51Z",
-      "url": "https://github.com/R0Y00/Xbox2Windows/pull/3836"
-    },
-    {
-      "projectId": "xbox2windows",
-      "repo": "R0Y00/Xbox2Windows",
-      "sha": "7db6f19",
-      "message": "shader: lower direct D16 image loads (Part of #3703) (#3836)",
-      "author": "timbot103",
-      "at": "2026-12-03T02:23:50Z",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/7db6f197387fab4981ca5e9b04df300fea7687a9"
-    },
-    {
-      "projectId": "victory-neo",
-      "repo": "KyleS98/VIctory-Neo",
-      "number": 95,
-      "title": "Speed up PNG capture checksums with the existing zlib tables",
-      "state": "open",
-      "draft": true,
-      "author": "avt0m4t48",
-      "at": "2026-12-03T02:23:31Z",
-      "url": "https://github.com/KyleS98/VIctory-Neo/pull/95"
-    },
-    {
-      "projectId": "leonida-continued",
-      "repo": "ProjectLeonida/mandy",
-      "sha": "7809f10",
-      "message": "play-nvidia, launcher: a VRAM size is an integer or exactly eight bytes; one bad adapter skips only itself",
-      "author": "OreoFR",
-      "at": "2026-12-03T02:20:45Z",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/7809f10bf7461d4c2cb96a3501decfcbd5484a7b"
-    },
-    {
-      "projectId": "upstream",
-      "repo": "4lwayz/portwatch-vi",
-      "sha": "31c5e8f",
-      "message": "lab: scores 2026-12-03 02:19 UTC (from the PC)",
-      "author": "zygim",
-      "at": "2026-12-03T02:19:47Z",
-      "url": "https://github.com/4lwayz/portwatch-vi/commit/31c5e8f09e259309b646792acacda4ff9d8313a8"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 279,
-      "title": "Core: where descriptors come from: reaching definitions, descriptor tracing and the census's count",
-      "state": "merged",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-03T02:18:20Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/279"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "sha": "b5cd782",
-      "message": "Core: where descriptors come from: reaching definitions, descriptor tracing and the census's count (#279)",
-      "author": "Zortos",
-      "at": "2026-12-03T02:18:20Z",
-      "url": "https://github.com/zortos293/XSEmu/commit/b5cd782075ee875bba5fedd0411c3b78ade31d6e"
-    },
-    {
-      "projectId": "leonida-continued",
-      "repo": "ProjectLeonida/mandy",
-      "number": 3257,
-      "title": "launchers: command-line arguments keep a folder's last backslash (GAME-GATE-START-QUOTING)",
-      "state": "open",
-      "draft": false,
-      "author": "LouisRiverstone",
-      "at": "2026-12-03T02:18:19Z",
-      "url": "https://github.com/ProjectLeonida/mandy/pull/3257"
     }
   ],
   "discovered": [
@@ -30863,7 +30879,7 @@
       "repo": "Guernica4u/GTA6-PC-Port-Archive",
       "description": "An archive of information about the Greater Toronto Area ",
       "stars": 86,
-      "pushedAt": "2026-12-03T04:28:53Z",
+      "pushedAt": "2026-12-03T04:39:44Z",
       "language": "Rust",
       "url": "https://github.com/Guernica4u/GTA6-PC-Port-Archive"
     },
@@ -31038,7 +31054,7 @@
     {
       "repo": "tshadofr/Leila",
       "description": "GTA 6 on PC with one click. All the public port work merged with my own, in one launcher.",
-      "stars": 483,
+      "stars": 484,
       "pushedAt": "2026-12-02T00:51:16Z",
       "language": "TypeScript",
       "url": "https://github.com/tshadofr/Leila"
