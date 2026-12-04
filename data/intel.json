@@ -1,39 +1,39 @@
 {
-  "updated": "2026-12-04T01:20:24.329Z",
+  "updated": "2026-12-04T01:35:20.979Z",
   "baselineAt": "2026-11-26T04:38:24.588Z",
   "coverage": {
     "activity": {
-      "lastCursor": "2026-12-04T01:02:04.000Z",
-      "lastOkAt": "2026-12-04T01:20:24.329Z",
-      "seen": 187000,
-      "events": 4782,
+      "lastCursor": "2026-12-04T01:31:10.000Z",
+      "lastOkAt": "2026-12-04T01:35:20.979Z",
+      "seen": 187250,
+      "events": 4790,
       "errors": 0
     },
     "evidence": {
       "lastCursor": "2026-12-03T14:53:09.000Z",
-      "lastOkAt": "2026-12-04T01:20:24.329Z",
+      "lastOkAt": "2026-12-04T01:35:20.979Z",
       "seen": 93,
       "events": 84,
       "errors": 0
     },
     "milestones": {
-      "lastCursor": "2026-12-03T13:20:24.329Z",
-      "lastOkAt": "2026-12-04T01:20:24.329Z",
-      "seen": 64853,
+      "lastCursor": "2026-12-03T13:35:20.979Z",
+      "lastOkAt": "2026-12-04T01:35:20.979Z",
+      "seen": 64960,
       "events": 70,
       "errors": 0
     },
     "news": {
-      "lastCursor": "2026-12-04T00:56:14.780Z",
-      "lastOkAt": "2026-12-04T01:20:24.329Z",
-      "seen": 299200,
+      "lastCursor": "2026-12-04T01:28:55.749Z",
+      "lastOkAt": "2026-12-04T01:35:20.979Z",
+      "seen": 299600,
       "events": 117,
       "errors": 0
     },
     "tracker": {
-      "lastCursor": "2026-12-03T13:20:24.329Z",
-      "lastOkAt": "2026-12-04T01:20:24.329Z",
-      "seen": 113517,
+      "lastCursor": "2026-12-03T13:35:20.979Z",
+      "lastOkAt": "2026-12-04T01:35:20.979Z",
+      "seen": 113696,
       "events": 29,
       "errors": 0
     }
@@ -48194,6 +48194,57 @@
       "note": "model: request cap",
       "publishedAt": "2026-12-04T01:08:56.575Z",
       "heldReasons": []
+    },
+    {
+      "id": "20261204t012132z-marvis-f8ab5f8a",
+      "key": "reference|marvis|activity|41582",
+      "kind": "reference",
+      "projectId": "marvis",
+      "projectName": "VIctory",
+      "at": "2026-12-04T01:21:32Z",
+      "detectedAt": "2026-12-04T01:35:20.979Z",
+      "title": "New reference to VIctory",
+      "oneLine": "VIctory is an experimental, open-source compatibility layer written in Rust that enables the Xbox Series X|S version of Grand Theft Auto VI to run on Windows PCs.",
+      "sources": [
+        {
+          "url": "https://github.com/Trackfitzfunicular/GTA-VI-Victory-Nvidia-AMD-Recompile",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "Trackfitzfunicular/GTA-VI-Victory-Nvidia-AMD-Recompile",
+          "at": "2026-12-04T01:21:32Z",
+          "kind": "primary"
+        }
+      ],
+      "fingerprint": {
+        "repo": "marvisak/victory",
+        "name": "victory",
+        "words": [
+          "victory",
+          "marvis"
+        ],
+        "hash": "5401f4432ee59a93",
+        "projectId": "marvis"
+      },
+      "similar": [],
+      "confidence": {
+        "bucket": "moderate",
+        "score": 1,
+        "reasons": [
+          "the project’s own repository",
+          "a record the pipeline already read"
+        ],
+        "conflict": false
+      },
+      "status": "published",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:0222f7c885826fc804a523afe3ee9f7c2e728681a5d85f5aa28c913324527cf9",
+      "reportId": "20261204t012132z-marvis-f8ab5f8a-report",
+      "discordAt": "2026-12-04T01:36:30.376Z",
+      "revisions": [],
+      "note": "model: no provider answered",
+      "publishedAt": "2026-12-04T01:35:20.979Z",
+      "heldReasons": []
     }
   ],
   "reports": [
@@ -49654,6 +49705,27 @@
           "outlet": "GitHub",
           "title": "Guard the write summary against partially published journal batches",
           "at": "2026-12-04T00:47:12Z",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "20261204t012132z-marvis-f8ab5f8a-report",
+      "itemId": "20261204t012132z-marvis-f8ab5f8a",
+      "publishedAt": "2026-12-04T01:35:20.979Z",
+      "by": "rules",
+      "confidence": "moderate",
+      "overview": "VIctory has a new build reference on VIPortLive. The entry is logged from public material and carries its confidence and sources below.",
+      "changed": "A repository or record that was not in the baseline is now attached to the board. VIctory is an experimental, open-source compatibility layer written in Rust that enables the Xbox Series X|S version of Grand Theft Auto VI to run on Windows PCs.",
+      "evidence": "The entry rests on one stored source, GitHub. Trackfitzfunicular/GTA-VI-Victory-Nvidia-AMD-Recompile.",
+      "unknown": "The build’s authenticity is not established by this entry, and neither is what it means for a release. Any figure above is what a source said, not a measurement we took.",
+      "sources": [
+        {
+          "url": "https://github.com/Trackfitzfunicular/GTA-VI-Victory-Nvidia-AMD-Recompile",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "Trackfitzfunicular/GTA-VI-Victory-Nvidia-AMD-Recompile",
+          "at": "2026-12-04T01:21:32Z",
           "kind": "primary"
         }
       ]
