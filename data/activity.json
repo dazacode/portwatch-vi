@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T14:30:15.989Z",
+  "updated": "2026-12-04T15:00:18.457Z",
   "projects": {
     "victory-gta6": {
       "openPrs": 20,
@@ -20944,6 +20944,33 @@
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
+          "sha": "1d214b2",
+          "message": "gpu: compute and DMA lists' barriers name only the states their host queue reaches (#472)",
+          "author": "Zortos",
+          "at": "2026-12-04T14:53:58Z",
+          "url": "https://github.com/zortos293/XSEmu/commit/1d214b232310dd957b9aec4464a4d08a2c4c636d"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "sha": "6f648d9",
+          "message": "gpu: ExecuteIndirect over arguments that span runs, and indirect mesh dispatches (#470)",
+          "author": "Zortos",
+          "at": "2026-12-04T14:40:59Z",
+          "url": "https://github.com/zortos293/XSEmu/commit/6f648d9cdd23ab15f08b6665030a0e1cedc45740"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "sha": "5a43b2d",
+          "message": "kernel: the title.heap test reads its reservation's own charge, which test threads' title TLS doesn't move (#474)",
+          "author": "Zortos",
+          "at": "2026-12-04T14:37:00Z",
+          "url": "https://github.com/zortos293/XSEmu/commit/5a43b2d8b66abc65328161b1ae6b4e12aab3602c"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
           "sha": "455d032",
           "message": "gpu: a compute program the host refuses names its DXIL size, code size, VGPRs and LDS (#469)",
           "author": "Zortos",
@@ -21048,36 +21075,53 @@
           "author": "Zortos",
           "at": "2026-12-04T10:59:01Z",
           "url": "https://github.com/zortos293/XSEmu/commit/1a5510979597fc420f9db1c5ff4e48bfc159fb79"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "sha": "067c33c",
-          "message": "shader: the census fetches a container's vertex inputs through a stand-in input layout (#455)",
-          "author": "Zortos",
-          "at": "2026-12-04T10:56:51Z",
-          "url": "https://github.com/zortos293/XSEmu/commit/067c33c3e4c2de19db8206534a2c87b1d0a75b4e"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "sha": "5ff9d6c",
-          "message": "shader: image_sample_d beside a store samples at the level its derivatives pick (#456)",
-          "author": "Zortos",
-          "at": "2026-12-04T10:34:54Z",
-          "url": "https://github.com/zortos293/XSEmu/commit/5ff9d6c900f7e11e270a58beae6ed1d3b1351768"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "sha": "0c983a6",
-          "message": "shader: samples with a bias or derivatives, compares, offsets and level queries take A16 addresses (#454)",
-          "author": "Zortos",
-          "at": "2026-12-04T10:19:51Z",
-          "url": "https://github.com/zortos293/XSEmu/commit/0c983a6011b6baefad27b5251173fba926862b50"
         }
       ],
       "pulls": [
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 472,
+          "title": "gpu: compute and DMA lists' barriers name only states their host queue reaches",
+          "state": "merged",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-04T14:53:59Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/472"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 470,
+          "title": "gpu: ExecuteIndirect over arguments that span runs, and indirect mesh dispatches",
+          "state": "merged",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-04T14:41:00Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/470"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 474,
+          "title": "kernel: the title.heap test reads its reservation's own charge",
+          "state": "merged",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-04T14:37:01Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/474"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 471,
+          "title": "gpu: placed textures take host tiles a subresource at a time, as their pages are mapped",
+          "state": "open",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-04T14:33:46Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/471"
+        },
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
@@ -21099,17 +21143,6 @@
           "author": "zortos293",
           "at": "2026-12-04T14:27:20Z",
           "url": "https://github.com/zortos293/XSEmu/pull/474"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 471,
-          "title": "gpu: placed textures take host tiles a subresource at a time, as their pages are mapped",
-          "state": "open",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-04T14:24:00Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/471"
         },
         {
           "projectId": "zortos",
@@ -21264,39 +21297,6 @@
           "author": "zortos293",
           "at": "2026-12-04T12:03:16Z",
           "url": "https://github.com/zortos293/XSEmu/pull/463"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 462,
-          "title": "gpu: a placed raw view's texture is retired once another is made at its address, instead of kept for the device's life",
-          "state": "open",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-04T12:00:36Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/462"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 463,
-          "title": "gpu: small placed textures share host heaps at the 4 KiB alignment instead of a 64 KiB committed resource each",
-          "state": "open",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-04T11:57:39Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/463"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 458,
-          "title": "audio: the console's ISpatialAudioClient, panned into the Core's mixer",
-          "state": "merged",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-04T11:25:59Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/458"
         }
       ]
     },
@@ -24731,6 +24731,24 @@
         {
           "projectId": "victory-bygone",
           "repo": "Xbygone/victory-bygone",
+          "sha": "10442ed",
+          "message": "fix(present,input): rebind swapchain on Alt+Enter and hide locked cursor",
+          "author": "Nihat Azak",
+          "at": "2026-12-04T14:50:36Z",
+          "url": "https://github.com/Xbygone/victory-bygone/commit/10442ededec2367633cccdb3187599467bcd9712"
+        },
+        {
+          "projectId": "victory-bygone",
+          "repo": "Xbygone/victory-bygone",
+          "sha": "c54d60b",
+          "message": "feat(lifecycle): restore UI-thread Alt+Enter and F11 borderless/windowed toggle",
+          "author": "Nihat Azak",
+          "at": "2026-12-04T14:40:54Z",
+          "url": "https://github.com/Xbygone/victory-bygone/commit/c54d60bc8f190b0faa398752349ac44e585b4ec7"
+        },
+        {
+          "projectId": "victory-bygone",
+          "repo": "Xbygone/victory-bygone",
           "sha": "8fdefdc",
           "message": "ci: skip 15ms wall-clock hot-block timing test on shared CI VMs",
           "author": "Nihat Azak",
@@ -24844,24 +24862,6 @@
           "author": "VIctoryContributors",
           "at": "2026-11-29T08:29:16Z",
           "url": "https://github.com/Xbygone/victory-bygone/commit/24907c6516cc3cd60c0bfde0db29083cc1efee3f"
-        },
-        {
-          "projectId": "victory-bygone",
-          "repo": "Xbygone/victory-bygone",
-          "sha": "d7f2b82",
-          "message": "fix(shader): accept packed counter texture stores",
-          "author": "VIctoryContributors",
-          "at": "2026-11-29T08:29:16Z",
-          "url": "https://github.com/Xbygone/victory-bygone/commit/d7f2b82fd28994c86072170dcb177456aa2f20f6"
-        },
-        {
-          "projectId": "victory-bygone",
-          "repo": "Xbygone/victory-bygone",
-          "sha": "be44ea3",
-          "message": "feat: define Series X FSR profiles",
-          "author": "VIctoryContributors",
-          "at": "2026-11-29T05:18:26Z",
-          "url": "https://github.com/Xbygone/victory-bygone/commit/be44ea398f797e84752dbad12d4908a73f009ef5"
         }
       ],
       "pulls": []
@@ -26169,6 +26169,28 @@
         {
           "projectId": "victory-amd-eikkapine",
           "repo": "eikkapine/victory-amd",
+          "number": 197,
+          "title": "Fix tree and prop flicker on AMD: move off-16-byte raw twins on every driver and list translation order",
+          "state": "open",
+          "draft": false,
+          "author": "staticman256",
+          "at": "2026-12-04T14:55:14Z",
+          "url": "https://github.com/eikkapine/jaxe/pull/197"
+        },
+        {
+          "projectId": "victory-amd-eikkapine",
+          "repo": "eikkapine/victory-amd",
+          "number": 200,
+          "title": "launcher: prune old caches, compile only used pipelines, keep data out of source trees",
+          "state": "open",
+          "draft": false,
+          "author": "avalondrey",
+          "at": "2026-12-04T14:46:49Z",
+          "url": "https://github.com/eikkapine/jaxe/pull/200"
+        },
+        {
+          "projectId": "victory-amd-eikkapine",
+          "repo": "eikkapine/victory-amd",
           "number": 178,
           "title": "diagnostics: heap kinds in the resource book, its summary in the memory map line, the ray-tracing builder's program hashes",
           "state": "closed",
@@ -26209,17 +26231,6 @@
           "author": "mahhnameisjeff",
           "at": "2026-12-04T10:59:29Z",
           "url": "https://github.com/eikkapine/jaxe/pull/198"
-        },
-        {
-          "projectId": "victory-amd-eikkapine",
-          "repo": "eikkapine/victory-amd",
-          "number": 197,
-          "title": "Fix tree and prop flicker on AMD: move off-16-byte raw twins on every driver and list translation order",
-          "state": "open",
-          "draft": false,
-          "author": "staticman256",
-          "at": "2026-12-04T10:54:33Z",
-          "url": "https://github.com/eikkapine/jaxe/pull/197"
         },
         {
           "projectId": "victory-amd-eikkapine",
@@ -26373,17 +26384,6 @@
           "draft": false,
           "author": "7Brandyn7",
           "at": "2026-12-03T03:05:39Z",
-          "url": "https://github.com/eikkapine/jaxe/pull/153"
-        },
-        {
-          "projectId": "victory-amd-eikkapine",
-          "repo": "eikkapine/victory-amd",
-          "number": 153,
-          "title": "7brandyn7 amd antilag 2",
-          "state": "open",
-          "draft": false,
-          "author": "7Brandyn7",
-          "at": "2026-12-03T02:52:46Z",
           "url": "https://github.com/eikkapine/jaxe/pull/153"
         }
       ]
@@ -26761,12 +26761,23 @@
         {
           "projectId": "revictory",
           "repo": "ReTerryDavis/ReVIctory",
+          "number": 42,
+          "title": "Killflash, Pt.2: Deals with the remaining rarer tree and scene flickering",
+          "state": "open",
+          "draft": true,
+          "author": "staticman256",
+          "at": "2026-12-04T14:47:59Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/42"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
           "number": 45,
           "title": "docs: add KNOWN-ISSUES.md with two reproducible AMD problems",
           "state": "open",
           "draft": false,
           "author": "daosostuan",
-          "at": "2026-12-04T14:24:36Z",
+          "at": "2026-12-04T14:47:48Z",
           "url": "https://github.com/ReTerryDavis/ReVIctory/pull/45"
         },
         {
@@ -26790,17 +26801,6 @@
           "author": "sperm",
           "at": "2026-12-04T12:00:15Z",
           "url": "https://github.com/ReTerryDavis/ReVIctory/pull/44"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 42,
-          "title": "Killflash, Pt.2: Deals with the remaining rarer tree and scene flickering",
-          "state": "open",
-          "draft": false,
-          "author": "staticman256",
-          "at": "2026-12-04T11:20:11Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/42"
         },
         {
           "projectId": "revictory",
@@ -28333,6 +28333,139 @@
   },
   "feed": [
     {
+      "projectId": "victory-amd-eikkapine",
+      "repo": "eikkapine/victory-amd",
+      "number": 197,
+      "title": "Fix tree and prop flicker on AMD: move off-16-byte raw twins on every driver and list translation order",
+      "state": "open",
+      "draft": false,
+      "author": "staticman256",
+      "at": "2026-12-04T14:55:14Z",
+      "url": "https://github.com/eikkapine/jaxe/pull/197"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 472,
+      "title": "gpu: compute and DMA lists' barriers name only states their host queue reaches",
+      "state": "merged",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-04T14:53:59Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/472"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "sha": "1d214b2",
+      "message": "gpu: compute and DMA lists' barriers name only the states their host queue reaches (#472)",
+      "author": "Zortos",
+      "at": "2026-12-04T14:53:58Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/1d214b232310dd957b9aec4464a4d08a2c4c636d"
+    },
+    {
+      "projectId": "victory-bygone",
+      "repo": "Xbygone/victory-bygone",
+      "sha": "10442ed",
+      "message": "fix(present,input): rebind swapchain on Alt+Enter and hide locked cursor",
+      "author": "Nihat Azak",
+      "at": "2026-12-04T14:50:36Z",
+      "url": "https://github.com/Xbygone/victory-bygone/commit/10442ededec2367633cccdb3187599467bcd9712"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 42,
+      "title": "Killflash, Pt.2: Deals with the remaining rarer tree and scene flickering",
+      "state": "open",
+      "draft": true,
+      "author": "staticman256",
+      "at": "2026-12-04T14:47:59Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/42"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 45,
+      "title": "docs: add KNOWN-ISSUES.md with two reproducible AMD problems",
+      "state": "open",
+      "draft": false,
+      "author": "daosostuan",
+      "at": "2026-12-04T14:47:48Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/45"
+    },
+    {
+      "projectId": "victory-amd-eikkapine",
+      "repo": "eikkapine/victory-amd",
+      "number": 200,
+      "title": "launcher: prune old caches, compile only used pipelines, keep data out of source trees",
+      "state": "open",
+      "draft": false,
+      "author": "avalondrey",
+      "at": "2026-12-04T14:46:49Z",
+      "url": "https://github.com/eikkapine/jaxe/pull/200"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 470,
+      "title": "gpu: ExecuteIndirect over arguments that span runs, and indirect mesh dispatches",
+      "state": "merged",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-04T14:41:00Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/470"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "sha": "6f648d9",
+      "message": "gpu: ExecuteIndirect over arguments that span runs, and indirect mesh dispatches (#470)",
+      "author": "Zortos",
+      "at": "2026-12-04T14:40:59Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/6f648d9cdd23ab15f08b6665030a0e1cedc45740"
+    },
+    {
+      "projectId": "victory-bygone",
+      "repo": "Xbygone/victory-bygone",
+      "sha": "c54d60b",
+      "message": "feat(lifecycle): restore UI-thread Alt+Enter and F11 borderless/windowed toggle",
+      "author": "Nihat Azak",
+      "at": "2026-12-04T14:40:54Z",
+      "url": "https://github.com/Xbygone/victory-bygone/commit/c54d60bc8f190b0faa398752349ac44e585b4ec7"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 474,
+      "title": "kernel: the title.heap test reads its reservation's own charge",
+      "state": "merged",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-04T14:37:01Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/474"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "sha": "5a43b2d",
+      "message": "kernel: the title.heap test reads its reservation's own charge, which test threads' title TLS doesn't move (#474)",
+      "author": "Zortos",
+      "at": "2026-12-04T14:37:00Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/5a43b2d8b66abc65328161b1ae6b4e12aab3602c"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 471,
+      "title": "gpu: placed textures take host tiles a subresource at a time, as their pages are mapped",
+      "state": "open",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-04T14:33:46Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/471"
+    },
+    {
       "projectId": "whibwhi-own",
       "repo": "ExCorvus/whibwhi-own",
       "sha": "64e0e68",
@@ -28353,28 +28486,6 @@
       "url": "https://github.com/monte-alt/vesper/pull/36"
     },
     {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 470,
-      "title": "gpu: ExecuteIndirect over arguments that span runs, and indirect mesh dispatches",
-      "state": "open",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-04T14:28:55Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/470"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 474,
-      "title": "kernel: the title.heap test reads its reservation's own charge",
-      "state": "open",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-04T14:27:20Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/474"
-    },
-    {
       "projectId": "gta-vi-astral",
       "repo": "Archivist-Atlas/gta-vi-astral",
       "sha": "9123652",
@@ -28382,39 +28493,6 @@
       "author": "Archivist-Atlas",
       "at": "2026-12-04T14:25:21Z",
       "url": "https://github.com/Archivist-Atlas/gta-vi-astral/commit/9123652048e3d77f5dbec55d5bb824d3c8fd45cf"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 45,
-      "title": "docs: add KNOWN-ISSUES.md with two reproducible AMD problems",
-      "state": "open",
-      "draft": false,
-      "author": "daosostuan",
-      "at": "2026-12-04T14:24:36Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/45"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 471,
-      "title": "gpu: placed textures take host tiles a subresource at a time, as their pages are mapped",
-      "state": "open",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-04T14:24:00Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/471"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 472,
-      "title": "gpu: compute and DMA lists' barriers name only states their host queue reaches",
-      "state": "open",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-04T14:21:01Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/472"
     },
     {
       "projectId": "victory-bygone",
@@ -29128,17 +29206,6 @@
       "url": "https://github.com/Archivist-Atlas/gta-vi-astral/commit/fabc9b7a691782704833a3154458996e8330d11b"
     },
     {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 42,
-      "title": "Killflash, Pt.2: Deals with the remaining rarer tree and scene flickering",
-      "state": "open",
-      "draft": false,
-      "author": "staticman256",
-      "at": "2026-12-04T11:20:11Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/42"
-    },
-    {
       "projectId": "zortos",
       "repo": "zortos293/XSEmu",
       "number": 460,
@@ -29275,17 +29342,6 @@
       "author": "Zortos",
       "at": "2026-12-04T10:56:51Z",
       "url": "https://github.com/zortos293/XSEmu/commit/067c33c3e4c2de19db8206534a2c87b1d0a75b4e"
-    },
-    {
-      "projectId": "victory-amd-eikkapine",
-      "repo": "eikkapine/victory-amd",
-      "number": 197,
-      "title": "Fix tree and prop flicker on AMD: move off-16-byte raw twins on every driver and list translation order",
-      "state": "open",
-      "draft": false,
-      "author": "staticman256",
-      "at": "2026-12-04T10:54:33Z",
-      "url": "https://github.com/eikkapine/jaxe/pull/197"
     },
     {
       "projectId": "americaslauncher",
@@ -30717,67 +30773,17 @@
       "author": "Jonas G. Morsch",
       "at": "2026-12-04T02:54:44Z",
       "url": "https://github.com/ReTerryDavis/ReVIctory/commit/04d9ff39c4772f8dd92b56d769bd77965a686a7d"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "sha": "71de60b",
-      "message": "apu: decode Opus on our own threads (VICTORY_APU_ASYNC, on unless 0; VICTORY_APU_THREADS 4)",
-      "author": "Jonas G. Morsch",
-      "at": "2026-12-04T02:54:44Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/71de60b24126155527217a0b11c0525196cd79f5"
-    },
-    {
-      "projectId": "whibwhi-own",
-      "repo": "ExCorvus/whibwhi-own",
-      "sha": "3749ed8",
-      "message": "2026-12-04 04:00 - the night's list of findings",
-      "author": "whiwhi",
-      "at": "2026-12-04T02:54:24Z",
-      "url": "https://github.com/ExCorvus/whibwhi-own/commit/3749ed84f57ecce7f06c9885f9b734e9707d1df6"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 24,
-      "title": "Fix two crashes on AMD: stray stores of the batch culling programs, and sampler records made in a heap of views",
-      "state": "merged",
-      "draft": false,
-      "author": "staticman256",
-      "at": "2026-12-04T02:53:06Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/24"
-    },
-    {
-      "projectId": "whibwhi-own",
-      "repo": "ExCorvus/whibwhi-own",
-      "sha": "930e85e",
-      "message": "2026-12-04 03:49 - the weave's logs say nothing is console-only; the rule written as AGENTS.md rule D",
-      "author": "whiwhi",
-      "at": "2026-12-04T02:51:25Z",
-      "url": "https://github.com/ExCorvus/whibwhi-own/commit/930e85e456e2f5042948bb4b276c456fdff9ab86"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "sha": "d354c69",
-      "message": "agility: opt into D3D12SDKVersion only when local D3D12Core.dll exists",
-      "author": "zeex64",
-      "at": "2026-12-04T02:50:24Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/d354c6990b108a41371c67a654ffe241dd875bb5"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 20,
-      "title": "Fix CI's first failures: the warm test's /kept label and the workspace's clippy errors",
-      "state": "merged",
-      "draft": false,
-      "author": "wagney",
-      "at": "2026-12-04T02:49:14Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/20"
     }
   ],
   "discovered": [
+    {
+      "repo": "FaZeBuns/re-B.U.N.S",
+      "description": "re-B.U.N.S — Native Windows GTA 6 Keyboard & Mouse to Xbox Controller Remapper",
+      "stars": 10,
+      "pushedAt": "2026-12-04T14:44:50Z",
+      "language": "C#",
+      "url": "https://github.com/FaZeBuns/re-B.U.N.S"
+    },
     {
       "repo": "ProtectorProvide71/gta-6-pc-port",
       "description": "GTA 6 PC Port Cheat, GTA 6 PC Port Trainer, Cheat, Trainer, Cheat Menu, GTA 6 PC Port, gta 6 pc port, GTA 6 PC Port Windows, GTA 6 PC Port x64, GTA 6 PC Port 2026, GTA 6 PC Port Portable, GTA 6, GTA6,",
@@ -30797,7 +30803,7 @@
     {
       "repo": "NeutronDustPillage/GTA6-Leonida-PC-Research",
       "description": "GTA 6 Vice City PC Port explores Windows porting concepts, including graphics, performance, controllers, and runtime compatibility.",
-      "stars": 29,
+      "stars": 47,
       "pushedAt": "2026-12-04T13:28:14Z",
       "language": null,
       "url": "https://github.com/NeutronDustPillage/GTA6-Leonida-PC-Research"
@@ -30805,7 +30811,7 @@
     {
       "repo": "hyperkomododevastate/GTA6-Windows-PC-Port",
       "description": "GTA 6 Vice City PC Port investigates Windows desktop graphics, performance, input, and runtime topics for a potential PC port.",
-      "stars": 27,
+      "stars": 45,
       "pushedAt": "2026-12-04T13:28:09Z",
       "language": null,
       "url": "https://github.com/hyperkomododevastate/GTA6-Windows-PC-Port"
@@ -30813,7 +30819,7 @@
     {
       "repo": "GreenMaharajaCount/GTA6-Vice-City-Port-Research",
       "description": "GTA 6 Vice City PC Port explores Windows desktop porting concepts and research into graphics, input, performance, and runtime compatibility.",
-      "stars": 29,
+      "stars": 45,
       "pushedAt": "2026-12-04T13:27:52Z",
       "language": null,
       "url": "https://github.com/GreenMaharajaCount/GTA6-Vice-City-Port-Research"
@@ -30821,7 +30827,7 @@
     {
       "repo": "FloodJourneyman/GTA6-PC-Port-Project",
       "description": "GTA 6 Vice City PC Port lets readers explore Windows port research covering graphics, hardware performance, input, and runtime behavior.",
-      "stars": 30,
+      "stars": 47,
       "pushedAt": "2026-12-04T13:27:46Z",
       "language": null,
       "url": "https://github.com/FloodJourneyman/GTA6-PC-Port-Project"
@@ -30829,7 +30835,7 @@
     {
       "repo": "exascholarstrike/GTA6-Vice-City-Windows-Project",
       "description": "GTA 6 Vice City PC Port is an unofficial project exploring desktop porting, Windows compatibility, graphics, and performance research.",
-      "stars": 29,
+      "stars": 45,
       "pushedAt": "2026-12-04T13:27:40Z",
       "language": null,
       "url": "https://github.com/exascholarstrike/GTA6-Vice-City-Windows-Project"
@@ -30837,7 +30843,7 @@
     {
       "repo": "Centiwithincrucible/GTA6-Vice-City-PC-Port",
       "description": "GTA 6 Vice City PC Port explores Windows porting concepts, graphics, performance, input, and runtime compatibility for desktop players and researchers.",
-      "stars": 27,
+      "stars": 44,
       "pushedAt": "2026-12-04T13:27:22Z",
       "language": null,
       "url": "https://github.com/Centiwithincrucible/GTA6-Vice-City-PC-Port"
@@ -30845,7 +30851,7 @@
     {
       "repo": "cyanartisanhole/GTA6-Windows-Port-Research",
       "description": "GTA 6 Vice City PC Port investigates Windows desktop graphics, input, runtime, and performance considerations for a potential port.",
-      "stars": 27,
+      "stars": 43,
       "pushedAt": "2026-12-04T13:27:20Z",
       "language": null,
       "url": "https://github.com/cyanartisanhole/GTA6-Windows-Port-Research"
@@ -30853,7 +30859,7 @@
     {
       "repo": "ColorsGateThrive/GTA6-PC-Port-Research",
       "description": "GTA 6 PC Port Research examines Windows desktop porting, rendering, performance, input, and compatibility concepts.",
-      "stars": 29,
+      "stars": 46,
       "pushedAt": "2026-12-04T13:27:16Z",
       "language": null,
       "url": "https://github.com/ColorsGateThrive/GTA6-PC-Port-Research"
@@ -30869,7 +30875,7 @@
     {
       "repo": "RadianAnbuCompact79/GTA-6-KytyPS5-GTA6",
       "description": "GTA 6 GTA 6 GTA6 GTA6 GTA6 GTAVI GTAVI GTAVI GTAVI GTA VI GTA VI GTA VI GTA VI GTA 6 GTA6 GTA VI GTA 6 GTA6 GTA VI PC PORT KYTY PS5",
-      "stars": 50,
+      "stars": 40,
       "pushedAt": "2026-12-04T11:54:53Z",
       "language": null,
       "url": "https://github.com/RadianAnbuCompact79/GTA-6-KytyPS5-GTA6"
@@ -31089,14 +31095,6 @@
       "pushedAt": "2026-12-02T07:39:56Z",
       "language": null,
       "url": "https://github.com/Centiwithincrucible/GTA6-PC-Port-Research"
-    },
-    {
-      "repo": "ColorsGateThrive/GTA6-Vice-City-Windows-Project",
-      "description": "GTA 6 Vice City PC Port is an unofficial Windows-focused project exploring PC porting and performance research.",
-      "stars": 67,
-      "pushedAt": "2026-12-02T07:39:52Z",
-      "language": null,
-      "url": "https://github.com/ColorsGateThrive/GTA6-Vice-City-Windows-Project"
     }
   ]
 }
