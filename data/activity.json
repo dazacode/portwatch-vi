@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T00:30:23.243Z",
+  "updated": "2026-12-04T01:00:38.796Z",
   "projects": {
     "victory-gta6": {
       "openPrs": 20,
@@ -14818,6 +14818,15 @@
         {
           "projectId": "whibwhi-own",
           "repo": "ExCorvus/whibwhi-own",
+          "sha": "3700954",
+          "message": "2026-12-04 01:40 - chad tells the two readings of an impulse response apart; port start 01:33",
+          "author": "whiwhi",
+          "at": "2026-12-04T00:40:44Z",
+          "url": "https://github.com/ExCorvus/whibwhi-own/commit/3700954fe7674b68622d671d7b3576435221215d"
+        },
+        {
+          "projectId": "whibwhi-own",
+          "repo": "ExCorvus/whibwhi-own",
           "sha": "69a3f62",
           "message": "2026-12-04 01:23 - the reverbs' impulse responses come from the program's own files; no caller of the forward road",
           "author": "whiwhi",
@@ -14940,15 +14949,6 @@
           "author": "whiwhi",
           "at": "2026-12-03T21:49:16Z",
           "url": "https://github.com/ExCorvus/whibwhi-own/commit/5879d42b6985cae0cea7ea6d83f9e43e93617582"
-        },
-        {
-          "projectId": "whibwhi-own",
-          "repo": "ExCorvus/whibwhi-own",
-          "sha": "2a0a59b",
-          "message": "The list of port starts: 2026-12-03-2244",
-          "author": "whiwhi",
-          "at": "2026-12-03T21:49:16Z",
-          "url": "https://github.com/ExCorvus/whibwhi-own/commit/2a0a59b524c028b6ae4bced80fc2de5c398d4790"
         }
       ],
       "pulls": []
@@ -20944,6 +20944,33 @@
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
+          "sha": "79bfde4",
+          "message": "kernel: threads already running when the title gets its TLS get their title TLS too (#431)",
+          "author": "Zortos",
+          "at": "2026-12-04T00:57:02Z",
+          "url": "https://github.com/zortos293/XSEmu/commit/79bfde4e4d877bba35e33dd2c83211f0800ac422"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "sha": "366645d",
+          "message": "shader, gpu: 16-bit pixel inputs (v_interp_p1ll_f16/p2_f16) and serialized FP16_INTERP_MODE (#426)",
+          "author": "Zortos",
+          "at": "2026-12-04T00:40:57Z",
+          "url": "https://github.com/zortos293/XSEmu/commit/366645d6cde94f2c94e990bbe6932110b2a8b16e"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "sha": "055a520",
+          "message": "core: a run that ran a title ends without the C runtime's exit, so title exit handlers don't run on a Core thread (#425)",
+          "author": "Zortos",
+          "at": "2026-12-04T00:34:01Z",
+          "url": "https://github.com/zortos293/XSEmu/commit/055a520a65817c0dd53260cf168e37be02aa1a5b"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
           "sha": "9ac1caf",
           "message": "gpu: derived graphics pipelines read every kind of change record, in arrays (#424)",
           "author": "Zortos",
@@ -21048,36 +21075,53 @@
           "author": "Zortos",
           "at": "2026-12-03T22:16:10Z",
           "url": "https://github.com/zortos293/XSEmu/commit/1e0f0eff096c9ea84cfe8cc957ee357751acbec6"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "sha": "27a90b6",
-          "message": "gpu: open a section's heap by address, not as a file mapping (system commit leak) (#417)",
-          "author": "Zortos",
-          "at": "2026-12-03T22:13:02Z",
-          "url": "https://github.com/zortos293/XSEmu/commit/27a90b6217a8ab1e8b5046cf44daf4031c60269c"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "sha": "4166ce0",
-          "message": "capture, census: serialized pipelines are captured and counted with containers (#408)",
-          "author": "Zortos",
-          "at": "2026-12-03T22:01:31Z",
-          "url": "https://github.com/zortos293/XSEmu/commit/4166ce05037ca673b651a588884efb13a95c8498"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "sha": "01b3dd5",
-          "message": "gpu: buffers placed on title memory not all mapped follow the pages mapped under them; index buffers fall back to title memory (#415)",
-          "author": "Zortos",
-          "at": "2026-12-03T21:51:59Z",
-          "url": "https://github.com/zortos293/XSEmu/commit/01b3dd5e5bec569310caef77b54e3d79ca8d0172"
         }
       ],
       "pulls": [
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 431,
+          "title": "kernel: threads already running when the title gets its TLS get their title TLS too",
+          "state": "merged",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-04T00:57:03Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/431"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 430,
+          "title": "gpu: open title sections a window at a time, only where resources are placed",
+          "state": "open",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-04T00:50:24Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/430"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 426,
+          "title": "shader, gpu: 16-bit pixel inputs (v_interp_p1ll_f16/p2_f16) and serialized FP16_INTERP_MODE",
+          "state": "merged",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-04T00:40:57Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/426"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 425,
+          "title": "core: a run that ran a title ends without the C runtime's exit, so title exit handlers don't run on a Core thread",
+          "state": "merged",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-04T00:34:02Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/425"
+        },
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
@@ -21088,17 +21132,6 @@
           "author": "zortos293",
           "at": "2026-12-04T00:31:02Z",
           "url": "https://github.com/zortos293/XSEmu/pull/426"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 430,
-          "title": "gpu: open title sections a window at a time, only where resources are placed",
-          "state": "open",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-04T00:30:45Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/430"
         },
         {
           "projectId": "zortos",
@@ -21263,39 +21296,6 @@
           "draft": false,
           "author": "zortos293",
           "at": "2026-12-03T22:53:56Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/420"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 419,
-          "title": "kernel: the Core answers XUser with one offline player, so a title adds its default user silently",
-          "state": "open",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-03T22:44:29Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/419"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 418,
-          "title": "dxil: mesh shaders (shader model 6.5)",
-          "state": "merged",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-03T22:34:59Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/418"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 420,
-          "title": "shader, gpu: translate console mesh programs to DXIL mesh shaders; DispatchMesh",
-          "state": "open",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-03T22:29:14Z",
           "url": "https://github.com/zortos293/XSEmu/pull/420"
         }
       ]
@@ -26531,6 +26531,17 @@
         {
           "projectId": "vesper",
           "repo": "monte-alt/vesper",
+          "number": 36,
+          "title": "vesper-shader: lower HwStage::Ms to cs_6_6 and passthrough vs_6_6 for mesh emulation",
+          "state": "open",
+          "draft": false,
+          "author": "Fabrizio-Franco1405",
+          "at": "2026-12-04T01:02:04Z",
+          "url": "https://github.com/monte-alt/vesper/pull/36"
+        },
+        {
+          "projectId": "vesper",
+          "repo": "monte-alt/vesper",
           "number": 45,
           "title": "Opt-in: end root-view windows where the title's mapped memory ends (no task claim)",
           "state": "open",
@@ -26538,17 +26549,6 @@
           "author": "FeelsGoodMan2",
           "at": "2026-12-02T23:38:23Z",
           "url": "https://github.com/monte-alt/vesper/pull/45"
-        },
-        {
-          "projectId": "vesper",
-          "repo": "monte-alt/vesper",
-          "number": 36,
-          "title": "vesper-shader: lower HwStage::Ms to cs_6_6 and passthrough vs_6_6 for mesh emulation",
-          "state": "open",
-          "draft": false,
-          "author": "Fabrizio-Franco1405",
-          "at": "2026-12-02T14:27:15Z",
-          "url": "https://github.com/monte-alt/vesper/pull/36"
         },
         {
           "projectId": "vesper",
@@ -26621,6 +26621,24 @@
     "revictory": {
       "openPrs": 1,
       "commits": [
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "sha": "a094f8b",
+          "message": "gpu: overhaul no-RT stand-in system with stencil interior mask, GBuffer normals, and source-level RayMiss cleanup",
+          "author": "zeex64",
+          "at": "2026-12-04T00:41:05Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/a094f8bcdaf92eeda7111d9b03917e6276e2ec82"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "sha": "36ea0e5",
+          "message": "loader: add fwui screen-space UI scaling patches for non-4K resolutions",
+          "author": "zeex64",
+          "at": "2026-12-04T00:41:02Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/36ea0e5bba241113ac888110efadc4108f6ae9d3"
+        },
         {
           "projectId": "revictory",
           "repo": "ReTerryDavis/ReVIctory",
@@ -26737,24 +26755,6 @@
           "author": "zeex64",
           "at": "2026-12-03T09:03:55Z",
           "url": "https://github.com/ReTerryDavis/ReVIctory/commit/4709d1d5cc2c2b5e4c4af90df6db2440848e6016"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "sha": "f6c1302",
-          "message": "Optimize GPU/CPU hot paths: watch coalescing, descriptor pass, eviction smoothing, and port-5 CBVs",
-          "author": "zeex64",
-          "at": "2026-12-03T08:45:35Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/f6c1302c1a0b03963309b1d3ae71b67a744b17a2"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "sha": "631b2ed",
-          "message": "Add Vignette/DoF toggles, GTA 6 fullscreen F1 menu, and AMD GPU pool/lock fixes",
-          "author": "zeex64",
-          "at": "2026-12-03T07:38:50Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/631b2ed4f2c3e41b7115198913c857a9310389c7"
         }
       ],
       "pulls": [
@@ -26766,8 +26766,30 @@
           "state": "merged",
           "draft": false,
           "author": "staticman256",
-          "at": "2026-12-04T00:29:35Z",
+          "at": "2026-12-04T00:40:30Z",
           "url": "https://github.com/ReTerryDavis/ReVIctory/pull/36"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "number": 35,
+          "title": "Feat: PC FSR and frame generation in Series S mode",
+          "state": "open",
+          "draft": false,
+          "author": "staticman256",
+          "at": "2026-12-04T00:40:28Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/35"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "number": 24,
+          "title": "Fix two crashes on AMD: stray stores of the batch culling programs, and sampler records made in a heap of views",
+          "state": "open",
+          "draft": false,
+          "author": "staticman256",
+          "at": "2026-12-04T00:40:27Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/24"
         },
         {
           "projectId": "revictory",
@@ -26779,28 +26801,6 @@
           "author": "GiovanniFadanelli",
           "at": "2026-12-04T00:20:07Z",
           "url": "https://github.com/ReTerryDavis/ReVIctory/pull/34"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 35,
-          "title": "Feat: PC FSR and frame generation in Series S mode",
-          "state": "open",
-          "draft": false,
-          "author": "staticman256",
-          "at": "2026-12-04T00:09:05Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/35"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 24,
-          "title": "Fix two crashes on AMD: stray stores of the batch culling programs, and sampler records made in a heap of views",
-          "state": "open",
-          "draft": false,
-          "author": "staticman256",
-          "at": "2026-12-04T00:09:05Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/24"
         },
         {
           "projectId": "revictory",
@@ -27123,6 +27123,39 @@
         {
           "projectId": "foxhound",
           "repo": "readmet3xt-lab/foxhound",
+          "number": 528,
+          "title": "Guard the write summary against partially published journal batches",
+          "state": "open",
+          "draft": false,
+          "author": "tavochivix",
+          "at": "2026-12-04T00:47:12Z",
+          "url": "https://github.com/readmet3xt-lab/foxhound/pull/528"
+        },
+        {
+          "projectId": "foxhound",
+          "repo": "readmet3xt-lab/foxhound",
+          "number": 527,
+          "title": "Write watch: the refreshes' checks read the journal without its lock",
+          "state": "open",
+          "draft": false,
+          "author": "BrenoMazini",
+          "at": "2026-12-04T00:47:11Z",
+          "url": "https://github.com/readmet3xt-lab/foxhound/pull/527"
+        },
+        {
+          "projectId": "foxhound",
+          "repo": "readmet3xt-lab/foxhound",
+          "number": 525,
+          "title": "Decoration bakes no longer run the pass over every texture slot first",
+          "state": "open",
+          "draft": false,
+          "author": "BrenoMazini",
+          "at": "2026-12-04T00:47:10Z",
+          "url": "https://github.com/readmet3xt-lab/foxhound/pull/525"
+        },
+        {
+          "projectId": "foxhound",
+          "repo": "readmet3xt-lab/foxhound",
           "number": 482,
           "title": "CI: the launcher is compiled, as the release builds it",
           "state": "closed",
@@ -27306,39 +27339,6 @@
           "author": "voiceovarian1-max",
           "at": "2026-12-03T10:04:42Z",
           "url": "https://github.com/readmet3xt-lab/foxhound/pull/550"
-        },
-        {
-          "projectId": "foxhound",
-          "repo": "readmet3xt-lab/foxhound",
-          "number": 549,
-          "title": "Stand-ins and guards: mandy's picture bounds and fixes (from mandy)",
-          "state": "open",
-          "draft": false,
-          "author": "voiceovarian1-max",
-          "at": "2026-12-03T10:04:41Z",
-          "url": "https://github.com/readmet3xt-lab/foxhound/pull/549"
-        },
-        {
-          "projectId": "foxhound",
-          "repo": "readmet3xt-lab/foxhound",
-          "number": 548,
-          "title": "Textures: aliased R9G9B9E5 views copied texture to texture (VICTORY_ALIAS_DIRECT; from mandy)",
-          "state": "open",
-          "draft": false,
-          "author": "voiceovarian1-max",
-          "at": "2026-12-03T10:04:39Z",
-          "url": "https://github.com/readmet3xt-lab/foxhound/pull/548"
-        },
-        {
-          "projectId": "foxhound",
-          "repo": "readmet3xt-lab/foxhound",
-          "number": 547,
-          "title": "Buffers: small upload and shared buffers placed in blocks (VICTORY_SMALL_BUFFER_POOL; from mandy)",
-          "state": "open",
-          "draft": false,
-          "author": "voiceovarian1-max",
-          "at": "2026-12-03T10:04:38Z",
-          "url": "https://github.com/readmet3xt-lab/foxhound/pull/547"
         }
       ]
     },
@@ -28333,15 +28333,35 @@
   },
   "feed": [
     {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 426,
-      "title": "shader, gpu: 16-bit pixel inputs (v_interp_p1ll_f16/p2_f16) and serialized FP16_INTERP_MODE",
+      "projectId": "vesper",
+      "repo": "monte-alt/vesper",
+      "number": 36,
+      "title": "vesper-shader: lower HwStage::Ms to cs_6_6 and passthrough vs_6_6 for mesh emulation",
       "state": "open",
       "draft": false,
+      "author": "Fabrizio-Franco1405",
+      "at": "2026-12-04T01:02:04Z",
+      "url": "https://github.com/monte-alt/vesper/pull/36"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 431,
+      "title": "kernel: threads already running when the title gets its TLS get their title TLS too",
+      "state": "merged",
+      "draft": false,
       "author": "zortos293",
-      "at": "2026-12-04T00:31:02Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/426"
+      "at": "2026-12-04T00:57:03Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/431"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "sha": "79bfde4",
+      "message": "kernel: threads already running when the title gets its TLS get their title TLS too (#431)",
+      "author": "Zortos",
+      "at": "2026-12-04T00:57:02Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/79bfde4e4d877bba35e33dd2c83211f0800ac422"
     },
     {
       "projectId": "zortos",
@@ -28351,8 +28371,88 @@
       "state": "open",
       "draft": false,
       "author": "zortos293",
-      "at": "2026-12-04T00:30:45Z",
+      "at": "2026-12-04T00:50:24Z",
       "url": "https://github.com/zortos293/XSEmu/pull/430"
+    },
+    {
+      "projectId": "foxhound",
+      "repo": "readmet3xt-lab/foxhound",
+      "number": 528,
+      "title": "Guard the write summary against partially published journal batches",
+      "state": "open",
+      "draft": false,
+      "author": "tavochivix",
+      "at": "2026-12-04T00:47:12Z",
+      "url": "https://github.com/readmet3xt-lab/foxhound/pull/528"
+    },
+    {
+      "projectId": "foxhound",
+      "repo": "readmet3xt-lab/foxhound",
+      "number": 527,
+      "title": "Write watch: the refreshes' checks read the journal without its lock",
+      "state": "open",
+      "draft": false,
+      "author": "BrenoMazini",
+      "at": "2026-12-04T00:47:11Z",
+      "url": "https://github.com/readmet3xt-lab/foxhound/pull/527"
+    },
+    {
+      "projectId": "foxhound",
+      "repo": "readmet3xt-lab/foxhound",
+      "number": 525,
+      "title": "Decoration bakes no longer run the pass over every texture slot first",
+      "state": "open",
+      "draft": false,
+      "author": "BrenoMazini",
+      "at": "2026-12-04T00:47:10Z",
+      "url": "https://github.com/readmet3xt-lab/foxhound/pull/525"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "sha": "a094f8b",
+      "message": "gpu: overhaul no-RT stand-in system with stencil interior mask, GBuffer normals, and source-level RayMiss cleanup",
+      "author": "zeex64",
+      "at": "2026-12-04T00:41:05Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/a094f8bcdaf92eeda7111d9b03917e6276e2ec82"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "sha": "36ea0e5",
+      "message": "loader: add fwui screen-space UI scaling patches for non-4K resolutions",
+      "author": "zeex64",
+      "at": "2026-12-04T00:41:02Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/36ea0e5bba241113ac888110efadc4108f6ae9d3"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 426,
+      "title": "shader, gpu: 16-bit pixel inputs (v_interp_p1ll_f16/p2_f16) and serialized FP16_INTERP_MODE",
+      "state": "merged",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-04T00:40:57Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/426"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "sha": "366645d",
+      "message": "shader, gpu: 16-bit pixel inputs (v_interp_p1ll_f16/p2_f16) and serialized FP16_INTERP_MODE (#426)",
+      "author": "Zortos",
+      "at": "2026-12-04T00:40:57Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/366645d6cde94f2c94e990bbe6932110b2a8b16e"
+    },
+    {
+      "projectId": "whibwhi-own",
+      "repo": "ExCorvus/whibwhi-own",
+      "sha": "3700954",
+      "message": "2026-12-04 01:40 - chad tells the two readings of an impulse response apart; port start 01:33",
+      "author": "whiwhi",
+      "at": "2026-12-04T00:40:44Z",
+      "url": "https://github.com/ExCorvus/whibwhi-own/commit/3700954fe7674b68622d671d7b3576435221215d"
     },
     {
       "projectId": "revictory",
@@ -28362,8 +28462,50 @@
       "state": "merged",
       "draft": false,
       "author": "staticman256",
-      "at": "2026-12-04T00:29:35Z",
+      "at": "2026-12-04T00:40:30Z",
       "url": "https://github.com/ReTerryDavis/ReVIctory/pull/36"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 35,
+      "title": "Feat: PC FSR and frame generation in Series S mode",
+      "state": "open",
+      "draft": false,
+      "author": "staticman256",
+      "at": "2026-12-04T00:40:28Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/35"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 24,
+      "title": "Fix two crashes on AMD: stray stores of the batch culling programs, and sampler records made in a heap of views",
+      "state": "open",
+      "draft": false,
+      "author": "staticman256",
+      "at": "2026-12-04T00:40:27Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/24"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 425,
+      "title": "core: a run that ran a title ends without the C runtime's exit, so title exit handlers don't run on a Core thread",
+      "state": "merged",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-04T00:34:02Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/425"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "sha": "055a520",
+      "message": "core: a run that ran a title ends without the C runtime's exit, so title exit handlers don't run on a Core thread (#425)",
+      "author": "Zortos",
+      "at": "2026-12-04T00:34:01Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/055a520a65817c0dd53260cf168e37be02aa1a5b"
     },
     {
       "projectId": "revictory",
@@ -28413,17 +28555,6 @@
       "author": "zortos293",
       "at": "2026-12-04T00:28:47Z",
       "url": "https://github.com/zortos293/XSEmu/pull/429"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 425,
-      "title": "core: a run that ran a title ends without the C runtime's exit, so title exit handlers don't run on a Core thread",
-      "state": "open",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-04T00:25:03Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/425"
     },
     {
       "projectId": "whibwhi-own",
@@ -28522,28 +28653,6 @@
       "author": "isaac-btw",
       "at": "2026-12-04T00:13:36Z",
       "url": "https://github.com/isaac-btw/AmericasLauncher/commit/c7bbdf7bfb2464dc9284c6152e819ef1766a6511"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 35,
-      "title": "Feat: PC FSR and frame generation in Series S mode",
-      "state": "open",
-      "draft": false,
-      "author": "staticman256",
-      "at": "2026-12-04T00:09:05Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/35"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 24,
-      "title": "Fix two crashes on AMD: stray stores of the batch culling programs, and sampler records made in a heap of views",
-      "state": "open",
-      "draft": false,
-      "author": "staticman256",
-      "at": "2026-12-04T00:09:05Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/24"
     },
     {
       "projectId": "upstream",
@@ -30618,126 +30727,17 @@
       "author": "avt0m4t48",
       "at": "2026-12-03T18:16:38Z",
       "url": "https://github.com/KyleS98/VIctory-Neo/pull/59"
-    },
-    {
-      "projectId": "victory-neo",
-      "repo": "KyleS98/VIctory-Neo",
-      "number": 55,
-      "title": "[pr-performance] Reuse the resolved EXEC mask for vector instructions",
-      "state": "closed",
-      "draft": true,
-      "author": "avt0m4t48",
-      "at": "2026-12-03T18:16:36Z",
-      "url": "https://github.com/KyleS98/VIctory-Neo/pull/55"
-    },
-    {
-      "projectId": "victory-neo",
-      "repo": "KyleS98/VIctory-Neo",
-      "number": 137,
-      "title": "Preload update: the particle light atlas no longer folds (#25), with the ten held commits of the outside batch",
-      "state": "merged",
-      "draft": false,
-      "author": "KyleS98",
-      "at": "2026-12-03T18:15:31Z",
-      "url": "https://github.com/KyleS98/VIctory-Neo/pull/137"
-    },
-    {
-      "projectId": "victory-neo",
-      "repo": "KyleS98/VIctory-Neo",
-      "sha": "237a6fa",
-      "message": "Merge pull request #137: the particle light atlas no longer folds (#25), with the ten held commits of the outside batch",
-      "author": "Kyle",
-      "at": "2026-12-03T18:15:30Z",
-      "url": "https://github.com/KyleS98/VIctory-Neo/commit/237a6fa5700ad023be16722e7fa632798f4d6270"
-    },
-    {
-      "projectId": "victory-neo",
-      "repo": "KyleS98/VIctory-Neo",
-      "number": 135,
-      "title": "Preload fills what the game looks for; --s-1440 held to performance; 16 GB + 8 GB card windows in card memory; docs",
-      "state": "merged",
-      "draft": false,
-      "author": "KyleS98",
-      "at": "2026-12-03T18:15:04Z",
-      "url": "https://github.com/KyleS98/VIctory-Neo/pull/135"
-    },
-    {
-      "projectId": "victory-neo",
-      "repo": "KyleS98/VIctory-Neo",
-      "sha": "7b86ab2",
-      "message": "Merge pull request #135: preload fills what the game looks for; --s-1440 held to performance; 16 GB + 8 GB card windows in card memory; the card's memory by part",
-      "author": "Kyle",
-      "at": "2026-12-03T18:15:03Z",
-      "url": "https://github.com/KyleS98/VIctory-Neo/commit/7b86ab2535eda16e033cfc64ed13ea5f00c9f3ab"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 33,
-      "title": "Title memory by address: stop reaching the 3 GiB cap (reclaim view pages, optional release of read-only pages)",
-      "state": "open",
-      "draft": false,
-      "author": "saltdam36",
-      "at": "2026-12-03T18:12:15Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/33"
-    },
-    {
-      "projectId": "vividia",
-      "repo": "RedLightDOWN/VIvidia",
-      "number": 3,
-      "title": "clippy: the lints that are not dead code, so the CI step gets past victory-shader",
-      "state": "closed",
-      "draft": false,
-      "author": "erdemcisse",
-      "at": "2026-12-03T18:11:55Z",
-      "url": "https://github.com/RedLightDOWN/VIvidia/pull/3"
-    },
-    {
-      "projectId": "vividia",
-      "repo": "RedLightDOWN/VIvidia",
-      "number": 1,
-      "title": "menu: the DLSS note comes from the menu's own state, not from this PC's environment",
-      "state": "closed",
-      "draft": false,
-      "author": "erdemcisse",
-      "at": "2026-12-03T18:11:53Z",
-      "url": "https://github.com/RedLightDOWN/VIvidia/pull/1"
-    },
-    {
-      "projectId": "foxhound",
-      "repo": "readmet3xt-lab/foxhound",
-      "number": 482,
-      "title": "CI: the launcher is compiled, as the release builds it",
-      "state": "closed",
-      "draft": false,
-      "author": "erdemcisse",
-      "at": "2026-12-03T18:10:33Z",
-      "url": "https://github.com/readmet3xt-lab/foxhound/pull/482"
-    },
-    {
-      "projectId": "foxhound",
-      "repo": "readmet3xt-lab/foxhound",
-      "number": 481,
-      "title": "Descriptor tests: a slot copied as bytes is tried again when another round has its page",
-      "state": "closed",
-      "draft": false,
-      "author": "erdemcisse",
-      "at": "2026-12-03T18:10:32Z",
-      "url": "https://github.com/readmet3xt-lab/foxhound/pull/481"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 390,
-      "title": "gpu: multisampled textures outside the console layouts are host-sized by policy, a note in F3 rather than a failure",
-      "state": "merged",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-03T18:05:57Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/390"
     }
   ],
   "discovered": [
+    {
+      "repo": "ProtectorProvide71/gta-6-pc-port",
+      "description": "GTA 6 PC Port Cheat, GTA 6 PC Port Trainer, Cheat, Trainer, Cheat Menu, GTA 6 PC Port, gta 6 pc port, GTA 6 PC Port Windows, GTA 6 PC Port x64, GTA 6 PC Port 2026, GTA 6 PC Port Portable, GTA 6, GTA6,",
+      "stars": 65,
+      "pushedAt": "2026-12-04T00:41:38Z",
+      "language": "C++",
+      "url": "https://github.com/ProtectorProvide71/gta-6-pc-port"
+    },
     {
       "repo": "SailmakerSave/portwatch-vi-toolkit",
       "description": "Community fork of portwatch-vi — daily tracking of GTA VI PC recompilation and emulation efforts, shipped as a portable desktop tracker with offline cache and release notifications.",
@@ -30761,14 +30761,6 @@
       "pushedAt": "2026-12-03T22:51:46Z",
       "language": "HTML",
       "url": "https://github.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering"
-    },
-    {
-      "repo": "ProtectorProvide71/gta-6-pc-port",
-      "description": "GTA 6 PC Port Cheat, GTA 6 PC Port Trainer, Cheat, Trainer, Cheat Menu, GTA 6 PC Port, gta 6 pc port, GTA 6 PC Port Windows, GTA 6 PC Port x64, GTA 6 PC Port 2026, GTA 6 PC Port Portable, GTA 6, GTA6,",
-      "stars": 65,
-      "pushedAt": "2026-12-03T22:31:12Z",
-      "language": "C++",
-      "url": "https://github.com/ProtectorProvide71/gta-6-pc-port"
     },
     {
       "repo": "GTA-VI-Port-Download/.github",
