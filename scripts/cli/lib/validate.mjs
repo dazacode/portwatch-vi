@@ -120,7 +120,7 @@ const FIELDS = {
   provenOn: string(200, { nullable: true }),
   mirror: (raw) => {
     if (raw === 'null') return null;
-    if (!isRepo(raw)) throw invalid('mirror looks like "owner/name" (GitHub) or "codeberg.org/owner/name": a fork or mirror that keeps the code public, or null.');
+    if (!isRepo(raw)) throw invalid('mirror looks like "owner/name" (GitHub), "codeberg.org/owner/name" or "git.gtahub.st/owner/name": a fork or mirror that keeps the code public, or null.');
     return raw;
   },
   findings: findingList,
@@ -129,7 +129,7 @@ const FIELDS = {
   name: string(80),
   repo: (raw) => {
     if (raw === 'null') return null;
-    if (!isRepo(raw)) throw invalid('repo looks like "owner/name" (GitHub) or "codeberg.org/owner/name", or null for a private build.');
+    if (!isRepo(raw)) throw invalid('repo looks like "owner/name" (GitHub), "codeberg.org/owner/name" or "git.gtahub.st/owner/name", or null for a private build.');
     return raw;
   },
   branch: string(80),

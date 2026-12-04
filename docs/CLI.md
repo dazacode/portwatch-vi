@@ -131,8 +131,9 @@ Values:
   announced as down. It also lifts upstream's `nuked` on a missing repo. Set it only after reading the mirror: source only,
   the same code, no game files. Link the repository, never its releases.
 
-An added project's `repo` (and any `mirror`) is `owner/name` on GitHub or `codeberg.org/owner/name` on
-Codeberg. Codeberg repos get stars, pushes and takedown checks like GitHub ones; their issues and
+An added project's `repo` (and any `mirror`) is `owner/name` on GitHub, `codeberg.org/owner/name` on
+Codeberg or `git.gtahub.st/owner/name` on GTA HUB's Forgejo, whose read-only copies keep repos taken down
+on GitHub (`git.gtahub.st/github/<owner>--<name>`). Codeberg repos get stars, pushes and takedown checks like GitHub ones; their issues and
 commits aren't harvested yet.
 
 An added project also takes `repo`, `branch`, `basedOn`, `related`, `evidence`, `publicLater`,

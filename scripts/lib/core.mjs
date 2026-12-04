@@ -1,7 +1,7 @@
 // Source adapters and heuristics for the scout.
 // Uses only fetch + Web Crypto so it runs in Node 20+ and in a browser (for local testing).
 
-import { isCodebergRepo } from '../../lib/repo.mjs';
+import { forgeOf, HOSTED } from '../../lib/repo.mjs';
 
 export const UA = 'VIPortLive-scout/1.0 (+https://github.com)';
 const IN_NODE = typeof window === 'undefined';
@@ -86,24 +86,26 @@ export function makeGitHub({ token } = {}) {
   };
 }
 
-/* ---------- Codeberg ---------- */
-// Codeberg runs Forgejo. Repos on it are written "codeberg.org/owner/name" (lib/repo.mjs); its API needs
-// no key for public repos. Meta comes back in the GitHub client's shape, so callers don't branch.
-export function makeCodeberg({ base = 'https://codeberg.org/api/v1' } = {}) {
+/* ---------- Forgejo (Codeberg, GTA HUB) ---------- */
+// Codeberg and GTA HUB's git.gtahub.st run Forgejo. Repos on them are written "host/owner/name"
+// (lib/repo.mjs); the API needs no key for public repos. Meta comes back in the GitHub client's shape,
+// so callers don't branch.
+export function makeForgejo({ host, name = host, base = `https://${host}/api/v1` }) {
   let calls = 0;
-  const pathOf = (full) => full.replace(/^codeberg\.org\//i, '');
+  const prefix = `${host.toLowerCase()}/`;
+  const pathOf = (full) => (full.toLowerCase().startsWith(prefix) ? full.slice(prefix.length) : full);
   async function req(path, { raw = false } = {}) {
     const headers = { Accept: raw ? 'text/plain' : 'application/json' };
     if (IN_NODE) headers['User-Agent'] = UA;
     calls++;
     const res = await fetch(`${base}${path}`, { headers });
     if (res.status === 404 || res.status === 451 || res.status === 409) return { status: res.status, data: null, headers: res.headers };
-    if (!res.ok) throw new Error(`Codeberg ${res.status} for ${path}`);
+    if (!res.ok) throw new Error(`${name} ${res.status} for ${path}`);
     return { status: res.status, data: raw ? await res.text() : await res.json(), headers: res.headers };
   }
 
   const toMeta = (d) => ({
-    fullName: `codeberg.org/${d.full_name}`,
+    fullName: `${host}/${d.full_name}`,
     name: d.name,
     owner: d.owner?.login,
     description: d.description || '',
@@ -148,14 +150,19 @@ export function makeCodeberg({ base = 'https://codeberg.org/api/v1' } = {}) {
   };
 }
 
-/** One client for every forge: each call goes to GitHub or Codeberg by how the repo is written. */
+export const makeCodeberg = (opts = {}) => makeForgejo({ ...HOSTED.codeberg, ...opts });
+export const makeGtaHub = (opts = {}) => makeForgejo({ ...HOSTED.gtahub, ...opts });
+
+/** One client for every forge: each call goes to GitHub, Codeberg or GTA HUB by how the repo is written. */
 export function makeForges({ token } = {}) {
   const github = makeGitHub({ token });
   const codeberg = makeCodeberg();
-  const of = (full) => (isCodebergRepo(full) ? codeberg : github);
+  const gtahub = makeGtaHub();
+  const of = (full) => ({ codeberg, gtahub })[forgeOf(full)] ?? github;
   return {
     github,
     codeberg,
+    gtahub,
     repo: (full) => of(full).repo(full),
     commitsSince: (full, branch, sinceIso) => of(full).commitsSince(full, branch, sinceIso),
     readme: (full, branch) => of(full).readme(full, branch),
