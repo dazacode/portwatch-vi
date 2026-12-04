@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-04T09:31:49.326Z",
+ "updated": "2026-12-04T10:02:06.900Z",
  "now": {
   "hash": "48964234c971c755",
   "at": "2026-12-04T09:31:49.326Z",
@@ -109,11 +109,17 @@
   ]
  },
  "notes": {
-  "commit:32b4cf3": {
-   "hash": "fdd4e689270ac3c2",
-   "text": "VIctory-lap's commit says heavy frames no longer raise a waking thread's priority or put the process above other programs.",
+  "commit:89b4cda": {
+   "hash": "646151f7d53292c1",
+   "text": "XSEmu's commit says it adds DPP handling for shader comparisons.",
    "by": "Pollinations, gpt-6-luna-classic",
-   "at": "2026-12-04T09:02:05.433Z"
+   "at": "2026-12-04T09:31:49.326Z"
+  },
+  "commit:97f9058": {
+   "hash": "0d2ceff37ebb7d80",
+   "text": "VIctory-lap's commit says that, in heavy frames, the threads a frame waits for one by one remain above normal.",
+   "by": "Pollinations, gpt-6-luna-classic",
+   "at": "2026-12-04T09:31:49.326Z"
   },
   "commit:a8467df": {
    "hash": "d0aadcc3aeb53e48",
@@ -136,12 +142,6 @@
   "commit:ca02892": {
    "hash": "529972ad42166c6f",
    "text": "XValkyrie's commit says it lazily splits placeholders, batches page mappings, and limits host memory commits.",
-   "by": "Pollinations, gpt-6-luna-classic",
-   "at": "2026-12-04T09:02:05.433Z"
-  },
-  "commit:870b5b5": {
-   "hash": "a71f59579e568207",
-   "text": "XValkyrie's commit says it decodes raw bindless graphics descriptors, builds host ray-tracing structures, and reuses command lists.",
    "by": "Pollinations, gpt-6-luna-classic",
    "at": "2026-12-04T09:02:05.433Z"
   },
@@ -175,32 +175,50 @@
    "by": "Pollinations, gpt-6-luna-classic",
    "at": "2026-12-01T06:02:43.476Z"
   },
-  "commit:89b4cda": {
-   "hash": "646151f7d53292c1",
-   "text": "XSEmu's commit says it adds DPP handling for shader comparisons.",
+  "commit:1e7392b": {
+   "hash": "d0644fe91f50c52c",
+   "text": "XSEmu's commit says directly indexed heaps follow all root signature parameters, not just those a program reads.",
    "by": "Pollinations, gpt-6-luna-classic",
-   "at": "2026-12-04T09:31:49.326Z"
+   "at": "2026-12-04T10:02:06.900Z"
   },
-  "commit:97f9058": {
-   "hash": "0d2ceff37ebb7d80",
-   "text": "VIctory-lap's commit says that, in heavy frames, the threads a frame waits for one by one remain above normal.",
+  "commit:320776e": {
+   "hash": "b978887307f48942",
+   "text": "ASTRAL's commit says it speeds up 3D frames, enables several shader features, and adds 3D diagnostics.",
    "by": "Pollinations, gpt-6-luna-classic",
-   "at": "2026-12-04T09:31:49.326Z"
+   "at": "2026-12-04T10:02:06.900Z"
   },
-  "commit:a7da259": {
-   "hash": "12f39b0df3abbc34",
-   "text": "XSEmu's commit says it models floating-point rounding modes set by s_round_mode through the control flow.",
+  "commit:2006956": {
+   "hash": "51dfef74396f2ada",
+   "text": "VIctory-lap's commit says the README describes heavy scenes after priorities pass by the frame's draws.",
    "by": "Pollinations, gpt-6-luna-classic",
-   "at": "2026-12-04T09:31:49.326Z"
+   "at": "2026-12-04T10:02:06.900Z"
   },
-  "pull:zortos293/XSEmu#451": {
-   "hash": "673d6de9df97407d",
-   "text": "XSEmu's pull request says it adds DPP handling for shader comparisons.",
+  "pull:zortos293/XSEmu#453": {
+   "hash": "9ed51017e0600dfb",
+   "text": "XSEmu's pull request says a directed mix rounds its exact sum using integer arithmetic instead of 64-bit floating-point arithmetic.",
    "by": "Pollinations, gpt-6-luna-classic",
-   "at": "2026-12-04T09:31:49.326Z"
+   "at": "2026-12-04T10:02:06.900Z"
   }
  },
  "stories": {
+  "2026-12-04-bsky.app-gta-6-pc-port-developer-reportedly-arrested-over-alleged-600-000-claude-ai-exploit-leonida": {
+   "hash": "287ac6dd6b2aa441",
+   "topic": "Security",
+   "importance": 3,
+   "weight": 20,
+   "lead": "2026-12-04-news.google.com-gta-6-unofficial-pc-port-developer-has-been-arrested",
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-12-04-bsky.app-trending-gta-6-pc-port-developer-reportedly-arrested-over-alleged-600-000-claude-ai-exploi": {
+   "hash": "32d70c816f000245",
+   "topic": "Security",
+   "importance": 3,
+   "weight": 20,
+   "lead": "2026-12-04-news.google.com-gta-6-pc-port-founder-arrested-over-alleged-600-000-claude-exploit-project-shut-down",
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
   "2026-12-04-bsky.app-take-two-cita-luscita-di-gta-6-su-pc-negli-atti-dmca-contro-il-port-non-ufficiale-leonida-": {
    "hash": "954b573ad71847a6",
    "topic": "Legal",
@@ -295,8 +313,8 @@
    "hash": "aa98721ddfbe7591",
    "topic": "Legal",
    "importance": 4,
-   "weight": 58,
-   "similar": 1,
+   "weight": 62,
+   "similar": 2,
    "summary": "OpenCritic reports that an unofficial GTA 6 PC port developer has been arrested.",
    "by": "Pollinations, gpt-6-luna-classic"
   },
@@ -443,8 +461,8 @@
    "hash": "d34a657c33dd9f94",
    "topic": "Legal",
    "importance": 5,
-   "weight": 81,
-   "similar": 6,
+   "weight": 82,
+   "similar": 7,
    "summary": "BigGo Finance reports that a GTA 6 PC port founder was arrested over an alleged $600,000 Claude exploit and the project shut down.",
    "by": "Pollinations, gpt-6-luna-classic"
   },
@@ -3478,22 +3496,6 @@
    "weight": 34,
    "summary": null,
    "by": "Pollinations, gpt-6-luna-classic"
-  },
-  "2026-12-01-news.google.com-rockstar-points-to-possible-gta-6-map-updates": {
-   "hash": "596d8a0a4701beb5",
-   "topic": "Game",
-   "importance": 2,
-   "weight": 0,
-   "summary": null,
-   "by": "Pollinations, gpt-6-luna-classic"
-  },
-  "2026-12-01-news.google.com-gta-6-on-xbox-one-via-cloud-frame-pacing-results": {
-   "hash": "fe014cda968306fb",
-   "topic": "Game",
-   "importance": 1,
-   "weight": 0,
-   "summary": "A report examines frame pacing for GTA 6 on Xbox One via cloud gaming.",
-   "by": "Pollinations, gpt-6-luna-classic"
   }
  },
  "projects": {
@@ -3504,19 +3506,19 @@
    "by": "Pollinations, gpt-6-luna-classic",
    "at": "2026-12-04T07:31:55.925Z"
   },
-  "victory-lap": {
-   "hash": "0a34dbc16205f1d6",
-   "count": 15,
-   "summary": "VIctory-lap's recent commits mention thread priorities, frame preparation, scripted input, and diagnostics for draw counts and graphics-card work.",
-   "by": "Pollinations, gpt-6-luna-classic",
-   "at": "2026-12-04T08:02:12.513Z"
-  },
   "gta-vi-astral": {
    "hash": "d94c4c9db59af40b",
    "count": 15,
    "summary": "ASTRAL's recent commits mention DXIL mesh shaders, PSO compilation and caching, RDNA2 texture layouts, and world-streaming optimizations.",
    "by": "Pollinations, gpt-6-luna-classic",
    "at": "2026-12-04T09:02:05.433Z"
+  },
+  "victory-lap": {
+   "hash": "0a34dbc16205f1d6",
+   "count": 15,
+   "summary": "VIctory-lap's recent commits mention thread priorities, frame preparation, scripted input, and diagnostics for draw counts and graphics-card work.",
+   "by": "Pollinations, gpt-6-luna-classic",
+   "at": "2026-12-04T08:02:12.513Z"
   },
   "revictory": {
    "hash": "3c1b0efa5e5fcbc6",
