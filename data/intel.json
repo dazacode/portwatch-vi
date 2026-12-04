@@ -1,39 +1,39 @@
 {
-  "updated": "2026-12-04T09:50:22.968Z",
+  "updated": "2026-12-04T10:05:25.549Z",
   "baselineAt": "2026-11-26T04:38:24.588Z",
   "coverage": {
     "activity": {
-      "lastCursor": "2026-12-04T09:24:54.000Z",
-      "lastOkAt": "2026-12-04T09:50:22.968Z",
-      "seen": 195500,
-      "events": 4862,
+      "lastCursor": "2026-12-04T10:00:08.000Z",
+      "lastOkAt": "2026-12-04T10:05:25.549Z",
+      "seen": 195750,
+      "events": 4865,
       "errors": 0
     },
     "evidence": {
-      "lastCursor": "2026-12-03T21:50:22.968Z",
-      "lastOkAt": "2026-12-04T09:50:22.968Z",
+      "lastCursor": "2026-12-03T22:05:25.549Z",
+      "lastOkAt": "2026-12-04T10:05:25.549Z",
       "seen": 93,
       "events": 84,
       "errors": 0
     },
     "milestones": {
-      "lastCursor": "2026-12-03T21:50:22.968Z",
-      "lastOkAt": "2026-12-04T09:50:22.968Z",
-      "seen": 68491,
+      "lastCursor": "2026-12-03T22:05:25.549Z",
+      "lastOkAt": "2026-12-04T10:05:25.549Z",
+      "seen": 68598,
       "events": 70,
       "errors": 0
     },
     "news": {
-      "lastCursor": "2026-12-04T09:15:33.542Z",
-      "lastOkAt": "2026-12-04T09:50:22.968Z",
-      "seen": 312800,
+      "lastCursor": "2026-12-04T09:59:28.644Z",
+      "lastOkAt": "2026-12-04T10:05:25.549Z",
+      "seen": 313200,
       "events": 128,
       "errors": 0
     },
     "tracker": {
       "lastCursor": "2026-12-04T00:00:00.000Z",
-      "lastOkAt": "2026-12-04T09:50:22.968Z",
-      "seen": 119603,
+      "lastOkAt": "2026-12-04T10:05:25.549Z",
+      "seen": 119782,
       "events": 33,
       "errors": 0
     }
@@ -47588,12 +47588,17 @@
           "at": "2026-12-04T03:50:24.153Z",
           "by": "desk",
           "note": "The project’s own GitHub repository directly supports the PR title and one-line description, with no conflicting source present."
+        },
+        {
+          "at": "2026-12-04T10:05:25.549Z",
+          "by": "desk",
+          "note": "The only source is the project's own repository — primary but not independent — and its excerpt is empty, so the one line rests on a bare PR title with nothing corroborating it."
         }
       ],
       "heldReasons": [
         "a rate cap"
       ],
-      "deskAt": "2026-12-04T03:50:24.153Z"
+      "deskAt": "2026-12-04T10:05:25.549Z"
     },
     {
       "id": "20261203t182814z-vice-tay-f6d2a425",
@@ -49652,6 +49657,64 @@
         "low confidence"
       ],
       "deskAt": "2026-12-04T09:35:19.824Z"
+    },
+    {
+      "id": "20261204t094732z-gta-vi-astral-7b338906",
+      "key": "update|gta-vi-astral|activity|41582",
+      "kind": "update",
+      "projectId": "gta-vi-astral",
+      "projectName": "ASTRAL",
+      "at": "2026-12-04T09:47:32Z",
+      "detectedAt": "2026-12-04T10:05:25.549Z",
+      "title": "ASTRAL pushed 1 commit",
+      "oneLine": "gpu/hle/shader: accélérer les trames 3D x23 (cache VirtualQuery), activer UAV Texture2D, EncFLAT, descripteurs V#/T# et diagnostic 3D",
+      "sources": [
+        {
+          "url": "https://github.com/Archivist-Atlas/gta-vi-astral/commit/320776e7a3b1b6f958b769618fcdf7766db56f56",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "gpu/hle/shader: accélérer les trames 3D x23 (cache VirtualQuery), activer UAV Texture2D, EncFLAT, descripteurs V#/T# et ",
+          "at": "2026-12-04T09:47:32Z",
+          "kind": "primary"
+        }
+      ],
+      "fingerprint": {
+        "repo": "archivist-atlas/gta-vi-astral",
+        "name": "astral",
+        "words": [
+          "astral",
+          "gta-vi-astral"
+        ],
+        "hash": "4e4192ba58cf3284",
+        "projectId": "gta-vi-astral"
+      },
+      "similar": [],
+      "confidence": {
+        "bucket": "moderate",
+        "score": 1,
+        "reasons": [
+          "the project’s own repository",
+          "a record the pipeline already read"
+        ],
+        "conflict": false
+      },
+      "status": "held",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:4838e2dc025488bea0b284bb405f5eacc52930eeb7faa10ba32f15413f2ba988",
+      "reportId": null,
+      "discordAt": null,
+      "revisions": [
+        {
+          "at": "2026-12-04T10:05:25.549Z",
+          "by": "desk",
+          "note": "The GitHub commit title directly matches the one-line update and no stored source contradicts it."
+        }
+      ],
+      "heldReasons": [
+        "a rate cap"
+      ],
+      "deskAt": "2026-12-04T10:05:25.549Z"
     }
   ],
   "reports": [
