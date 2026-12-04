@@ -1,39 +1,39 @@
 {
-  "updated": "2026-12-04T20:50:21.646Z",
+  "updated": "2026-12-04T21:05:20.046Z",
   "baselineAt": "2026-11-26T04:38:24.588Z",
   "coverage": {
     "activity": {
-      "lastCursor": "2026-12-04T20:30:18.000Z",
-      "lastOkAt": "2026-12-04T20:50:21.646Z",
-      "seen": 206500,
-      "events": 4982,
+      "lastCursor": "2026-12-04T21:01:00.000Z",
+      "lastOkAt": "2026-12-04T21:05:20.046Z",
+      "seen": 206750,
+      "events": 4987,
       "errors": 0
     },
     "evidence": {
       "lastCursor": "2026-12-04T12:05:40.000Z",
-      "lastOkAt": "2026-12-04T20:50:21.646Z",
+      "lastOkAt": "2026-12-04T21:05:20.046Z",
       "seen": 94,
       "events": 85,
       "errors": 0
     },
     "milestones": {
-      "lastCursor": "2026-12-04T08:50:21.646Z",
-      "lastOkAt": "2026-12-04T20:50:21.646Z",
-      "seen": 73199,
+      "lastCursor": "2026-12-04T09:05:20.046Z",
+      "lastOkAt": "2026-12-04T21:05:20.046Z",
+      "seen": 73306,
       "events": 70,
       "errors": 0
     },
     "news": {
-      "lastCursor": "2026-12-04T20:15:11.246Z",
-      "lastOkAt": "2026-12-04T20:50:21.646Z",
-      "seen": 330400,
+      "lastCursor": "2026-12-04T20:57:05.047Z",
+      "lastOkAt": "2026-12-04T21:05:20.046Z",
+      "seen": 330800,
       "events": 141,
       "errors": 0
     },
     "tracker": {
-      "lastCursor": "2026-12-04T08:50:21.646Z",
-      "lastOkAt": "2026-12-04T20:50:21.646Z",
-      "seen": 127479,
+      "lastCursor": "2026-12-04T09:05:20.046Z",
+      "lastOkAt": "2026-12-04T21:05:20.046Z",
+      "seen": 127658,
       "events": 33,
       "errors": 0
     }
@@ -50818,12 +50818,17 @@
           "at": "2026-12-04T14:50:39.201Z",
           "by": "desk",
           "note": "The project’s own GitHub repository directly lists the pull request title matching the one-line update, and no source contradicts it."
+        },
+        {
+          "at": "2026-12-04T21:05:20.046Z",
+          "by": "desk",
+          "note": "The only stored source is the project’s own GitHub item with an empty excerpt, so it is primary but not independent and does not plainly corroborate the one-line claim beyond its title."
         }
       ],
       "heldReasons": [
         "a rate cap"
       ],
-      "deskAt": "2026-12-04T14:50:39.201Z"
+      "deskAt": "2026-12-04T21:05:20.046Z"
     },
     {
       "id": "20261204t142521z-gta-vi-astral-f23eb35a",
@@ -51561,6 +51566,63 @@
         "low confidence"
       ],
       "deskAt": "2026-12-04T20:35:20.647Z"
+    },
+    {
+      "id": "20261204t205620z-revictory-b99c2cdc",
+      "key": "reference|revictory|activity|41583",
+      "kind": "reference",
+      "projectId": "revictory",
+      "projectName": "ReVIctory",
+      "at": "2026-12-04T20:56:20Z",
+      "detectedAt": "2026-12-04T21:05:20.046Z",
+      "title": "New reference to ReVIctory",
+      "oneLine": "GTA VI's Xbox Series build on a small Windows PC: Radeon RX 7600 8 GB, Xeon E5-2680 v4, 16 GB of RAM. About 27 fps rendered in release 0.1.1, 29.6 (up to 30.9) on ReVIctory 0.5.0 in the work, 40 shown",
+      "sources": [
+        {
+          "url": "https://github.com/luannzin/port-gellhorn",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "luannzin/port-gellhorn",
+          "at": "2026-12-04T20:56:20Z",
+          "kind": "primary"
+        }
+      ],
+      "fingerprint": {
+        "repo": "reterrydavis/revictory",
+        "name": "revictory",
+        "words": [
+          "revictory"
+        ],
+        "hash": "34433d7afa8ac866",
+        "projectId": "revictory"
+      },
+      "similar": [],
+      "confidence": {
+        "bucket": "moderate",
+        "score": 1,
+        "reasons": [
+          "the project’s own repository",
+          "a record the pipeline already read"
+        ],
+        "conflict": false
+      },
+      "status": "held",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:0054085a5bff2889397c1b46d89fc663966542e09fe55dbbf8fc44e38c426537",
+      "reportId": null,
+      "discordAt": null,
+      "revisions": [
+        {
+          "at": "2026-12-04T21:05:20.046Z",
+          "by": "desk",
+          "note": "The only source is the project's own repository with an empty excerpt, so the specific fps figures (27 / 29.6 / 40) cannot be verified and it is not an independent source."
+        }
+      ],
+      "heldReasons": [
+        "a rate cap"
+      ],
+      "deskAt": "2026-12-04T21:05:20.046Z"
     }
   ],
   "reports": [
