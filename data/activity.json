@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T04:00:17.518Z",
+  "updated": "2026-12-04T04:30:14.525Z",
   "projects": {
     "victory-gta6": {
       "openPrs": 20,
@@ -20944,6 +20944,15 @@
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
+          "sha": "8610c73",
+          "message": "gpu: the packed 16-bit BGR formats place as two-byte formats in the console's layouts (#441)",
+          "author": "Zortos",
+          "at": "2026-12-04T04:08:00Z",
+          "url": "https://github.com/zortos293/XSEmu/commit/8610c73dbbc1e574aa940b602dd2b78c834d4807"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
           "sha": "00f64d4",
           "message": "gpu: a pipeline stream reads the console's own subobjects: depth-stencil and pixel shader options as a derived pipeline's, shader limits and tessellation parameters ignored (#440)",
           "author": "Zortos",
@@ -21066,18 +21075,31 @@
           "author": "Zortos",
           "at": "2026-12-04T00:15:01Z",
           "url": "https://github.com/zortos293/XSEmu/commit/a604f7cce647df18e45cdb2870cfb64426f8abfa"
+        }
+      ],
+      "pulls": [
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 442,
+          "title": "gpu: serialized pipelines read their render target count and every target's format",
+          "state": "open",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-04T04:30:56Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/442"
         },
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
-          "sha": "9281cce",
-          "message": "input: input.trace, how a title calls GameInput (#427)",
-          "author": "Zortos",
-          "at": "2026-12-04T00:13:54Z",
-          "url": "https://github.com/zortos293/XSEmu/commit/9281ccea1abf5251a2a8669af5fc9e075a137a46"
-        }
-      ],
-      "pulls": [
+          "number": 441,
+          "title": "gpu: the packed 16-bit BGR formats place as two-byte formats in the console's layouts",
+          "state": "merged",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-04T04:08:00Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/441"
+        },
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
@@ -21274,28 +21296,6 @@
           "draft": false,
           "author": "zortos293",
           "at": "2026-12-04T00:40:57Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/426"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 425,
-          "title": "core: a run that ran a title ends without the C runtime's exit, so title exit handlers don't run on a Core thread",
-          "state": "merged",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-04T00:34:02Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/425"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 426,
-          "title": "shader, gpu: 16-bit pixel inputs (v_interp_p1ll_f16/p2_f16) and serialized FP16_INTERP_MODE",
-          "state": "open",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-04T00:31:02Z",
           "url": "https://github.com/zortos293/XSEmu/pull/426"
         }
       ]
@@ -26536,7 +26536,7 @@
           "state": "open",
           "draft": false,
           "author": "Fabrizio-Franco1405",
-          "at": "2026-12-04T03:58:00Z",
+          "at": "2026-12-04T04:24:35Z",
           "url": "https://github.com/monte-alt/vesper/pull/36"
         },
         {
@@ -26624,6 +26624,24 @@
         {
           "projectId": "revictory",
           "repo": "ReTerryDavis/ReVIctory",
+          "sha": "073fc17",
+          "message": "Merge pull request #37 from JonasGMorsch/audio-offload",
+          "author": "ReTerryDavis",
+          "at": "2026-12-04T04:19:20Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/073fc1798af487ff807d89984e0a88d76cce6bf6"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "sha": "aefb79b",
+          "message": "gpu/launcher: raise late-list cap to 512, fast-path ready decoration bakes, ease VRAM drain, and zlib-compress bundled DLLs",
+          "author": "zeex64",
+          "at": "2026-12-04T04:17:09Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/aefb79bf681883fa59cbd113d8cc44bd2c0f82c6"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
           "sha": "5f81979",
           "message": "Launcher v0.4.0: Ultra Performance upscaler preset & gate DLSS options to NVIDIA",
           "author": "zeex64",
@@ -26638,6 +26656,24 @@
           "author": "zeex64",
           "at": "2026-12-04T03:40:32Z",
           "url": "https://github.com/ReTerryDavis/ReVIctory/commit/fdc48435d766eb5721bd6cbddf37352361142d7a"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "sha": "04d9ff3",
+          "message": "dsp: convolve on our own threads (VICTORY_DSP_ASYNC, on unless 0; VICTORY_DSP_THREADS 2)",
+          "author": "Jonas G. Morsch",
+          "at": "2026-12-04T02:54:44Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/04d9ff39c4772f8dd92b56d769bd77965a686a7d"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "sha": "71de60b",
+          "message": "apu: decode Opus on our own threads (VICTORY_APU_ASYNC, on unless 0; VICTORY_APU_THREADS 4)",
+          "author": "Jonas G. Morsch",
+          "at": "2026-12-04T02:54:44Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/71de60b24126155527217a0b11c0525196cd79f5"
         },
         {
           "projectId": "revictory",
@@ -26719,42 +26755,6 @@
           "author": "ReTerryDavis",
           "at": "2026-12-04T01:56:56Z",
           "url": "https://github.com/ReTerryDavis/ReVIctory/commit/72d0c462dd924872ec54047e983c019f7c89c4ab"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "sha": "7404844",
-          "message": "Merge pull request #6 from 3AvisD/docs/lawful-copy-and-repacks",
-          "author": "ReTerryDavis",
-          "at": "2026-12-04T01:55:12Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/74048446be1a0eae101d02035481d91a96114ee0"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "sha": "a80de7d",
-          "message": "Merge pull request #27 from wagney/fix/translate-host-wave-stderr-test",
-          "author": "ReTerryDavis",
-          "at": "2026-12-04T01:54:53Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/a80de7db13525f37b515b4daf3328f58ede11c5f"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "sha": "cd442eb",
-          "message": "Merge pull request #17 from Mbappinho/replay-reserved",
-          "author": "ReTerryDavis",
-          "at": "2026-12-04T01:54:41Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/cd442ebbf121be45709a9417e34c77e9a5084404"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "sha": "7adf1b9",
-          "message": "Merge pull request #9 from luannzin/lane-priority-equal-cores",
-          "author": "ReTerryDavis",
-          "at": "2026-12-04T01:54:25Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/7adf1b9f5baaf281277b03bd48b247d06efb9f7b"
         }
       ],
       "pulls": [
@@ -26766,8 +26766,19 @@
           "state": "open",
           "draft": true,
           "author": "staticman256",
-          "at": "2026-12-04T03:31:50Z",
+          "at": "2026-12-04T04:29:23Z",
           "url": "https://github.com/ReTerryDavis/ReVIctory/pull/35"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "number": 37,
+          "title": "Audio: decode Opus and convolve reverb on our own threads, as the console's audio hardware does beside the CPU",
+          "state": "merged",
+          "draft": false,
+          "author": "JonasGMorsch",
+          "at": "2026-12-04T04:19:20Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/37"
         },
         {
           "projectId": "revictory",
@@ -26966,17 +26977,6 @@
           "author": "SovietBearz0r",
           "at": "2026-12-04T02:02:02Z",
           "url": "https://github.com/ReTerryDavis/ReVIctory/pull/16"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 14,
-          "title": "AMD integration: RX 9070 XT launch profile, renderer ports, and telemetry",
-          "state": "closed",
-          "draft": false,
-          "author": "SovietBearz0r",
-          "at": "2026-12-04T02:02:00Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/14"
         }
       ]
     },
@@ -28333,24 +28333,26 @@
   },
   "feed": [
     {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "sha": "5f81979",
-      "message": "Launcher v0.4.0: Ultra Performance upscaler preset & gate DLSS options to NVIDIA",
-      "author": "zeex64",
-      "at": "2026-12-04T04:01:15Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/5f81979604c253d80cca5c950ec16413dffb0296"
-    },
-    {
       "projectId": "zortos",
       "repo": "zortos293/XSEmu",
-      "number": 441,
-      "title": "gpu: the packed 16-bit BGR formats place as two-byte formats in the console's layouts",
+      "number": 442,
+      "title": "gpu: serialized pipelines read their render target count and every target's format",
       "state": "open",
       "draft": false,
       "author": "zortos293",
-      "at": "2026-12-04T03:59:07Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/441"
+      "at": "2026-12-04T04:30:56Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/442"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 35,
+      "title": "Feat: PC FSR and frame generation in Series S mode",
+      "state": "open",
+      "draft": true,
+      "author": "staticman256",
+      "at": "2026-12-04T04:29:23Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/35"
     },
     {
       "projectId": "vesper",
@@ -28360,8 +28362,66 @@
       "state": "open",
       "draft": false,
       "author": "Fabrizio-Franco1405",
-      "at": "2026-12-04T03:58:00Z",
+      "at": "2026-12-04T04:24:35Z",
       "url": "https://github.com/monte-alt/vesper/pull/36"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 37,
+      "title": "Audio: decode Opus and convolve reverb on our own threads, as the console's audio hardware does beside the CPU",
+      "state": "merged",
+      "draft": false,
+      "author": "JonasGMorsch",
+      "at": "2026-12-04T04:19:20Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/37"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "sha": "073fc17",
+      "message": "Merge pull request #37 from JonasGMorsch/audio-offload",
+      "author": "ReTerryDavis",
+      "at": "2026-12-04T04:19:20Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/073fc1798af487ff807d89984e0a88d76cce6bf6"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "sha": "aefb79b",
+      "message": "gpu/launcher: raise late-list cap to 512, fast-path ready decoration bakes, ease VRAM drain, and zlib-compress bundled DLLs",
+      "author": "zeex64",
+      "at": "2026-12-04T04:17:09Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/aefb79bf681883fa59cbd113d8cc44bd2c0f82c6"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 441,
+      "title": "gpu: the packed 16-bit BGR formats place as two-byte formats in the console's layouts",
+      "state": "merged",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-04T04:08:00Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/441"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "sha": "8610c73",
+      "message": "gpu: the packed 16-bit BGR formats place as two-byte formats in the console's layouts (#441)",
+      "author": "Zortos",
+      "at": "2026-12-04T04:08:00Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/8610c73dbbc1e574aa940b602dd2b78c834d4807"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "sha": "5f81979",
+      "message": "Launcher v0.4.0: Ultra Performance upscaler preset & gate DLSS options to NVIDIA",
+      "author": "zeex64",
+      "at": "2026-12-04T04:01:15Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/5f81979604c253d80cca5c950ec16413dffb0296"
     },
     {
       "projectId": "upstream",
@@ -28446,17 +28506,6 @@
       "url": "https://github.com/ReTerryDavis/ReVIctory/commit/fdc48435d766eb5721bd6cbddf37352361142d7a"
     },
     {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 35,
-      "title": "Feat: PC FSR and frame generation in Series S mode",
-      "state": "open",
-      "draft": true,
-      "author": "staticman256",
-      "at": "2026-12-04T03:31:50Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/35"
-    },
-    {
       "projectId": "zortos",
       "repo": "zortos293/XSEmu",
       "number": 439,
@@ -28504,17 +28553,6 @@
       "author": "whiwhi",
       "at": "2026-12-04T03:23:24Z",
       "url": "https://github.com/ExCorvus/whibwhi-own/commit/dcd144e5dc500868439dee3d7d152df28818add6"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 37,
-      "title": "Audio: decode Opus and convolve reverb on our own threads, as the console's audio hardware does beside the CPU",
-      "state": "open",
-      "draft": false,
-      "author": "JonasGMorsch",
-      "at": "2026-12-04T03:20:57Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/37"
     },
     {
       "projectId": "whibwhi-own",
@@ -28689,6 +28727,24 @@
       "author": "whiwhi",
       "at": "2026-12-04T02:59:03Z",
       "url": "https://github.com/ExCorvus/whibwhi-own/commit/966c124e2ba37e3d6aedbf9b011f145bb51acbeb"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "sha": "04d9ff3",
+      "message": "dsp: convolve on our own threads (VICTORY_DSP_ASYNC, on unless 0; VICTORY_DSP_THREADS 2)",
+      "author": "Jonas G. Morsch",
+      "at": "2026-12-04T02:54:44Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/04d9ff39c4772f8dd92b56d769bd77965a686a7d"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "sha": "71de60b",
+      "message": "apu: decode Opus on our own threads (VICTORY_APU_ASYNC, on unless 0; VICTORY_APU_THREADS 4)",
+      "author": "Jonas G. Morsch",
+      "at": "2026-12-04T02:54:44Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/71de60b24126155527217a0b11c0525196cd79f5"
     },
     {
       "projectId": "whibwhi-own",
@@ -30705,80 +30761,32 @@
       "author": "whiwhi",
       "at": "2026-12-03T21:13:25Z",
       "url": "https://github.com/ExCorvus/whibwhi-own/commit/245607435a3f324f906b8725f35bf3de7b4d4daf"
-    },
-    {
-      "projectId": "whibwhi-own",
-      "repo": "ExCorvus/whibwhi-own",
-      "sha": "417be33",
-      "message": "The list of port starts: 2026-12-03-2209",
-      "author": "whiwhi",
-      "at": "2026-12-03T21:13:25Z",
-      "url": "https://github.com/ExCorvus/whibwhi-own/commit/417be33444318683a2e7db95b31fae15a68747fe"
-    },
-    {
-      "projectId": "whibwhi-own",
-      "repo": "ExCorvus/whibwhi-own",
-      "sha": "603f60a",
-      "message": "The weave's log of 2026-12-03-2209-port",
-      "author": "whiwhi",
-      "at": "2026-12-03T21:13:25Z",
-      "url": "https://github.com/ExCorvus/whibwhi-own/commit/603f60ab0ac76459f72b9fc4ef35068349d0fd35"
-    },
-    {
-      "projectId": "whibwhi-own",
-      "repo": "ExCorvus/whibwhi-own",
-      "sha": "0f4e409",
-      "message": "Port start 2026-12-03-2209: the working-set answer against this PC; the driver stopped answering (117), written first",
-      "author": "whiwhi",
-      "at": "2026-12-03T21:13:25Z",
-      "url": "https://github.com/ExCorvus/whibwhi-own/commit/0f4e409f48f5dac1049fc0d58d5be6407e44e0d8"
-    },
-    {
-      "projectId": "whibwhi-own",
-      "repo": "ExCorvus/whibwhi-own",
-      "sha": "0ce27e3",
-      "message": "Findings: the driver stopped answering in the start of 22:09 (117), written first; the working-set answer against this PC",
-      "author": "whiwhi",
-      "at": "2026-12-03T21:13:25Z",
-      "url": "https://github.com/ExCorvus/whibwhi-own/commit/0ce27e3c83dbef81c6c80048bb11435bedd7c81a"
-    },
-    {
-      "projectId": "americaslauncher",
-      "repo": "isaac-btw/AmericasLauncher",
-      "sha": "00c58e7",
-      "message": "Darner from git.gtahub.st: Install last via releases API, Install old with bundled and all releases; v2.1.7",
-      "author": "Claude",
-      "at": "2026-12-03T21:09:52Z",
-      "url": "https://github.com/isaac-btw/AmericasLauncher/commit/00c58e79a3a67137b6f131f5356f444b49b7f101"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 409,
-      "title": "gpu: build pipelines when first bound (gpu.lazy_pipelines)",
-      "state": "merged",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-03T21:09:12Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/409"
     }
   ],
   "discovered": [
     {
-      "repo": "Guernica4u/GTA6-PC-Port-Archive",
-      "description": "An archive of information about the Greater Toronto Area ",
-      "stars": 88,
-      "pushedAt": "2026-12-04T03:09:58Z",
-      "language": "Rust",
-      "url": "https://github.com/Guernica4u/GTA6-PC-Port-Archive"
+      "repo": "Trackfitzfunicular/GTA-VI-Victory-Nvidia-AMD-Recompile",
+      "description": "VIctory is an experimental, open-source compatibility layer written in Rust that enables the Xbox Series X|S version of Grand Theft Auto VI to run on Windows PCs.",
+      "stars": 2,
+      "pushedAt": "2026-12-04T04:25:45Z",
+      "language": null,
+      "url": "https://github.com/Trackfitzfunicular/GTA-VI-Victory-Nvidia-AMD-Recompile"
     },
     {
       "repo": "ProtectorProvide71/gta-6-pc-port",
       "description": "GTA 6 PC Port Cheat, GTA 6 PC Port Trainer, Cheat, Trainer, Cheat Menu, GTA 6 PC Port, gta 6 pc port, GTA 6 PC Port Windows, GTA 6 PC Port x64, GTA 6 PC Port 2026, GTA 6 PC Port Portable, GTA 6, GTA6,",
       "stars": 65,
-      "pushedAt": "2026-12-04T02:57:55Z",
+      "pushedAt": "2026-12-04T04:10:05Z",
       "language": "C++",
       "url": "https://github.com/ProtectorProvide71/gta-6-pc-port"
+    },
+    {
+      "repo": "Guernica4u/GTA6-PC-Port-Archive",
+      "description": "An archive of information about the Greater Toronto Area ",
+      "stars": 88,
+      "pushedAt": "2026-12-04T04:09:44Z",
+      "language": "Rust",
+      "url": "https://github.com/Guernica4u/GTA6-PC-Port-Archive"
     },
     {
       "repo": "NotHGM/gta6-hash-database",
@@ -30795,14 +30803,6 @@
       "pushedAt": "2026-12-04T02:25:20Z",
       "language": "Python",
       "url": "https://github.com/NotHGM/save-garage"
-    },
-    {
-      "repo": "Trackfitzfunicular/GTA-VI-Victory-Nvidia-AMD-Recompile",
-      "description": "VIctory is an experimental, open-source compatibility layer written in Rust that enables the Xbox Series X|S version of Grand Theft Auto VI to run on Windows PCs.",
-      "stars": 2,
-      "pushedAt": "2026-12-04T01:21:32Z",
-      "language": null,
-      "url": "https://github.com/Trackfitzfunicular/GTA-VI-Victory-Nvidia-AMD-Recompile"
     },
     {
       "repo": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
@@ -31015,7 +31015,7 @@
     {
       "repo": "tshadofr/Leila",
       "description": "GTA 6 on PC with one click. All the public port work merged with my own, in one launcher.",
-      "stars": 529,
+      "stars": 530,
       "pushedAt": "2026-12-02T00:51:16Z",
       "language": "TypeScript",
       "url": "https://github.com/tshadofr/Leila"
