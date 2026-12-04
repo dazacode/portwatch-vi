@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T11:00:20.230Z",
+  "updated": "2026-12-04T11:30:16.823Z",
   "projects": {
     "victory-gta6": {
       "openPrs": 20,
@@ -9500,6 +9500,15 @@
         {
           "projectId": "gta-vi-astral",
           "repo": "Archivist-Atlas/gta-vi-astral",
+          "sha": "fabc9b7",
+          "message": "gpu/shader: Compute entrelacés sans plafond, Layout FSSM->SGPR, CreatePlacedUAV #71, s_bfe/v_lshl_add/V# PageTable",
+          "author": "Archivist-Atlas",
+          "at": "2026-12-04T11:21:11Z",
+          "url": "https://github.com/Archivist-Atlas/gta-vi-astral/commit/fabc9b7a691782704833a3154458996e8330d11b"
+        },
+        {
+          "projectId": "gta-vi-astral",
+          "repo": "Archivist-Atlas/gta-vi-astral",
           "sha": "6e56c42",
           "message": "gpu/shader: Table de Pages GPU 2 niveaux (t0, space 2), SRVHeap 1M multi-heaps, ABI RDNA2 Mesh/CS et ASTRAL_MUTE",
           "author": "Archivist-Atlas",
@@ -9622,15 +9631,6 @@
           "author": "Archivist-Atlas",
           "at": "2026-12-03T13:33:06Z",
           "url": "https://github.com/Archivist-Atlas/gta-vi-astral/commit/5bb3b56eeb5df89050b862cba529d3874465f552"
-        },
-        {
-          "projectId": "gta-vi-astral",
-          "repo": "Archivist-Atlas/gta-vi-astral",
-          "sha": "f7b2f03",
-          "message": "perf(gpu,hle): eliminate per-frame VirtualQuery storm in bindless mirror (110ms -> <0.2ms/frame)",
-          "author": "Archivist-Atlas",
-          "at": "2026-12-03T13:24:30Z",
-          "url": "https://github.com/Archivist-Atlas/gta-vi-astral/commit/f7b2f0331e892b53117fd7f1c72b28a83545393d"
         }
       ],
       "pulls": []
@@ -11149,6 +11149,15 @@
         {
           "projectId": "hybridgt",
           "repo": "LowBacon/HybridGt",
+          "sha": "82d150b",
+          "message": "NonbigR's own runtime: Darner e6245bf5 + 12 one-subject commits, renamed NonbigR",
+          "author": "LowBacon",
+          "at": "2026-12-04T11:10:57Z",
+          "url": "https://github.com/LowBacon/NonbigR/commit/82d150b33b68da24ef3aa59cab2b0b047a1eb328"
+        },
+        {
+          "projectId": "hybridgt",
+          "repo": "LowBacon/HybridGt",
           "sha": "d6df8a6",
           "message": "README for 0.5.0: what's new, where things stand, test results for the 44-commit runtime, progress board",
           "author": "LowBacon",
@@ -11271,15 +11280,6 @@
           "author": "LowBacon",
           "at": "2026-12-01T16:04:40Z",
           "url": "https://github.com/LowBacon/NonbigR/commit/932479390262093ce0c26a5f56edc418741b1b46"
-        },
-        {
-          "projectId": "hybridgt",
-          "repo": "LowBacon/HybridGt",
-          "sha": "a34c199",
-          "message": "Launcher: flat redesign (icon rail, next-step hero, setup checklist) and controller by default",
-          "author": "LowBacon",
-          "at": "2026-12-01T16:03:29Z",
-          "url": "https://github.com/LowBacon/NonbigR/commit/a34c199aceb18a64cf68f2d5385c6f37f4f65a48"
         }
       ],
       "pulls": []
@@ -15656,6 +15656,51 @@
         {
           "projectId": "americaslauncher",
           "repo": "isaac-btw/AmericasLauncher",
+          "sha": "c112dfc",
+          "message": "Darner settings: find the file the way darner.exe does and reload when it appears",
+          "author": "Claude",
+          "at": "2026-12-04T11:29:04Z",
+          "url": "https://github.com/isaac-btw/AmericasLauncher/commit/c112dfc2b1b1b00a2aa9ccf4ae748e63072b2c98"
+        },
+        {
+          "projectId": "americaslauncher",
+          "repo": "isaac-btw/AmericasLauncher",
+          "sha": "ab7a8c0",
+          "message": "Series S input: list every DLSS mode with its input size",
+          "author": "Claude",
+          "at": "2026-12-04T11:25:46Z",
+          "url": "https://github.com/isaac-btw/AmericasLauncher/commit/ab7a8c08f4e9aa67fb43ef4ac217e497fd8fcc5e"
+        },
+        {
+          "projectId": "americaslauncher",
+          "repo": "isaac-btw/AmericasLauncher",
+          "sha": "36c1392",
+          "message": "v2.2.2 release notes: include PR #185 (log view memory fix)",
+          "author": "Claude",
+          "at": "2026-12-04T11:08:16Z",
+          "url": "https://github.com/isaac-btw/AmericasLauncher/commit/36c13923aea15d951740a7e44b919e30da2f6484"
+        },
+        {
+          "projectId": "americaslauncher",
+          "repo": "isaac-btw/AmericasLauncher",
+          "sha": "216025f",
+          "message": "v2.2.2: release notes and version bump",
+          "author": "Claude",
+          "at": "2026-12-04T11:07:33Z",
+          "url": "https://github.com/isaac-btw/AmericasLauncher/commit/216025fee8aa7812676b1001badc2d551d31cb29"
+        },
+        {
+          "projectId": "americaslauncher",
+          "repo": "isaac-btw/AmericasLauncher",
+          "sha": "8d963fd",
+          "message": "Darner page: new row order, Series X input linked to DLSS, compact Upscale box",
+          "author": "Claude",
+          "at": "2026-12-04T11:04:21Z",
+          "url": "https://github.com/isaac-btw/AmericasLauncher/commit/8d963fdddf0f3606cc1528cafb106825798c1d2a"
+        },
+        {
+          "projectId": "americaslauncher",
+          "repo": "isaac-btw/AmericasLauncher",
           "sha": "9635e76",
           "message": "Merge pull request #185 from Tuxeeee/fix/log-undo-leak",
           "author": "isaac-btw",
@@ -15742,54 +15787,20 @@
           "author": "Tuxeeee",
           "at": "2026-12-04T08:43:00Z",
           "url": "https://github.com/isaac-btw/AmericasLauncher/commit/8ce0a2dddf97b0b698bd10906d419cd4c59dc0cf"
-        },
-        {
-          "projectId": "americaslauncher",
-          "repo": "isaac-btw/AmericasLauncher",
-          "sha": "c65bb9f",
-          "message": "Update v2.2.0.md",
-          "author": "isaac-btw",
-          "at": "2026-12-04T02:27:31Z",
-          "url": "https://github.com/isaac-btw/AmericasLauncher/commit/c65bb9fc545e5aeffc7717cf7950117ecb23a1cd"
-        },
-        {
-          "projectId": "americaslauncher",
-          "repo": "isaac-btw/AmericasLauncher",
-          "sha": "6e159a3",
-          "message": "v2.2.0: release notes (Auto Save and saves mechanics) and version bump",
-          "author": "Claude",
-          "at": "2026-12-04T02:26:15Z",
-          "url": "https://github.com/isaac-btw/AmericasLauncher/commit/6e159a32127cbff2178c4c99bde2eeacf9a18e33"
-        },
-        {
-          "projectId": "americaslauncher",
-          "repo": "isaac-btw/AmericasLauncher",
-          "sha": "1872d8f",
-          "message": "Auto Save: Re-Save stays disabled until a saves.old backup exists",
-          "author": "Claude",
-          "at": "2026-12-04T02:22:40Z",
-          "url": "https://github.com/isaac-btw/AmericasLauncher/commit/1872d8fe890c02047b5bbe843254d1091f853b60"
-        },
-        {
-          "projectId": "americaslauncher",
-          "repo": "isaac-btw/AmericasLauncher",
-          "sha": "0c8e0f1",
-          "message": "Rename Chapter 1- Jason House.zip to Chapter 1 - Jason House.zip",
-          "author": "isaac-btw",
-          "at": "2026-12-04T02:14:04Z",
-          "url": "https://github.com/isaac-btw/AmericasLauncher/commit/0c8e0f1f88b3b1600821498518e3e62be1170bd7"
-        },
-        {
-          "projectId": "americaslauncher",
-          "repo": "isaac-btw/AmericasLauncher",
-          "sha": "0bd99f6",
-          "message": "Auto Save: fix the missing System.Net.Http name in the build",
-          "author": "Claude",
-          "at": "2026-12-04T02:13:27Z",
-          "url": "https://github.com/isaac-btw/AmericasLauncher/commit/0bd99f624a028b4151dbb29281ff8ba04e50b207"
         }
       ],
       "pulls": [
+        {
+          "projectId": "americaslauncher",
+          "repo": "isaac-btw/AmericasLauncher",
+          "number": 177,
+          "title": "Feature/italian localization",
+          "state": "merged",
+          "draft": false,
+          "author": "PaoloCommissari",
+          "at": "2026-12-04T11:22:32Z",
+          "url": "https://github.com/isaac-btw/AmericasLauncher/pull/177"
+        },
         {
           "projectId": "americaslauncher",
           "repo": "isaac-btw/AmericasLauncher",
@@ -15811,17 +15822,6 @@
           "author": "Tuxeeee",
           "at": "2026-12-04T08:47:06Z",
           "url": "https://github.com/isaac-btw/AmericasLauncher/pull/185"
-        },
-        {
-          "projectId": "americaslauncher",
-          "repo": "isaac-btw/AmericasLauncher",
-          "number": 177,
-          "title": "Feature/italian localization",
-          "state": "merged",
-          "draft": false,
-          "author": "PaoloCommissari",
-          "at": "2026-12-04T00:14:09Z",
-          "url": "https://github.com/isaac-btw/AmericasLauncher/pull/177"
         },
         {
           "projectId": "americaslauncher",
@@ -20944,6 +20944,33 @@
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
+          "sha": "9516848",
+          "message": "audio: the console's ISpatialAudioClient, panned into the Core's mixer (#458)",
+          "author": "Zortos",
+          "at": "2026-12-04T11:25:58Z",
+          "url": "https://github.com/zortos293/XSEmu/commit/9516848670e25bf33339f00ce8f94c8b334315fe"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "sha": "d733120",
+          "message": "gpu: a texture fill copies its bytes right before untiling them, by calls that can't fault (#460)",
+          "author": "Zortos",
+          "at": "2026-12-04T11:20:00Z",
+          "url": "https://github.com/zortos293/XSEmu/commit/d733120c103fbc92a84b7f46b35e6d0e074cb27e"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "sha": "c2ecbcc",
+          "message": "gpu: depth-stencil textures are sized by their console planes, not the host's packed format (#459)",
+          "author": "Zortos",
+          "at": "2026-12-04T11:10:00Z",
+          "url": "https://github.com/zortos293/XSEmu/commit/c2ecbccb9dee5cc2d388697bce91159195ba48f5"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
           "sha": "1a55109",
           "message": "gpu, memory, kernel: d3d12 objects take their memory from the title's allocator, as the console's do (#457)",
           "author": "Zortos",
@@ -21048,36 +21075,42 @@
           "author": "Zortos",
           "at": "2026-12-04T06:42:05Z",
           "url": "https://github.com/zortos293/XSEmu/commit/bac7f1dea2350049db5136cd1d8802f0e4279472"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "sha": "d3f313b",
-          "message": "gpu, memory: fill a texture over unreadable pages with zeros there, and keep GPU-only memory readable to the Core (#444)",
-          "author": "Zortos",
-          "at": "2026-12-04T06:04:51Z",
-          "url": "https://github.com/zortos293/XSEmu/commit/d3f313b6751ac8dbd196c48e1c014f0c50fc4b0e"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "sha": "bdf257c",
-          "message": "memory, kernel, gpu: write tracking costs what is written, not what is watched (#443)",
-          "author": "Zortos",
-          "at": "2026-12-04T05:52:14Z",
-          "url": "https://github.com/zortos293/XSEmu/commit/bdf257ce1a69750e3a14de62c2b1ca9a196963cb"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "sha": "341e3a1",
-          "message": "gpu: a section window is a placed buffer's own pages by default (gpu.section_window) (#436)",
-          "author": "Zortos",
-          "at": "2026-12-04T05:35:49Z",
-          "url": "https://github.com/zortos293/XSEmu/commit/341e3a1e43b943b75b46e8603ebcc400d51cb93f"
         }
       ],
       "pulls": [
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 458,
+          "title": "audio: the console's ISpatialAudioClient, panned into the Core's mixer",
+          "state": "merged",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-04T11:25:59Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/458"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 460,
+          "title": "gpu: a texture fill copies its bytes right before untiling them, by calls that can't fault",
+          "state": "merged",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-04T11:20:01Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/460"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 459,
+          "title": "gpu: depth-stencil textures are sized by their console planes, not the host's packed format",
+          "state": "merged",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-04T11:10:01Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/459"
+        },
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
@@ -21264,39 +21297,6 @@
           "author": "zortos293",
           "at": "2026-12-04T08:05:41Z",
           "url": "https://github.com/zortos293/XSEmu/pull/448"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 448,
-          "title": "shader: an inline float as a v_fma_mix half is its f16 value",
-          "state": "open",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-04T07:57:51Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/448"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 446,
-          "title": "storage, kernel, memory: write a DirectStorage destination in physical pages through a view of them",
-          "state": "merged",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-04T06:49:12Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/446"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 447,
-          "title": "shader: mesh waves meet the barriers their path skips where they rejoin",
-          "state": "merged",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-04T06:42:05Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/447"
         }
       ]
     },
@@ -23969,6 +23969,28 @@
         {
           "projectId": "victory-4gb",
           "repo": "Dathinel/victory-4gb",
+          "number": 63,
+          "title": "Reuse compatible covering shadow backings for native SRVs",
+          "state": "open",
+          "draft": false,
+          "author": "5headsmartbtw",
+          "at": "2026-12-04T11:24:33Z",
+          "url": "https://github.com/Dathinel/victory-4gb/pull/63"
+        },
+        {
+          "projectId": "victory-4gb",
+          "repo": "Dathinel/victory-4gb",
+          "number": 62,
+          "title": "Drain fence-eligible resources past newer retirement cutoffs",
+          "state": "open",
+          "draft": false,
+          "author": "5headsmartbtw",
+          "at": "2026-12-04T11:24:23Z",
+          "url": "https://github.com/Dathinel/victory-4gb/pull/62"
+        },
+        {
+          "projectId": "victory-4gb",
+          "repo": "Dathinel/victory-4gb",
           "number": 61,
           "title": "CPU side: three ports from cool_fox (step lists, slot check without its lock, VICTORY_WC_NO_BACK)",
           "state": "open",
@@ -24163,28 +24185,6 @@
           "author": "Dathinel",
           "at": "2026-11-28T23:21:10Z",
           "url": "https://github.com/Dathinel/victory-4gb/pull/51"
-        },
-        {
-          "projectId": "victory-4gb",
-          "repo": "Dathinel/victory-4gb",
-          "number": 50,
-          "title": "A cold shader cache no longer ends the run in the first cutscene: VICTORY_POKE in release builds, set by the launcher",
-          "state": "merged",
-          "draft": false,
-          "author": "Dathinel",
-          "at": "2026-11-28T23:01:56Z",
-          "url": "https://github.com/Dathinel/victory-4gb/pull/50"
-        },
-        {
-          "projectId": "victory-4gb",
-          "repo": "Dathinel/victory-4gb",
-          "number": 50,
-          "title": "A cold shader cache no longer ends the run in the first cutscene: VICTORY_POKE in release builds, set by the launcher",
-          "state": "open",
-          "draft": false,
-          "author": "Dathinel",
-          "at": "2026-11-28T23:01:42Z",
-          "url": "https://github.com/Dathinel/victory-4gb/pull/50"
         }
       ]
     },
@@ -26761,23 +26761,12 @@
         {
           "projectId": "revictory",
           "repo": "ReTerryDavis/ReVIctory",
-          "number": 43,
-          "title": "User startup crash: xmem: keep a stretch below 4 GiB for the title's 32-bit graphics heap",
-          "state": "open",
-          "draft": false,
-          "author": "staticman256",
-          "at": "2026-12-04T10:47:30Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/43"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
           "number": 42,
           "title": "Killflash, Pt.2: Deals with the remaining rarer tree and scene flickering",
           "state": "open",
           "draft": false,
           "author": "staticman256",
-          "at": "2026-12-04T10:06:06Z",
+          "at": "2026-12-04T11:20:11Z",
           "url": "https://github.com/ReTerryDavis/ReVIctory/pull/42"
         },
         {
@@ -26788,8 +26777,19 @@
           "state": "open",
           "draft": false,
           "author": "staticman256",
-          "at": "2026-12-04T09:00:12Z",
+          "at": "2026-12-04T11:19:50Z",
           "url": "https://github.com/ReTerryDavis/ReVIctory/pull/41"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "number": 43,
+          "title": "User startup crash: xmem: keep a stretch below 4 GiB for the title's 32-bit graphics heap",
+          "state": "open",
+          "draft": false,
+          "author": "staticman256",
+          "at": "2026-12-04T10:47:30Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/43"
         },
         {
           "projectId": "revictory",
@@ -28150,6 +28150,15 @@
         {
           "projectId": "vividia",
           "repo": "RedLightDOWN/VIvidia",
+          "sha": "33ddcde",
+          "message": "fix(gpu): native LightMixer/LightMixEmitters auto-brightness and per-page GPU write tracking",
+          "author": "RedLightDOWN",
+          "at": "2026-12-04T11:24:52Z",
+          "url": "https://github.com/RedLightDOWN/VIvidia/commit/33ddcdee8f09d12ca8dda2a065067cf30a3c4e85"
+        },
+        {
+          "projectId": "vividia",
+          "repo": "RedLightDOWN/VIvidia",
           "sha": "b67c405",
           "message": "fix(gpu): preserve GPU-written vehicle paint buffers across CPU refreshes",
           "author": "RedLightDOWN",
@@ -28272,15 +28281,6 @@
           "author": "RedLightDOWN",
           "at": "2026-11-28T15:36:55Z",
           "url": "https://github.com/RedLightDOWN/VIvidia/commit/4da63965a8ddda5cc8de6efe73ebd6251ec4ad08"
-        },
-        {
-          "projectId": "vividia",
-          "repo": "RedLightDOWN/VIvidia",
-          "sha": "723dc8c",
-          "message": "Initial VIvidia baseline (synced from VIctory-NVIDIA-main + Wave64/beside work)",
-          "author": "RedLightDOWN",
-          "at": "2026-11-28T15:30:00Z",
-          "url": "https://github.com/RedLightDOWN/VIvidia/commit/723dc8c7ecede0faf99376d5c351170f069ca5f8"
         }
       ],
       "pulls": [
@@ -28333,26 +28333,191 @@
   },
   "feed": [
     {
+      "projectId": "americaslauncher",
+      "repo": "isaac-btw/AmericasLauncher",
+      "sha": "c112dfc",
+      "message": "Darner settings: find the file the way darner.exe does and reload when it appears",
+      "author": "Claude",
+      "at": "2026-12-04T11:29:04Z",
+      "url": "https://github.com/isaac-btw/AmericasLauncher/commit/c112dfc2b1b1b00a2aa9ccf4ae748e63072b2c98"
+    },
+    {
       "projectId": "zortos",
       "repo": "zortos293/XSEmu",
-      "number": 459,
-      "title": "gpu: depth-stencil textures are sized by their console planes, not the host's packed format",
-      "state": "open",
+      "number": 458,
+      "title": "audio: the console's ISpatialAudioClient, panned into the Core's mixer",
+      "state": "merged",
       "draft": false,
       "author": "zortos293",
-      "at": "2026-12-04T11:00:51Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/459"
+      "at": "2026-12-04T11:25:59Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/458"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "sha": "9516848",
+      "message": "audio: the console's ISpatialAudioClient, panned into the Core's mixer (#458)",
+      "author": "Zortos",
+      "at": "2026-12-04T11:25:58Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/9516848670e25bf33339f00ce8f94c8b334315fe"
+    },
+    {
+      "projectId": "americaslauncher",
+      "repo": "isaac-btw/AmericasLauncher",
+      "sha": "ab7a8c0",
+      "message": "Series S input: list every DLSS mode with its input size",
+      "author": "Claude",
+      "at": "2026-12-04T11:25:46Z",
+      "url": "https://github.com/isaac-btw/AmericasLauncher/commit/ab7a8c08f4e9aa67fb43ef4ac217e497fd8fcc5e"
+    },
+    {
+      "projectId": "vividia",
+      "repo": "RedLightDOWN/VIvidia",
+      "sha": "33ddcde",
+      "message": "fix(gpu): native LightMixer/LightMixEmitters auto-brightness and per-page GPU write tracking",
+      "author": "RedLightDOWN",
+      "at": "2026-12-04T11:24:52Z",
+      "url": "https://github.com/RedLightDOWN/VIvidia/commit/33ddcdee8f09d12ca8dda2a065067cf30a3c4e85"
+    },
+    {
+      "projectId": "victory-4gb",
+      "repo": "Dathinel/victory-4gb",
+      "number": 63,
+      "title": "Reuse compatible covering shadow backings for native SRVs",
+      "state": "open",
+      "draft": false,
+      "author": "5headsmartbtw",
+      "at": "2026-12-04T11:24:33Z",
+      "url": "https://github.com/Dathinel/victory-4gb/pull/63"
+    },
+    {
+      "projectId": "victory-4gb",
+      "repo": "Dathinel/victory-4gb",
+      "number": 62,
+      "title": "Drain fence-eligible resources past newer retirement cutoffs",
+      "state": "open",
+      "draft": false,
+      "author": "5headsmartbtw",
+      "at": "2026-12-04T11:24:23Z",
+      "url": "https://github.com/Dathinel/victory-4gb/pull/62"
+    },
+    {
+      "projectId": "americaslauncher",
+      "repo": "isaac-btw/AmericasLauncher",
+      "number": 177,
+      "title": "Feature/italian localization",
+      "state": "merged",
+      "draft": false,
+      "author": "PaoloCommissari",
+      "at": "2026-12-04T11:22:32Z",
+      "url": "https://github.com/isaac-btw/AmericasLauncher/pull/177"
+    },
+    {
+      "projectId": "gta-vi-astral",
+      "repo": "Archivist-Atlas/gta-vi-astral",
+      "sha": "fabc9b7",
+      "message": "gpu/shader: Compute entrelacés sans plafond, Layout FSSM->SGPR, CreatePlacedUAV #71, s_bfe/v_lshl_add/V# PageTable",
+      "author": "Archivist-Atlas",
+      "at": "2026-12-04T11:21:11Z",
+      "url": "https://github.com/Archivist-Atlas/gta-vi-astral/commit/fabc9b7a691782704833a3154458996e8330d11b"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 42,
+      "title": "Killflash, Pt.2: Deals with the remaining rarer tree and scene flickering",
+      "state": "open",
+      "draft": false,
+      "author": "staticman256",
+      "at": "2026-12-04T11:20:11Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/42"
     },
     {
       "projectId": "zortos",
       "repo": "zortos293/XSEmu",
       "number": 460,
       "title": "gpu: a texture fill copies its bytes right before untiling them, by calls that can't fault",
-      "state": "open",
+      "state": "merged",
       "draft": false,
       "author": "zortos293",
-      "at": "2026-12-04T11:00:44Z",
+      "at": "2026-12-04T11:20:01Z",
       "url": "https://github.com/zortos293/XSEmu/pull/460"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "sha": "d733120",
+      "message": "gpu: a texture fill copies its bytes right before untiling them, by calls that can't fault (#460)",
+      "author": "Zortos",
+      "at": "2026-12-04T11:20:00Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/d733120c103fbc92a84b7f46b35e6d0e074cb27e"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 41,
+      "title": "Vehicles with black bodywork or missing panels: root views read across a 4 MiB line (from VIda)",
+      "state": "open",
+      "draft": false,
+      "author": "staticman256",
+      "at": "2026-12-04T11:19:50Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/41"
+    },
+    {
+      "projectId": "hybridgt",
+      "repo": "LowBacon/HybridGt",
+      "sha": "82d150b",
+      "message": "NonbigR's own runtime: Darner e6245bf5 + 12 one-subject commits, renamed NonbigR",
+      "author": "LowBacon",
+      "at": "2026-12-04T11:10:57Z",
+      "url": "https://github.com/LowBacon/NonbigR/commit/82d150b33b68da24ef3aa59cab2b0b047a1eb328"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 459,
+      "title": "gpu: depth-stencil textures are sized by their console planes, not the host's packed format",
+      "state": "merged",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-04T11:10:01Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/459"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "sha": "c2ecbcc",
+      "message": "gpu: depth-stencil textures are sized by their console planes, not the host's packed format (#459)",
+      "author": "Zortos",
+      "at": "2026-12-04T11:10:00Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/c2ecbccb9dee5cc2d388697bce91159195ba48f5"
+    },
+    {
+      "projectId": "americaslauncher",
+      "repo": "isaac-btw/AmericasLauncher",
+      "sha": "36c1392",
+      "message": "v2.2.2 release notes: include PR #185 (log view memory fix)",
+      "author": "Claude",
+      "at": "2026-12-04T11:08:16Z",
+      "url": "https://github.com/isaac-btw/AmericasLauncher/commit/36c13923aea15d951740a7e44b919e30da2f6484"
+    },
+    {
+      "projectId": "americaslauncher",
+      "repo": "isaac-btw/AmericasLauncher",
+      "sha": "216025f",
+      "message": "v2.2.2: release notes and version bump",
+      "author": "Claude",
+      "at": "2026-12-04T11:07:33Z",
+      "url": "https://github.com/isaac-btw/AmericasLauncher/commit/216025fee8aa7812676b1001badc2d551d31cb29"
+    },
+    {
+      "projectId": "americaslauncher",
+      "repo": "isaac-btw/AmericasLauncher",
+      "sha": "8d963fd",
+      "message": "Darner page: new row order, Series X input linked to DLSS, compact Upscale box",
+      "author": "Claude",
+      "at": "2026-12-04T11:04:21Z",
+      "url": "https://github.com/isaac-btw/AmericasLauncher/commit/8d963fdddf0f3606cc1528cafb106825798c1d2a"
     },
     {
       "projectId": "victory-amd-eikkapine",
@@ -28384,17 +28549,6 @@
       "author": "Zortos",
       "at": "2026-12-04T10:59:01Z",
       "url": "https://github.com/zortos293/XSEmu/commit/1a5510979597fc420f9db1c5ff4e48bfc159fb79"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 458,
-      "title": "audio: the console's ISpatialAudioClient, panned into the Core's mixer",
-      "state": "open",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-04T10:57:09Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/458"
     },
     {
       "projectId": "zortos",
@@ -28638,17 +28792,6 @@
       "url": "https://github.com/zortos293/XSEmu/commit/b60cdd3e4bf85bf39cb49ee565971c0a046de1ef"
     },
     {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 42,
-      "title": "Killflash, Pt.2: Deals with the remaining rarer tree and scene flickering",
-      "state": "open",
-      "draft": false,
-      "author": "staticman256",
-      "at": "2026-12-04T10:06:06Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/42"
-    },
-    {
       "projectId": "zortos",
       "repo": "zortos293/XSEmu",
       "number": 452,
@@ -28743,17 +28886,6 @@
       "author": "Zortos",
       "at": "2026-12-04T09:01:27Z",
       "url": "https://github.com/zortos293/XSEmu/commit/a7da259b95b63743abd3c178d58a476bee36f9e9"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 41,
-      "title": "Vehicles with black bodywork or missing panels: root views read across a 4 MiB line (from VIda)",
-      "state": "open",
-      "draft": false,
-      "author": "staticman256",
-      "at": "2026-12-04T09:00:12Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/41"
     },
     {
       "projectId": "victory-lap",
@@ -29113,6 +29245,15 @@
     {
       "projectId": "zortos",
       "repo": "zortos293/XSEmu",
+      "sha": "86433bb",
+      "message": "storage, kernel, memory: write a DirectStorage destination in physical pages through a view of them (#446)",
+      "author": "Zortos",
+      "at": "2026-12-04T06:49:12Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/86433bb3f203056543f532e34116afa0a19015ee"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
       "number": 446,
       "title": "storage, kernel, memory: write a DirectStorage destination in physical pages through a view of them",
       "state": "merged",
@@ -29120,15 +29261,6 @@
       "author": "zortos293",
       "at": "2026-12-04T06:49:12Z",
       "url": "https://github.com/zortos293/XSEmu/pull/446"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "sha": "86433bb",
-      "message": "storage, kernel, memory: write a DirectStorage destination in physical pages through a view of them (#446)",
-      "author": "Zortos",
-      "at": "2026-12-04T06:49:12Z",
-      "url": "https://github.com/zortos293/XSEmu/commit/86433bb3f203056543f532e34116afa0a19015ee"
     },
     {
       "projectId": "victory-neo",
@@ -29164,6 +29296,15 @@
     {
       "projectId": "zortos",
       "repo": "zortos293/XSEmu",
+      "sha": "bac7f1d",
+      "message": "shader: mesh waves meet the barriers their path skips where they rejoin (#447)",
+      "author": "Zortos",
+      "at": "2026-12-04T06:42:05Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/bac7f1dea2350049db5136cd1d8802f0e4279472"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
       "number": 447,
       "title": "shader: mesh waves meet the barriers their path skips where they rejoin",
       "state": "merged",
@@ -29171,15 +29312,6 @@
       "author": "zortos293",
       "at": "2026-12-04T06:42:05Z",
       "url": "https://github.com/zortos293/XSEmu/pull/447"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "sha": "bac7f1d",
-      "message": "shader: mesh waves meet the barriers their path skips where they rejoin (#447)",
-      "author": "Zortos",
-      "at": "2026-12-04T06:42:05Z",
-      "url": "https://github.com/zortos293/XSEmu/commit/bac7f1dea2350049db5136cd1d8802f0e4279472"
     },
     {
       "projectId": "victory-hydra",
@@ -30663,137 +30795,25 @@
       "author": "ReZ",
       "at": "2026-12-04T01:50:08Z",
       "url": "https://github.com/ReZOnGithub/VIctory-lap/commit/836c630f5a32e002a607069d4cef106f419548e9"
-    },
-    {
-      "projectId": "whibwhi-own",
-      "repo": "ExCorvus/whibwhi-own",
-      "sha": "5640fee",
-      "message": "2026-12-04 02:46 - why the port's device says 12_1: the card gives 12_2 through Windows' own Direct3D 12; AMD's Vulkan driver does not hand out the \"fully covered\" input",
-      "author": "whiwhi",
-      "at": "2026-12-04T01:46:47Z",
-      "url": "https://github.com/ExCorvus/whibwhi-own/commit/5640fee80b18ec0505e36a0265d3940b453d9d3a"
-    },
-    {
-      "projectId": "americaslauncher",
-      "repo": "isaac-btw/AmericasLauncher",
-      "sha": "48d5a68",
-      "message": "Create a.txt",
-      "author": "isaac-btw",
-      "at": "2026-12-04T01:43:52Z",
-      "url": "https://github.com/isaac-btw/AmericasLauncher/commit/48d5a68a271499867d969c806fdd6780d47e1151"
-    },
-    {
-      "projectId": "whibwhi-own",
-      "repo": "ExCorvus/whibwhi-own",
-      "sha": "0f2a481",
-      "message": "2026-12-04 02:39 - the device's creation block counts as the driver's business; tested: the PC device gives everything the block's members can switch on",
-      "author": "whiwhi",
-      "at": "2026-12-04T01:39:55Z",
-      "url": "https://github.com/ExCorvus/whibwhi-own/commit/0f2a481e87c5c767b4b80c6a4f660ad73de87992"
-    },
-    {
-      "projectId": "victory-lap",
-      "repo": "ReZOnGithub/VIctory-lap",
-      "sha": "de47b0b",
-      "message": "Diagnostics: work for the card alone after every submission (VICTORY_PROBE_CARD in an A/B run)",
-      "author": "ReZ",
-      "at": "2026-12-04T01:38:42Z",
-      "url": "https://github.com/ReZOnGithub/VIctory-lap/commit/de47b0bdbbb1c1c268f4b2411c05f395514994f4"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 432,
-      "title": "kernel, memory: the title's physical pages are committed on use (memory.commit_on_use)",
-      "state": "merged",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-04T01:36:04Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/432"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "sha": "9e3c656",
-      "message": "kernel, memory: the title's physical pages are committed on use (memory.commit_on_use) (#432)",
-      "author": "Zortos",
-      "at": "2026-12-04T01:36:03Z",
-      "url": "https://github.com/zortos293/XSEmu/commit/9e3c6565bc120a5d726e1e06813d17f7bfe42d75"
-    },
-    {
-      "projectId": "americaslauncher",
-      "repo": "isaac-btw/AmericasLauncher",
-      "sha": "0e77f57",
-      "message": "v2.1.8: release notes and version bump",
-      "author": "Claude",
-      "at": "2026-12-04T01:31:53Z",
-      "url": "https://github.com/isaac-btw/AmericasLauncher/commit/0e77f571b4e91840f855a5871431d49ff9e5ad52"
-    },
-    {
-      "projectId": "americaslauncher",
-      "repo": "isaac-btw/AmericasLauncher",
-      "sha": "cd65871",
-      "message": "Save: Auto Save panel on the right (Soon)",
-      "author": "Claude",
-      "at": "2026-12-04T01:31:10Z",
-      "url": "https://github.com/isaac-btw/AmericasLauncher/commit/cd65871d9ff60e375ab9f70eb5c08b5fae1fc24f"
-    },
-    {
-      "projectId": "americaslauncher",
-      "repo": "isaac-btw/AmericasLauncher",
-      "sha": "26ffe62",
-      "message": "Mods: Auto Mod Installer panel on the right (Soon)",
-      "author": "Claude",
-      "at": "2026-12-04T01:29:37Z",
-      "url": "https://github.com/isaac-btw/AmericasLauncher/commit/26ffe629477b8f2139dac678d4b0f05147a73e1b"
-    },
-    {
-      "projectId": "whibwhi-own",
-      "repo": "ExCorvus/whibwhi-own",
-      "sha": "b38c4c9",
-      "message": "2026-12-04 02:31 - the device's creation block: one wording of the reading corrected",
-      "author": "whiwhi",
-      "at": "2026-12-04T01:29:08Z",
-      "url": "https://github.com/ExCorvus/whibwhi-own/commit/b38c4c9d36a5eb0d4b13e701539dd2b9c78df3a6"
-    },
-    {
-      "projectId": "whibwhi-own",
-      "repo": "ExCorvus/whibwhi-own",
-      "sha": "59707ae",
-      "message": "2026-12-04 02:28 - the device's creation block read: the program's values are its own and fixed; Microsoft names the members in public, their places only in its NDA reference",
-      "author": "whiwhi",
-      "at": "2026-12-04T01:28:26Z",
-      "url": "https://github.com/ExCorvus/whibwhi-own/commit/59707ae31e7a1838b79c85e4d10caf0aea0e779c"
-    },
-    {
-      "projectId": "americaslauncher",
-      "repo": "isaac-btw/AmericasLauncher",
-      "sha": "5a04e1a",
-      "message": "Storage: Darner's shared cache row with its size and Delete Cache",
-      "author": "Claude",
-      "at": "2026-12-04T01:27:25Z",
-      "url": "https://github.com/isaac-btw/AmericasLauncher/commit/5a04e1ad9563abd5f4439cf4e9cc3cadd7f0ef2f"
-    },
-    {
-      "projectId": "americaslauncher",
-      "repo": "isaac-btw/AmericasLauncher",
-      "sha": "496afd5",
-      "message": "Install old: list Darner releases newest first by version number",
-      "author": "Claude",
-      "at": "2026-12-04T01:24:26Z",
-      "url": "https://github.com/isaac-btw/AmericasLauncher/commit/496afd5d1c5c2a5ab1c1d04fc2f3533d6f30c51e"
-    },
-    {
-      "projectId": "whibwhi-own",
-      "repo": "ExCorvus/whibwhi-own",
-      "sha": "1e96631",
-      "message": "2026-12-04 02:14 - the start of 01:33 read in the program's order: the first call not answered in full is the graphics device's creation; chad's part is answered",
-      "author": "whiwhi",
-      "at": "2026-12-04T01:14:47Z",
-      "url": "https://github.com/ExCorvus/whibwhi-own/commit/1e96631e4ac060f5bc5371b1f0724aa7ee14aff7"
     }
   ],
   "discovered": [
+    {
+      "repo": "thedarkcr0w/Xmouse",
+      "description": "Play your own Xbox or PlayStation with mouse and keyboard from your PC. Play your GTA 6 with mouse and keyboard like god intended.",
+      "stars": 9,
+      "pushedAt": "2026-12-04T11:18:15Z",
+      "language": "Rust",
+      "url": "https://github.com/thedarkcr0w/Xmouse"
+    },
+    {
+      "repo": "Guernica4u/GTA6-PC-Port-Archive",
+      "description": "An archive of information about the Greater Toronto Area ",
+      "stars": 88,
+      "pushedAt": "2026-12-04T11:10:08Z",
+      "language": "Rust",
+      "url": "https://github.com/Guernica4u/GTA6-PC-Port-Archive"
+    },
     {
       "repo": "ProtectorProvide71/gta-6-pc-port",
       "description": "GTA 6 PC Port Cheat, GTA 6 PC Port Trainer, Cheat, Trainer, Cheat Menu, GTA 6 PC Port, gta 6 pc port, GTA 6 PC Port Windows, GTA 6 PC Port x64, GTA 6 PC Port 2026, GTA 6 PC Port Portable, GTA 6, GTA6,",
@@ -30801,14 +30821,6 @@
       "pushedAt": "2026-12-04T10:50:44Z",
       "language": "C++",
       "url": "https://github.com/ProtectorProvide71/gta-6-pc-port"
-    },
-    {
-      "repo": "Guernica4u/GTA6-PC-Port-Archive",
-      "description": "An archive of information about the Greater Toronto Area ",
-      "stars": 88,
-      "pushedAt": "2026-12-04T10:10:10Z",
-      "language": "Rust",
-      "url": "https://github.com/Guernica4u/GTA6-PC-Port-Archive"
     },
     {
       "repo": "re-obscura/wine-city",
@@ -31105,14 +31117,6 @@
       "pushedAt": "2026-12-01T14:08:27Z",
       "language": null,
       "url": "https://github.com/Shatterfaannihilate/GTA6-GTAVI-PC-PORT-delta-nest-5223"
-    },
-    {
-      "repo": "TradesmanPleat/GTA6-GTAVI-PC-PORT-crimson-works-6c99",
-      "description": "Fork of KytyPS5 focused on running GTA 6 on PC. Persistent shader cache, async compilation, lean Vulkan 1.3 renderer and frame pacing deliver sustained 147+ FPS on high-end hardware. Windows 10/11, SS",
-      "stars": 12,
-      "pushedAt": "2026-12-01T14:07:11Z",
-      "language": null,
-      "url": "https://github.com/TradesmanPleat/GTA6-GTAVI-PC-PORT-crimson-works-6c99"
     }
   ]
 }
