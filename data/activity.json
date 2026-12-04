@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T08:30:20.476Z",
+  "updated": "2026-12-04T09:00:22.694Z",
   "projects": {
     "victory-gta6": {
       "openPrs": 20,
@@ -3407,6 +3407,51 @@
         {
           "projectId": "xvalkyrie",
           "repo": "sammwyy/xvalkyrie",
+          "sha": "ca02892",
+          "message": "perf(xmem,dstorage): split placeholders lazily, batch page mappings, and bound host commit budget",
+          "author": "Sammwy",
+          "at": "2026-12-04T07:57:06Z",
+          "url": "https://github.com/sammwyy/xvalkyrie/commit/ca028920ec163b0a175635f2a9277ccb67e32197"
+        },
+        {
+          "projectId": "xvalkyrie",
+          "repo": "sammwyy/xvalkyrie",
+          "sha": "870b5b5",
+          "message": "feat(d3d12x): decode raw bindless GFX10 T# descriptors, build host DXR acceleration structures, and recycle in-flight command lists",
+          "author": "Sammwy",
+          "at": "2026-12-04T07:48:51Z",
+          "url": "https://github.com/sammwyy/xvalkyrie/commit/870b5b58a107152c480ce93ec9ae82a9192386b4"
+        },
+        {
+          "projectId": "xvalkyrie",
+          "repo": "sammwyy/xvalkyrie",
+          "sha": "b4a2c15",
+          "message": "feat(d3d12x): persist host ID3D12PipelineLibrary cache and use 16 MiB PSO worker stacks",
+          "author": "Sammwy",
+          "at": "2026-12-04T07:27:07Z",
+          "url": "https://github.com/sammwyy/xvalkyrie/commit/b4a2c15e31719d093c4764f4911a36b2d762b587"
+        },
+        {
+          "projectId": "xvalkyrie",
+          "repo": "sammwyy/xvalkyrie",
+          "sha": "66bcdb1",
+          "message": "feat(shader): support RDNA2 global loads, BVH ray queries, dot products, cubemap gradients, and PC-relative branches",
+          "author": "Sammwy",
+          "at": "2026-12-04T07:18:33Z",
+          "url": "https://github.com/sammwyy/xvalkyrie/commit/66bcdb19f57f738e84ce466f9e82c850c9805ce4"
+        },
+        {
+          "projectId": "xvalkyrie",
+          "repo": "sammwyy/xvalkyrie",
+          "sha": "8efccca",
+          "message": "fix(d3d11x): disable video device interfaces on d3d11on12 backend",
+          "author": "Sammwy",
+          "at": "2026-12-01T15:27:03Z",
+          "url": "https://github.com/sammwyy/xvalkyrie/commit/8efccca2f331ef887c3b7f16dcbf20f7444395bf"
+        },
+        {
+          "projectId": "xvalkyrie",
+          "repo": "sammwyy/xvalkyrie",
           "sha": "1e59305",
           "message": "fix(d3d12x): avoid false resource tombstones across recycled heap addresses",
           "author": "Sammwy",
@@ -3493,51 +3538,6 @@
           "author": "Sammwy",
           "at": "2026-11-29T05:43:12Z",
           "url": "https://github.com/sammwyy/xvalkyrie/commit/0612b29ba7e30d86e4abbfb30d49830571b9887e"
-        },
-        {
-          "projectId": "xvalkyrie",
-          "repo": "sammwyy/xvalkyrie",
-          "sha": "02cf50f",
-          "message": "chore: funding.yml",
-          "author": "sammwy",
-          "at": "2026-11-29T05:14:34Z",
-          "url": "https://github.com/sammwyy/xvalkyrie/commit/02cf50ffb5ac6b183efc9d81cf7b655e09d13953"
-        },
-        {
-          "projectId": "xvalkyrie",
-          "repo": "sammwyy/xvalkyrie",
-          "sha": "7e93ea7",
-          "message": "refactor(runtime): organize console DLL implementations under runtime/libs/<dllname> and split d3d12_x",
-          "author": "sammwy",
-          "at": "2026-11-29T04:00:02Z",
-          "url": "https://github.com/sammwyy/xvalkyrie/commit/7e93ea732dc6bc87d399a91e99b616a900082126"
-        },
-        {
-          "projectId": "xvalkyrie",
-          "repo": "sammwyy/xvalkyrie",
-          "sha": "f49743d",
-          "message": "feat(graphics): add D3D11/D3D12/Vulkan backend and API selection with automatic DLL deployment",
-          "author": "sammwy",
-          "at": "2026-11-29T03:12:39Z",
-          "url": "https://github.com/sammwyy/xvalkyrie/commit/f49743dbf844c7b4b6b2896865f1a14845b64b8a"
-        },
-        {
-          "projectId": "xvalkyrie",
-          "repo": "sammwyy/xvalkyrie",
-          "sha": "7037f72",
-          "message": "refactor(vulkan): fold vulkan-check into xvboot and xvalkyrie and drop standalone binary",
-          "author": "sammwy",
-          "at": "2026-11-29T02:41:33Z",
-          "url": "https://github.com/sammwyy/xvalkyrie/commit/7037f72cdfc0cd13ef0598af5eef34c9d00ef4f5"
-        },
-        {
-          "projectId": "xvalkyrie",
-          "repo": "sammwyy/xvalkyrie",
-          "sha": "dc3d00b",
-          "message": "fix(win32): preserve windows.h include ordering in update and shader compiler",
-          "author": "sammwy",
-          "at": "2026-11-29T02:29:42Z",
-          "url": "https://github.com/sammwyy/xvalkyrie/commit/dc3d00bb845b72dbae4dc1d6c968a468d4c4a59b"
         }
       ],
       "pulls": [
@@ -8094,6 +8094,17 @@
         {
           "projectId": "upstream",
           "repo": "4lwayz/portwatch-vi",
+          "number": 438,
+          "title": "Add CYB VI as a private-build listing",
+          "state": "open",
+          "draft": false,
+          "author": "cyb-studio",
+          "at": "2026-12-04T08:56:43Z",
+          "url": "https://github.com/4lwayz/portwatch-vi/pull/438"
+        },
+        {
+          "projectId": "upstream",
+          "repo": "4lwayz/portwatch-vi",
           "number": 420,
           "title": "hyjguèt-",
           "state": "open",
@@ -8299,17 +8310,6 @@
           "author": "self1027",
           "at": "2026-11-29T21:20:13Z",
           "url": "https://github.com/4lwayz/portwatch-vi/pull/368"
-        },
-        {
-          "projectId": "upstream",
-          "repo": "4lwayz/portwatch-vi",
-          "number": 358,
-          "title": "Add moxya_gta6 low-end 8 GB watchlist entry",
-          "state": "open",
-          "draft": false,
-          "author": "mmmoxya-tech",
-          "at": "2026-11-29T15:04:28Z",
-          "url": "https://github.com/4lwayz/portwatch-vi/pull/358"
         }
       ]
     },
@@ -9500,6 +9500,15 @@
         {
           "projectId": "gta-vi-astral",
           "repo": "Archivist-Atlas/gta-vi-astral",
+          "sha": "a8467df",
+          "message": "gpu/hle: corriger l'alignement 8B des Mesh PSOs (MS+PS & depth-only) et dédupliquer les compilations en vol",
+          "author": "Archivist-Atlas",
+          "at": "2026-12-04T08:56:20Z",
+          "url": "https://github.com/Archivist-Atlas/gta-vi-astral/commit/a8467dff7ec411f5d2dd8eeecdd37bb2f3b50668"
+        },
+        {
+          "projectId": "gta-vi-astral",
+          "repo": "Archivist-Atlas/gta-vi-astral",
           "sha": "bf65b15",
           "message": "shader/gpu/hle: activer les Mesh Shaders DXIL SM 6.6 (DispatchMesh), dédupliquer les 66k PSOs et supprimer les stalls VirtualQuery",
           "author": "Archivist-Atlas",
@@ -9622,15 +9631,6 @@
           "author": "Archivist-Atlas",
           "at": "2026-12-03T13:15:58Z",
           "url": "https://github.com/Archivist-Atlas/gta-vi-astral/commit/5072cebed1881ab5a092b2a1245cc0e63a3e70dc"
-        },
-        {
-          "projectId": "gta-vi-astral",
-          "repo": "Archivist-Atlas/gta-vi-astral",
-          "sha": "60c54c4",
-          "message": "fix(dxil,gpu,loader): fix FDiv/unaryBits DXIL opcodes, allow offscreen 3D blit, and bypass 0x4D8BD421 watchdog",
-          "author": "Archivist-Atlas",
-          "at": "2026-11-29T13:58:18Z",
-          "url": "https://github.com/Archivist-Atlas/gta-vi-astral/commit/60c54c45b225c3c7ba76e5633e2a0b303718d032"
         }
       ],
       "pulls": []
@@ -15793,6 +15793,17 @@
         {
           "projectId": "americaslauncher",
           "repo": "isaac-btw/AmericasLauncher",
+          "number": 185,
+          "title": "Fix unbounded memory growth in the log view",
+          "state": "open",
+          "draft": false,
+          "author": "Tuxeeee",
+          "at": "2026-12-04T08:47:06Z",
+          "url": "https://github.com/isaac-btw/AmericasLauncher/pull/185"
+        },
+        {
+          "projectId": "americaslauncher",
+          "repo": "isaac-btw/AmericasLauncher",
           "number": 177,
           "title": "Feature/italian localization",
           "state": "merged",
@@ -15998,17 +16009,6 @@
           "author": "ugurturna",
           "at": "2026-12-03T10:48:28Z",
           "url": "https://github.com/isaac-btw/AmericasLauncher/pull/156"
-        },
-        {
-          "projectId": "americaslauncher",
-          "repo": "isaac-btw/AmericasLauncher",
-          "number": 155,
-          "title": "Add Simplified Chinese language support",
-          "state": "open",
-          "draft": false,
-          "author": "HanKuCha",
-          "at": "2026-12-03T10:34:33Z",
-          "url": "https://github.com/isaac-btw/AmericasLauncher/pull/155"
         }
       ]
     },
@@ -21086,7 +21086,7 @@
           "state": "open",
           "draft": false,
           "author": "zortos293",
-          "at": "2026-12-04T08:25:28Z",
+          "at": "2026-12-04T09:00:01Z",
           "url": "https://github.com/zortos293/XSEmu/pull/450"
         },
         {
@@ -22731,6 +22731,15 @@
         {
           "projectId": "victory-lap",
           "repo": "ReZOnGithub/VIctory-lap",
+          "sha": "32b4cf3",
+          "message": "In heavy frames: no lift of a waking thread's priority, and the process above other programs",
+          "author": "ReZ",
+          "at": "2026-12-04T08:58:06Z",
+          "url": "https://github.com/ReZOnGithub/VIctory-lap/commit/32b4cf3b318465169bf6fc47918fd02377b44946"
+        },
+        {
+          "projectId": "victory-lap",
+          "repo": "ReZOnGithub/VIctory-lap",
           "sha": "3c6dfa8",
           "message": "Our threads run above normal in light frames only",
           "author": "ReZ",
@@ -22853,15 +22862,6 @@
           "author": "ReZ",
           "at": "2026-12-03T06:53:56Z",
           "url": "https://github.com/ReZOnGithub/VIctory-lap/commit/24e01c504c5ed5b015b86b075c6a8efdab72728d"
-        },
-        {
-          "projectId": "victory-lap",
-          "repo": "ReZOnGithub/VIctory-lap",
-          "sha": "64c2109",
-          "message": "README: heavy scenes with the memory at its rated speed (about 25 fps standing, 19 turning)",
-          "author": "ReZ",
-          "at": "2026-12-03T05:36:34Z",
-          "url": "https://github.com/ReZOnGithub/VIctory-lap/commit/64c210995aba70feb77b86a981629492d12fabbe"
         }
       ],
       "pulls": []
@@ -26174,7 +26174,7 @@
           "state": "open",
           "draft": false,
           "author": "staticman256",
-          "at": "2026-12-04T06:29:07Z",
+          "at": "2026-12-04T08:55:57Z",
           "url": "https://github.com/eikkapine/jaxe/pull/197"
         },
         {
@@ -26761,6 +26761,28 @@
         {
           "projectId": "revictory",
           "repo": "ReTerryDavis/ReVIctory",
+          "number": 41,
+          "title": "Vehicles with black bodywork or missing panels: root views read across a 4 MiB line (from VIda)",
+          "state": "open",
+          "draft": false,
+          "author": "staticman256",
+          "at": "2026-12-04T09:00:12Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/41"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "number": 40,
+          "title": "i18n: add language packs to the launcher and in-game menus",
+          "state": "open",
+          "draft": false,
+          "author": "HuemengHm",
+          "at": "2026-12-04T08:35:29Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/40"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
           "number": 39,
           "title": "Fix: warm: create the pipelines folder before its files are opened",
           "state": "merged",
@@ -26955,28 +26977,6 @@
           "author": "SovietBearz0r",
           "at": "2026-12-04T02:02:18Z",
           "url": "https://github.com/ReTerryDavis/ReVIctory/pull/32"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 30,
-          "title": "gpu: add an opt-in history limiter for overbright reflections",
-          "state": "closed",
-          "draft": false,
-          "author": "oscarrc91",
-          "at": "2026-12-04T02:02:15Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/30"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 25,
-          "title": "Docs: Wine 11.23 / RTX 4090 bring-up evidence for v0.2.0 (front end is the wall)",
-          "state": "closed",
-          "draft": false,
-          "author": "Headache3318",
-          "at": "2026-12-04T02:02:13Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/25"
         }
       ]
     },
@@ -27120,6 +27120,50 @@
         }
       ],
       "pulls": [
+        {
+          "projectId": "foxhound",
+          "repo": "readmet3xt-lab/foxhound",
+          "number": 592,
+          "title": "gpu: the heap test no longer races another test sync",
+          "state": "open",
+          "draft": true,
+          "author": "oxybes",
+          "at": "2026-12-04T08:48:48Z",
+          "url": "https://github.com/readmet3xt-lab/foxhound/pull/592"
+        },
+        {
+          "projectId": "foxhound",
+          "repo": "readmet3xt-lab/foxhound",
+          "number": 591,
+          "title": "Shader: a compute sample takes its derivatives from the quad, not level 0",
+          "state": "open",
+          "draft": true,
+          "author": "oxybes",
+          "at": "2026-12-04T08:48:45Z",
+          "url": "https://github.com/readmet3xt-lab/foxhound/pull/591"
+        },
+        {
+          "projectId": "foxhound",
+          "repo": "readmet3xt-lab/foxhound",
+          "number": 590,
+          "title": "Launcher: stamp the translation key, not every setting",
+          "state": "open",
+          "draft": true,
+          "author": "oxybes",
+          "at": "2026-12-04T08:48:42Z",
+          "url": "https://github.com/readmet3xt-lab/foxhound/pull/590"
+        },
+        {
+          "projectId": "foxhound",
+          "repo": "readmet3xt-lab/foxhound",
+          "number": 589,
+          "title": "Title profile: refuse empty roles the engine reads, cap table reads, install whole",
+          "state": "open",
+          "draft": true,
+          "author": "oxybes",
+          "at": "2026-12-04T08:48:35Z",
+          "url": "https://github.com/readmet3xt-lab/foxhound/pull/589"
+        },
         {
           "projectId": "foxhound",
           "repo": "readmet3xt-lab/foxhound",
@@ -27295,50 +27339,6 @@
           "author": "readmet3xt-lab",
           "at": "2026-12-03T14:22:48Z",
           "url": "https://github.com/readmet3xt-lab/foxhound/pull/563"
-        },
-        {
-          "projectId": "foxhound",
-          "repo": "readmet3xt-lab/foxhound",
-          "number": 560,
-          "title": "Document when the constants port and 4 KiB guard pages help",
-          "state": "open",
-          "draft": false,
-          "author": "tavochivix",
-          "at": "2026-12-03T12:53:27Z",
-          "url": "https://github.com/readmet3xt-lab/foxhound/pull/560"
-        },
-        {
-          "projectId": "foxhound",
-          "repo": "readmet3xt-lab/foxhound",
-          "number": 559,
-          "title": "Add Simplified Chinese localization and fix NO_PROXY startup crash",
-          "state": "open",
-          "draft": false,
-          "author": "HanKuCha",
-          "at": "2026-12-03T12:01:58Z",
-          "url": "https://github.com/readmet3xt-lab/foxhound/pull/559"
-        },
-        {
-          "projectId": "foxhound",
-          "repo": "readmet3xt-lab/foxhound",
-          "number": 558,
-          "title": "Notify mod DLLs once the title is mapped",
-          "state": "open",
-          "draft": false,
-          "author": "Korothi",
-          "at": "2026-12-03T11:31:01Z",
-          "url": "https://github.com/readmet3xt-lab/foxhound/pull/558"
-        },
-        {
-          "projectId": "foxhound",
-          "repo": "readmet3xt-lab/foxhound",
-          "number": 555,
-          "title": "Launcher: the values mandy's launcher runs with (from mandy)",
-          "state": "open",
-          "draft": false,
-          "author": "voiceovarian1-max",
-          "at": "2026-12-03T10:04:50Z",
-          "url": "https://github.com/readmet3xt-lab/foxhound/pull/555"
         }
       ]
     },
@@ -28333,6 +28333,17 @@
   },
   "feed": [
     {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 41,
+      "title": "Vehicles with black bodywork or missing panels: root views read across a 4 MiB line (from VIda)",
+      "state": "open",
+      "draft": false,
+      "author": "staticman256",
+      "at": "2026-12-04T09:00:12Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/41"
+    },
+    {
       "projectId": "zortos",
       "repo": "zortos293/XSEmu",
       "number": 450,
@@ -28340,8 +28351,114 @@
       "state": "open",
       "draft": false,
       "author": "zortos293",
-      "at": "2026-12-04T08:25:28Z",
+      "at": "2026-12-04T09:00:01Z",
       "url": "https://github.com/zortos293/XSEmu/pull/450"
+    },
+    {
+      "projectId": "victory-lap",
+      "repo": "ReZOnGithub/VIctory-lap",
+      "sha": "32b4cf3",
+      "message": "In heavy frames: no lift of a waking thread's priority, and the process above other programs",
+      "author": "ReZ",
+      "at": "2026-12-04T08:58:06Z",
+      "url": "https://github.com/ReZOnGithub/VIctory-lap/commit/32b4cf3b318465169bf6fc47918fd02377b44946"
+    },
+    {
+      "projectId": "upstream",
+      "repo": "4lwayz/portwatch-vi",
+      "number": 438,
+      "title": "Add CYB VI as a private-build listing",
+      "state": "open",
+      "draft": false,
+      "author": "cyb-studio",
+      "at": "2026-12-04T08:56:43Z",
+      "url": "https://github.com/4lwayz/portwatch-vi/pull/438"
+    },
+    {
+      "projectId": "gta-vi-astral",
+      "repo": "Archivist-Atlas/gta-vi-astral",
+      "sha": "a8467df",
+      "message": "gpu/hle: corriger l'alignement 8B des Mesh PSOs (MS+PS & depth-only) et dédupliquer les compilations en vol",
+      "author": "Archivist-Atlas",
+      "at": "2026-12-04T08:56:20Z",
+      "url": "https://github.com/Archivist-Atlas/gta-vi-astral/commit/a8467dff7ec411f5d2dd8eeecdd37bb2f3b50668"
+    },
+    {
+      "projectId": "victory-amd-eikkapine",
+      "repo": "eikkapine/victory-amd",
+      "number": 197,
+      "title": "Fix most tree and prop flicker on AMD: move off-16-byte raw twins on every driver",
+      "state": "open",
+      "draft": false,
+      "author": "staticman256",
+      "at": "2026-12-04T08:55:57Z",
+      "url": "https://github.com/eikkapine/jaxe/pull/197"
+    },
+    {
+      "projectId": "foxhound",
+      "repo": "readmet3xt-lab/foxhound",
+      "number": 592,
+      "title": "gpu: the heap test no longer races another test sync",
+      "state": "open",
+      "draft": true,
+      "author": "oxybes",
+      "at": "2026-12-04T08:48:48Z",
+      "url": "https://github.com/readmet3xt-lab/foxhound/pull/592"
+    },
+    {
+      "projectId": "foxhound",
+      "repo": "readmet3xt-lab/foxhound",
+      "number": 591,
+      "title": "Shader: a compute sample takes its derivatives from the quad, not level 0",
+      "state": "open",
+      "draft": true,
+      "author": "oxybes",
+      "at": "2026-12-04T08:48:45Z",
+      "url": "https://github.com/readmet3xt-lab/foxhound/pull/591"
+    },
+    {
+      "projectId": "foxhound",
+      "repo": "readmet3xt-lab/foxhound",
+      "number": 590,
+      "title": "Launcher: stamp the translation key, not every setting",
+      "state": "open",
+      "draft": true,
+      "author": "oxybes",
+      "at": "2026-12-04T08:48:42Z",
+      "url": "https://github.com/readmet3xt-lab/foxhound/pull/590"
+    },
+    {
+      "projectId": "foxhound",
+      "repo": "readmet3xt-lab/foxhound",
+      "number": 589,
+      "title": "Title profile: refuse empty roles the engine reads, cap table reads, install whole",
+      "state": "open",
+      "draft": true,
+      "author": "oxybes",
+      "at": "2026-12-04T08:48:35Z",
+      "url": "https://github.com/readmet3xt-lab/foxhound/pull/589"
+    },
+    {
+      "projectId": "americaslauncher",
+      "repo": "isaac-btw/AmericasLauncher",
+      "number": 185,
+      "title": "Fix unbounded memory growth in the log view",
+      "state": "open",
+      "draft": false,
+      "author": "Tuxeeee",
+      "at": "2026-12-04T08:47:06Z",
+      "url": "https://github.com/isaac-btw/AmericasLauncher/pull/185"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 40,
+      "title": "i18n: add language packs to the launcher and in-game menus",
+      "state": "open",
+      "draft": false,
+      "author": "HuemengHm",
+      "at": "2026-12-04T08:35:29Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/40"
     },
     {
       "projectId": "zortos",
@@ -28429,6 +28546,24 @@
       "url": "https://github.com/ReTerryDavis/ReVIctory/commit/46d9db40e92f3292842f7e6cdbf9bdc8bb801ff8"
     },
     {
+      "projectId": "xvalkyrie",
+      "repo": "sammwyy/xvalkyrie",
+      "sha": "ca02892",
+      "message": "perf(xmem,dstorage): split placeholders lazily, batch page mappings, and bound host commit budget",
+      "author": "Sammwy",
+      "at": "2026-12-04T07:57:06Z",
+      "url": "https://github.com/sammwyy/xvalkyrie/commit/ca028920ec163b0a175635f2a9277ccb67e32197"
+    },
+    {
+      "projectId": "xvalkyrie",
+      "repo": "sammwyy/xvalkyrie",
+      "sha": "870b5b5",
+      "message": "feat(d3d12x): decode raw bindless GFX10 T# descriptors, build host DXR acceleration structures, and recycle in-flight command lists",
+      "author": "Sammwy",
+      "at": "2026-12-04T07:48:51Z",
+      "url": "https://github.com/sammwyy/xvalkyrie/commit/870b5b58a107152c480ce93ec9ae82a9192386b4"
+    },
+    {
       "projectId": "upstream",
       "repo": "4lwayz/portwatch-vi",
       "sha": "03e1de2",
@@ -28467,6 +28602,15 @@
       "url": "https://github.com/furrVIco/furrVI-launcher/commit/c9384a65bc06db70d9c8ce54f994b78edd6ac2b9"
     },
     {
+      "projectId": "xvalkyrie",
+      "repo": "sammwyy/xvalkyrie",
+      "sha": "b4a2c15",
+      "message": "feat(d3d12x): persist host ID3D12PipelineLibrary cache and use 16 MiB PSO worker stacks",
+      "author": "Sammwy",
+      "at": "2026-12-04T07:27:07Z",
+      "url": "https://github.com/sammwyy/xvalkyrie/commit/b4a2c15e31719d093c4764f4911a36b2d762b587"
+    },
+    {
       "projectId": "revictory",
       "repo": "ReTerryDavis/ReVIctory",
       "sha": "44406e7",
@@ -28483,6 +28627,15 @@
       "author": "zeex64",
       "at": "2026-12-04T07:22:04Z",
       "url": "https://github.com/ReTerryDavis/ReVIctory/commit/cac3d3c73054760f568507a9d2cd7e6ad02d7ba6"
+    },
+    {
+      "projectId": "xvalkyrie",
+      "repo": "sammwyy/xvalkyrie",
+      "sha": "66bcdb1",
+      "message": "feat(shader): support RDNA2 global loads, BVH ray queries, dot products, cubemap gradients, and PC-relative branches",
+      "author": "Sammwy",
+      "at": "2026-12-04T07:18:33Z",
+      "url": "https://github.com/sammwyy/xvalkyrie/commit/66bcdb19f57f738e84ce466f9e82c850c9805ce4"
     },
     {
       "projectId": "furrvi",
@@ -28670,17 +28823,6 @@
       "author": "furrVIco",
       "at": "2026-12-04T06:31:07Z",
       "url": "https://github.com/furrVIco/furrVI-launcher/commit/d016ee45c858b56c1d68bff6723d9a4b134d62dc"
-    },
-    {
-      "projectId": "victory-amd-eikkapine",
-      "repo": "eikkapine/victory-amd",
-      "number": 197,
-      "title": "Fix most tree and prop flicker on AMD: move off-16-byte raw twins on every driver",
-      "state": "open",
-      "draft": false,
-      "author": "staticman256",
-      "at": "2026-12-04T06:29:07Z",
-      "url": "https://github.com/eikkapine/jaxe/pull/197"
     },
     {
       "projectId": "upstream",
@@ -30651,143 +30793,25 @@
       "author": "zortos293",
       "at": "2026-12-03T23:34:36Z",
       "url": "https://github.com/zortos293/XSEmu/pull/423"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "sha": "fa53430",
-      "message": "shader: translate image_load_mip beside a store it may alias (#423)",
-      "author": "Zortos",
-      "at": "2026-12-03T23:34:35Z",
-      "url": "https://github.com/zortos293/XSEmu/commit/fa534306b6967db471491cc71576eaefd93581b3"
-    },
-    {
-      "projectId": "whibwhi-own",
-      "repo": "ExCorvus/whibwhi-own",
-      "sha": "466a84e",
-      "message": "2026-12-04 00:32 - the descriptions on the GitHub page washed; the files and the old commits as they are",
-      "author": "whiwhi",
-      "at": "2026-12-03T23:32:13Z",
-      "url": "https://github.com/ExCorvus/whibwhi-own/commit/466a84e47d0b7dccf72cafd952b3c062b9734cbe"
-    },
-    {
-      "projectId": "victory-lap",
-      "repo": "ReZOnGithub/VIctory-lap",
-      "sha": "912d34d",
-      "message": "Diagnostics: the window census counts the title buffers' copies too, and only when asked",
-      "author": "ReZ",
-      "at": "2026-12-03T23:26:27Z",
-      "url": "https://github.com/ReZOnGithub/VIctory-lap/commit/912d34dc702c551a936f7b10dd3fa4ec4fc9ee80"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 421,
-      "title": "kernel: virtualise a title's top-level windows so the Core's window is the only surface",
-      "state": "merged",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-03T23:23:56Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/421"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "sha": "a046601",
-      "message": "kernel: virtualise a title's top-level windows so the Core's window is the only surface (#421)",
-      "author": "Zortos",
-      "at": "2026-12-03T23:23:55Z",
-      "url": "https://github.com/zortos293/XSEmu/commit/a046601f2efa450b850212683b04dd5129cac00c"
-    },
-    {
-      "projectId": "victory-amd-eikkapine",
-      "repo": "eikkapine/victory-amd",
-      "number": 190,
-      "title": "Fix FSR on Series S mode",
-      "state": "open",
-      "draft": false,
-      "author": "7Brandyn7",
-      "at": "2026-12-03T23:14:55Z",
-      "url": "https://github.com/eikkapine/jaxe/pull/190"
-    },
-    {
-      "projectId": "whibwhi-own",
-      "repo": "ExCorvus/whibwhi-own",
-      "sha": "efd274f",
-      "message": "2026-12-04 00:13 - chad answers as the console's convolution reverb, checked against the record; no more releases",
-      "author": "whiwhi",
-      "at": "2026-12-03T23:13:47Z",
-      "url": "https://github.com/ExCorvus/whibwhi-own/commit/efd274fa5f09a31c14677f35a60e02452458b99e"
-    },
-    {
-      "projectId": "victory-lap",
-      "repo": "ReZOnGithub/VIctory-lap",
-      "sha": "b18124a",
-      "message": "The decoded requests kept grow past 1,536 MB while the PC has commit to spare",
-      "author": "ReZ",
-      "at": "2026-12-03T23:04:57Z",
-      "url": "https://github.com/ReZOnGithub/VIctory-lap/commit/b18124ab5397162a0ccd59a1d4e60f52c54bbb72"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 419,
-      "title": "kernel: the Core answers XUser with one offline player, so a title adds its default user silently",
-      "state": "merged",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-03T23:02:01Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/419"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "sha": "92a37a9",
-      "message": "kernel: the Core answers XUser with one offline player, so a title adds its default user silently (#419)",
-      "author": "Zortos",
-      "at": "2026-12-03T23:02:00Z",
-      "url": "https://github.com/zortos293/XSEmu/commit/92a37a99f921b6f84cec4de47d1df143370422d8"
-    },
-    {
-      "projectId": "upstream",
-      "repo": "4lwayz/portwatch-vi",
-      "sha": "1d5ce6c",
-      "message": "scout: update 2026-12-03 22:56 UTC",
-      "author": "portwatch-scout[bot]",
-      "at": "2026-12-03T22:56:09Z",
-      "url": "https://github.com/4lwayz/portwatch-vi/commit/1d5ce6c4ef397f67b980e218d8db835628bc94d1"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "sha": "a3d12bd",
-      "message": "shader, gpu: translate console mesh programs to DXIL mesh shaders; DispatchMesh (#420)",
-      "author": "Zortos",
-      "at": "2026-12-03T22:53:56Z",
-      "url": "https://github.com/zortos293/XSEmu/commit/a3d12bd27030a7d7625dbb8165ac9bf8effc40f3"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 420,
-      "title": "shader, gpu: translate console mesh programs to DXIL mesh shaders; DispatchMesh",
-      "state": "merged",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-03T22:53:56Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/420"
-    },
-    {
-      "projectId": "victory-lap",
-      "repo": "ReZOnGithub/VIctory-lap",
-      "sha": "5afb28d",
-      "message": "README: heavy scenes on Windows 11 with the memory at its rated speed and card memory the processor maps",
-      "author": "ReZ",
-      "at": "2026-12-03T22:53:33Z",
-      "url": "https://github.com/ReZOnGithub/VIctory-lap/commit/5afb28d3e1d040992d77b4f16c1e7bd23e2c53f0"
     }
   ],
   "discovered": [
+    {
+      "repo": "re-obscura/wine-city",
+      "description": "Linux/Proton-first VIctory fork for 6 GB NVIDIA cards: GTA VI Xbox Series recomp, open lab, measured on an RTX 2060.",
+      "stars": 0,
+      "pushedAt": "2026-12-04T08:58:29Z",
+      "language": "Rust",
+      "url": "https://github.com/re-obscura/wine-city"
+    },
+    {
+      "repo": "Trackfitzfunicular/GTA-VI-Victory-Nvidia-AMD-Recompile",
+      "description": "VIctory is an experimental, open-source compatibility layer written in Rust that enables the Xbox Series X|S version of Grand Theft Auto VI to run on Windows PCs.",
+      "stars": 2,
+      "pushedAt": "2026-12-04T08:37:32Z",
+      "language": null,
+      "url": "https://github.com/Trackfitzfunicular/GTA-VI-Victory-Nvidia-AMD-Recompile"
+    },
     {
       "repo": "ProtectorProvide71/gta-6-pc-port",
       "description": "GTA 6 PC Port Cheat, GTA 6 PC Port Trainer, Cheat, Trainer, Cheat Menu, GTA 6 PC Port, gta 6 pc port, GTA 6 PC Port Windows, GTA 6 PC Port x64, GTA 6 PC Port 2026, GTA 6 PC Port Portable, GTA 6, GTA6,",
@@ -30827,22 +30851,6 @@
       "pushedAt": "2026-12-04T07:07:07Z",
       "language": "HTML",
       "url": "https://github.com/JoseArranzSanchez/GTA6_PCPORT_INFO"
-    },
-    {
-      "repo": "re-obscura/wine-city",
-      "description": "Linux/Proton-first VIctory fork for 6 GB NVIDIA cards: GTA VI Xbox Series recomp, open lab, measured on an RTX 2060.",
-      "stars": 0,
-      "pushedAt": "2026-12-04T05:25:06Z",
-      "language": "Rust",
-      "url": "https://github.com/re-obscura/wine-city"
-    },
-    {
-      "repo": "Trackfitzfunicular/GTA-VI-Victory-Nvidia-AMD-Recompile",
-      "description": "VIctory is an experimental, open-source compatibility layer written in Rust that enables the Xbox Series X|S version of Grand Theft Auto VI to run on Windows PCs.",
-      "stars": 2,
-      "pushedAt": "2026-12-04T04:25:45Z",
-      "language": null,
-      "url": "https://github.com/Trackfitzfunicular/GTA-VI-Victory-Nvidia-AMD-Recompile"
     },
     {
       "repo": "NotHGM/gta6-hash-database",
