@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T06:00:18.817Z",
+  "updated": "2026-12-04T06:30:15.164Z",
   "projects": {
     "victory-gta6": {
       "openPrs": 20,
@@ -7957,6 +7957,15 @@
         {
           "projectId": "upstream",
           "repo": "4lwayz/portwatch-vi",
+          "sha": "8828be3",
+          "message": "lab: scores 2026-12-04 06:23 UTC",
+          "author": "portwatch-lab[bot]",
+          "at": "2026-12-04T06:23:59Z",
+          "url": "https://github.com/4lwayz/portwatch-vi/commit/8828be384aebdfc0cefbe2ccbfc063888b825b87"
+        },
+        {
+          "projectId": "upstream",
+          "repo": "4lwayz/portwatch-vi",
           "sha": "289897b",
           "message": "lab: scores 2026-12-04 05:15 UTC",
           "author": "portwatch-lab[bot]",
@@ -8079,15 +8088,6 @@
           "author": "portwatch-scout[bot]",
           "at": "2026-12-03T17:19:10Z",
           "url": "https://github.com/4lwayz/portwatch-vi/commit/6c87f95f204cd3ab7af92db23715e00492239ff7"
-        },
-        {
-          "projectId": "upstream",
-          "repo": "4lwayz/portwatch-vi",
-          "sha": "96c4b96",
-          "message": "deals: prices 2026-12-03 17:11 UTC (from the PC)",
-          "author": "zygim",
-          "at": "2026-12-03T17:11:07Z",
-          "url": "https://github.com/4lwayz/portwatch-vi/commit/96c4b966d54378709222a391e603bdefb8cc3849"
         }
       ],
       "pulls": [
@@ -20944,6 +20944,15 @@
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
+          "sha": "d3f313b",
+          "message": "gpu, memory: fill a texture over unreadable pages with zeros there, and keep GPU-only memory readable to the Core (#444)",
+          "author": "Zortos",
+          "at": "2026-12-04T06:04:51Z",
+          "url": "https://github.com/zortos293/XSEmu/commit/d3f313b6751ac8dbd196c48e1c014f0c50fc4b0e"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
           "sha": "bdf257c",
           "message": "memory, kernel, gpu: write tracking costs what is written, not what is watched (#443)",
           "author": "Zortos",
@@ -21066,18 +21075,42 @@
           "author": "Zortos",
           "at": "2026-12-04T00:57:02Z",
           "url": "https://github.com/zortos293/XSEmu/commit/79bfde4e4d877bba35e33dd2c83211f0800ac422"
+        }
+      ],
+      "pulls": [
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 446,
+          "title": "storage, kernel, memory: write a DirectStorage destination in physical pages through a view of them",
+          "state": "open",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-04T06:30:29Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/446"
         },
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
-          "sha": "366645d",
-          "message": "shader, gpu: 16-bit pixel inputs (v_interp_p1ll_f16/p2_f16) and serialized FP16_INTERP_MODE (#426)",
-          "author": "Zortos",
-          "at": "2026-12-04T00:40:57Z",
-          "url": "https://github.com/zortos293/XSEmu/commit/366645d6cde94f2c94e990bbe6932110b2a8b16e"
-        }
-      ],
-      "pulls": [
+          "number": 447,
+          "title": "shader: mesh waves meet the barriers their path skips where they rejoin",
+          "state": "open",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-04T06:30:14Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/447"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 444,
+          "title": "gpu, memory: fill a texture over unreadable pages with zeros there, and keep GPU-only memory readable to the Core",
+          "state": "merged",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-04T06:04:51Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/444"
+        },
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
@@ -21264,39 +21297,6 @@
           "author": "zortos293",
           "at": "2026-12-04T02:59:50Z",
           "url": "https://github.com/zortos293/XSEmu/pull/435"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 434,
-          "title": "shader, gpu: tables read through root constants get their constant's own entry",
-          "state": "open",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-04T02:59:38Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/434"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 433,
-          "title": "gpu: serialized NGG pipelines are mesh pipelines, their limits read from the GS section",
-          "state": "open",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-04T02:52:06Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/433"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 432,
-          "title": "kernel, memory: the title's physical pages are committed on use (memory.commit_on_use)",
-          "state": "merged",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-04T01:36:04Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/432"
         }
       ]
     },
@@ -25835,6 +25835,24 @@
         {
           "projectId": "furrvi",
           "repo": "furrVIco/furrVI-launcher",
+          "sha": "d016ee4",
+          "message": "Launcher 1.0.26: ship a correctly linked FurrVI menu (no entry point); test that guards it",
+          "author": "furrVIco",
+          "at": "2026-12-04T06:31:07Z",
+          "url": "https://github.com/furrVIco/furrVI-launcher/commit/d016ee45c858b56c1d68bff6723d9a4b134d62dc"
+        },
+        {
+          "projectId": "furrvi",
+          "repo": "furrVIco/furrVI-launcher",
+          "sha": "65a5d51",
+          "message": "Launcher 1.0.25: MAX re-patches the menu with the bundled patcher; game folder accepted as the root; import/export settings for MID, HIGH and MAX",
+          "author": "furrVIco",
+          "at": "2026-12-04T06:22:34Z",
+          "url": "https://github.com/furrVIco/furrVI-launcher/commit/65a5d51dfee2cc2a2b6880c62cc42c99ea456986"
+        },
+        {
+          "projectId": "furrvi",
+          "repo": "furrVIco/furrVI-launcher",
           "sha": "c22cddf",
           "message": "Launcher 1.0.24: keep ScriptHook's overlay on (trainer.menu.off, not overlay.off) so the FurrVI menu shows under MAX; tested SHVI core and trainer",
           "author": "furrVIco",
@@ -25948,24 +25966,6 @@
           "author": "Rami Badr",
           "at": "2026-12-01T22:03:33Z",
           "url": "https://github.com/furrVIco/furrVI-launcher/commit/4e0979db5c7c916e62fb7e0b2649c51322a7dc14"
-        },
-        {
-          "projectId": "furrvi",
-          "repo": "furrVIco/furrVI-launcher",
-          "sha": "d3d6f95",
-          "message": "Pre-compile shaders is one button for shaders, pipelines and the NVIDIA shader cache size (Unlimited below 10 GB)",
-          "author": "furrVIco",
-          "at": "2026-12-01T21:54:43Z",
-          "url": "https://github.com/furrVIco/furrVI-launcher/commit/d3d6f95a4a39e4d0b7d862dc852ad38ae2467367"
-        },
-        {
-          "projectId": "furrvi",
-          "repo": "furrVIco/furrVI-launcher",
-          "sha": "2641b81",
-          "message": "Pre-compile shaders is one button for shaders, pipelines and the NVIDIA shader cache size (Unlimited below 10 GB)",
-          "author": "Rami Badr",
-          "at": "2026-12-01T21:54:43Z",
-          "url": "https://github.com/furrVIco/furrVI-launcher/commit/2641b81d5a3426b1e1144f24a12cd6b1b4915daf"
         }
       ],
       "pulls": [
@@ -26166,6 +26166,17 @@
         }
       ],
       "pulls": [
+        {
+          "projectId": "victory-amd-eikkapine",
+          "repo": "eikkapine/victory-amd",
+          "number": 197,
+          "title": "Fix most tree and prop flicker on AMD: move off-16-byte raw twins on every driver",
+          "state": "open",
+          "draft": false,
+          "author": "staticman256",
+          "at": "2026-12-04T06:29:07Z",
+          "url": "https://github.com/eikkapine/jaxe/pull/197"
+        },
         {
           "projectId": "victory-amd-eikkapine",
           "repo": "eikkapine/victory-amd",
@@ -26374,17 +26385,6 @@
           "author": "ggwp-strixhalo",
           "at": "2026-12-02T22:03:59Z",
           "url": "https://github.com/eikkapine/jaxe/pull/135"
-        },
-        {
-          "projectId": "victory-amd-eikkapine",
-          "repo": "eikkapine/victory-amd",
-          "number": 132,
-          "title": "Submit lane: release a head stalled without a present (crash with the relay on)",
-          "state": "closed",
-          "draft": false,
-          "author": "realKarasu",
-          "at": "2026-12-02T22:03:59Z",
-          "url": "https://github.com/eikkapine/jaxe/pull/132"
         }
       ]
     },
@@ -26761,12 +26761,23 @@
         {
           "projectId": "revictory",
           "repo": "ReTerryDavis/ReVIctory",
+          "number": 39,
+          "title": "Fix: warm: create the pipelines folder before its files are opened",
+          "state": "open",
+          "draft": false,
+          "author": "staticman256",
+          "at": "2026-12-04T06:25:12Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/39"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
           "number": 35,
           "title": "Feat: PC FSR and frame generation in Series S mode",
           "state": "open",
-          "draft": true,
+          "draft": false,
           "author": "staticman256",
-          "at": "2026-12-04T05:58:47Z",
+          "at": "2026-12-04T06:04:09Z",
           "url": "https://github.com/ReTerryDavis/ReVIctory/pull/35"
         },
         {
@@ -26966,22 +26977,11 @@
           "author": "YamoriCou",
           "at": "2026-12-04T02:02:06Z",
           "url": "https://github.com/ReTerryDavis/ReVIctory/pull/19"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 18,
-          "title": "feat: XOR swizzle modes Path A fallback (non-XOR pattern)",
-          "state": "closed",
-          "draft": false,
-          "author": "adamjuankili",
-          "at": "2026-12-04T02:02:04Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/18"
         }
       ]
     },
     "foxhound": {
-      "openPrs": 20,
+      "openPrs": 1,
       "commits": [
         {
           "projectId": "foxhound",
@@ -27120,6 +27120,17 @@
         }
       ],
       "pulls": [
+        {
+          "projectId": "foxhound",
+          "repo": "readmet3xt-lab/foxhound",
+          "number": 546,
+          "title": "Textures: placed textures found again under shared locks first (VICTORY_PLACED_SHARDS; from mandy)",
+          "state": "open",
+          "draft": false,
+          "author": "voiceovarian1-max",
+          "at": "2026-12-04T06:12:24Z",
+          "url": "https://github.com/readmet3xt-lab/foxhound/pull/546"
+        },
         {
           "projectId": "foxhound",
           "repo": "readmet3xt-lab/foxhound",
@@ -27328,17 +27339,6 @@
           "author": "voiceovarian1-max",
           "at": "2026-12-03T10:04:50Z",
           "url": "https://github.com/readmet3xt-lab/foxhound/pull/555"
-        },
-        {
-          "projectId": "foxhound",
-          "repo": "readmet3xt-lab/foxhound",
-          "number": 554,
-          "title": "Textures and lists: copy-back, partial writes, keep by list, entries once (from mandy)",
-          "state": "open",
-          "draft": false,
-          "author": "voiceovarian1-max",
-          "at": "2026-12-03T10:04:48Z",
-          "url": "https://github.com/readmet3xt-lab/foxhound/pull/554"
         }
       ]
     },
@@ -28333,6 +28333,119 @@
   },
   "feed": [
     {
+      "projectId": "furrvi",
+      "repo": "furrVIco/furrVI-launcher",
+      "sha": "d016ee4",
+      "message": "Launcher 1.0.26: ship a correctly linked FurrVI menu (no entry point); test that guards it",
+      "author": "furrVIco",
+      "at": "2026-12-04T06:31:07Z",
+      "url": "https://github.com/furrVIco/furrVI-launcher/commit/d016ee45c858b56c1d68bff6723d9a4b134d62dc"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 446,
+      "title": "storage, kernel, memory: write a DirectStorage destination in physical pages through a view of them",
+      "state": "open",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-04T06:30:29Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/446"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 447,
+      "title": "shader: mesh waves meet the barriers their path skips where they rejoin",
+      "state": "open",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-04T06:30:14Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/447"
+    },
+    {
+      "projectId": "victory-amd-eikkapine",
+      "repo": "eikkapine/victory-amd",
+      "number": 197,
+      "title": "Fix most tree and prop flicker on AMD: move off-16-byte raw twins on every driver",
+      "state": "open",
+      "draft": false,
+      "author": "staticman256",
+      "at": "2026-12-04T06:29:07Z",
+      "url": "https://github.com/eikkapine/jaxe/pull/197"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 39,
+      "title": "Fix: warm: create the pipelines folder before its files are opened",
+      "state": "open",
+      "draft": false,
+      "author": "staticman256",
+      "at": "2026-12-04T06:25:12Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/39"
+    },
+    {
+      "projectId": "upstream",
+      "repo": "4lwayz/portwatch-vi",
+      "sha": "8828be3",
+      "message": "lab: scores 2026-12-04 06:23 UTC",
+      "author": "portwatch-lab[bot]",
+      "at": "2026-12-04T06:23:59Z",
+      "url": "https://github.com/4lwayz/portwatch-vi/commit/8828be384aebdfc0cefbe2ccbfc063888b825b87"
+    },
+    {
+      "projectId": "furrvi",
+      "repo": "furrVIco/furrVI-launcher",
+      "sha": "65a5d51",
+      "message": "Launcher 1.0.25: MAX re-patches the menu with the bundled patcher; game folder accepted as the root; import/export settings for MID, HIGH and MAX",
+      "author": "furrVIco",
+      "at": "2026-12-04T06:22:34Z",
+      "url": "https://github.com/furrVIco/furrVI-launcher/commit/65a5d51dfee2cc2a2b6880c62cc42c99ea456986"
+    },
+    {
+      "projectId": "foxhound",
+      "repo": "readmet3xt-lab/foxhound",
+      "number": 546,
+      "title": "Textures: placed textures found again under shared locks first (VICTORY_PLACED_SHARDS; from mandy)",
+      "state": "open",
+      "draft": false,
+      "author": "voiceovarian1-max",
+      "at": "2026-12-04T06:12:24Z",
+      "url": "https://github.com/readmet3xt-lab/foxhound/pull/546"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 444,
+      "title": "gpu, memory: fill a texture over unreadable pages with zeros there, and keep GPU-only memory readable to the Core",
+      "state": "merged",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-04T06:04:51Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/444"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "sha": "d3f313b",
+      "message": "gpu, memory: fill a texture over unreadable pages with zeros there, and keep GPU-only memory readable to the Core (#444)",
+      "author": "Zortos",
+      "at": "2026-12-04T06:04:51Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/d3f313b6751ac8dbd196c48e1c014f0c50fc4b0e"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 35,
+      "title": "Feat: PC FSR and frame generation in Series S mode",
+      "state": "open",
+      "draft": false,
+      "author": "staticman256",
+      "at": "2026-12-04T06:04:09Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/35"
+    },
+    {
       "projectId": "victory-lap",
       "repo": "ReZOnGithub/VIctory-lap",
       "sha": "0e2a6dd",
@@ -28342,17 +28455,6 @@
       "url": "https://github.com/ReZOnGithub/VIctory-lap/commit/0e2a6dd9503aec9b46ae4cca19dcce89c21d559a"
     },
     {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 35,
-      "title": "Feat: PC FSR and frame generation in Series S mode",
-      "state": "open",
-      "draft": true,
-      "author": "staticman256",
-      "at": "2026-12-04T05:58:47Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/35"
-    },
-    {
       "projectId": "furrvi",
       "repo": "furrVIco/furrVI-launcher",
       "sha": "c22cddf",
@@ -28360,17 +28462,6 @@
       "author": "furrVIco",
       "at": "2026-12-04T05:57:22Z",
       "url": "https://github.com/furrVIco/furrVI-launcher/commit/c22cddf7caf2b1aa1f2c260fb6b75c5624c0c800"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 444,
-      "title": "gpu, memory: fill a texture over unreadable pages with zeros there, and keep GPU-only memory readable to the Core",
-      "state": "open",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-04T05:56:01Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/444"
     },
     {
       "projectId": "zortos",
@@ -30696,92 +30787,17 @@
       "author": "whiwhi",
       "at": "2026-12-03T21:50:23Z",
       "url": "https://github.com/ExCorvus/whibwhi-own/commit/a139119175222671d5611720b677663030b05e1e"
-    },
-    {
-      "projectId": "whibwhi-own",
-      "repo": "ExCorvus/whibwhi-own",
-      "sha": "8c8bb0f",
-      "message": "Port start 2026-12-03 22:44: what ExCorvus saw",
-      "author": "whiwhi",
-      "at": "2026-12-03T21:50:23Z",
-      "url": "https://github.com/ExCorvus/whibwhi-own/commit/8c8bb0fcb30bba4316dea56420e5e06a2ba4db9f"
-    },
-    {
-      "projectId": "whibwhi-own",
-      "repo": "ExCorvus/whibwhi-own",
-      "sha": "55e551e",
-      "message": "Findings: the start of 22:44 went further than ever (ExCorvus, watching)",
-      "author": "whiwhi",
-      "at": "2026-12-03T21:50:23Z",
-      "url": "https://github.com/ExCorvus/whibwhi-own/commit/55e551e85772bda21979e2a022baa98b3c0a9b85"
-    },
-    {
-      "projectId": "whibwhi-own",
-      "repo": "ExCorvus/whibwhi-own",
-      "sha": "5879d42",
-      "message": "The graphics library of the console: the program's page pool opened on the card as heaps of at most 2 GiB, one after the other, each use in the piece that holds its bytes",
-      "author": "whiwhi",
-      "at": "2026-12-03T21:49:16Z",
-      "url": "https://github.com/ExCorvus/whibwhi-own/commit/5879d42b6985cae0cea7ea6d83f9e43e93617582"
-    },
-    {
-      "projectId": "whibwhi-own",
-      "repo": "ExCorvus/whibwhi-own",
-      "sha": "2a0a59b",
-      "message": "The list of port starts: 2026-12-03-2244",
-      "author": "whiwhi",
-      "at": "2026-12-03T21:49:16Z",
-      "url": "https://github.com/ExCorvus/whibwhi-own/commit/2a0a59b524c028b6ae4bced80fc2de5c398d4790"
-    },
-    {
-      "projectId": "whibwhi-own",
-      "repo": "ExCorvus/whibwhi-own",
-      "sha": "8b8b3c3",
-      "message": "The weave's log of 2026-12-03-2244-port",
-      "author": "whiwhi",
-      "at": "2026-12-03T21:49:16Z",
-      "url": "https://github.com/ExCorvus/whibwhi-own/commit/8b8b3c30f2c9000c34236f364fc4efe8007defd4"
-    },
-    {
-      "projectId": "whibwhi-own",
-      "repo": "ExCorvus/whibwhi-own",
-      "sha": "0a5ce76",
-      "message": "Port start 2026-12-03 22:44: what was on the screen and how it ended",
-      "author": "whiwhi",
-      "at": "2026-12-03T21:49:16Z",
-      "url": "https://github.com/ExCorvus/whibwhi-own/commit/0a5ce76b22ce144c217c6afa17c2b3550f279fed"
-    },
-    {
-      "projectId": "whibwhi-own",
-      "repo": "ExCorvus/whibwhi-own",
-      "sha": "be36543",
-      "message": "Findings: port start 22:44 (the graphics driver reset, written first); the page pool on the card in pieces of at most 2 GiB",
-      "author": "whiwhi",
-      "at": "2026-12-03T21:49:16Z",
-      "url": "https://github.com/ExCorvus/whibwhi-own/commit/be3654363003969a713cc2f26eb16a9a5ec54117"
-    },
-    {
-      "projectId": "americaslauncher",
-      "repo": "isaac-btw/AmericasLauncher",
-      "number": 144,
-      "title": "README: add Thai (ไทย) translation",
-      "state": "merged",
-      "draft": false,
-      "author": "un4ckn0wl3z",
-      "at": "2026-12-03T21:43:24Z",
-      "url": "https://github.com/isaac-btw/AmericasLauncher/pull/144"
-    },
-    {
-      "projectId": "americaslauncher",
-      "repo": "isaac-btw/AmericasLauncher",
-      "sha": "b59f9f4",
-      "message": "Merge pull request #144 from un4ckn0wl3z/readme-thai",
-      "author": "isaac-btw",
-      "at": "2026-12-03T21:43:23Z",
-      "url": "https://github.com/isaac-btw/AmericasLauncher/commit/b59f9f4b27de70d9a9ad13a8f8d66539d4d74ed8"
     }
   ],
   "discovered": [
+    {
+      "repo": "Guernica4u/GTA6-PC-Port-Archive",
+      "description": "An archive of information about the Greater Toronto Area ",
+      "stars": 88,
+      "pushedAt": "2026-12-04T06:09:46Z",
+      "language": "Rust",
+      "url": "https://github.com/Guernica4u/GTA6-PC-Port-Archive"
+    },
     {
       "repo": "ProtectorProvide71/gta-6-pc-port",
       "description": "GTA 6 PC Port Cheat, GTA 6 PC Port Trainer, Cheat, Trainer, Cheat Menu, GTA 6 PC Port, gta 6 pc port, GTA 6 PC Port Windows, GTA 6 PC Port x64, GTA 6 PC Port 2026, GTA 6 PC Port Portable, GTA 6, GTA6,",
@@ -30797,14 +30813,6 @@
       "pushedAt": "2026-12-04T05:25:06Z",
       "language": "Rust",
       "url": "https://github.com/re-obscura/wine-city"
-    },
-    {
-      "repo": "Guernica4u/GTA6-PC-Port-Archive",
-      "description": "An archive of information about the Greater Toronto Area ",
-      "stars": 88,
-      "pushedAt": "2026-12-04T05:09:31Z",
-      "language": "Rust",
-      "url": "https://github.com/Guernica4u/GTA6-PC-Port-Archive"
     },
     {
       "repo": "Trackfitzfunicular/GTA-VI-Victory-Nvidia-AMD-Recompile",
@@ -30825,7 +30833,7 @@
     {
       "repo": "NotHGM/save-garage",
       "description": "Free, open-source save editor for GTA VI story mode: PS5 saves through the console's own Data Transfer, no jailbreak, and experimental support for Xbox, VIctory and Whiplash saves. In your browser or ",
-      "stars": 81,
+      "stars": 82,
       "pushedAt": "2026-12-04T02:25:20Z",
       "language": "Python",
       "url": "https://github.com/NotHGM/save-garage"
