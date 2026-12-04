@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T14:00:16.473Z",
+  "updated": "2026-12-04T14:30:15.989Z",
   "projects": {
     "victory-gta6": {
       "openPrs": 20,
@@ -9500,6 +9500,15 @@
         {
           "projectId": "gta-vi-astral",
           "repo": "Archivist-Atlas/gta-vi-astral",
+          "sha": "9123652",
+          "message": "gpu/shader: MRT 4-RTV, MTBUF GFX10 unpack, open-CmdList Bindless, 128 MiB CBV ring & ExecuteIndirect DispatchMesh",
+          "author": "Archivist-Atlas",
+          "at": "2026-12-04T14:25:21Z",
+          "url": "https://github.com/Archivist-Atlas/gta-vi-astral/commit/9123652048e3d77f5dbec55d5bb824d3c8fd45cf"
+        },
+        {
+          "projectId": "gta-vi-astral",
+          "repo": "Archivist-Atlas/gta-vi-astral",
           "sha": "e19ff4b",
           "message": "shader/gpu: support v_cmpx_* (EXEC + Phi CFG) et upload à la volée des textures 2D Bindless (dxil-v14)",
           "author": "Archivist-Atlas",
@@ -9622,15 +9631,6 @@
           "author": "Archivist-Atlas",
           "at": "2026-12-03T14:02:56Z",
           "url": "https://github.com/Archivist-Atlas/gta-vi-astral/commit/87c182c62b691359e0e513eced90571a26e1e3d1"
-        },
-        {
-          "projectId": "gta-vi-astral",
-          "repo": "Archivist-Atlas/gta-vi-astral",
-          "sha": "e580e47",
-          "message": "3D DXIL: SV_VertexID, UserData SGPRs, preserve backbuffer & sync Xbox list ops",
-          "author": "Archivist-Atlas",
-          "at": "2026-12-03T13:53:10Z",
-          "url": "https://github.com/Archivist-Atlas/gta-vi-astral/commit/e580e471b08075a5014833437c30220eda7bafa0"
         }
       ],
       "pulls": []
@@ -14818,6 +14818,15 @@
         {
           "projectId": "whibwhi-own",
           "repo": "ExCorvus/whibwhi-own",
+          "sha": "64e0e68",
+          "message": "2026-12-04 15:29 - module_head_fxd: the head of the program's shaders written in Windows' form; 9 of the ray-tracing builder's 52 shaders pass Microsoft's validator",
+          "author": "whiwhi",
+          "at": "2026-12-04T14:30:50Z",
+          "url": "https://github.com/ExCorvus/whibwhi-own/commit/64e0e68b6091cda1b3f33b1d115866497aea98b2"
+        },
+        {
+          "projectId": "whibwhi-own",
+          "repo": "ExCorvus/whibwhi-own",
           "sha": "6183685",
           "message": "2026-12-04 14:58 - the equivalent of __XBOX_INLINE_SOURCE found: Microsoft's -Qsource_in_debug_module, the source in the PDB beside the shader",
           "author": "whiwhi",
@@ -14940,15 +14949,6 @@
           "author": "whiwhi",
           "at": "2026-12-04T03:01:14Z",
           "url": "https://github.com/ExCorvus/whibwhi-own/commit/ece48408deaed5959568983e714c649d22cc0240"
-        },
-        {
-          "projectId": "whibwhi-own",
-          "repo": "ExCorvus/whibwhi-own",
-          "sha": "966c124",
-          "message": "2026-12-04 04:30 - night finding 1: the textures' flag bits, read; 0xc00000 only on render targets; their Windows form not found yet",
-          "author": "whiwhi",
-          "at": "2026-12-04T02:59:03Z",
-          "url": "https://github.com/ExCorvus/whibwhi-own/commit/966c124e2ba37e3d6aedbf9b011f145bb51acbeb"
         }
       ],
       "pulls": []
@@ -20944,6 +20944,15 @@
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
+          "sha": "455d032",
+          "message": "gpu: a compute program the host refuses names its DXIL size, code size, VGPRs and LDS (#469)",
+          "author": "Zortos",
+          "at": "2026-12-04T14:06:50Z",
+          "url": "https://github.com/zortos293/XSEmu/commit/455d03261676be17758ef0cd7a7a333b62a39019"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
           "sha": "4600c39",
           "message": "shader: the 32-bit packing conversions and LDS ds_append/ds_consume translate (#468)",
           "author": "Zortos",
@@ -21066,15 +21075,6 @@
           "author": "Zortos",
           "at": "2026-12-04T10:19:51Z",
           "url": "https://github.com/zortos293/XSEmu/commit/0c983a6011b6baefad27b5251173fba926862b50"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "sha": "b60cdd3",
-          "message": "shader: a directed mix of fp32 sources rounds its exact sum in integer arithmetic, with no fp64 (#453)",
-          "author": "Zortos",
-          "at": "2026-12-04T10:07:31Z",
-          "url": "https://github.com/zortos293/XSEmu/commit/b60cdd3e4bf85bf39cb49ee565971c0a046de1ef"
         }
       ],
       "pulls": [
@@ -21086,8 +21086,63 @@
           "state": "open",
           "draft": false,
           "author": "zortos293",
-          "at": "2026-12-04T14:00:06Z",
+          "at": "2026-12-04T14:28:55Z",
           "url": "https://github.com/zortos293/XSEmu/pull/470"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 474,
+          "title": "kernel: the title.heap test reads its reservation's own charge",
+          "state": "open",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-04T14:27:20Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/474"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 471,
+          "title": "gpu: placed textures take host tiles a subresource at a time, as their pages are mapped",
+          "state": "open",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-04T14:24:00Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/471"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 472,
+          "title": "gpu: compute and DMA lists' barriers name only states their host queue reaches",
+          "state": "open",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-04T14:21:01Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/472"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 473,
+          "title": "gpu: Map gives the address of any resource placed on title memory",
+          "state": "open",
+          "draft": true,
+          "author": "zortos293",
+          "at": "2026-12-04T14:18:21Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/473"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 469,
+          "title": "gpu: a compute program the host refuses names its DXIL size, code size, VGPRs and LDS",
+          "state": "merged",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-04T14:06:51Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/469"
         },
         {
           "projectId": "zortos",
@@ -21242,61 +21297,6 @@
           "author": "zortos293",
           "at": "2026-12-04T11:25:59Z",
           "url": "https://github.com/zortos293/XSEmu/pull/458"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 460,
-          "title": "gpu: a texture fill copies its bytes right before untiling them, by calls that can't fault",
-          "state": "merged",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-04T11:20:01Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/460"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 459,
-          "title": "gpu: depth-stencil textures are sized by their console planes, not the host's packed format",
-          "state": "merged",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-04T11:10:01Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/459"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 459,
-          "title": "gpu: depth-stencil textures are sized by their console planes, not the host's packed format",
-          "state": "open",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-04T11:00:51Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/459"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 460,
-          "title": "gpu: a texture fill copies its bytes right before untiling them, by calls that can't fault",
-          "state": "open",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-04T11:00:44Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/460"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 457,
-          "title": "gpu, memory, kernel: d3d12 objects take their memory from the title's allocator, as the console's do",
-          "state": "merged",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-04T10:59:02Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/457"
         }
       ]
     },
@@ -24731,6 +24731,15 @@
         {
           "projectId": "victory-bygone",
           "repo": "Xbygone/victory-bygone",
+          "sha": "8fdefdc",
+          "message": "ci: skip 15ms wall-clock hot-block timing test on shared CI VMs",
+          "author": "Nihat Azak",
+          "at": "2026-12-04T14:19:01Z",
+          "url": "https://github.com/Xbygone/victory-bygone/commit/8fdefdcf4b5291811b61c14bf50a03dd2aaa9f15"
+        },
+        {
+          "projectId": "victory-bygone",
+          "repo": "Xbygone/victory-bygone",
           "sha": "c6fe497",
           "message": "docs: add GitLab mirror badge to README",
           "author": "Nihat Azak",
@@ -24853,15 +24862,6 @@
           "author": "VIctoryContributors",
           "at": "2026-11-29T05:18:26Z",
           "url": "https://github.com/Xbygone/victory-bygone/commit/be44ea398f797e84752dbad12d4908a73f009ef5"
-        },
-        {
-          "projectId": "victory-bygone",
-          "repo": "Xbygone/victory-bygone",
-          "sha": "f1c2d9a",
-          "message": "fix(gpu): isolate no-hit shader cache",
-          "author": "VIctoryContributors",
-          "at": "2026-11-29T04:38:05Z",
-          "url": "https://github.com/Xbygone/victory-bygone/commit/f1c2d9a0c88601ffe7b546045d4e14aa78fb8868"
         }
       ],
       "pulls": []
@@ -26536,7 +26536,7 @@
           "state": "open",
           "draft": false,
           "author": "Fabrizio-Franco1405",
-          "at": "2026-12-04T04:32:38Z",
+          "at": "2026-12-04T14:30:16Z",
           "url": "https://github.com/monte-alt/vesper/pull/36"
         },
         {
@@ -26761,6 +26761,17 @@
         {
           "projectId": "revictory",
           "repo": "ReTerryDavis/ReVIctory",
+          "number": 45,
+          "title": "docs: add KNOWN-ISSUES.md with two reproducible AMD problems",
+          "state": "open",
+          "draft": false,
+          "author": "daosostuan",
+          "at": "2026-12-04T14:24:36Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/45"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
           "number": 25,
           "title": "Docs: Wine 11.23 / RTX 4090 bring-up evidence for v0.2.0 (front end is the wall)",
           "state": "closed",
@@ -26966,17 +26977,6 @@
           "author": "SovietBearz0r",
           "at": "2026-12-04T02:40:11Z",
           "url": "https://github.com/ReTerryDavis/ReVIctory/pull/15"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 10,
-          "title": "XMemAllocDefault: big blocks from write-watched memory (VICTORY_ALLOC_WATCHED_KB)",
-          "state": "merged",
-          "draft": false,
-          "author": "luannzin",
-          "at": "2026-12-04T02:38:44Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/10"
         }
       ]
     },
@@ -28333,6 +28333,26 @@
   },
   "feed": [
     {
+      "projectId": "whibwhi-own",
+      "repo": "ExCorvus/whibwhi-own",
+      "sha": "64e0e68",
+      "message": "2026-12-04 15:29 - module_head_fxd: the head of the program's shaders written in Windows' form; 9 of the ray-tracing builder's 52 shaders pass Microsoft's validator",
+      "author": "whiwhi",
+      "at": "2026-12-04T14:30:50Z",
+      "url": "https://github.com/ExCorvus/whibwhi-own/commit/64e0e68b6091cda1b3f33b1d115866497aea98b2"
+    },
+    {
+      "projectId": "vesper",
+      "repo": "monte-alt/vesper",
+      "number": 36,
+      "title": "vesper-shader: lower HwStage::Ms to cs_6_6 and passthrough vs_6_6 for mesh emulation",
+      "state": "open",
+      "draft": false,
+      "author": "Fabrizio-Franco1405",
+      "at": "2026-12-04T14:30:16Z",
+      "url": "https://github.com/monte-alt/vesper/pull/36"
+    },
+    {
       "projectId": "zortos",
       "repo": "zortos293/XSEmu",
       "number": 470,
@@ -28340,8 +28360,101 @@
       "state": "open",
       "draft": false,
       "author": "zortos293",
-      "at": "2026-12-04T14:00:06Z",
+      "at": "2026-12-04T14:28:55Z",
       "url": "https://github.com/zortos293/XSEmu/pull/470"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 474,
+      "title": "kernel: the title.heap test reads its reservation's own charge",
+      "state": "open",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-04T14:27:20Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/474"
+    },
+    {
+      "projectId": "gta-vi-astral",
+      "repo": "Archivist-Atlas/gta-vi-astral",
+      "sha": "9123652",
+      "message": "gpu/shader: MRT 4-RTV, MTBUF GFX10 unpack, open-CmdList Bindless, 128 MiB CBV ring & ExecuteIndirect DispatchMesh",
+      "author": "Archivist-Atlas",
+      "at": "2026-12-04T14:25:21Z",
+      "url": "https://github.com/Archivist-Atlas/gta-vi-astral/commit/9123652048e3d77f5dbec55d5bb824d3c8fd45cf"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 45,
+      "title": "docs: add KNOWN-ISSUES.md with two reproducible AMD problems",
+      "state": "open",
+      "draft": false,
+      "author": "daosostuan",
+      "at": "2026-12-04T14:24:36Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/45"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 471,
+      "title": "gpu: placed textures take host tiles a subresource at a time, as their pages are mapped",
+      "state": "open",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-04T14:24:00Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/471"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 472,
+      "title": "gpu: compute and DMA lists' barriers name only states their host queue reaches",
+      "state": "open",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-04T14:21:01Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/472"
+    },
+    {
+      "projectId": "victory-bygone",
+      "repo": "Xbygone/victory-bygone",
+      "sha": "8fdefdc",
+      "message": "ci: skip 15ms wall-clock hot-block timing test on shared CI VMs",
+      "author": "Nihat Azak",
+      "at": "2026-12-04T14:19:01Z",
+      "url": "https://github.com/Xbygone/victory-bygone/commit/8fdefdcf4b5291811b61c14bf50a03dd2aaa9f15"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 473,
+      "title": "gpu: Map gives the address of any resource placed on title memory",
+      "state": "open",
+      "draft": true,
+      "author": "zortos293",
+      "at": "2026-12-04T14:18:21Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/473"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 469,
+      "title": "gpu: a compute program the host refuses names its DXIL size, code size, VGPRs and LDS",
+      "state": "merged",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-04T14:06:51Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/469"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "sha": "455d032",
+      "message": "gpu: a compute program the host refuses names its DXIL size, code size, VGPRs and LDS (#469)",
+      "author": "Zortos",
+      "at": "2026-12-04T14:06:50Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/455d03261676be17758ef0cd7a7a333b62a39019"
     },
     {
       "projectId": "upstream",
@@ -28360,17 +28473,6 @@
       "author": "whiwhi",
       "at": "2026-12-04T13:59:03Z",
       "url": "https://github.com/ExCorvus/whibwhi-own/commit/6183685ca859e66c54d5767f4998071c04949910"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 469,
-      "title": "gpu: a compute program the host refuses names its DXIL size, code size, VGPRs and LDS",
-      "state": "open",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-04T13:55:26Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/469"
     },
     {
       "projectId": "zortos",
@@ -30256,17 +30358,6 @@
       "url": "https://github.com/4lwayz/portwatch-vi/commit/79cf9a0dd5c8f0930c42a3c4b744910580781bbe"
     },
     {
-      "projectId": "vesper",
-      "repo": "monte-alt/vesper",
-      "number": 36,
-      "title": "vesper-shader: lower HwStage::Ms to cs_6_6 and passthrough vs_6_6 for mesh emulation",
-      "state": "open",
-      "draft": false,
-      "author": "Fabrizio-Franco1405",
-      "at": "2026-12-04T04:32:38Z",
-      "url": "https://github.com/monte-alt/vesper/pull/36"
-    },
-    {
       "projectId": "revictory",
       "repo": "ReTerryDavis/ReVIctory",
       "number": 37,
@@ -30684,102 +30775,29 @@
       "author": "wagney",
       "at": "2026-12-04T02:49:14Z",
       "url": "https://github.com/ReTerryDavis/ReVIctory/pull/20"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "sha": "1038d9b",
-      "message": "Merge pull request #20 from wagney/fix/ci-green-warm-bad-and-clippy",
-      "author": "ReTerryDavis",
-      "at": "2026-12-04T02:49:13Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/1038d9b58248918c7090e70deac689f78f2a0313"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "sha": "a1d2ba6",
-      "message": "Fix remaining clippy warnings on main and warm_bad adapter selection",
-      "author": "zeex64",
-      "at": "2026-12-04T02:49:04Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/a1d2ba6c10d1549cc9cfca6782c9e564de658bba"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 26,
-      "title": "gpu(descriptor): bound placed-view shapes and retire idle views (VSP-19 port)",
-      "state": "merged",
-      "draft": false,
-      "author": "gianlukin2001-ops",
-      "at": "2026-12-04T02:42:19Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/26"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "sha": "fc8f19f",
-      "message": "Merge pull request #26 from gianlukin2001-ops/vsp19-bounded-view-table",
-      "author": "ReTerryDavis",
-      "at": "2026-12-04T02:42:19Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/fc8f19fb017e94d8739cde22661cc22819a5a28b"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 15,
-      "title": "Guard deferred texture uploads and add hitch diagnostics",
-      "state": "merged",
-      "draft": false,
-      "author": "SovietBearz0r",
-      "at": "2026-12-04T02:40:11Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/15"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "sha": "77c9433",
-      "message": "Merge pull request #15 from SovietBearz0r/belobug-texture-diagnostics",
-      "author": "ReTerryDavis",
-      "at": "2026-12-04T02:40:10Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/77c943367bc671a2f980370337b44052b313e855"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 10,
-      "title": "XMemAllocDefault: big blocks from write-watched memory (VICTORY_ALLOC_WATCHED_KB)",
-      "state": "merged",
-      "draft": false,
-      "author": "luannzin",
-      "at": "2026-12-04T02:38:44Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/10"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "sha": "4d4c0ea",
-      "message": "Merge pull request #10 from luannzin/xmem-watched-default-alloc",
-      "author": "ReTerryDavis",
-      "at": "2026-12-04T02:38:44Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/4d4c0eaacbe21434338ff533984dfabb6370ea02"
-    },
-    {
-      "projectId": "victory-neo",
-      "repo": "KyleS98/VIctory-Neo",
-      "number": 90,
-      "title": "[pr-diagnostics] Isolate CPU timeline captures",
-      "state": "open",
-      "draft": true,
-      "author": "avt0m4t48",
-      "at": "2026-12-04T02:38:43Z",
-      "url": "https://github.com/KyleS98/VIctory-Neo/pull/90"
     }
   ],
   "discovered": [
     {
+      "repo": "ProtectorProvide71/gta-6-pc-port",
+      "description": "GTA 6 PC Port Cheat, GTA 6 PC Port Trainer, Cheat, Trainer, Cheat Menu, GTA 6 PC Port, gta 6 pc port, GTA 6 PC Port Windows, GTA 6 PC Port x64, GTA 6 PC Port 2026, GTA 6 PC Port Portable, GTA 6, GTA6,",
+      "stars": 62,
+      "pushedAt": "2026-12-04T14:14:38Z",
+      "language": "C++",
+      "url": "https://github.com/ProtectorProvide71/gta-6-pc-port"
+    },
+    {
+      "repo": "Guernica4u/GTA6-PC-Port-Archive",
+      "description": "An archive of information about the Greater Toronto Area ",
+      "stars": 89,
+      "pushedAt": "2026-12-04T14:12:09Z",
+      "language": "Rust",
+      "url": "https://github.com/Guernica4u/GTA6-PC-Port-Archive"
+    },
+    {
       "repo": "NeutronDustPillage/GTA6-Leonida-PC-Research",
       "description": "GTA 6 Vice City PC Port explores Windows porting concepts, including graphics, performance, controllers, and runtime compatibility.",
-      "stars": 12,
+      "stars": 29,
       "pushedAt": "2026-12-04T13:28:14Z",
       "language": null,
       "url": "https://github.com/NeutronDustPillage/GTA6-Leonida-PC-Research"
@@ -30787,7 +30805,7 @@
     {
       "repo": "hyperkomododevastate/GTA6-Windows-PC-Port",
       "description": "GTA 6 Vice City PC Port investigates Windows desktop graphics, performance, input, and runtime topics for a potential PC port.",
-      "stars": 13,
+      "stars": 27,
       "pushedAt": "2026-12-04T13:28:09Z",
       "language": null,
       "url": "https://github.com/hyperkomododevastate/GTA6-Windows-PC-Port"
@@ -30795,7 +30813,7 @@
     {
       "repo": "GreenMaharajaCount/GTA6-Vice-City-Port-Research",
       "description": "GTA 6 Vice City PC Port explores Windows desktop porting concepts and research into graphics, input, performance, and runtime compatibility.",
-      "stars": 12,
+      "stars": 29,
       "pushedAt": "2026-12-04T13:27:52Z",
       "language": null,
       "url": "https://github.com/GreenMaharajaCount/GTA6-Vice-City-Port-Research"
@@ -30803,7 +30821,7 @@
     {
       "repo": "FloodJourneyman/GTA6-PC-Port-Project",
       "description": "GTA 6 Vice City PC Port lets readers explore Windows port research covering graphics, hardware performance, input, and runtime behavior.",
-      "stars": 13,
+      "stars": 30,
       "pushedAt": "2026-12-04T13:27:46Z",
       "language": null,
       "url": "https://github.com/FloodJourneyman/GTA6-PC-Port-Project"
@@ -30811,7 +30829,7 @@
     {
       "repo": "exascholarstrike/GTA6-Vice-City-Windows-Project",
       "description": "GTA 6 Vice City PC Port is an unofficial project exploring desktop porting, Windows compatibility, graphics, and performance research.",
-      "stars": 13,
+      "stars": 29,
       "pushedAt": "2026-12-04T13:27:40Z",
       "language": null,
       "url": "https://github.com/exascholarstrike/GTA6-Vice-City-Windows-Project"
@@ -30819,7 +30837,7 @@
     {
       "repo": "Centiwithincrucible/GTA6-Vice-City-PC-Port",
       "description": "GTA 6 Vice City PC Port explores Windows porting concepts, graphics, performance, input, and runtime compatibility for desktop players and researchers.",
-      "stars": 12,
+      "stars": 27,
       "pushedAt": "2026-12-04T13:27:22Z",
       "language": null,
       "url": "https://github.com/Centiwithincrucible/GTA6-Vice-City-PC-Port"
@@ -30827,7 +30845,7 @@
     {
       "repo": "cyanartisanhole/GTA6-Windows-Port-Research",
       "description": "GTA 6 Vice City PC Port investigates Windows desktop graphics, input, runtime, and performance considerations for a potential port.",
-      "stars": 12,
+      "stars": 27,
       "pushedAt": "2026-12-04T13:27:20Z",
       "language": null,
       "url": "https://github.com/cyanartisanhole/GTA6-Windows-Port-Research"
@@ -30835,26 +30853,10 @@
     {
       "repo": "ColorsGateThrive/GTA6-PC-Port-Research",
       "description": "GTA 6 PC Port Research examines Windows desktop porting, rendering, performance, input, and compatibility concepts.",
-      "stars": 13,
+      "stars": 29,
       "pushedAt": "2026-12-04T13:27:16Z",
       "language": null,
       "url": "https://github.com/ColorsGateThrive/GTA6-PC-Port-Research"
-    },
-    {
-      "repo": "Guernica4u/GTA6-PC-Port-Archive",
-      "description": "An archive of information about the Greater Toronto Area ",
-      "stars": 89,
-      "pushedAt": "2026-12-04T13:10:00Z",
-      "language": "Rust",
-      "url": "https://github.com/Guernica4u/GTA6-PC-Port-Archive"
-    },
-    {
-      "repo": "ProtectorProvide71/gta-6-pc-port",
-      "description": "GTA 6 PC Port Cheat, GTA 6 PC Port Trainer, Cheat, Trainer, Cheat Menu, GTA 6 PC Port, gta 6 pc port, GTA 6 PC Port Windows, GTA 6 PC Port x64, GTA 6 PC Port 2026, GTA 6 PC Port Portable, GTA 6, GTA6,",
-      "stars": 62,
-      "pushedAt": "2026-12-04T12:59:48Z",
-      "language": "C++",
-      "url": "https://github.com/ProtectorProvide71/gta-6-pc-port"
     },
     {
       "repo": "Trackfitzfunicular/GTA-VI-Victory-Nvidia-AMD-Recompile",
@@ -30915,7 +30917,7 @@
     {
       "repo": "NotHGM/gta6-hash-database",
       "description": "GTA 6 (GTA VI) hash database: 1.1M joaat hashes with names, the PS5 story save decoded (stats, items, vehicles, missions, save keys), radio songs. Searchable TSV + lookup tool.",
-      "stars": 8,
+      "stars": 9,
       "pushedAt": "2026-12-04T02:53:03Z",
       "language": "Python",
       "url": "https://github.com/NotHGM/gta6-hash-database"
@@ -30923,7 +30925,7 @@
     {
       "repo": "NotHGM/save-garage",
       "description": "Free, open-source save editor for GTA VI story mode: PS5 saves through the console's own Data Transfer, no jailbreak, and experimental support for Xbox, VIctory and Whiplash saves. In your browser or ",
-      "stars": 88,
+      "stars": 89,
       "pushedAt": "2026-12-04T02:25:20Z",
       "language": "Python",
       "url": "https://github.com/NotHGM/save-garage"
