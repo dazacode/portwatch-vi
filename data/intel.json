@@ -1,39 +1,39 @@
 {
-  "updated": "2026-12-04T07:20:24.110Z",
+  "updated": "2026-12-04T07:35:22.081Z",
   "baselineAt": "2026-11-26T04:38:24.588Z",
   "coverage": {
     "activity": {
-      "lastCursor": "2026-12-04T06:56:23.000Z",
-      "lastOkAt": "2026-12-04T07:20:24.110Z",
-      "seen": 193000,
-      "events": 4843,
+      "lastCursor": "2026-12-04T07:25:33.000Z",
+      "lastOkAt": "2026-12-04T07:35:22.081Z",
+      "seen": 193250,
+      "events": 4847,
       "errors": 0
     },
     "evidence": {
-      "lastCursor": "2026-12-03T19:20:24.110Z",
-      "lastOkAt": "2026-12-04T07:20:24.110Z",
+      "lastCursor": "2026-12-03T19:35:22.081Z",
+      "lastOkAt": "2026-12-04T07:35:22.081Z",
       "seen": 93,
       "events": 84,
       "errors": 0
     },
     "milestones": {
-      "lastCursor": "2026-12-03T19:20:24.110Z",
-      "lastOkAt": "2026-12-04T07:20:24.110Z",
-      "seen": 67421,
+      "lastCursor": "2026-12-03T19:35:22.081Z",
+      "lastOkAt": "2026-12-04T07:35:22.081Z",
+      "seen": 67528,
       "events": 70,
       "errors": 0
     },
     "news": {
-      "lastCursor": "2026-12-04T06:57:38.000Z",
-      "lastOkAt": "2026-12-04T07:20:24.110Z",
-      "seen": 308800,
+      "lastCursor": "2026-12-04T07:30:20.941Z",
+      "lastOkAt": "2026-12-04T07:35:22.081Z",
+      "seen": 309200,
       "events": 122,
       "errors": 0
     },
     "tracker": {
       "lastCursor": "2026-12-04T00:00:00.000Z",
-      "lastOkAt": "2026-12-04T07:20:24.110Z",
-      "seen": 117813,
+      "lastOkAt": "2026-12-04T07:35:22.081Z",
+      "seen": 117992,
       "events": 33,
       "errors": 0
     }
@@ -49192,9 +49192,79 @@
       "chain": "sha256:bacea4199c7f72477804c199e53307ecfc1a189593d4c00980bd1ed77276bcac",
       "reportId": null,
       "discordAt": null,
-      "revisions": [],
+      "revisions": [
+        {
+          "at": "2026-12-04T07:35:22.081Z",
+          "by": "desk",
+          "note": "The only source is the project's own GitHub repository with an empty excerpt, so it merely restates the PR title without independent corroboration or substantive detail."
+        }
+      ],
       "heldReasons": [
         "a rate cap"
+      ],
+      "deskAt": "2026-12-04T07:35:22.081Z"
+    },
+    {
+      "id": "20261204t071925z-leonida-2a694fb8",
+      "key": "reference|leonida|activity|41582",
+      "kind": "duplicate",
+      "projectId": "leonida",
+      "projectName": "Leonida",
+      "at": "2026-12-04T07:19:25Z",
+      "detectedAt": "2026-12-04T07:35:22.081Z",
+      "title": "Leonida may duplicate leonida-continued",
+      "oneLine": "Project Leonida GTA VI Port: Static Recompilation Brings Vice City to PC",
+      "sources": [
+        {
+          "url": "https://github.com/aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
+          "at": "2026-12-04T07:19:25Z",
+          "kind": "primary"
+        }
+      ],
+      "fingerprint": {
+        "repo": "itsnotrexed/leonida",
+        "name": "leonida",
+        "words": [
+          "leonida"
+        ],
+        "hash": "97c52de7cc570005",
+        "projectId": "leonida"
+      },
+      "similar": [
+        {
+          "effortId": "leonida-continued",
+          "score": 0.8
+        },
+        {
+          "effortId": "leonida-continued",
+          "score": 0.8
+        },
+        {
+          "effortId": "leonida-continued",
+          "score": 0.8
+        }
+      ],
+      "confidence": {
+        "bucket": "moderate",
+        "score": 1,
+        "reasons": [
+          "the project’s own repository",
+          "a record the pipeline already read"
+        ],
+        "conflict": false
+      },
+      "status": "held",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:a910a747e2ad83b3669a6435b912bcde9d15ba5b397815bef8f816304e9c1630",
+      "reportId": null,
+      "discordAt": null,
+      "revisions": [],
+      "heldReasons": [
+        "duplicate build reference"
       ]
     }
   ],
