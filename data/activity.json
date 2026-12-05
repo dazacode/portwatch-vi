@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T01:00:27.390Z",
+  "updated": "2026-12-05T01:30:15.558Z",
   "projects": {
     "victory-gta6": {
       "openPrs": 20,
@@ -20962,6 +20962,51 @@
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
+          "sha": "76366e9",
+          "message": "shader: gathers at a level other than 0 load their texels from that level (#507)",
+          "author": "Zortos",
+          "at": "2026-12-05T01:28:59Z",
+          "url": "https://github.com/zortos293/XSEmu/commit/76366e935ae084cacb67fef2108276b235f4f072"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "sha": "4191f21",
+          "message": "shader: a table base copied round a loop or on one path is one definition (#506)",
+          "author": "Zortos",
+          "at": "2026-12-05T01:17:56Z",
+          "url": "https://github.com/zortos293/XSEmu/commit/4191f21fccb2fd1b8efd851917960848c618cf84"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "sha": "ff00e83",
+          "message": "gpu: every device's fills see the pages another device's submit took (#508)",
+          "author": "Zortos",
+          "at": "2026-12-05T01:11:19Z",
+          "url": "https://github.com/zortos293/XSEmu/commit/ff00e8355d456082f2758a3aff07f2ed7363c878"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "sha": "644ab64",
+          "message": "input: the PC's controllers reach the title while its window, or the launcher holding it, is in front (#501)",
+          "author": "Zortos",
+          "at": "2026-12-05T01:11:04Z",
+          "url": "https://github.com/zortos293/XSEmu/commit/644ab64e6c49ce83c95bed62e03bec64789aca90"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "sha": "e2876f3",
+          "message": "shader: fold constant S# words written to VCC and carried round loops by copies (#505)",
+          "author": "Zortos",
+          "at": "2026-12-05T01:01:51Z",
+          "url": "https://github.com/zortos293/XSEmu/commit/e2876f382c593955df4729e1bcde7d28ff90f8de"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
           "sha": "0afc16b",
           "message": "gpu: the console's dispatch argument type (105) runs as a dispatch (#504)",
           "author": "Zortos",
@@ -21048,54 +21093,119 @@
           "author": "Zortos",
           "at": "2026-12-04T23:06:59Z",
           "url": "https://github.com/zortos293/XSEmu/commit/ef09b07bea84e7c0a9d1a463ee81c3919f77e543"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "sha": "fccd695",
-          "message": "gpu: a loose resource table's pages are in the GPU address directory until its allocator is reset (#491)",
-          "author": "Zortos",
-          "at": "2026-12-04T22:53:58Z",
-          "url": "https://github.com/zortos293/XSEmu/commit/fccd695ea0b6101fdf3bd898db483baa3106e585"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "sha": "015d71a",
-          "message": "gpu: gpu.compile_threads (live), waited-on pipelines compile first, pool load in F3 (#486)",
-          "author": "Zortos",
-          "at": "2026-12-04T22:29:41Z",
-          "url": "https://github.com/zortos293/XSEmu/commit/015d71a5cec19ef6d8f8e59a57c3abfc9090de9b"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "sha": "b166177",
-          "message": "gpu: gpu.activity measures the descriptor sync, and slots the full pool turned away wait for a pair to be given back (#490)",
-          "author": "Zortos",
-          "at": "2026-12-04T22:16:57Z",
-          "url": "https://github.com/zortos293/XSEmu/commit/b1661772568349d7f4f54e1a7e4108951233de88"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "sha": "6a0c213",
-          "message": "shader: fold integer operations of constants in the cleanup (#484)",
-          "author": "Zortos",
-          "at": "2026-12-04T21:49:57Z",
-          "url": "https://github.com/zortos293/XSEmu/commit/6a0c2133d118965dfff563b675020d6eee551233"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "sha": "2f039c1",
-          "message": "gpu: keep compiled pipelines in the sandbox and give them back to the driver on the next launch (#483)",
-          "author": "Zortos",
-          "at": "2026-12-04T19:03:52Z",
-          "url": "https://github.com/zortos293/XSEmu/commit/2f039c11ac15a4a3ae56a3f0cd4db4a24c9bdd5b"
         }
       ],
       "pulls": [
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 510,
+          "title": "shader: follow descriptors spilled from and moved through VCC",
+          "state": "open",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-05T01:30:23Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/510"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 511,
+          "title": "shader: trace a table address through spill lanes with the descriptors' walk",
+          "state": "open",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-05T01:29:35Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/511"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 507,
+          "title": "shader: gathers at a level other than 0 load their texels from that level",
+          "state": "merged",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-05T01:29:00Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/507"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 502,
+          "title": "gpu: only T# slots take host view pairs; buffers are read by address",
+          "state": "open",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-05T01:27:00Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/502"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 498,
+          "title": "gpu, shader: buffer V#s read title memory through the directory; known runs read their views from b1",
+          "state": "open",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-05T01:26:26Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/498"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 509,
+          "title": "diag: section-window unmap flake loop (do not merge)",
+          "state": "open",
+          "draft": true,
+          "author": "zortos293",
+          "at": "2026-12-05T01:21:10Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/509"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 506,
+          "title": "shader: a table base copied round a loop or on one path is one definition",
+          "state": "merged",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-05T01:17:57Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/506"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 508,
+          "title": "gpu: every device's fills see the pages another device's submit took",
+          "state": "merged",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-05T01:11:36Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/508"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 501,
+          "title": "input: the PC's controllers reach the title while its window, or the launcher holding it, is in front",
+          "state": "merged",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-05T01:11:05Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/501"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 505,
+          "title": "shader: fold constant S# words in VCC and ones carried round loops by copies",
+          "state": "merged",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-05T01:01:52Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/505"
+        },
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
@@ -21117,17 +21227,6 @@
           "author": "zortos293",
           "at": "2026-12-05T00:58:53Z",
           "url": "https://github.com/zortos293/XSEmu/pull/508"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 498,
-          "title": "gpu, shader: buffer V#s read title memory through the directory; known runs read their views from b1",
-          "state": "open",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-05T00:58:15Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/498"
         },
         {
           "projectId": "zortos",
@@ -21176,17 +21275,6 @@
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
-          "number": 502,
-          "title": "gpu: only T# slots take host view pairs; buffers are read by address",
-          "state": "open",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-05T00:30:10Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/502"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
           "number": 503,
           "title": "shell, core: the stall watch logs threads that stay at one stack (XSEMU_STALL_WATCH)",
           "state": "merged",
@@ -21227,94 +21315,6 @@
           "author": "zortos293",
           "at": "2026-12-05T00:00:34Z",
           "url": "https://github.com/zortos293/XSEmu/pull/492"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 500,
-          "title": "gpu: skip ray-traced pipelines explicitly while gpu.raytracing is off",
-          "state": "open",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-04T23:58:25Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/500"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 496,
-          "title": "gpu: depth targets shaders also write take their writes through a shadow",
-          "state": "merged",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-04T23:54:00Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/496"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 497,
-          "title": "shader, gpu: the compile lever's per-operation cost (XSEMU_COMPILE_OPCOST)",
-          "state": "merged",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-04T23:45:16Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/497"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 499,
-          "title": "shell: no crash opens a window; the crash handler ends the process with TerminateProcess",
-          "state": "merged",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-04T23:43:32Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/499"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 494,
-          "title": "gpu: a descriptor heap is synced only once it is made, so a submit on another thread can't mirror it from pages its opening marked",
-          "state": "merged",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-04T23:34:26Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/494"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 494,
-          "title": "gpu: a descriptor heap is synced only once it is made, so a submit on another thread can't mirror it from pages its opening marked",
-          "state": "open",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-04T23:29:17Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/494"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 497,
-          "title": "shader, gpu: the compile lever's per-operation cost (XSEMU_COMPILE_OPCOST)",
-          "state": "open",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-04T23:28:09Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/497"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 496,
-          "title": "gpu: depth targets shaders also write take their writes through a shadow",
-          "state": "open",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-04T23:28:06Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/496"
         }
       ]
     },
@@ -26779,6 +26779,17 @@
         {
           "projectId": "revictory",
           "repo": "ReTerryDavis/ReVIctory",
+          "number": 76,
+          "title": "Add AMD Anti-Lag 2.0 support",
+          "state": "open",
+          "draft": false,
+          "author": "7Brandyn7",
+          "at": "2026-12-05T01:14:01Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/76"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
           "number": 78,
           "title": "Ray tracing on host DXR ray queries (native walks, host structures, live top levels)",
           "state": "closed",
@@ -26808,17 +26819,6 @@
           "author": "SovietBearz0r",
           "at": "2026-12-05T00:27:44Z",
           "url": "https://github.com/ReTerryDavis/ReVIctory/pull/77"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 76,
-          "title": "Add AMD Anti-Lag 2.0 support",
-          "state": "open",
-          "draft": false,
-          "author": "7Brandyn7",
-          "at": "2026-12-05T00:26:24Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/76"
         },
         {
           "projectId": "revictory",
@@ -28353,24 +28353,55 @@
     {
       "projectId": "zortos",
       "repo": "zortos293/XSEmu",
-      "number": 507,
-      "title": "shader: gathers at a level other than 0 load their texels from that level",
+      "number": 510,
+      "title": "shader: follow descriptors spilled from and moved through VCC",
       "state": "open",
       "draft": false,
       "author": "zortos293",
-      "at": "2026-12-05T01:01:04Z",
+      "at": "2026-12-05T01:30:23Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/510"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 511,
+      "title": "shader: trace a table address through spill lanes with the descriptors' walk",
+      "state": "open",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-05T01:29:35Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/511"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 507,
+      "title": "shader: gathers at a level other than 0 load their texels from that level",
+      "state": "merged",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-05T01:29:00Z",
       "url": "https://github.com/zortos293/XSEmu/pull/507"
     },
     {
       "projectId": "zortos",
       "repo": "zortos293/XSEmu",
-      "number": 508,
-      "title": "gpu: every device's fills see the pages another device's submit took",
+      "sha": "76366e9",
+      "message": "shader: gathers at a level other than 0 load their texels from that level (#507)",
+      "author": "Zortos",
+      "at": "2026-12-05T01:28:59Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/76366e935ae084cacb67fef2108276b235f4f072"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 502,
+      "title": "gpu: only T# slots take host view pairs; buffers are read by address",
       "state": "open",
-      "draft": true,
+      "draft": false,
       "author": "zortos293",
-      "at": "2026-12-05T00:58:53Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/508"
+      "at": "2026-12-05T01:27:00Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/502"
     },
     {
       "projectId": "zortos",
@@ -28380,19 +28411,110 @@
       "state": "open",
       "draft": false,
       "author": "zortos293",
-      "at": "2026-12-05T00:58:15Z",
+      "at": "2026-12-05T01:26:26Z",
       "url": "https://github.com/zortos293/XSEmu/pull/498"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 509,
+      "title": "diag: section-window unmap flake loop (do not merge)",
+      "state": "open",
+      "draft": true,
+      "author": "zortos293",
+      "at": "2026-12-05T01:21:10Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/509"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 506,
+      "title": "shader: a table base copied round a loop or on one path is one definition",
+      "state": "merged",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-05T01:17:57Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/506"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "sha": "4191f21",
+      "message": "shader: a table base copied round a loop or on one path is one definition (#506)",
+      "author": "Zortos",
+      "at": "2026-12-05T01:17:56Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/4191f21fccb2fd1b8efd851917960848c618cf84"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 76,
+      "title": "Add AMD Anti-Lag 2.0 support",
+      "state": "open",
+      "draft": false,
+      "author": "7Brandyn7",
+      "at": "2026-12-05T01:14:01Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/76"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 508,
+      "title": "gpu: every device's fills see the pages another device's submit took",
+      "state": "merged",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-05T01:11:36Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/508"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "sha": "ff00e83",
+      "message": "gpu: every device's fills see the pages another device's submit took (#508)",
+      "author": "Zortos",
+      "at": "2026-12-05T01:11:19Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/ff00e8355d456082f2758a3aff07f2ed7363c878"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 501,
+      "title": "input: the PC's controllers reach the title while its window, or the launcher holding it, is in front",
+      "state": "merged",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-05T01:11:05Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/501"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "sha": "644ab64",
+      "message": "input: the PC's controllers reach the title while its window, or the launcher holding it, is in front (#501)",
+      "author": "Zortos",
+      "at": "2026-12-05T01:11:04Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/644ab64e6c49ce83c95bed62e03bec64789aca90"
     },
     {
       "projectId": "zortos",
       "repo": "zortos293/XSEmu",
       "number": 505,
       "title": "shader: fold constant S# words in VCC and ones carried round loops by copies",
-      "state": "open",
+      "state": "merged",
       "draft": false,
       "author": "zortos293",
-      "at": "2026-12-05T00:54:17Z",
+      "at": "2026-12-05T01:01:52Z",
       "url": "https://github.com/zortos293/XSEmu/pull/505"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "sha": "e2876f3",
+      "message": "shader: fold constant S# words written to VCC and carried round loops by copies (#505)",
+      "author": "Zortos",
+      "at": "2026-12-05T01:01:51Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/e2876f382c593955df4729e1bcde7d28ff90f8de"
     },
     {
       "projectId": "victory-lap",
@@ -28402,28 +28524,6 @@
       "author": "ReZ",
       "at": "2026-12-05T00:52:26Z",
       "url": "https://github.com/ReZOnGithub/VIctory-lap/commit/06f5987fd3de31922ddf11256f3df3b395d642b4"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 506,
-      "title": "shader: a table base copied round a loop or on one path is one definition",
-      "state": "open",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-05T00:50:55Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/506"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 501,
-      "title": "input: the PC's controllers reach the title while its window, or the launcher holding it, is in front",
-      "state": "open",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-05T00:47:21Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/501"
     },
     {
       "projectId": "vesper",
@@ -28477,17 +28577,6 @@
       "url": "https://github.com/4lwayz/portwatch-vi/commit/714cf374acc2967273db1e3b65898e5c92765a73"
     },
     {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 502,
-      "title": "gpu: only T# slots take host view pairs; buffers are read by address",
-      "state": "open",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-05T00:30:10Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/502"
-    },
-    {
       "projectId": "revictory",
       "repo": "ReTerryDavis/ReVIctory",
       "number": 42,
@@ -28537,17 +28626,6 @@
       "author": "ReTerryDavis",
       "at": "2026-12-05T00:27:44Z",
       "url": "https://github.com/ReTerryDavis/ReVIctory/commit/8f78f14a7bb6199b6cf59ccb2a529d7c05549f43"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 76,
-      "title": "Add AMD Anti-Lag 2.0 support",
-      "state": "open",
-      "draft": false,
-      "author": "7Brandyn7",
-      "at": "2026-12-05T00:26:24Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/76"
     },
     {
       "projectId": "americaslauncher",
@@ -28770,6 +28848,15 @@
     {
       "projectId": "zortos",
       "repo": "zortos293/XSEmu",
+      "sha": "c4e2b58",
+      "message": "gpu: depth targets shaders also write take their writes through a shadow (#496)",
+      "author": "Zortos",
+      "at": "2026-12-04T23:54:00Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/c4e2b585c8e939a4c3bbb526d40772ac90d289e7"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
       "number": 496,
       "title": "gpu: depth targets shaders also write take their writes through a shadow",
       "state": "merged",
@@ -28777,15 +28864,6 @@
       "author": "zortos293",
       "at": "2026-12-04T23:54:00Z",
       "url": "https://github.com/zortos293/XSEmu/pull/496"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "sha": "c4e2b58",
-      "message": "gpu: depth targets shaders also write take their writes through a shadow (#496)",
-      "author": "Zortos",
-      "at": "2026-12-04T23:54:00Z",
-      "url": "https://github.com/zortos293/XSEmu/commit/c4e2b585c8e939a4c3bbb526d40772ac90d289e7"
     },
     {
       "projectId": "americaslauncher",
@@ -30697,93 +30775,25 @@
       "author": "SpaYco",
       "at": "2026-12-04T16:19:35Z",
       "url": "https://github.com/isaac-btw/AmericasLauncher/pull/146"
-    },
-    {
-      "projectId": "foxhound",
-      "repo": "readmet3xt-lab/foxhound",
-      "number": 597,
-      "title": "Count completed frames correctly in fault-book reports",
-      "state": "open",
-      "draft": false,
-      "author": "shiaho777",
-      "at": "2026-12-04T16:18:29Z",
-      "url": "https://github.com/readmet3xt-lab/foxhound/pull/597"
-    },
-    {
-      "projectId": "whibwhi-own",
-      "repo": "ExCorvus/whibwhi-own",
-      "sha": "3314551",
-      "message": "2026-12-04 17:16 - xbox_memory_fxd: the program's twelve functions for memory by GPU address in DXIL's own raw buffer operations, through views of the program's memory taken from t",
-      "author": "whiwhi",
-      "at": "2026-12-04T16:16:52Z",
-      "url": "https://github.com/ExCorvus/whibwhi-own/commit/33145515fe10ae9033e81444302f6e11aad1f3e7"
-    },
-    {
-      "projectId": "foxhound",
-      "repo": "readmet3xt-lab/foxhound",
-      "number": 596,
-      "title": "Keep empty directory variables from redirecting saves and caches",
-      "state": "open",
-      "draft": false,
-      "author": "shiaho777",
-      "at": "2026-12-04T16:14:41Z",
-      "url": "https://github.com/readmet3xt-lab/foxhound/pull/596"
-    },
-    {
-      "projectId": "victory-4gb",
-      "repo": "Dathinel/victory-4gb",
-      "number": 63,
-      "title": "Reuse compatible covering shadow backings for native SRVs",
-      "state": "open",
-      "draft": false,
-      "author": "5headsmartbtw",
-      "at": "2026-12-04T16:04:46Z",
-      "url": "https://github.com/Dathinel/victory-4gb/pull/63"
-    },
-    {
-      "projectId": "victory-4gb",
-      "repo": "Dathinel/victory-4gb",
-      "number": 62,
-      "title": "Drain fence-eligible resources past newer retirement cutoffs",
-      "state": "open",
-      "draft": false,
-      "author": "5headsmartbtw",
-      "at": "2026-12-04T16:04:45Z",
-      "url": "https://github.com/Dathinel/victory-4gb/pull/62"
-    },
-    {
-      "projectId": "victory-4gb",
-      "repo": "Dathinel/victory-4gb",
-      "number": 61,
-      "title": "CPU side: three ports from cool_fox (step lists, slot check without its lock, VICTORY_WC_NO_BACK)",
-      "state": "open",
-      "draft": true,
-      "author": "Dathinel",
-      "at": "2026-12-04T16:03:34Z",
-      "url": "https://github.com/Dathinel/victory-4gb/pull/61"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 476,
-      "title": "kernel: RtlPcToFileHeader answers for the title's images, so C++ throws find their image",
-      "state": "merged",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-04T16:02:44Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/476"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "sha": "e07d30f",
-      "message": "kernel: RtlPcToFileHeader answers for the title's images, so C++ throws find their image (#476)",
-      "author": "Zortos",
-      "at": "2026-12-04T16:02:43Z",
-      "url": "https://github.com/zortos293/XSEmu/commit/e07d30faef5633d0d342b712c6c5195f2e2320bb"
     }
   ],
   "discovered": [
+    {
+      "repo": "luannzin/port-gellhorn",
+      "description": "GTA VI's Xbox Series build on a small Windows PC: Radeon RX 7600 8 GB, Xeon E5-2680 v4, 16 GB of RAM. About 27 fps rendered in release 0.1.1, 28.6 (up to 30.9) on ReVIctory 0.5.0 in the work, 40 shown",
+      "stars": 6,
+      "pushedAt": "2026-12-05T01:26:04Z",
+      "language": "Rust",
+      "url": "https://github.com/luannzin/port-gellhorn"
+    },
+    {
+      "repo": "Guernica4u/GTA6-PC-Port-Archive",
+      "description": "An archive of information about the Greater Toronto Area ",
+      "stars": 89,
+      "pushedAt": "2026-12-05T01:11:25Z",
+      "language": "Rust",
+      "url": "https://github.com/Guernica4u/GTA6-PC-Port-Archive"
+    },
     {
       "repo": "ProtectorProvide71/gta-6-pc-port",
       "description": "GTA 6 PC Port Cheat, GTA 6 PC Port Trainer, Cheat, Trainer, Cheat Menu, GTA 6 PC Port, gta 6 pc port, GTA 6 PC Port Windows, GTA 6 PC Port x64, GTA 6 PC Port 2026, GTA 6 PC Port Portable, GTA 6, GTA6,",
@@ -30795,18 +30805,10 @@
     {
       "repo": "tshadofr/Leila",
       "description": "GTA 6 on PC with one click. All the public port work merged with my own, in one launcher.",
-      "stars": 573,
+      "stars": 579,
       "pushedAt": "2026-12-05T00:29:16Z",
       "language": "Rust",
       "url": "https://github.com/tshadofr/Leila"
-    },
-    {
-      "repo": "Guernica4u/GTA6-PC-Port-Archive",
-      "description": "An archive of information about the Greater Toronto Area ",
-      "stars": 89,
-      "pushedAt": "2026-12-05T00:09:40Z",
-      "language": "Rust",
-      "url": "https://github.com/Guernica4u/GTA6-PC-Port-Archive"
     },
     {
       "repo": "Trackfitzfunicular/GTA-VI-Victory-Nvidia-AMD-Recompile",
@@ -30815,14 +30817,6 @@
       "pushedAt": "2026-12-04T23:59:57Z",
       "language": null,
       "url": "https://github.com/Trackfitzfunicular/GTA-VI-Victory-Nvidia-AMD-Recompile"
-    },
-    {
-      "repo": "luannzin/port-gellhorn",
-      "description": "GTA VI's Xbox Series build on a small Windows PC: Radeon RX 7600 8 GB, Xeon E5-2680 v4, 16 GB of RAM. About 27 fps rendered in release 0.1.1, 28.6 (up to 30.9) on ReVIctory 0.5.0 in the work, 40 shown",
-      "stars": 6,
-      "pushedAt": "2026-12-04T23:53:50Z",
-      "language": "Rust",
-      "url": "https://github.com/luannzin/port-gellhorn"
     },
     {
       "repo": "JoseArranzSanchez/GTA6_PCPORT_INFO",
