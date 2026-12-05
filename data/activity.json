@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T05:30:21.331Z",
+  "updated": "2026-12-05T06:00:17.795Z",
   "projects": {
     "victory-gta6": {
       "openPrs": 20,
@@ -20962,6 +20962,15 @@
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
+          "sha": "314faa2",
+          "message": "gpu: compute root layouts past the 16 user SGPRs spill to a table, as the console's driver does (#524)",
+          "author": "Zortos",
+          "at": "2026-12-05T05:48:01Z",
+          "url": "https://github.com/zortos293/XSEmu/commit/314faa2ddffdfdceccbd327db175495ba1137e6f"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
           "sha": "a4c6bb4",
           "message": "gpu: call times log the draws and dispatches that didn't record, by program and reason (#523)",
           "author": "Zortos",
@@ -21084,18 +21093,20 @@
           "author": "Zortos",
           "at": "2026-12-05T02:35:55Z",
           "url": "https://github.com/zortos293/XSEmu/commit/dd257b16a57734758aaf501dbcf0de5cf3ba77ce"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "sha": "c4ea874",
-          "message": "gpu, shader: buffer V#s read title memory through the directory; known runs read their views from b1 (#498)",
-          "author": "Zortos",
-          "at": "2026-12-05T02:24:08Z",
-          "url": "https://github.com/zortos293/XSEmu/commit/c4ea87461cfb239328a4d0d3d70f912a791fdb1a"
         }
       ],
       "pulls": [
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 524,
+          "title": "gpu: compute root layouts past the 16 user SGPRs spill to a table, as the console's driver does",
+          "state": "merged",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-05T05:48:02Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/524"
+        },
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
@@ -21304,17 +21315,6 @@
           "author": "zortos293",
           "at": "2026-12-05T02:59:55Z",
           "url": "https://github.com/zortos293/XSEmu/pull/513"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 517,
-          "title": "shell, core: XSEMU_STACK_DUMP logs every title thread's stack at each stall-watch sample",
-          "state": "open",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-05T02:57:46Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/517"
         }
       ]
     },
@@ -22890,6 +22890,15 @@
         {
           "projectId": "slaktarnvi",
           "repo": "Slaktarn700/SlaktarnVI",
+          "sha": "d1e3817",
+          "message": "README: RAM and game version in Start here, a note on tracker ratings, known problems and troubleshooting for what people hit, today's credits",
+          "author": "Slaktarn700",
+          "at": "2026-12-05T05:33:06Z",
+          "url": "https://github.com/Slaktarn700/SlaktarnVI/commit/d1e38172bdc0264f4444ef36e88d9cbc43a53822"
+        },
+        {
+          "projectId": "slaktarnvi",
+          "repo": "Slaktarn700/SlaktarnVI",
           "sha": "7969771",
           "message": "README: Linux and AMD Radeon only, as a table at the top; launchers do not change it; nothing to download by hand",
           "author": "Slaktarn700",
@@ -23012,15 +23021,6 @@
           "author": "Slaktarn700",
           "at": "2026-12-02T15:27:26Z",
           "url": "https://github.com/Slaktarn700/SlaktarnVI/commit/edf2bad35985c7a1925b086fa50bc600d5c29822"
-        },
-        {
-          "projectId": "slaktarnvi",
-          "repo": "Slaktarn700/SlaktarnVI",
-          "sha": "cd1f42f",
-          "message": "A new base: VIctory-xmem, with steadier light, fewer texture flashes and a new README",
-          "author": "Slaktarn700",
-          "at": "2026-12-02T15:11:00Z",
-          "url": "https://github.com/Slaktarn700/SlaktarnVI/commit/cd1f42fbe39a2ce37e4de3b8d3d4a0ba2e8716e5"
         }
       ],
       "pulls": [
@@ -26642,6 +26642,114 @@
         {
           "projectId": "revictory",
           "repo": "ReTerryDavis/ReVIctory",
+          "sha": "cc27b3f",
+          "message": "overlay/ui: remove category pill buttons from Give Weapons and Tunables",
+          "author": "zeex64",
+          "at": "2026-12-05T05:53:03Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/cc27b3fba0b162444d35805f343d9cc40c7b1458"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "sha": "47d0db4",
+          "message": "loader/resolution: fix ultrawide pause-map marker click cursor offset",
+          "author": "zeex64",
+          "at": "2026-12-05T05:46:56Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/47d0db44c5a352ab47a9f0f4805ed31169ead63e"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "sha": "8fa86a1",
+          "message": "app: embed ReVIctory icon, refresh launcher branding, and title game window",
+          "author": "zeex64",
+          "at": "2026-12-05T05:41:49Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/8fa86a1e48f6c0f84e5f36355e142435abe26af2"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "sha": "36463ab",
+          "message": "loader: restore native Graphics/Dev menus, First Person, FPS HUD, camera hook, and disable telemetry",
+          "author": "zeex64",
+          "at": "2026-12-05T05:41:43Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/36463abfb0092aa2f82d9c3ae05504ff7be330c2"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "sha": "ca1a3a6",
+          "message": "cheats/overlay: add Free-Cam, live FOV, updated overlay UI, and fix Infinite Ammo & World Gravity",
+          "author": "zeex64",
+          "at": "2026-12-05T05:41:33Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/ca1a3a61384054c5058195818caa0cdd7c288bc2"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "sha": "627da77",
+          "message": "gpu: add GPU timestamp profiler, VRAM/RAM leak fixes, and watch/descriptor optimizations",
+          "author": "zeex64",
+          "at": "2026-12-05T05:41:26Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/627da7748bd19da947268e15d8f498c0794898e6"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "sha": "7e033dd",
+          "message": "shader/dxil: add AMD hardware BVH4 RT lowering and bitcode optimizations",
+          "author": "zeex64",
+          "at": "2026-12-05T05:41:12Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/7e033dda6f9d0a8acd02c91500194760a1cc9d4e"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "sha": "3d188a7",
+          "message": "Revert \"Eliminate risky runtime unwraps and enforce undocumented_unsafe_blocks\"",
+          "author": "zeex64",
+          "at": "2026-12-05T01:49:01Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/3d188a729e670c5a54646de10fc7cc6453ef6042"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "sha": "8746753",
+          "message": "Revert \"memory/vram: cut Working Set by ~10 GiB, Private Commit by ~7.5 GiB, and add 8-12 GB VRAM tier scaling\"",
+          "author": "zeex64",
+          "at": "2026-12-05T01:35:14Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/87467533e97df0e97bfe421f2263aa483e333355"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "sha": "984ba03",
+          "message": "Revert \"Re-enable 7 Clippy lints, deduplicate helpers, and replace library stdout prints with tracing\"",
+          "author": "zeex64",
+          "at": "2026-12-05T01:33:15Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/984ba035a5f85ed7fbca505057f6f0b9681a0c12"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "sha": "2a3b75d",
+          "message": "Revert \"Update vram idle window unit test to match 60s policy\"",
+          "author": "zeex64",
+          "at": "2026-12-05T01:33:15Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/2a3b75deef10ca5c88b9a76f8a9ac411a2a211f9"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "sha": "c7b39e8",
+          "message": "Revert \"Keep Series X TileHeap pool >= 2048 MB and default <=8GB GPUs to Series S\"",
+          "author": "zeex64",
+          "at": "2026-12-05T01:33:00Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/c7b39e80e36299ae463693c4b7bf7784e1c9a7c7"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
           "sha": "8f78f14",
           "message": "Merge pull request #77 from SovietBearz0r/vram-headroom",
           "author": "ReTerryDavis",
@@ -26665,114 +26773,6 @@
           "author": "ReTerryDavis",
           "at": "2026-12-05T00:07:18Z",
           "url": "https://github.com/ReTerryDavis/ReVIctory/commit/7e70117220c9056a93dc835d6a5655f8fd78c66e"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "sha": "1cc2e3f",
-          "message": "Merge pull request #72 from SovietBearz0r/f3-memory-warnings",
-          "author": "ReTerryDavis",
-          "at": "2026-12-05T00:01:46Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/1cc2e3f863788d352959ed904f20f7f429d458c8"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "sha": "1a7c970",
-          "message": "launcher: add Button prompts selector (VICTORY_PROMPTS)",
-          "author": "zeex64",
-          "at": "2026-12-04T23:51:05Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/1a7c9709a7fd989a68b5d7ee01294cfe287e5426"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "sha": "e0d50a0",
-          "message": "Merge pull request #53 from SovietBearz0r/pr/playstation-prompts",
-          "author": "ReTerryDavis",
-          "at": "2026-12-04T23:49:42Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/e0d50a0e80d77a41f3851a6a267716baea0f6b77"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "sha": "ff952a3",
-          "message": "Merge pull request #70 from SovietBearz0r/hdr-clamp",
-          "author": "ReTerryDavis",
-          "at": "2026-12-04T23:47:02Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/ff952a3ce299e0e94a43aa2ce2471fca5b0bb100"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "sha": "ebc830b",
-          "message": "Merge pull request #69 from SovietBearz0r/texture-mip-drop",
-          "author": "ReTerryDavis",
-          "at": "2026-12-04T23:45:37Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/ebc830b541dcf63f87c36e562d092cce26b15b3d"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "sha": "cdb0e9e",
-          "message": "gpu: name memory trouble on the F3 card",
-          "author": "SovietBearz0r",
-          "at": "2026-12-04T23:44:01Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/cdb0e9e16c1134ddf0bb6a1f8954b963a85aff86"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "sha": "34dcb01",
-          "message": "shader: bound LDS accesses to the program's shared memory (VICTORY_LDS_BOUNDS)",
-          "author": "SovietBearz0r",
-          "at": "2026-12-04T23:39:22Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/34dcb0175f55f3f93c6f4cad876610aeb6881734"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "sha": "91f3a04",
-          "message": "Merge pull request #66 from SovietBearz0r/partly-clamp",
-          "author": "ReTerryDavis",
-          "at": "2026-12-04T23:39:04Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/91f3a04749feb9ab4eb610d4967944542c453633"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "sha": "c9a31fd",
-          "message": "Merge pull request #65 from SovietBearz0r/nan-scrub",
-          "author": "ReTerryDavis",
-          "at": "2026-12-04T23:37:24Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/c9a31fdbbf5736e454b0462de0a23df2878ffa38"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "sha": "1488ce4",
-          "message": "Merge pull request #68 from SovietBearz0r/levels-on-demand-extras",
-          "author": "ReTerryDavis",
-          "at": "2026-12-04T23:35:58Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/1488ce4ca00c0c65ced8dde4b1ea8fb4a875e383"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "sha": "b85c30b",
-          "message": "shader: clamp pixel float outputs to the console HDR range (VICTORY_HDR_CLAMP)",
-          "author": "SovietBearz0r",
-          "at": "2026-12-04T23:32:56Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/b85c30b0bb60ccd9fe4409b0f24a141dc6d647de"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "sha": "17d8931",
-          "message": "gpu: drop top mip levels from placed texture copies (VICTORY_TEXTURE_MIP_DROP)",
-          "author": "SovietBearz0r",
-          "at": "2026-12-04T23:21:30Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/17d893112f6dbe54c20bae037d983f8bf55d6b69"
         }
       ],
       "pulls": [
@@ -26784,7 +26784,7 @@
           "state": "open",
           "draft": false,
           "author": "YamoriCou",
-          "at": "2026-12-05T05:29:54Z",
+          "at": "2026-12-05T06:00:48Z",
           "url": "https://github.com/ReTerryDavis/ReVIctory/pull/52"
         },
         {
@@ -28358,8 +28358,100 @@
       "state": "open",
       "draft": false,
       "author": "YamoriCou",
-      "at": "2026-12-05T05:29:54Z",
+      "at": "2026-12-05T06:00:48Z",
       "url": "https://github.com/ReTerryDavis/ReVIctory/pull/52"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "sha": "cc27b3f",
+      "message": "overlay/ui: remove category pill buttons from Give Weapons and Tunables",
+      "author": "zeex64",
+      "at": "2026-12-05T05:53:03Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/cc27b3fba0b162444d35805f343d9cc40c7b1458"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 524,
+      "title": "gpu: compute root layouts past the 16 user SGPRs spill to a table, as the console's driver does",
+      "state": "merged",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-05T05:48:02Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/524"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "sha": "314faa2",
+      "message": "gpu: compute root layouts past the 16 user SGPRs spill to a table, as the console's driver does (#524)",
+      "author": "Zortos",
+      "at": "2026-12-05T05:48:01Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/314faa2ddffdfdceccbd327db175495ba1137e6f"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "sha": "47d0db4",
+      "message": "loader/resolution: fix ultrawide pause-map marker click cursor offset",
+      "author": "zeex64",
+      "at": "2026-12-05T05:46:56Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/47d0db44c5a352ab47a9f0f4805ed31169ead63e"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "sha": "8fa86a1",
+      "message": "app: embed ReVIctory icon, refresh launcher branding, and title game window",
+      "author": "zeex64",
+      "at": "2026-12-05T05:41:49Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/8fa86a1e48f6c0f84e5f36355e142435abe26af2"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "sha": "36463ab",
+      "message": "loader: restore native Graphics/Dev menus, First Person, FPS HUD, camera hook, and disable telemetry",
+      "author": "zeex64",
+      "at": "2026-12-05T05:41:43Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/36463abfb0092aa2f82d9c3ae05504ff7be330c2"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "sha": "ca1a3a6",
+      "message": "cheats/overlay: add Free-Cam, live FOV, updated overlay UI, and fix Infinite Ammo & World Gravity",
+      "author": "zeex64",
+      "at": "2026-12-05T05:41:33Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/ca1a3a61384054c5058195818caa0cdd7c288bc2"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "sha": "627da77",
+      "message": "gpu: add GPU timestamp profiler, VRAM/RAM leak fixes, and watch/descriptor optimizations",
+      "author": "zeex64",
+      "at": "2026-12-05T05:41:26Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/627da7748bd19da947268e15d8f498c0794898e6"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "sha": "7e033dd",
+      "message": "shader/dxil: add AMD hardware BVH4 RT lowering and bitcode optimizations",
+      "author": "zeex64",
+      "at": "2026-12-05T05:41:12Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/7e033dda6f9d0a8acd02c91500194760a1cc9d4e"
+    },
+    {
+      "projectId": "slaktarnvi",
+      "repo": "Slaktarn700/SlaktarnVI",
+      "sha": "d1e3817",
+      "message": "README: RAM and game version in Start here, a note on tracker ratings, known problems and troubleshooting for what people hit, today's credits",
+      "author": "Slaktarn700",
+      "at": "2026-12-05T05:33:06Z",
+      "url": "https://github.com/Slaktarn700/SlaktarnVI/commit/d1e38172bdc0264f4444ef36e88d9cbc43a53822"
     },
     {
       "projectId": "slaktarnvi",
@@ -28984,6 +29076,15 @@
       "url": "https://github.com/ReTerryDavis/ReVIctory/pull/79"
     },
     {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "sha": "3d188a7",
+      "message": "Revert \"Eliminate risky runtime unwraps and enforce undocumented_unsafe_blocks\"",
+      "author": "zeex64",
+      "at": "2026-12-05T01:49:01Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/3d188a729e670c5a54646de10fc7cc6453ef6042"
+    },
+    {
       "projectId": "zortos",
       "repo": "zortos293/XSEmu",
       "number": 473,
@@ -29033,6 +29134,42 @@
       "author": "Zortos",
       "at": "2026-12-05T01:39:03Z",
       "url": "https://github.com/zortos293/XSEmu/commit/6eb47588f099664a46f2d4fc21528027f4e9633f"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "sha": "8746753",
+      "message": "Revert \"memory/vram: cut Working Set by ~10 GiB, Private Commit by ~7.5 GiB, and add 8-12 GB VRAM tier scaling\"",
+      "author": "zeex64",
+      "at": "2026-12-05T01:35:14Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/87467533e97df0e97bfe421f2263aa483e333355"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "sha": "984ba03",
+      "message": "Revert \"Re-enable 7 Clippy lints, deduplicate helpers, and replace library stdout prints with tracing\"",
+      "author": "zeex64",
+      "at": "2026-12-05T01:33:15Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/984ba035a5f85ed7fbca505057f6f0b9681a0c12"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "sha": "2a3b75d",
+      "message": "Revert \"Update vram idle window unit test to match 60s policy\"",
+      "author": "zeex64",
+      "at": "2026-12-05T01:33:15Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/2a3b75deef10ca5c88b9a76f8a9ac411a2a211f9"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "sha": "c7b39e8",
+      "message": "Revert \"Keep Series X TileHeap pool >= 2048 MB and default <=8GB GPUs to Series S\"",
+      "author": "zeex64",
+      "at": "2026-12-05T01:33:00Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/c7b39e80e36299ae463693c4b7bf7784e1c9a7c7"
     },
     {
       "projectId": "zortos",
@@ -30658,152 +30795,21 @@
       "author": "Claude",
       "at": "2026-12-04T18:45:07Z",
       "url": "https://github.com/isaac-btw/AmericasLauncher/commit/af760ee190ec36a496fd8567ada2c65561e1cb26"
-    },
-    {
-      "projectId": "americaslauncher",
-      "repo": "isaac-btw/AmericasLauncher",
-      "sha": "ada6822",
-      "message": "Darner gear: Check manually added exe (version unknown); update check shows the latest release",
-      "author": "Claude",
-      "at": "2026-12-04T18:41:37Z",
-      "url": "https://github.com/isaac-btw/AmericasLauncher/commit/ada682298ef630a7986f19d91238a7c4cdf1876c"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 487,
-      "title": "overlay, shell: the Title panel starts collapsed, and window.maximized",
-      "state": "merged",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-04T18:41:11Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/487"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "sha": "23b5bbd",
-      "message": "overlay, shell: the Title panel starts collapsed, and window.maximized (#487)",
-      "author": "Zortos",
-      "at": "2026-12-04T18:41:10Z",
-      "url": "https://github.com/zortos293/XSEmu/commit/23b5bbd3e975ea3603fc33c728b197d7a0137e5a"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 488,
-      "title": "gpu: the address index keeps buffers by length class, so a lookup no longer scans every resource",
-      "state": "merged",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-04T18:38:10Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/488"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "sha": "864ba69",
-      "message": "gpu: the address index keeps buffers by length class, so a lookup reads only the buffers near enough to reach it (#488)",
-      "author": "Zortos",
-      "at": "2026-12-04T18:38:09Z",
-      "url": "https://github.com/zortos293/XSEmu/commit/864ba69a5bf169763235fd243c83b1c07d450cfd"
-    },
-    {
-      "projectId": "vesper",
-      "repo": "monte-alt/vesper",
-      "sha": "ab7a4f0",
-      "message": "perf(gpu): asynchronously unpin idle dynamic descriptor slots and guard GPU-written shadow eviction",
-      "author": "monte-alt",
-      "at": "2026-12-04T18:37:22Z",
-      "url": "https://github.com/monte-alt/vesper/commit/ab7a4f0bd05238f3b569da3dffc3aeb2e084e5fc"
-    },
-    {
-      "projectId": "whibwhi-own",
-      "repo": "ExCorvus/whibwhi-own",
-      "sha": "0c94af7",
-      "message": "2026-12-04 19:35 - the pages of a placeholder the program splits lie in their section in the order of its addresses: slot 133's buffer is one heap on the card, and a start goes on ",
-      "author": "whiwhi",
-      "at": "2026-12-04T18:33:02Z",
-      "url": "https://github.com/ExCorvus/whibwhi-own/commit/0c94af79f85f97a3ccae781a76c10ad5973a9620"
-    },
-    {
-      "projectId": "upstream",
-      "repo": "4lwayz/portwatch-vi",
-      "sha": "906228c",
-      "message": "lab: scores 2026-12-04 18:31 UTC",
-      "author": "portwatch-lab[bot]",
-      "at": "2026-12-04T18:31:09Z",
-      "url": "https://github.com/4lwayz/portwatch-vi/commit/906228cbaf3bee20c56e9e04dc71677ab055b393"
-    },
-    {
-      "projectId": "victory-rtx2080",
-      "repo": "GiovannaSGuerrera/Victory-RTX2080",
-      "sha": "e08302f",
-      "message": "Add pre-downloaded binaries for offline use (Git LFS)",
-      "author": "GiovannaSGuerrera",
-      "at": "2026-12-04T18:30:13Z",
-      "url": "https://github.com/GiovannaSGuerrera/Victory-RTX2080/commit/e08302f93ef3f250d590f539151c959513c1de07"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "sha": "0a29302",
-      "message": "thin: split a big list across translating threads (VICTORY_THIN_SPLIT)",
-      "author": "Jonas G. Morsch",
-      "at": "2026-12-04T18:29:22Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/0a29302e7cb01277ffc65885216498150306a6ce"
-    },
-    {
-      "projectId": "victory-lap",
-      "repo": "ReZOnGithub/VIctory-lap",
-      "sha": "965e327",
-      "message": "In heavy frames the title's threads may use the whole cache half their processors lie in",
-      "author": "ReZ",
-      "at": "2026-12-04T18:28:27Z",
-      "url": "https://github.com/ReZOnGithub/VIctory-lap/commit/965e327142a42a56f912bcc608e42b5a49a34c5f"
-    },
-    {
-      "projectId": "americaslauncher",
-      "repo": "isaac-btw/AmericasLauncher",
-      "sha": "67a9d9f",
-      "message": "Home: Recommended Runners for now (NVIDIA: Darner, Foxhound; AMD: ReVIctory, Foxhound)",
-      "author": "Claude",
-      "at": "2026-12-04T18:25:18Z",
-      "url": "https://github.com/isaac-btw/AmericasLauncher/commit/67a9d9f3691682901c1f07418dcc25405ee08624"
-    },
-    {
-      "projectId": "whibwhi-own",
-      "repo": "ExCorvus/whibwhi-own",
-      "sha": "efa1095",
-      "message": "2026-12-04 19:30 - Windows' own words for its refusals, with its debug layer: no tile of the card lies on the program's memory, because heaps from existing memory are cross-adapter",
-      "author": "whiwhi",
-      "at": "2026-12-04T18:24:08Z",
-      "url": "https://github.com/ExCorvus/whibwhi-own/commit/efa1095269364a2cef60d3d341d09e38351734fe"
-    },
-    {
-      "projectId": "americaslauncher",
-      "repo": "isaac-btw/AmericasLauncher",
-      "sha": "7fdc797",
-      "message": "Remove the XCL and CGBJ runners",
-      "author": "Claude",
-      "at": "2026-12-04T18:20:01Z",
-      "url": "https://github.com/isaac-btw/AmericasLauncher/commit/7fdc797d6ea0555c9b6a501a2023598419de8d58"
-    },
-    {
-      "projectId": "americaslauncher",
-      "repo": "isaac-btw/AmericasLauncher",
-      "sha": "c460604",
-      "message": "ViceX-Darner: GitHub button opens the repository page",
-      "author": "Claude",
-      "at": "2026-12-04T18:19:10Z",
-      "url": "https://github.com/isaac-btw/AmericasLauncher/commit/c460604dc3c5e7fd4ad20c62f07a936b3f665f82"
     }
   ],
   "discovered": [
     {
+      "repo": "ProtectorProvide71/gta-6-pc-port",
+      "description": "GTA 6 PC Port Cheat, GTA 6 PC Port Trainer, Cheat, Trainer, Cheat Menu, GTA 6 PC Port, gta 6 pc port, GTA 6 PC Port Windows, GTA 6 PC Port x64, GTA 6 PC Port 2026, GTA 6 PC Port Portable, GTA 6, GTA6,",
+      "stars": 62,
+      "pushedAt": "2026-12-05T05:49:28Z",
+      "language": "C++",
+      "url": "https://github.com/ProtectorProvide71/gta-6-pc-port"
+    },
+    {
       "repo": "tshadofr/Leila",
       "description": "GTA 6 on PC with one click. All the public port work merged with my own, in one launcher.",
-      "stars": 645,
+      "stars": 648,
       "pushedAt": "2026-12-05T05:18:37Z",
       "language": "Rust",
       "url": "https://github.com/tshadofr/Leila"
@@ -30815,14 +30821,6 @@
       "pushedAt": "2026-12-05T05:10:55Z",
       "language": "Rust",
       "url": "https://github.com/Guernica4u/GTA6-PC-Port-Archive"
-    },
-    {
-      "repo": "ProtectorProvide71/gta-6-pc-port",
-      "description": "GTA 6 PC Port Cheat, GTA 6 PC Port Trainer, Cheat, Trainer, Cheat Menu, GTA 6 PC Port, gta 6 pc port, GTA 6 PC Port Windows, GTA 6 PC Port x64, GTA 6 PC Port 2026, GTA 6 PC Port Portable, GTA 6, GTA6,",
-      "stars": 62,
-      "pushedAt": "2026-12-05T04:50:30Z",
-      "language": "C++",
-      "url": "https://github.com/ProtectorProvide71/gta-6-pc-port"
     },
     {
       "repo": "Trackfitzfunicular/GTA-VI-Victory-Nvidia-AMD-Recompile",
@@ -30859,7 +30857,7 @@
     {
       "repo": "leonidaforge/leonida-forge",
       "description": "An open-source GTA VI research and modding toolkit featuring a native desktop app, CLI, asset explorer, script decompiler, and format converters.",
-      "stars": 3,
+      "stars": 4,
       "pushedAt": "2026-12-04T23:20:39Z",
       "language": "Rust",
       "url": "https://github.com/leonidaforge/leonida-forge"
@@ -30867,7 +30865,7 @@
     {
       "repo": "NotHGM/save-garage",
       "description": "Free, open-source save editor for GTA VI story mode: PS5 saves through the console's own Data Transfer, no jailbreak, and experimental support for Xbox, VIctory and Whiplash saves. In your browser or ",
-      "stars": 103,
+      "stars": 104,
       "pushedAt": "2026-12-04T19:48:19Z",
       "language": "Python",
       "url": "https://github.com/NotHGM/save-garage"
@@ -31011,7 +31009,7 @@
     {
       "repo": "SailmakerSave/portwatch-vi-toolkit",
       "description": "Community fork of portwatch-vi — daily tracking of GTA VI PC recompilation and emulation efforts, shipped as a portable desktop tracker with offline cache and release notifications.",
-      "stars": 208,
+      "stars": 207,
       "pushedAt": "2026-12-04T01:04:20Z",
       "language": null,
       "url": "https://github.com/SailmakerSave/portwatch-vi-toolkit"
