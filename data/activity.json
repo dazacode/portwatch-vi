@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T02:30:14.485Z",
+  "updated": "2026-12-05T03:00:16.647Z",
   "projects": {
     "victory-gta6": {
       "openPrs": 20,
@@ -20962,6 +20962,33 @@
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
+          "sha": "357313a",
+          "message": "shader: 32-bit integer adds and subtractions with clamp saturate (#513)",
+          "author": "Zortos",
+          "at": "2026-12-05T02:59:54Z",
+          "url": "https://github.com/zortos293/XSEmu/commit/357313aa56675d29735bbcab14cc713f34f60c81"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "sha": "ec0ef49",
+          "message": "shader: trace a table address through spill lanes with the descriptors' walk (#511)",
+          "author": "Zortos",
+          "at": "2026-12-05T02:51:15Z",
+          "url": "https://github.com/zortos293/XSEmu/commit/ec0ef4998fb58a12fd4118e233420610ada4536c"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "sha": "dd257b1",
+          "message": "gpu: only T# slots take host view pairs; buffers are read by address (#502)",
+          "author": "Zortos",
+          "at": "2026-12-05T02:35:55Z",
+          "url": "https://github.com/zortos293/XSEmu/commit/dd257b16a57734758aaf501dbcf0de5cf3ba77ce"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
           "sha": "c4ea874",
           "message": "gpu, shader: buffer V#s read title memory through the directory; known runs read their views from b1 (#498)",
           "author": "Zortos",
@@ -21066,47 +21093,9 @@
           "author": "Zortos",
           "at": "2026-12-04T23:54:00Z",
           "url": "https://github.com/zortos293/XSEmu/commit/c4e2b585c8e939a4c3bbb526d40772ac90d289e7"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "sha": "4f4bb4a",
-          "message": "shader, gpu: the compile lever's per-operation cost (XSEMU_COMPILE_OPCOST) (#497)",
-          "author": "Zortos",
-          "at": "2026-12-04T23:45:15Z",
-          "url": "https://github.com/zortos293/XSEmu/commit/4f4bb4a2d0c2ae78e2404891008a0405a8d78e41"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "sha": "a551687",
-          "message": "shell: no crash opens a window; the crash handler ends the process with TerminateProcess (#499)",
-          "author": "Zortos",
-          "at": "2026-12-04T23:43:31Z",
-          "url": "https://github.com/zortos293/XSEmu/commit/a551687b97dbea08250cc53fbebcda228d7ddeaf"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "sha": "2bb1962",
-          "message": "gpu: a descriptor heap is synced only once it is made, so a submit on another thread can't mirror it from pages its opening marked (#494)",
-          "author": "Zortos",
-          "at": "2026-12-04T23:34:25Z",
-          "url": "https://github.com/zortos293/XSEmu/commit/2bb19621d0c1c337db8ac2d9c00e18f8edc65eb1"
         }
       ],
       "pulls": [
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 514,
-          "title": "shader: samples with a level clamp (_cl) pass the clamp to the host's sample",
-          "state": "open",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-05T02:30:02Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/514"
-        },
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
@@ -21115,8 +21104,85 @@
           "state": "open",
           "draft": false,
           "author": "zortos293",
-          "at": "2026-12-05T02:29:43Z",
+          "at": "2026-12-05T03:00:46Z",
           "url": "https://github.com/zortos293/XSEmu/pull/515"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 514,
+          "title": "shader: samples with a level clamp (_cl) pass the clamp to the host's sample",
+          "state": "open",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-05T03:00:33Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/514"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 512,
+          "title": "shader: gathers at a level other than 0 take texel offsets",
+          "state": "open",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-05T03:00:31Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/512"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 516,
+          "title": "shader: a spill lane is defined only by the writes of that lane",
+          "state": "open",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-05T03:00:24Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/516"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 513,
+          "title": "shader: 32-bit integer adds and subtractions with clamp saturate",
+          "state": "merged",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-05T02:59:55Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/513"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 517,
+          "title": "shell, core: XSEMU_STACK_DUMP logs every title thread's stack at each stall-watch sample",
+          "state": "open",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-05T02:57:46Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/517"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 511,
+          "title": "shader: trace a table address through spill lanes with the descriptors' walk",
+          "state": "merged",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-05T02:51:15Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/511"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 502,
+          "title": "gpu: only T# slots take host view pairs; buffers are read by address",
+          "state": "merged",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-05T02:35:56Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/502"
         },
         {
           "projectId": "zortos",
@@ -21150,17 +21216,6 @@
           "author": "zortos293",
           "at": "2026-12-05T02:20:49Z",
           "url": "https://github.com/zortos293/XSEmu/pull/513"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 512,
-          "title": "shader: gathers at a level other than 0 take texel offsets",
-          "state": "open",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-05T02:15:15Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/512"
         },
         {
           "projectId": "zortos",
@@ -21260,61 +21315,6 @@
           "author": "zortos293",
           "at": "2026-12-05T01:17:57Z",
           "url": "https://github.com/zortos293/XSEmu/pull/506"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 508,
-          "title": "gpu: every device's fills see the pages another device's submit took",
-          "state": "merged",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-05T01:11:36Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/508"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 501,
-          "title": "input: the PC's controllers reach the title while its window, or the launcher holding it, is in front",
-          "state": "merged",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-05T01:11:05Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/501"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 505,
-          "title": "shader: fold constant S# words in VCC and ones carried round loops by copies",
-          "state": "merged",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-05T01:01:52Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/505"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 507,
-          "title": "shader: gathers at a level other than 0 load their texels from that level",
-          "state": "open",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-05T01:01:04Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/507"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 508,
-          "title": "gpu: every device's fills see the pages another device's submit took",
-          "state": "open",
-          "draft": true,
-          "author": "zortos293",
-          "at": "2026-12-05T00:58:53Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/508"
         }
       ]
     },
@@ -26779,6 +26779,17 @@
         {
           "projectId": "revictory",
           "repo": "ReTerryDavis/ReVIctory",
+          "number": 80,
+          "title": "Hardware ray tracing behind VICTORY_HW_RT=1 (DXR 1.1 ray queries)",
+          "state": "open",
+          "draft": false,
+          "author": "Mbappinho",
+          "at": "2026-12-05T02:31:52Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/80"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
           "number": 42,
           "title": "Killflash, Pt.2: Deals with the remaining rarer tree and scene flickering",
           "state": "open",
@@ -26984,17 +26995,6 @@
           "author": "SovietBearz0r",
           "at": "2026-12-04T23:35:59Z",
           "url": "https://github.com/ReTerryDavis/ReVIctory/pull/68"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 62,
-          "title": "menu: quit and restart the game from the F1 drawer",
-          "state": "merged",
-          "draft": false,
-          "author": "SovietBearz0r",
-          "at": "2026-12-04T23:34:33Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/62"
         }
       ]
     },
@@ -28353,35 +28353,128 @@
     {
       "projectId": "zortos",
       "repo": "zortos293/XSEmu",
-      "number": 514,
-      "title": "shader: samples with a level clamp (_cl) pass the clamp to the host's sample",
-      "state": "open",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-05T02:30:02Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/514"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
       "number": 515,
       "title": "shader: registers exchanged by s_xor keep their values in descriptor walks",
       "state": "open",
       "draft": false,
       "author": "zortos293",
-      "at": "2026-12-05T02:29:43Z",
+      "at": "2026-12-05T03:00:46Z",
       "url": "https://github.com/zortos293/XSEmu/pull/515"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 514,
+      "title": "shader: samples with a level clamp (_cl) pass the clamp to the host's sample",
+      "state": "open",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-05T03:00:33Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/514"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 512,
+      "title": "shader: gathers at a level other than 0 take texel offsets",
+      "state": "open",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-05T03:00:31Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/512"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 516,
+      "title": "shader: a spill lane is defined only by the writes of that lane",
+      "state": "open",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-05T03:00:24Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/516"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 513,
+      "title": "shader: 32-bit integer adds and subtractions with clamp saturate",
+      "state": "merged",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-05T02:59:55Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/513"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "sha": "357313a",
+      "message": "shader: 32-bit integer adds and subtractions with clamp saturate (#513)",
+      "author": "Zortos",
+      "at": "2026-12-05T02:59:54Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/357313aa56675d29735bbcab14cc713f34f60c81"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 517,
+      "title": "shell, core: XSEMU_STACK_DUMP logs every title thread's stack at each stall-watch sample",
+      "state": "open",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-05T02:57:46Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/517"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 511,
+      "title": "shader: trace a table address through spill lanes with the descriptors' walk",
+      "state": "merged",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-05T02:51:15Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/511"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "sha": "ec0ef49",
+      "message": "shader: trace a table address through spill lanes with the descriptors' walk (#511)",
+      "author": "Zortos",
+      "at": "2026-12-05T02:51:15Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/ec0ef4998fb58a12fd4118e233420610ada4536c"
     },
     {
       "projectId": "zortos",
       "repo": "zortos293/XSEmu",
       "number": 502,
       "title": "gpu: only T# slots take host view pairs; buffers are read by address",
-      "state": "open",
+      "state": "merged",
       "draft": false,
       "author": "zortos293",
-      "at": "2026-12-05T02:28:06Z",
+      "at": "2026-12-05T02:35:56Z",
       "url": "https://github.com/zortos293/XSEmu/pull/502"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "sha": "dd257b1",
+      "message": "gpu: only T# slots take host view pairs; buffers are read by address (#502)",
+      "author": "Zortos",
+      "at": "2026-12-05T02:35:55Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/dd257b16a57734758aaf501dbcf0de5cf3ba77ce"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 80,
+      "title": "Hardware ray tracing behind VICTORY_HW_RT=1 (DXR 1.1 ray queries)",
+      "state": "open",
+      "draft": false,
+      "author": "Mbappinho",
+      "at": "2026-12-05T02:31:52Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/80"
     },
     {
       "projectId": "zortos",
@@ -28404,17 +28497,6 @@
       "url": "https://github.com/zortos293/XSEmu/commit/c4ea87461cfb239328a4d0d3d70f912a791fdb1a"
     },
     {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 513,
-      "title": "shader: 32-bit integer adds and subtractions with clamp saturate",
-      "state": "open",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-05T02:20:49Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/513"
-    },
-    {
       "projectId": "revictory",
       "repo": "ReTerryDavis/ReVIctory",
       "number": 42,
@@ -28424,17 +28506,6 @@
       "author": "staticman256",
       "at": "2026-12-05T02:17:12Z",
       "url": "https://github.com/ReTerryDavis/ReVIctory/pull/42"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 512,
-      "title": "shader: gathers at a level other than 0 take texel offsets",
-      "state": "open",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-05T02:15:15Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/512"
     },
     {
       "projectId": "upstream",
@@ -28495,17 +28566,6 @@
       "author": "zortos293",
       "at": "2026-12-05T01:47:07Z",
       "url": "https://github.com/zortos293/XSEmu/pull/473"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 511,
-      "title": "shader: trace a table address through spill lanes with the descriptors' walk",
-      "state": "open",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-05T01:45:25Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/511"
     },
     {
       "projectId": "upstream",
@@ -30723,65 +30783,17 @@
       "author": "zeex64",
       "at": "2026-12-04T16:52:45Z",
       "url": "https://github.com/ReTerryDavis/ReVIctory/commit/55d43128284e58174b32dfbc86b3968594f127da"
-    },
-    {
-      "projectId": "foxhound",
-      "repo": "readmet3xt-lab/foxhound",
-      "number": 507,
-      "title": "Keep the legacy save until all its blobs have been converted",
-      "state": "open",
-      "draft": false,
-      "author": "Tristan1019-user",
-      "at": "2026-12-04T16:48:28Z",
-      "url": "https://github.com/readmet3xt-lab/foxhound/pull/507"
-    },
-    {
-      "projectId": "victory-bygone",
-      "repo": "Xbygone/victory-bygone",
-      "sha": "dd71ac8",
-      "message": "ci: run workspace tests single-threaded to avoid WARP DEVICE_REMOVED flakes",
-      "author": "Nihat Azak",
-      "at": "2026-12-04T16:48:07Z",
-      "url": "https://github.com/Xbygone/victory-bygone/commit/dd71ac8fc2b417afcc83b0e7fa949345063e539d"
-    },
-    {
-      "projectId": "xbgtasix",
-      "repo": "ljm-233/Xbgtasix",
-      "sha": "ffe05d3",
-      "message": "relay: 更正信件——70-77 拦截改为已提交(ecef80e)，补删探针后的实机数据",
-      "author": "ljm-233",
-      "at": "2026-12-04T16:42:38Z",
-      "url": "https://github.com/ljm-233/Xbgtasix/commit/ffe05d3ba3e4c81a1917e7e4ba205d8dbeea78d7"
-    },
-    {
-      "projectId": "xbgtasix",
-      "repo": "ljm-233/Xbgtasix",
-      "sha": "ecef80e",
-      "message": "fix(d3d12_xs): 槽 70-77 不再同号转发到桌面射线追踪 API；69 改回 depth bounds",
-      "author": "ljm-233",
-      "at": "2026-12-04T16:42:26Z",
-      "url": "https://github.com/ljm-233/Xbgtasix/commit/ecef80eaee8cf363f7561beef8ecb01f013d3523"
-    },
-    {
-      "projectId": "whibwhi-own",
-      "repo": "ExCorvus/whibwhi-own",
-      "sha": "1096cd1",
-      "message": "2026-12-04 17:40 - xbox_typed_fxd: the program's typed load in DXIL's own raw buffer load, one byte of a raw view as an unsigned integer; all 52 of the ray-tracing builder's shader",
-      "author": "whiwhi",
-      "at": "2026-12-04T16:41:39Z",
-      "url": "https://github.com/ExCorvus/whibwhi-own/commit/1096cd1ca0c9a0ca9ab361852c175911ef2c13ae"
-    },
-    {
-      "projectId": "victory-bygone",
-      "repo": "Xbygone/victory-bygone",
-      "sha": "bc293c4",
-      "message": "test(watch): serialize parallel ask_once unit tests",
-      "author": "Nihat Azak",
-      "at": "2026-12-04T16:41:31Z",
-      "url": "https://github.com/Xbygone/victory-bygone/commit/bc293c433794fb61ae20b16127eaf17fafc8df6d"
     }
   ],
   "discovered": [
+    {
+      "repo": "luannzin/port-gellhorn",
+      "description": "GTA VI's Xbox Series build on a small Windows PC: Radeon RX 7600 8 GB, Xeon E5-2680 v4, 16 GB of RAM. About 27 fps rendered in release 0.1.1, 29 (up to 31.6) on ReVIctory 0.5.0 in the work, 40 shown w",
+      "stars": 6,
+      "pushedAt": "2026-12-05T02:42:49Z",
+      "language": "Rust",
+      "url": "https://github.com/luannzin/port-gellhorn"
+    },
     {
       "repo": "ProtectorProvide71/gta-6-pc-port",
       "description": "GTA 6 PC Port Cheat, GTA 6 PC Port Trainer, Cheat, Trainer, Cheat Menu, GTA 6 PC Port, gta 6 pc port, GTA 6 PC Port Windows, GTA 6 PC Port x64, GTA 6 PC Port 2026, GTA 6 PC Port Portable, GTA 6, GTA6,",
@@ -30789,14 +30801,6 @@
       "pushedAt": "2026-12-05T02:25:02Z",
       "language": "C++",
       "url": "https://github.com/ProtectorProvide71/gta-6-pc-port"
-    },
-    {
-      "repo": "luannzin/port-gellhorn",
-      "description": "GTA VI's Xbox Series build on a small Windows PC: Radeon RX 7600 8 GB, Xeon E5-2680 v4, 16 GB of RAM. About 27 fps rendered in release 0.1.1, 28.6 (up to 30.9) on ReVIctory 0.5.0 in the work, 40 shown",
-      "stars": 6,
-      "pushedAt": "2026-12-05T02:10:51Z",
-      "language": "Rust",
-      "url": "https://github.com/luannzin/port-gellhorn"
     },
     {
       "repo": "Guernica4u/GTA6-PC-Port-Archive",
@@ -30809,7 +30813,7 @@
     {
       "repo": "tshadofr/Leila",
       "description": "GTA 6 on PC with one click. All the public port work merged with my own, in one launcher.",
-      "stars": 599,
+      "stars": 609,
       "pushedAt": "2026-12-05T00:29:16Z",
       "language": "Rust",
       "url": "https://github.com/tshadofr/Leila"
@@ -30849,7 +30853,7 @@
     {
       "repo": "NotHGM/save-garage",
       "description": "Free, open-source save editor for GTA VI story mode: PS5 saves through the console's own Data Transfer, no jailbreak, and experimental support for Xbox, VIctory and Whiplash saves. In your browser or ",
-      "stars": 97,
+      "stars": 99,
       "pushedAt": "2026-12-04T19:48:19Z",
       "language": "Python",
       "url": "https://github.com/NotHGM/save-garage"
