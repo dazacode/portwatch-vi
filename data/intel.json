@@ -1,39 +1,39 @@
 {
-  "updated": "2026-12-05T04:20:19.768Z",
+  "updated": "2026-12-05T04:35:21.482Z",
   "baselineAt": "2026-11-26T04:38:24.588Z",
   "coverage": {
     "activity": {
-      "lastCursor": "2026-12-05T04:01:03.000Z",
-      "lastOkAt": "2026-12-05T04:20:19.768Z",
-      "seen": 214000,
-      "events": 5055,
+      "lastCursor": "2026-12-05T04:30:59.000Z",
+      "lastOkAt": "2026-12-05T04:35:21.482Z",
+      "seen": 214250,
+      "events": 5059,
       "errors": 0
     },
     "evidence": {
       "lastCursor": "2026-12-04T20:35:51.000Z",
-      "lastOkAt": "2026-12-05T04:20:19.768Z",
+      "lastOkAt": "2026-12-05T04:35:21.482Z",
       "seen": 95,
       "events": 86,
       "errors": 0
     },
     "milestones": {
-      "lastCursor": "2026-12-04T16:20:19.768Z",
-      "lastOkAt": "2026-12-05T04:20:19.768Z",
-      "seen": 76409,
+      "lastCursor": "2026-12-04T16:35:21.482Z",
+      "lastOkAt": "2026-12-05T04:35:21.482Z",
+      "seen": 76516,
       "events": 70,
       "errors": 0
     },
     "news": {
-      "lastCursor": "2026-12-05T03:45:11.000Z",
-      "lastOkAt": "2026-12-05T04:20:19.768Z",
-      "seen": 342400,
+      "lastCursor": "2026-12-05T04:20:07.000Z",
+      "lastOkAt": "2026-12-05T04:35:21.482Z",
+      "seen": 342800,
       "events": 148,
       "errors": 0
     },
     "tracker": {
       "lastCursor": "2026-12-05T00:00:00.000Z",
-      "lastOkAt": "2026-12-05T04:20:19.768Z",
-      "seen": 132849,
+      "lastOkAt": "2026-12-05T04:35:21.482Z",
+      "seen": 133028,
       "events": 36,
       "errors": 0
     }
@@ -50328,12 +50328,17 @@
           "at": "2026-12-04T19:50:28.117Z",
           "by": "desk",
           "note": "The project’s GitHub repository directly lists pull request #44 with the matching input-support title, and no stored source contradicts it."
+        },
+        {
+          "at": "2026-12-05T04:35:21.482Z",
+          "by": "desk",
+          "note": "The only source is the project's own GitHub repository with an empty excerpt, so it is primary but not independent and the stored text does not plainly substantiate the claim beyond a matching title."
         }
       ],
       "heldReasons": [
         "a rate cap"
       ],
-      "deskAt": "2026-12-04T19:50:28.117Z"
+      "deskAt": "2026-12-05T04:35:21.482Z"
     },
     {
       "id": "20261204t115904z-hybridgt-95e0941f",
@@ -51950,12 +51955,17 @@
           "at": "2026-12-04T22:20:22.404Z",
           "by": "desk",
           "note": "The item rests on a single outside source whose excerpt only repeats the headline, so it does not plainly support the one-line claim."
+        },
+        {
+          "at": "2026-12-05T04:35:21.482Z",
+          "by": "desk",
+          "note": "The item rests on a single Wisevoter piece whose excerpt only restates its own headline, giving no detail on which projects or filings are involved and no corroborating source."
         }
       ],
       "heldReasons": [
         "low confidence"
       ],
-      "deskAt": "2026-12-04T22:20:22.404Z"
+      "deskAt": "2026-12-05T04:35:21.482Z"
     },
     {
       "id": "20261204t213210z-slaktarnvi-fea9d2af",
@@ -52815,6 +52825,56 @@
       "revisions": [],
       "note": "model: overview has 44, which is not in a source",
       "publishedAt": "2026-12-05T03:35:23.220Z",
+      "heldReasons": []
+    },
+    {
+      "id": "20261205t041259z-marvis-a875a2f5",
+      "key": "reference|marvis|activity|41584",
+      "kind": "reference",
+      "projectId": "marvis",
+      "projectName": "VIctory",
+      "at": "2026-12-05T04:12:59Z",
+      "detectedAt": "2026-12-05T04:35:21.482Z",
+      "title": "New reference to VIctory",
+      "oneLine": "VIctory is an experimental, open-source compatibility layer written in Rust that enables the Xbox Series X|S version of Grand Theft Auto VI to run on Windows PCs.",
+      "sources": [
+        {
+          "url": "https://github.com/Trackfitzfunicular/GTA-VI-Victory-Nvidia-AMD-Recompile",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "Trackfitzfunicular/GTA-VI-Victory-Nvidia-AMD-Recompile",
+          "at": "2026-12-05T04:12:59Z",
+          "kind": "primary"
+        }
+      ],
+      "fingerprint": {
+        "repo": "marvisak/victory",
+        "name": "victory",
+        "words": [
+          "victory",
+          "marvis"
+        ],
+        "hash": "5401f4432ee59a93",
+        "projectId": "marvis"
+      },
+      "similar": [],
+      "confidence": {
+        "bucket": "moderate",
+        "score": 1,
+        "reasons": [
+          "the project’s own repository",
+          "a record the pipeline already read"
+        ],
+        "conflict": false
+      },
+      "status": "published",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:7fba80912746cccbc2b751096f776cb99122aff466cb2cb049eb9fc37b99f088",
+      "reportId": "20261205t041259z-marvis-a875a2f5-report",
+      "discordAt": "2026-12-05T04:36:13.385Z",
+      "revisions": [],
+      "publishedAt": "2026-12-05T04:35:21.482Z",
       "heldReasons": []
     }
   ],
@@ -54467,6 +54527,27 @@
           "outlet": "GitHub",
           "title": "Ignore padding in placed view keys",
           "at": "2026-12-05T03:25:20Z",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "20261205t041259z-marvis-a875a2f5-report",
+      "itemId": "20261205t041259z-marvis-a875a2f5",
+      "publishedAt": "2026-12-05T04:35:21.482Z",
+      "by": "free",
+      "confidence": "moderate",
+      "overview": "This is a reference entry for VIctory, described as an experimental open-source compatibility layer written in Rust. The description says it enables the Xbox Series X|S version of GTA VI to run on Windows PCs.",
+      "changed": "The record adds a new reference to VIctory. Confidence is moderate, and no conflict is recorded.",
+      "evidence": "The only listed source is a primary GitHub source titled Trackfitzfunicular/GTA-VI-Victory-Nvidia-AMD-Recompile, with an empty excerpt. The confidence reasons cite the project’s own repository and a record the pipeline already read.",
+      "unknown": "Authenticity and release meaning are not established. The empty excerpt leaves the source text unable to verify the project description. It is also unverified whether the repository title corresponds to the described compatibility layer.",
+      "sources": [
+        {
+          "url": "https://github.com/Trackfitzfunicular/GTA-VI-Victory-Nvidia-AMD-Recompile",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "Trackfitzfunicular/GTA-VI-Victory-Nvidia-AMD-Recompile",
+          "at": "2026-12-05T04:12:59Z",
           "kind": "primary"
         }
       ]
