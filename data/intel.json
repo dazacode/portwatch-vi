@@ -1,39 +1,39 @@
 {
-  "updated": "2026-12-04T23:50:24.711Z",
+  "updated": "2026-12-05T00:07:22.873Z",
   "baselineAt": "2026-11-26T04:38:24.588Z",
   "coverage": {
     "activity": {
-      "lastCursor": "2026-12-04T23:29:30.000Z",
-      "lastOkAt": "2026-12-04T23:50:24.711Z",
-      "seen": 209500,
-      "events": 5016,
+      "lastCursor": "2026-12-05T00:01:47.000Z",
+      "lastOkAt": "2026-12-05T00:07:22.873Z",
+      "seen": 209750,
+      "events": 5024,
       "errors": 0
     },
     "evidence": {
       "lastCursor": "2026-12-04T20:35:51.000Z",
-      "lastOkAt": "2026-12-04T23:50:24.711Z",
+      "lastOkAt": "2026-12-05T00:07:22.873Z",
       "seen": 95,
       "events": 86,
       "errors": 0
     },
     "milestones": {
-      "lastCursor": "2026-12-04T11:50:24.711Z",
-      "lastOkAt": "2026-12-04T23:50:24.711Z",
-      "seen": 74483,
+      "lastCursor": "2026-12-04T12:07:22.873Z",
+      "lastOkAt": "2026-12-05T00:07:22.873Z",
+      "seen": 74590,
       "events": 70,
       "errors": 0
     },
     "news": {
-      "lastCursor": "2026-12-04T23:20:12.000Z",
-      "lastOkAt": "2026-12-04T23:50:24.711Z",
-      "seen": 335200,
+      "lastCursor": "2026-12-04T23:47:52.445Z",
+      "lastOkAt": "2026-12-05T00:07:22.873Z",
+      "seen": 335600,
       "events": 146,
       "errors": 0
     },
     "tracker": {
-      "lastCursor": "2026-12-04T11:50:24.711Z",
-      "lastOkAt": "2026-12-04T23:50:24.711Z",
-      "seen": 129627,
+      "lastCursor": "2026-12-04T12:07:22.873Z",
+      "lastOkAt": "2026-12-05T00:07:22.873Z",
+      "seen": 129806,
       "events": 33,
       "errors": 0
     }
@@ -51400,12 +51400,17 @@
           "at": "2026-12-04T18:05:31.757Z",
           "by": "desk",
           "note": "The only stored source is a single Bluesky post, which is too thin and weak to support the takedown claim."
+        },
+        {
+          "at": "2026-12-05T00:07:22.873Z",
+          "by": "desk",
+          "note": "The only support is a single Bluesky post — a social post alone is weak — and the one-line summary is truncated mid-sentence, so the takedown claim is not plainly supported."
         }
       ],
       "heldReasons": [
         "low confidence"
       ],
-      "deskAt": "2026-12-04T18:05:31.757Z"
+      "deskAt": "2026-12-05T00:07:22.873Z"
     },
     {
       "id": "20261204t180856z-scene-9ef7e85c",
@@ -52082,6 +52087,107 @@
         "a rate cap"
       ],
       "deskAt": "2026-12-04T23:35:28.369Z"
+    },
+    {
+      "id": "20261205t000147z-revictory-fbb5e7ea",
+      "key": "update|revictory|activity|41584",
+      "kind": "update",
+      "projectId": "revictory",
+      "projectName": "ReVIctory",
+      "at": "2026-12-05T00:01:47Z",
+      "detectedAt": "2026-12-05T00:07:22.873Z",
+      "title": "ReVIctory opened pull request #72",
+      "oneLine": "gpu: name memory trouble on the F3 card",
+      "sources": [
+        {
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/72",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "gpu: name memory trouble on the F3 card",
+          "at": "2026-12-05T00:01:47Z",
+          "kind": "primary"
+        }
+      ],
+      "fingerprint": {
+        "repo": "reterrydavis/revictory",
+        "name": "revictory",
+        "words": [
+          "revictory"
+        ],
+        "hash": "b18de35e4038c155",
+        "projectId": "revictory"
+      },
+      "similar": [],
+      "confidence": {
+        "bucket": "moderate",
+        "score": 1,
+        "reasons": [
+          "the project’s own repository",
+          "a record the pipeline already read"
+        ],
+        "conflict": false
+      },
+      "status": "published",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:8d323aec2a41624688cd77390ac8f85ae23ce955cc135e0a2a0a5c63366ec2df",
+      "reportId": "20261205t000147z-revictory-fbb5e7ea-report",
+      "discordAt": "2026-12-05T00:08:38.466Z",
+      "revisions": [],
+      "note": "model: overview has 72, which is not in a source",
+      "publishedAt": "2026-12-05T00:07:22.873Z",
+      "heldReasons": []
+    },
+    {
+      "id": "20261205t000101z-zortos-d682d007",
+      "key": "update|zortos|activity|41584",
+      "kind": "update",
+      "projectId": "zortos",
+      "projectName": "XSEmu",
+      "at": "2026-12-05T00:01:01Z",
+      "detectedAt": "2026-12-05T00:07:22.873Z",
+      "title": "XSEmu opened pull request #502",
+      "oneLine": "gpu: only T# slots take host view pairs; buffers are read by address",
+      "sources": [
+        {
+          "url": "https://github.com/zortos293/XSEmu/pull/502",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "gpu: only T# slots take host view pairs; buffers are read by address",
+          "at": "2026-12-05T00:01:01Z",
+          "kind": "primary"
+        }
+      ],
+      "fingerprint": {
+        "repo": "zortos293/xsemu",
+        "name": "xsemu",
+        "words": [
+          "xsemu",
+          "zortos"
+        ],
+        "hash": "49a7769e6effcc0c",
+        "projectId": "zortos"
+      },
+      "similar": [],
+      "confidence": {
+        "bucket": "moderate",
+        "score": 1,
+        "reasons": [
+          "the project’s own repository",
+          "a record the pipeline already read"
+        ],
+        "conflict": false
+      },
+      "status": "published",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:4aaed65958b191e2028fb1233e22d19efe1f55ff554c6e91f14f19b7fa7e760d",
+      "reportId": "20261205t000101z-zortos-d682d007-report",
+      "discordAt": "2026-12-05T00:08:38.466Z",
+      "revisions": [],
+      "note": "model: overview has 502, which is not in a source; changed has 502, which is not in a source",
+      "publishedAt": "2026-12-05T00:07:22.873Z",
+      "heldReasons": []
     }
   ],
   "reports": [
@@ -53607,6 +53713,48 @@
           "at": "2026-12-04T00:00:00.000Z",
           "kind": "primary",
           "excerpt": "Scout spotted Bebrik229/VIctory-NVIDIA-Hybrid (possible effort, substance 83)."
+        }
+      ]
+    },
+    {
+      "id": "20261205t000147z-revictory-fbb5e7ea-report",
+      "itemId": "20261205t000147z-revictory-fbb5e7ea",
+      "publishedAt": "2026-12-05T00:07:22.873Z",
+      "by": "rules",
+      "confidence": "moderate",
+      "overview": "ReVIctory has a change to its build record on VIPortLive. The entry is logged from public material and carries its confidence and sources below.",
+      "changed": "The project’s record moved. gpu: name memory trouble on the F3 card.",
+      "evidence": "The entry rests on one stored source, GitHub. gpu: name memory trouble on the F3 card.",
+      "unknown": "The build’s authenticity is not established by this entry, and neither is what it means for a release. Any figure above is what a source said, not a measurement we took.",
+      "sources": [
+        {
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/72",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "gpu: name memory trouble on the F3 card",
+          "at": "2026-12-05T00:01:47Z",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "20261205t000101z-zortos-d682d007-report",
+      "itemId": "20261205t000101z-zortos-d682d007",
+      "publishedAt": "2026-12-05T00:07:22.873Z",
+      "by": "rules",
+      "confidence": "moderate",
+      "overview": "XSEmu has a change to its build record on VIPortLive. The entry is logged from public material and carries its confidence and sources below.",
+      "changed": "The project’s record moved. gpu: only T# slots take host view pairs; buffers are read by address.",
+      "evidence": "The entry rests on one stored source, GitHub. gpu: only T# slots take host view pairs; buffers are read by address.",
+      "unknown": "The build’s authenticity is not established by this entry, and neither is what it means for a release. Any figure above is what a source said, not a measurement we took.",
+      "sources": [
+        {
+          "url": "https://github.com/zortos293/XSEmu/pull/502",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "gpu: only T# slots take host view pairs; buffers are read by address",
+          "at": "2026-12-05T00:01:01Z",
+          "kind": "primary"
         }
       ]
     }
