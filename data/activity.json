@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T06:30:16.333Z",
+  "updated": "2026-12-05T07:00:26.177Z",
   "projects": {
     "victory-gta6": {
       "openPrs": 20,
@@ -20962,6 +20962,24 @@
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
+          "sha": "aebb27e",
+          "message": "gpu: spilling compute user data past 16 registers is gpu.spill_user_data, off by default (#527)",
+          "author": "Zortos",
+          "at": "2026-12-05T06:55:02Z",
+          "url": "https://github.com/zortos293/XSEmu/commit/aebb27e4197397b53e4bbd229581b0b0b3622d6a"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "sha": "6bc7eca",
+          "message": "gpu: a fill reads only the bytes of the subresources it untiles (#525)",
+          "author": "Zortos",
+          "at": "2026-12-05T06:36:05Z",
+          "url": "https://github.com/zortos293/XSEmu/commit/6bc7eca8bdc399b5464edbfaeb4084b417a2c27b"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
           "sha": "314faa2",
           "message": "gpu: compute root layouts past the 16 user SGPRs spill to a table, as the console's driver does (#524)",
           "author": "Zortos",
@@ -21075,27 +21093,31 @@
           "author": "Zortos",
           "at": "2026-12-05T02:59:54Z",
           "url": "https://github.com/zortos293/XSEmu/commit/357313aa56675d29735bbcab14cc713f34f60c81"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "sha": "ec0ef49",
-          "message": "shader: trace a table address through spill lanes with the descriptors' walk (#511)",
-          "author": "Zortos",
-          "at": "2026-12-05T02:51:15Z",
-          "url": "https://github.com/zortos293/XSEmu/commit/ec0ef4998fb58a12fd4118e233420610ada4536c"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "sha": "dd257b1",
-          "message": "gpu: only T# slots take host view pairs; buffers are read by address (#502)",
-          "author": "Zortos",
-          "at": "2026-12-05T02:35:55Z",
-          "url": "https://github.com/zortos293/XSEmu/commit/dd257b16a57734758aaf501dbcf0de5cf3ba77ce"
         }
       ],
       "pulls": [
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 527,
+          "title": "gpu: spilling compute user data past 16 registers is gpu.spill_user_data, off by default",
+          "state": "merged",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-05T06:55:03Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/527"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 525,
+          "title": "gpu: a fill reads only the bytes of the subresources it untiles",
+          "state": "merged",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-05T06:36:06Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/525"
+        },
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
@@ -21293,28 +21315,6 @@
           "author": "zortos293",
           "at": "2026-12-05T03:04:00Z",
           "url": "https://github.com/zortos293/XSEmu/pull/517"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 515,
-          "title": "shader: registers exchanged by s_xor keep their values in descriptor walks",
-          "state": "open",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-05T03:00:46Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/515"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 514,
-          "title": "shader: samples with a level clamp (_cl) pass the clamp to the host's sample",
-          "state": "open",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-05T03:00:33Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/514"
         }
       ]
     },
@@ -22749,6 +22749,24 @@
         {
           "projectId": "victory-lap",
           "repo": "ReZOnGithub/VIctory-lap",
+          "sha": "b750196",
+          "message": "Frame generation: a frame's present goes by its upscaling's number, as Streamline keeps tags by frame",
+          "author": "ReZ",
+          "at": "2026-12-05T06:55:27Z",
+          "url": "https://github.com/ReZOnGithub/VIctory-lap/commit/b7501969b140b365bcba70c8a8a5cd7cbcffca2a"
+        },
+        {
+          "projectId": "victory-lap",
+          "repo": "ReZOnGithub/VIctory-lap",
+          "sha": "b6be31b",
+          "message": "High-entropy addresses back (DLSS fell to 6 fps without them); a full low range is asked for room once a second",
+          "author": "ReZ",
+          "at": "2026-12-05T06:34:42Z",
+          "url": "https://github.com/ReZOnGithub/VIctory-lap/commit/b6be31b3bf821decf7efe710f1bed1e3004fa591"
+        },
+        {
+          "projectId": "victory-lap",
+          "repo": "ReZOnGithub/VIctory-lap",
           "sha": "4625dc1",
           "message": "victory.exe is linked without high-entropy addresses: the driver's mappings of card memory land low",
           "author": "ReZ",
@@ -22862,24 +22880,6 @@
           "author": "ReZ",
           "at": "2026-12-04T05:00:15Z",
           "url": "https://github.com/ReZOnGithub/VIctory-lap/commit/66f6262926b784189165987abde4e6136fcefa64"
-        },
-        {
-          "projectId": "victory-lap",
-          "repo": "ReZOnGithub/VIctory-lap",
-          "sha": "836c630",
-          "message": "Diagnostics: a frame's draws by what they draw into (VICTORY_DRAW_CENSUS=1)",
-          "author": "ReZ",
-          "at": "2026-12-04T01:50:08Z",
-          "url": "https://github.com/ReZOnGithub/VIctory-lap/commit/836c630f5a32e002a607069d4cef106f419548e9"
-        },
-        {
-          "projectId": "victory-lap",
-          "repo": "ReZOnGithub/VIctory-lap",
-          "sha": "de47b0b",
-          "message": "Diagnostics: work for the card alone after every submission (VICTORY_PROBE_CARD in an A/B run)",
-          "author": "ReZ",
-          "at": "2026-12-04T01:38:42Z",
-          "url": "https://github.com/ReZOnGithub/VIctory-lap/commit/de47b0bdbbb1c1c268f4b2411c05f395514994f4"
         }
       ],
       "pulls": []
@@ -26642,6 +26642,15 @@
         {
           "projectId": "revictory",
           "repo": "ReTerryDavis/ReVIctory",
+          "sha": "688d587",
+          "message": "Merge pull request #84 from Corscadden22/water-flow-copy-back",
+          "author": "ReTerryDavis",
+          "at": "2026-12-05T06:34:00Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/688d5879f2b2339f011b8ce55876e99983db8878"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
           "sha": "64f517d",
           "message": "launcher: enforce single instance and bring existing window to front",
           "author": "zeex64",
@@ -26732,6 +26741,15 @@
         {
           "projectId": "revictory",
           "repo": "ReTerryDavis/ReVIctory",
+          "sha": "001123e",
+          "message": "Copy the 64x64 two-channel water flow map back by default",
+          "author": "Claude",
+          "at": "2026-12-05T04:30:50Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/001123e348f0c784cd4f296c5b9e10a5cb50613c"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
           "sha": "3d188a7",
           "message": "Revert \"Eliminate risky runtime unwraps and enforce undocumented_unsafe_blocks\"",
           "author": "zeex64",
@@ -26755,24 +26773,6 @@
           "author": "zeex64",
           "at": "2026-12-05T01:33:15Z",
           "url": "https://github.com/ReTerryDavis/ReVIctory/commit/984ba035a5f85ed7fbca505057f6f0b9681a0c12"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "sha": "2a3b75d",
-          "message": "Revert \"Update vram idle window unit test to match 60s policy\"",
-          "author": "zeex64",
-          "at": "2026-12-05T01:33:15Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/2a3b75deef10ca5c88b9a76f8a9ac411a2a211f9"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "sha": "c7b39e8",
-          "message": "Revert \"Keep Series X TileHeap pool >= 2048 MB and default <=8GB GPUs to Series S\"",
-          "author": "zeex64",
-          "at": "2026-12-05T01:33:00Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/c7b39e80e36299ae463693c4b7bf7784e1c9a7c7"
         }
       ],
       "pulls": [
@@ -26784,8 +26784,19 @@
           "state": "open",
           "draft": false,
           "author": "YamoriCou",
-          "at": "2026-12-05T06:27:30Z",
+          "at": "2026-12-05T06:36:51Z",
           "url": "https://github.com/ReTerryDavis/ReVIctory/pull/52"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "number": 84,
+          "title": "Copy the 64x64 two-channel water flow map back by default",
+          "state": "merged",
+          "draft": false,
+          "author": "Corscadden22",
+          "at": "2026-12-05T06:34:01Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/84"
         },
         {
           "projectId": "revictory",
@@ -26819,17 +26830,6 @@
           "author": "Geekmemz",
           "at": "2026-12-05T06:15:39Z",
           "url": "https://github.com/ReTerryDavis/ReVIctory/pull/85"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 84,
-          "title": "Copy the 64x64 two-channel water flow map back by default",
-          "state": "open",
-          "draft": false,
-          "author": "Corscadden22",
-          "at": "2026-12-05T06:15:39Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/84"
         },
         {
           "projectId": "revictory",
@@ -26966,6 +26966,17 @@
         {
           "projectId": "revictory",
           "repo": "ReTerryDavis/ReVIctory",
+          "number": 84,
+          "title": "Copy the 64x64 two-channel water flow map back by default",
+          "state": "open",
+          "draft": false,
+          "author": "Corscadden22",
+          "at": "2026-12-05T06:15:39Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/84"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
           "number": 81,
           "title": "scripts: add Windows build setup and launcher opener",
           "state": "closed",
@@ -26984,17 +26995,6 @@
           "author": "Nesyth",
           "at": "2026-12-05T00:35:50Z",
           "url": "https://github.com/ReTerryDavis/ReVIctory/pull/78"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 77,
-          "title": "gpu: scale the page budgets with the card's memory",
-          "state": "merged",
-          "draft": false,
-          "author": "SovietBearz0r",
-          "at": "2026-12-05T00:27:44Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/77"
         }
       ]
     },
@@ -28351,6 +28351,95 @@
   },
   "feed": [
     {
+      "projectId": "victory-lap",
+      "repo": "ReZOnGithub/VIctory-lap",
+      "sha": "b750196",
+      "message": "Frame generation: a frame's present goes by its upscaling's number, as Streamline keeps tags by frame",
+      "author": "ReZ",
+      "at": "2026-12-05T06:55:27Z",
+      "url": "https://github.com/ReZOnGithub/VIctory-lap/commit/b7501969b140b365bcba70c8a8a5cd7cbcffca2a"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 527,
+      "title": "gpu: spilling compute user data past 16 registers is gpu.spill_user_data, off by default",
+      "state": "merged",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-05T06:55:03Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/527"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "sha": "aebb27e",
+      "message": "gpu: spilling compute user data past 16 registers is gpu.spill_user_data, off by default (#527)",
+      "author": "Zortos",
+      "at": "2026-12-05T06:55:02Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/aebb27e4197397b53e4bbd229581b0b0b3622d6a"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 52,
+      "title": "RDNA 2: send the compare list in its own ExecuteCommandLists call (D3D12 ID 538, device removed)",
+      "state": "open",
+      "draft": false,
+      "author": "YamoriCou",
+      "at": "2026-12-05T06:36:51Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/52"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 525,
+      "title": "gpu: a fill reads only the bytes of the subresources it untiles",
+      "state": "merged",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-05T06:36:06Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/525"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "sha": "6bc7eca",
+      "message": "gpu: a fill reads only the bytes of the subresources it untiles (#525)",
+      "author": "Zortos",
+      "at": "2026-12-05T06:36:05Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/6bc7eca8bdc399b5464edbfaeb4084b417a2c27b"
+    },
+    {
+      "projectId": "victory-lap",
+      "repo": "ReZOnGithub/VIctory-lap",
+      "sha": "b6be31b",
+      "message": "High-entropy addresses back (DLSS fell to 6 fps without them); a full low range is asked for room once a second",
+      "author": "ReZ",
+      "at": "2026-12-05T06:34:42Z",
+      "url": "https://github.com/ReZOnGithub/VIctory-lap/commit/b6be31b3bf821decf7efe710f1bed1e3004fa591"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 84,
+      "title": "Copy the 64x64 two-channel water flow map back by default",
+      "state": "merged",
+      "draft": false,
+      "author": "Corscadden22",
+      "at": "2026-12-05T06:34:01Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/84"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "sha": "688d587",
+      "message": "Merge pull request #84 from Corscadden22/water-flow-copy-back",
+      "author": "ReTerryDavis",
+      "at": "2026-12-05T06:34:00Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/688d5879f2b2339f011b8ce55876e99983db8878"
+    },
+    {
       "projectId": "revictory",
       "repo": "ReTerryDavis/ReVIctory",
       "sha": "64f517d",
@@ -28367,28 +28456,6 @@
       "author": "portwatch-lab[bot]",
       "at": "2026-12-05T06:28:37Z",
       "url": "https://github.com/4lwayz/portwatch-vi/commit/6f2c832d5a16d060dfa36c7106cadd7ad54c95d8"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 52,
-      "title": "RDNA 2: send the compare list in its own ExecuteCommandLists call (D3D12 ID 538, device removed)",
-      "state": "open",
-      "draft": false,
-      "author": "YamoriCou",
-      "at": "2026-12-05T06:27:30Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/52"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 525,
-      "title": "gpu: a fill reads only the bytes of the subresources it untiles",
-      "state": "open",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-05T06:20:39Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/525"
     },
     {
       "projectId": "zortos",
@@ -28442,17 +28509,6 @@
       "author": "Geekmemz",
       "at": "2026-12-05T06:15:39Z",
       "url": "https://github.com/ReTerryDavis/ReVIctory/pull/85"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 84,
-      "title": "Copy the 64x64 two-channel water flow map back by default",
-      "state": "open",
-      "draft": false,
-      "author": "Corscadden22",
-      "at": "2026-12-05T06:15:39Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/84"
     },
     {
       "projectId": "revictory",
@@ -28835,6 +28891,15 @@
       "author": "Zortos",
       "at": "2026-12-05T04:30:58Z",
       "url": "https://github.com/zortos293/XSEmu/commit/c8eec742562aab51d3fe919f3b9a259108d0b246"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "sha": "001123e",
+      "message": "Copy the 64x64 two-channel water flow map back by default",
+      "author": "Claude",
+      "at": "2026-12-05T04:30:50Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/001123e348f0c784cd4f296c5b9e10a5cb50613c"
     },
     {
       "projectId": "victory-lap",
@@ -30732,79 +30797,46 @@
       "author": "whiwhi",
       "at": "2026-12-04T20:16:20Z",
       "url": "https://github.com/ExCorvus/whibwhi-own/commit/89fd71fab9ddb1cf889fcb195540ac494c0b0117"
-    },
-    {
-      "projectId": "vesper",
-      "repo": "monte-alt/vesper",
-      "sha": "0886774",
-      "message": "docs(v0.9.3): align FSR 4.1 scope, separate bug fixes, and scrub dashes",
-      "author": "monte-alt",
-      "at": "2026-12-04T19:55:53Z",
-      "url": "https://github.com/monte-alt/vesper/commit/088677430652670d4633a808886cd0862c8ee0f1"
-    },
-    {
-      "projectId": "vesper",
-      "repo": "monte-alt/vesper",
-      "sha": "03cbcab",
-      "message": "release(v0.9.3): bump to 0.9.3, update benchmarks/docs/SVGs and issue templates",
-      "author": "monte-alt",
-      "at": "2026-12-04T19:45:08Z",
-      "url": "https://github.com/monte-alt/vesper/commit/03cbcab9e42356821b189f44e4120917e5c0fcb7"
-    },
-    {
-      "projectId": "upstream",
-      "repo": "4lwayz/portwatch-vi",
-      "sha": "b438ca7",
-      "message": "lab: scores 2026-12-04 19:44 UTC",
-      "author": "portwatch-lab[bot]",
-      "at": "2026-12-04T19:44:15Z",
-      "url": "https://github.com/4lwayz/portwatch-vi/commit/b438ca755dbebb2e34565aa4c0d1bcc20dd8792c"
-    },
-    {
-      "projectId": "whibwhi-own",
-      "repo": "ExCorvus/whibwhi-own",
-      "sha": "4b09687",
-      "message": "2026-12-04 20:32 - three more roads of the cut given their DX12 form: render-target and depth handles in Windows' own heaps, the root signature's two console bits left out as on th",
-      "author": "whiwhi",
-      "at": "2026-12-04T19:27:50Z",
-      "url": "https://github.com/ExCorvus/whibwhi-own/commit/4b096878d5cd89804529721d59dc4c9ef4ae5744"
-    },
-    {
-      "projectId": "upstream",
-      "repo": "4lwayz/portwatch-vi",
-      "sha": "f5f7cf6",
-      "message": "scout: update 2026-12-04 19:25 UTC",
-      "author": "portwatch-scout[bot]",
-      "at": "2026-12-04T19:25:32Z",
-      "url": "https://github.com/4lwayz/portwatch-vi/commit/f5f7cf69e2f608130a2b52ec068108d77af44baa"
-    },
-    {
-      "projectId": "victory-4gb",
-      "repo": "Dathinel/victory-4gb",
-      "number": 65,
-      "title": "Renderer port 6: VICTORY_PORT_GUARD (guards' lock shared, per-block claims)",
-      "state": "merged",
-      "draft": false,
-      "author": "Dathinel",
-      "at": "2026-12-04T19:11:03Z",
-      "url": "https://github.com/Dathinel/victory-4gb/pull/65"
-    },
-    {
-      "projectId": "whibwhi-own",
-      "repo": "ExCorvus/whibwhi-own",
-      "sha": "c4131f0",
-      "message": "2026-12-04 20:15 - device slot 127's screen surface made by the PC driver and named by the program's block: its DX12 road instead of the Vulkan one",
-      "author": "whiwhi",
-      "at": "2026-12-04T19:09:53Z",
-      "url": "https://github.com/ExCorvus/whibwhi-own/commit/c4131f04a51077a43e31ed3e446e0f8ac1ccfceb"
     }
   ],
   "discovered": [
     {
+      "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
+      "description": "Project Leonida GTA VI Port: Static Recompilation Brings Vice City to PC",
+      "stars": 166,
+      "pushedAt": "2026-12-05T06:56:21Z",
+      "language": "HTML",
+      "url": "https://github.com/aashiqkhan9568-ctrl/project-leonida-gta-vi-port"
+    },
+    {
+      "repo": "ProtectorProvide71/gta-6-pc-port",
+      "description": "GTA 6 PC Port Cheat, GTA 6 PC Port Trainer, Cheat, Trainer, Cheat Menu, GTA 6 PC Port, gta 6 pc port, GTA 6 PC Port Windows, GTA 6 PC Port x64, GTA 6 PC Port 2026, GTA 6 PC Port Portable, GTA 6, GTA6,",
+      "stars": 62,
+      "pushedAt": "2026-12-05T06:52:30Z",
+      "language": "C++",
+      "url": "https://github.com/ProtectorProvide71/gta-6-pc-port"
+    },
+    {
+      "repo": "JoseArranzSanchez/GTA6_PCPORT_INFO",
+      "description": "Research notes on the GTA VI Xbox → PC compatibility problem. No game files, no keys, no circumvention",
+      "stars": 4,
+      "pushedAt": "2026-12-05T06:50:32Z",
+      "language": "HTML",
+      "url": "https://github.com/JoseArranzSanchez/GTA6_PCPORT_INFO"
+    },
+    {
+      "repo": "Dividezurvision38/GTA-VI-Victory-Nvidia-AMD-Recompile",
+      "description": "VIctory is an experimental, open-source compatibility layer written in Rust that enables the Xbox Series X|S version of Grand Theft Auto VI to run on Windows PCs.",
+      "stars": 0,
+      "pushedAt": "2026-12-05T06:44:25Z",
+      "language": null,
+      "url": "https://github.com/Dividezurvision38/GTA-VI-Victory-Nvidia-AMD-Recompile"
+    },
+    {
       "repo": "NotHGM/save-garage",
       "description": "Free, open-source save editor for GTA VI story mode: PS5 saves through the console's own Data Transfer, no jailbreak, and experimental support for Xbox, VIctory and Whiplash saves. In your browser or ",
       "stars": 105,
-      "pushedAt": "2026-12-05T06:29:27Z",
+      "pushedAt": "2026-12-05T06:30:58Z",
       "language": "Python",
       "url": "https://github.com/NotHGM/save-garage"
     },
@@ -30819,23 +30851,15 @@
     {
       "repo": "naziraseraezra/Gta6-port",
       "description": "Fork of KytyPS5 focused on running GTA 6 on PC. Persistent shader cache, async compilation, lean Vulkan 1.3 renderer and frame pacing deliver sustained 147+ FPS on high-end hardware. Windows 10/11, SS",
-      "stars": 182,
+      "stars": 318,
       "pushedAt": "2026-12-05T06:07:59Z",
       "language": null,
       "url": "https://github.com/naziraseraezra/Gta6-port"
     },
     {
-      "repo": "ProtectorProvide71/gta-6-pc-port",
-      "description": "GTA 6 PC Port Cheat, GTA 6 PC Port Trainer, Cheat, Trainer, Cheat Menu, GTA 6 PC Port, gta 6 pc port, GTA 6 PC Port Windows, GTA 6 PC Port x64, GTA 6 PC Port 2026, GTA 6 PC Port Portable, GTA 6, GTA6,",
-      "stars": 62,
-      "pushedAt": "2026-12-05T05:49:28Z",
-      "language": "C++",
-      "url": "https://github.com/ProtectorProvide71/gta-6-pc-port"
-    },
-    {
       "repo": "tshadofr/Leila",
       "description": "GTA 6 on PC with one click. All the public port work merged with my own, in one launcher.",
-      "stars": 649,
+      "stars": 655,
       "pushedAt": "2026-12-05T05:18:37Z",
       "language": "Rust",
       "url": "https://github.com/tshadofr/Leila"
@@ -30855,22 +30879,6 @@
       "pushedAt": "2026-12-05T03:16:02Z",
       "language": "Rust",
       "url": "https://github.com/luannzin/port-gellhorn"
-    },
-    {
-      "repo": "JoseArranzSanchez/GTA6_PCPORT_INFO",
-      "description": "Research notes on the GTA VI Xbox → PC compatibility problem. No game files, no keys, no circumvention",
-      "stars": 4,
-      "pushedAt": "2026-12-04T23:41:41Z",
-      "language": "HTML",
-      "url": "https://github.com/JoseArranzSanchez/GTA6_PCPORT_INFO"
-    },
-    {
-      "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
-      "description": "Project Leonida GTA VI Port: Static Recompilation Brings Vice City to PC",
-      "stars": 166,
-      "pushedAt": "2026-12-04T23:41:37Z",
-      "language": "HTML",
-      "url": "https://github.com/aashiqkhan9568-ctrl/project-leonida-gta-vi-port"
     },
     {
       "repo": "leonidaforge/leonida-forge",
@@ -31111,14 +31119,6 @@
       "pushedAt": "2026-12-02T13:42:25Z",
       "language": null,
       "url": "https://github.com/RoninJournal/GTA6"
-    },
-    {
-      "repo": "Spiritplucherish/GTA-6",
-      "description": "GTA 6 Vice City PC Port investigates Windows desktop porting, including rendering, performance, input and runtime topics.",
-      "stars": 67,
-      "pushedAt": "2026-12-02T13:42:24Z",
-      "language": null,
-      "url": "https://github.com/Spiritplucherish/GTA-6"
     }
   ]
 }
