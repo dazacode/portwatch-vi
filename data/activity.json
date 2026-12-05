@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T08:00:19.483Z",
+  "updated": "2026-12-05T08:30:23.800Z",
   "projects": {
     "victory-gta6": {
       "openPrs": 20,
@@ -20962,6 +20962,15 @@
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
+          "sha": "bd330e4",
+          "message": "shader: branch conditions go through WaveReadLaneFirst, so the host's compiler sees they're uniform (#529)",
+          "author": "Zortos",
+          "at": "2026-12-05T08:15:03Z",
+          "url": "https://github.com/zortos293/XSEmu/commit/bd330e4955d6b3cd00df443a00d2c09675bbe26d"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
           "sha": "aebb27e",
           "message": "gpu: spilling compute user data past 16 registers is gpu.spill_user_data, off by default (#527)",
           "author": "Zortos",
@@ -21084,18 +21093,20 @@
           "author": "Zortos",
           "at": "2026-12-05T03:03:59Z",
           "url": "https://github.com/zortos293/XSEmu/commit/564a5f007f2e4cd44d649925b6f6261fb264b5dd"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "sha": "357313a",
-          "message": "shader: 32-bit integer adds and subtractions with clamp saturate (#513)",
-          "author": "Zortos",
-          "at": "2026-12-05T02:59:54Z",
-          "url": "https://github.com/zortos293/XSEmu/commit/357313aa56675d29735bbcab14cc713f34f60c81"
         }
       ],
       "pulls": [
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 529,
+          "title": "shader: branch conditions go through WaveReadLaneFirst, so the host's compiler sees they're uniform",
+          "state": "merged",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-05T08:15:04Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/529"
+        },
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
@@ -21304,17 +21315,6 @@
           "author": "zortos293",
           "at": "2026-12-05T03:27:03Z",
           "url": "https://github.com/zortos293/XSEmu/pull/518"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 514,
-          "title": "shader: samples with a level clamp (_cl) pass the clamp to the host's sample",
-          "state": "merged",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-05T03:18:56Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/514"
         }
       ]
     },
@@ -22749,6 +22749,15 @@
         {
           "projectId": "victory-lap",
           "repo": "ReZOnGithub/VIctory-lap",
+          "sha": "1dffb1f",
+          "message": "The tree builds without the diagnostics feature again",
+          "author": "ReZ",
+          "at": "2026-12-05T08:30:22Z",
+          "url": "https://github.com/ReZOnGithub/VIctory-lap/commit/1dffb1f097f3c037c411c5cfd7e40f807bad7028"
+        },
+        {
+          "projectId": "victory-lap",
+          "repo": "ReZOnGithub/VIctory-lap",
           "sha": "b750196",
           "message": "Frame generation: a frame's present goes by its upscaling's number, as Streamline keeps tags by frame",
           "author": "ReZ",
@@ -22871,15 +22880,6 @@
           "author": "ReZ",
           "at": "2026-12-04T06:01:30Z",
           "url": "https://github.com/ReZOnGithub/VIctory-lap/commit/0e2a6dd9503aec9b46ae4cca19dcce89c21d559a"
-        },
-        {
-          "projectId": "victory-lap",
-          "repo": "ReZOnGithub/VIctory-lap",
-          "sha": "66f6262",
-          "message": "A scripted run goes by its script alone, whatever a connected pad holds",
-          "author": "ReZ",
-          "at": "2026-12-04T05:00:15Z",
-          "url": "https://github.com/ReZOnGithub/VIctory-lap/commit/66f6262926b784189165987abde4e6136fcefa64"
         }
       ],
       "pulls": []
@@ -26823,6 +26823,28 @@
         {
           "projectId": "revictory",
           "repo": "ReTerryDavis/ReVIctory",
+          "number": 52,
+          "title": "RDNA 2: send the compare list in its own ExecuteCommandLists call (D3D12 ID 538, device removed)",
+          "state": "open",
+          "draft": false,
+          "author": "YamoriCou",
+          "at": "2026-12-05T08:24:26Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/52"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "number": 88,
+          "title": "Allow two local content unlock IDs for Ultimate Edition and Retro Pack content.",
+          "state": "open",
+          "draft": false,
+          "author": "Solz1i",
+          "at": "2026-12-05T08:24:06Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/88"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
           "number": 41,
           "title": "Vehicles with black bodywork or missing panels: root views read across a 4 MiB line (from VIda)",
           "state": "merged",
@@ -26852,17 +26874,6 @@
           "author": "staticman256",
           "at": "2026-12-05T07:31:35Z",
           "url": "https://github.com/ReTerryDavis/ReVIctory/pull/42"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 52,
-          "title": "RDNA 2: send the compare list in its own ExecuteCommandLists call (D3D12 ID 538, device removed)",
-          "state": "open",
-          "draft": false,
-          "author": "YamoriCou",
-          "at": "2026-12-05T07:17:40Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/52"
         },
         {
           "projectId": "revictory",
@@ -27028,17 +27039,6 @@
           "author": "GiovanniFadanelli",
           "at": "2026-12-05T06:15:39Z",
           "url": "https://github.com/ReTerryDavis/ReVIctory/pull/49"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 40,
-          "title": "i18n: add language packs to the launcher and in-game menus",
-          "state": "open",
-          "draft": false,
-          "author": "HuemengHm",
-          "at": "2026-12-05T06:15:39Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/40"
         }
       ]
     },
@@ -28395,15 +28395,55 @@
   },
   "feed": [
     {
+      "projectId": "victory-lap",
+      "repo": "ReZOnGithub/VIctory-lap",
+      "sha": "1dffb1f",
+      "message": "The tree builds without the diagnostics feature again",
+      "author": "ReZ",
+      "at": "2026-12-05T08:30:22Z",
+      "url": "https://github.com/ReZOnGithub/VIctory-lap/commit/1dffb1f097f3c037c411c5cfd7e40f807bad7028"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 52,
+      "title": "RDNA 2: send the compare list in its own ExecuteCommandLists call (D3D12 ID 538, device removed)",
+      "state": "open",
+      "draft": false,
+      "author": "YamoriCou",
+      "at": "2026-12-05T08:24:26Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/52"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 88,
+      "title": "Allow two local content unlock IDs for Ultimate Edition and Retro Pack content.",
+      "state": "open",
+      "draft": false,
+      "author": "Solz1i",
+      "at": "2026-12-05T08:24:06Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/88"
+    },
+    {
       "projectId": "zortos",
       "repo": "zortos293/XSEmu",
       "number": 529,
       "title": "shader: branch conditions go through WaveReadLaneFirst, so the host's compiler sees they're uniform",
-      "state": "open",
+      "state": "merged",
       "draft": false,
       "author": "zortos293",
-      "at": "2026-12-05T08:00:27Z",
+      "at": "2026-12-05T08:15:04Z",
       "url": "https://github.com/zortos293/XSEmu/pull/529"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "sha": "bd330e4",
+      "message": "shader: branch conditions go through WaveReadLaneFirst, so the host's compiler sees they're uniform (#529)",
+      "author": "Zortos",
+      "at": "2026-12-05T08:15:03Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/bd330e4955d6b3cd00df443a00d2c09675bbe26d"
     },
     {
       "projectId": "vesper",
@@ -28519,17 +28559,6 @@
       "author": "portwatch-scout[bot]",
       "at": "2026-12-05T07:31:30Z",
       "url": "https://github.com/4lwayz/portwatch-vi/commit/feae487cf581300f37e8954e7f50f090b5a0df04"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 52,
-      "title": "RDNA 2: send the compare list in its own ExecuteCommandLists call (D3D12 ID 538, device removed)",
-      "state": "open",
-      "draft": false,
-      "author": "YamoriCou",
-      "at": "2026-12-05T07:17:40Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/52"
     },
     {
       "projectId": "revictory",
@@ -30820,45 +30849,40 @@
       "author": "zeex64",
       "at": "2026-12-04T21:28:04Z",
       "url": "https://github.com/ReTerryDavis/ReVIctory/commit/d8de428d0b5a848739ad397c4df2cc004c0b8387"
-    },
-    {
-      "projectId": "victory-4gb",
-      "repo": "Dathinel/victory-4gb",
-      "number": 66,
-      "title": "play-4gb: enable PORT_GUARD and leave 1 GiB for render targets",
-      "state": "merged",
-      "draft": false,
-      "author": "Dathinel",
-      "at": "2026-12-04T21:27:39Z",
-      "url": "https://github.com/Dathinel/victory-4gb/pull/66"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "sha": "cd70008",
-      "message": "Merge pull request #41 from staticman256/car-bodywork",
-      "author": "ReTerryDavis",
-      "at": "2026-12-04T21:26:46Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/cd700088d37f41bae00a944276448d6690c140a8"
-    },
-    {
-      "projectId": "slaktarnvi",
-      "repo": "Slaktarn700/SlaktarnVI",
-      "sha": "44866ce",
-      "message": "Add a desktop shortcut for the manual installation of SlaktarnVI",
-      "author": "BottyIvan",
-      "at": "2026-12-04T21:25:11Z",
-      "url": "https://github.com/Slaktarn700/SlaktarnVI/commit/44866ce663d3028f1a10649bd72b07f878b57db5"
     }
   ],
   "discovered": [
     {
+      "repo": "fixafail/Legend",
+      "description": "Fidelity C++20 Xbox Series X compatibility layer & RDNA2-to-DXIL shader recompiler running GTA VI (game_scarlett_master.exe) natively on Windows/D3D12 (Agility SDK 1.614.1, SM 6.6). Includes xmem, Dir",
+      "stars": 3,
+      "pushedAt": "2026-12-05T08:22:26Z",
+      "language": "C++",
+      "url": "https://github.com/fixafail/Legend"
+    },
+    {
+      "repo": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
+      "description": "Curated list of open-source GTA VI (GTA 6) reverse engineering tools, RAGE 9 / RPF9 archive explorers, TTPF texture & ADAT/AWC audio decoders, format docs, and Xbox Series / PS5 translation layers.",
+      "stars": 1054,
+      "pushedAt": "2026-12-05T08:16:35Z",
+      "language": "HTML",
+      "url": "https://github.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering"
+    },
+    {
       "repo": "Guernica4u/GTA6-PC-Port-Archive",
       "description": "An archive of information about the Greater Toronto Area ",
       "stars": 91,
-      "pushedAt": "2026-12-05T07:10:41Z",
+      "pushedAt": "2026-12-05T08:11:17Z",
       "language": "Rust",
       "url": "https://github.com/Guernica4u/GTA6-PC-Port-Archive"
+    },
+    {
+      "repo": "ProtectorProvide71/gta-6-pc-port",
+      "description": "GTA 6 PC Port Cheat, GTA 6 PC Port Trainer, Cheat, Trainer, Cheat Menu, GTA 6 PC Port, gta 6 pc port, GTA 6 PC Port Windows, GTA 6 PC Port x64, GTA 6 PC Port 2026, GTA 6 PC Port Portable, GTA 6, GTA6,",
+      "stars": 62,
+      "pushedAt": "2026-12-05T08:10:07Z",
+      "language": "C++",
+      "url": "https://github.com/ProtectorProvide71/gta-6-pc-port"
     },
     {
       "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
@@ -30867,14 +30891,6 @@
       "pushedAt": "2026-12-05T06:56:21Z",
       "language": "HTML",
       "url": "https://github.com/aashiqkhan9568-ctrl/project-leonida-gta-vi-port"
-    },
-    {
-      "repo": "ProtectorProvide71/gta-6-pc-port",
-      "description": "GTA 6 PC Port Cheat, GTA 6 PC Port Trainer, Cheat, Trainer, Cheat Menu, GTA 6 PC Port, gta 6 pc port, GTA 6 PC Port Windows, GTA 6 PC Port x64, GTA 6 PC Port 2026, GTA 6 PC Port Portable, GTA 6, GTA6,",
-      "stars": 62,
-      "pushedAt": "2026-12-05T06:52:30Z",
-      "language": "C++",
-      "url": "https://github.com/ProtectorProvide71/gta-6-pc-port"
     },
     {
       "repo": "JoseArranzSanchez/GTA6_PCPORT_INFO",
@@ -30895,7 +30911,7 @@
     {
       "repo": "NotHGM/save-garage",
       "description": "Free, open-source save editor for GTA VI story mode: PS5 saves through the console's own Data Transfer, no jailbreak, and experimental support for Xbox, VIctory and Whiplash saves. In your browser or ",
-      "stars": 105,
+      "stars": 106,
       "pushedAt": "2026-12-05T06:30:58Z",
       "language": "Python",
       "url": "https://github.com/NotHGM/save-garage"
@@ -30911,7 +30927,7 @@
     {
       "repo": "tshadofr/Leila",
       "description": "GTA 6 on PC with one click. All the public port work merged with my own, in one launcher.",
-      "stars": 668,
+      "stars": 676,
       "pushedAt": "2026-12-05T05:18:37Z",
       "language": "Rust",
       "url": "https://github.com/tshadofr/Leila"
@@ -31069,14 +31085,6 @@
       "url": "https://github.com/NotHGM/gta6-hash-database"
     },
     {
-      "repo": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
-      "description": "Curated list of open-source GTA VI (GTA 6) reverse engineering tools, RAGE 9 / RPF9 archive explorers, TTPF texture & ADAT/AWC audio decoders, format docs, and Xbox Series / PS5 translation layers.",
-      "stars": 1054,
-      "pushedAt": "2026-12-04T01:16:27Z",
-      "language": "HTML",
-      "url": "https://github.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering"
-    },
-    {
       "repo": "SailmakerSave/portwatch-vi-toolkit",
       "description": "Community fork of portwatch-vi — daily tracking of GTA VI PC recompilation and emulation efforts, shipped as a portable desktop tracker with offline cache and release notifications.",
       "stars": 207,
@@ -31163,14 +31171,6 @@
       "pushedAt": "2026-12-02T13:42:51Z",
       "language": null,
       "url": "https://github.com/ViceContract62/GTA6-PC"
-    },
-    {
-      "repo": "RoninJournal/GTA6",
-      "description": "GTA 6 Vice City PC Port explores Windows porting concepts, graphics, performance, input and runtime compatibility for GTA VI.",
-      "stars": 67,
-      "pushedAt": "2026-12-02T13:42:25Z",
-      "language": null,
-      "url": "https://github.com/RoninJournal/GTA6"
     }
   ]
 }
