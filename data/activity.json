@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T14:30:21.783Z",
+  "updated": "2026-12-05T15:00:20.759Z",
   "projects": {
     "victory-gta6": {
       "openPrs": 20,
@@ -4951,6 +4951,33 @@
         {
           "projectId": "xbgtasix",
           "repo": "ljm-233/Xbgtasix",
+          "sha": "e4dda20",
+          "message": "feat(logs): 时间戳改为可选（XBGTASIX_LOG_TS=1），并补文档",
+          "author": "ljm-233",
+          "at": "2026-12-05T14:56:08Z",
+          "url": "https://github.com/ljm-233/Xbgtasix/commit/e4dda209e3cf4887bf6d7cdb30f66bb55680e5e9"
+        },
+        {
+          "projectId": "xbgtasix",
+          "repo": "ljm-233/Xbgtasix",
+          "sha": "dcb4451",
+          "message": "fix(logs): 找到\"看不到颜色\"的真根因——GUI 子系统进程根本拿不到 stderr",
+          "author": "ljm-233",
+          "at": "2026-12-05T14:51:10Z",
+          "url": "https://github.com/ljm-233/Xbgtasix/commit/dcb4451f4f4b52760825aab9112a3937c6814058"
+        },
+        {
+          "projectId": "xbgtasix",
+          "repo": "ljm-233/Xbgtasix",
+          "sha": "df2675b",
+          "message": "fix(logs): 着色改成\"终端默认开\"，不再被环境里的 NO_COLOR 静默关掉",
+          "author": "ljm-233",
+          "at": "2026-12-05T14:33:37Z",
+          "url": "https://github.com/ljm-233/Xbgtasix/commit/df2675bacb3f969c89c623db88f06bdcf0ee7d5b"
+        },
+        {
+          "projectId": "xbgtasix",
+          "repo": "ljm-233/Xbgtasix",
           "sha": "cab1d89",
           "message": "feat(logs): 加 CLICOLOR_FORCE=1 强制上色，覆盖环境里的 NO_COLOR",
           "author": "ljm-233",
@@ -5055,33 +5082,6 @@
           "author": "ljm-233",
           "at": "2026-12-05T12:13:28Z",
           "url": "https://github.com/ljm-233/Xbgtasix/commit/7fe17e00afe50ec9b94ec7c1ca9f9a39d8aa0165"
-        },
-        {
-          "projectId": "xbgtasix",
-          "repo": "ljm-233/Xbgtasix",
-          "sha": "6d0d908",
-          "message": "tools: 新增 run_isolated.sh —— 原包只读挂载 + 校验和，跑真游戏不写坏 209 GB 包",
-          "author": "ljm-233",
-          "at": "2026-12-05T11:59:06Z",
-          "url": "https://github.com/ljm-233/Xbgtasix/commit/6d0d908d7319a0117706a916c8061f365495ae73"
-        },
-        {
-          "projectId": "xbgtasix",
-          "repo": "ljm-233/Xbgtasix",
-          "sha": "20895d9",
-          "message": "ci: 新增音频 Opus 回归 job 与汇总门槛；修掉 linux-cross 的 Windows 残留路径",
-          "author": "ljm-233",
-          "at": "2026-12-05T11:52:31Z",
-          "url": "https://github.com/ljm-233/Xbgtasix/commit/20895d972e41e55f93ce2c41db9bca4dd0fec634"
-        },
-        {
-          "projectId": "xbgtasix",
-          "repo": "ljm-233/Xbgtasix",
-          "sha": "42aa0f2",
-          "message": "tools: 把音频链路的构建与验证脚本化（t54 不再只能手工跑）",
-          "author": "ljm-233",
-          "at": "2026-12-05T11:52:20Z",
-          "url": "https://github.com/ljm-233/Xbgtasix/commit/42aa0f2dd6b3b5bd624e862024a26e4342173740"
         }
       ],
       "pulls": []
@@ -7957,6 +7957,15 @@
         {
           "projectId": "upstream",
           "repo": "4lwayz/portwatch-vi",
+          "sha": "249f8c7",
+          "message": "lab: scores 2026-12-05 14:52 UTC",
+          "author": "portwatch-lab[bot]",
+          "at": "2026-12-05T14:52:38Z",
+          "url": "https://github.com/4lwayz/portwatch-vi/commit/249f8c79fb92dcde17e1c768450646dbdc0458cb"
+        },
+        {
+          "projectId": "upstream",
+          "repo": "4lwayz/portwatch-vi",
           "sha": "6a58c7b",
           "message": "deals: prices 2026-12-05 14:11 UTC (from the PC)",
           "author": "zygim",
@@ -8079,15 +8088,6 @@
           "author": "portwatch-scout[bot]",
           "at": "2026-12-05T04:22:02Z",
           "url": "https://github.com/4lwayz/portwatch-vi/commit/9946803fd27e01afef10c237bc59c9dcfcaa921a"
-        },
-        {
-          "projectId": "upstream",
-          "repo": "4lwayz/portwatch-vi",
-          "sha": "de4b90f",
-          "message": "lab: scores 2026-12-05 04:09 UTC",
-          "author": "portwatch-lab[bot]",
-          "at": "2026-12-05T04:09:29Z",
-          "url": "https://github.com/4lwayz/portwatch-vi/commit/de4b90ff85be446695740e15e9717e26b1058cd0"
         }
       ],
       "pulls": [
@@ -20973,6 +20973,24 @@
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
+          "sha": "d414b32",
+          "message": "telemetry: the verdict judges the frame path, names what holds a slow frame, and lists the background apart; F3 says the compile gate's state (#548)",
+          "author": "Zortos",
+          "at": "2026-12-05T14:51:54Z",
+          "url": "https://github.com/zortos293/XSEmu/commit/d414b325f123e675776e5bebcc48d13e56af4c14"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "sha": "2475365",
+          "message": "telemetry: the host pass runs on its own thread, splits host memory by protection, and takes no heap lock (#547)",
+          "author": "Zortos",
+          "at": "2026-12-05T14:39:07Z",
+          "url": "https://github.com/zortos293/XSEmu/commit/24753650d684fdb40bedb5a49c7b1842218b39c9"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
           "sha": "9d98aaa",
           "message": "gpu: skip the acceleration-structure builder's compute with ray tracing off; spill user data by default (#546)",
           "author": "Zortos",
@@ -21086,27 +21104,97 @@
           "author": "Zortos",
           "at": "2026-12-05T08:54:05Z",
           "url": "https://github.com/zortos293/XSEmu/commit/8e82dc6cb5591a04796110dc34f8c1d38650edee"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "sha": "bd330e4",
-          "message": "shader: branch conditions go through WaveReadLaneFirst, so the host's compiler sees they're uniform (#529)",
-          "author": "Zortos",
-          "at": "2026-12-05T08:15:03Z",
-          "url": "https://github.com/zortos293/XSEmu/commit/bd330e4955d6b3cd00df443a00d2c09675bbe26d"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "sha": "aebb27e",
-          "message": "gpu: spilling compute user data past 16 registers is gpu.spill_user_data, off by default (#527)",
-          "author": "Zortos",
-          "at": "2026-12-05T06:55:02Z",
-          "url": "https://github.com/zortos293/XSEmu/commit/aebb27e4197397b53e4bbd229581b0b0b3622d6a"
         }
       ],
       "pulls": [
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 551,
+          "title": "shader: narrow f16 results with one fp32 add, and widen them with legacyF16ToF32",
+          "state": "open",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-05T15:00:49Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/551"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 552,
+          "title": "shader: count each lowering's instructions after the cleanup, and a census of how descriptors are reached",
+          "state": "open",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-05T14:55:33Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/552"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 549,
+          "title": "Runners: larp 2026.12.05.3 is its author's release package, launched as its release does",
+          "state": "open",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-05T14:52:37Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/549"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 548,
+          "title": "telemetry: the verdict judges the frame path, names what holds a slow frame, and lists the background apart; F3 says the compile gate's state",
+          "state": "merged",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-05T14:51:55Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/548"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 542,
+          "title": "shader: write vector registers without the EXEC select where EXEC is provably whole",
+          "state": "open",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-05T14:50:35Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/542"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 535,
+          "title": "Core: run a compute pipeline the host refuses whole in parts (gpu.split_programs)",
+          "state": "open",
+          "draft": true,
+          "author": "zortos293",
+          "at": "2026-12-05T14:49:14Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/535"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 550,
+          "title": "launcher: Warm-up names the installed runner version, not the catalog pin",
+          "state": "open",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-05T14:39:28Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/550"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 547,
+          "title": "telemetry: the host pass runs on its own thread, splits host memory by protection, and takes no heap lock",
+          "state": "merged",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-05T14:39:07Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/547"
+        },
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
@@ -21143,17 +21231,6 @@
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
-          "number": 535,
-          "title": "Core: run a compute pipeline the host refuses whole in parts (gpu.split_programs)",
-          "state": "open",
-          "draft": true,
-          "author": "zortos293",
-          "at": "2026-12-05T14:03:21Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/535"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
           "number": 489,
           "title": "Saves: import the title's storage part into Victory runners",
           "state": "open",
@@ -21172,17 +21249,6 @@
           "author": "zortos293",
           "at": "2026-12-05T13:42:13Z",
           "url": "https://github.com/zortos293/XSEmu/pull/544"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 542,
-          "title": "shader: write vector registers without the EXEC select where EXEC is provably whole",
-          "state": "open",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-05T13:41:12Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/542"
         },
         {
           "projectId": "zortos",
@@ -21260,72 +21326,6 @@
           "author": "zortos293",
           "at": "2026-12-05T12:35:07Z",
           "url": "https://github.com/zortos293/XSEmu/pull/539"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 538,
-          "title": "kernel: the commit-on-use fault handler takes no mapping lock; a fault waits only for a change over its address",
-          "state": "merged",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-05T12:33:59Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/538"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 534,
-          "title": "Core: cut a compute program into parts that hand registers and LDS on through a scratch UAV",
-          "state": "open",
-          "draft": true,
-          "author": "zortos293",
-          "at": "2026-12-05T12:19:16Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/534"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 539,
-          "title": "probe: forced cuts of any-32-13 on WARP (scratch, will be closed)",
-          "state": "open",
-          "draft": true,
-          "author": "zortos293",
-          "at": "2026-12-05T12:12:20Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/539"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 538,
-          "title": "kernel: the commit-on-use fault handler takes no mapping lock; a fault waits only for a change over its address",
-          "state": "open",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-05T12:00:12Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/538"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 537,
-          "title": "Runners: add larp, a release package hosted with its source on XSEmu's R2",
-          "state": "merged",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-05T11:53:38Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/537"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 536,
-          "title": "gpu: a buffer placed on title memory gets a host buffer of its own only when a command needs one",
-          "state": "merged",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-05T11:41:06Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/536"
         }
       ]
     },
@@ -22901,6 +22901,15 @@
         {
           "projectId": "slaktarnvi",
           "repo": "Slaktarn700/SlaktarnVI",
+          "sha": "a6798ed",
+          "message": "Neutral grey instead of green or black for textures not made yet; rivers no longer drag the player",
+          "author": "Slaktarn700",
+          "at": "2026-12-05T14:45:17Z",
+          "url": "https://github.com/Slaktarn700/SlaktarnVI/commit/a6798edc07ea46799c8046e78574aac95ed73e0e"
+        },
+        {
+          "projectId": "slaktarnvi",
+          "repo": "Slaktarn700/SlaktarnVI",
           "sha": "24b1766",
           "message": "Launcher: no Skip the intro; it cut the game's video (green TVs) and pressed Enter through the menus by itself",
           "author": "Slaktarn700",
@@ -23023,15 +23032,6 @@
           "author": "Slaktarn700",
           "at": "2026-12-02T15:58:02Z",
           "url": "https://github.com/Slaktarn700/SlaktarnVI/commit/cd951c7b0ce98dc8819f9c0e0569093f7dcdced6"
-        },
-        {
-          "projectId": "slaktarnvi",
-          "repo": "Slaktarn700/SlaktarnVI",
-          "sha": "425e870",
-          "message": "README banner: flat, no gradient",
-          "author": "Slaktarn700",
-          "at": "2026-12-02T15:43:56Z",
-          "url": "https://github.com/Slaktarn700/SlaktarnVI/commit/425e8703e50a092b2f0e9957e5a81a58cc206fd4"
         }
       ],
       "pulls": [
@@ -24771,6 +24771,15 @@
         {
           "projectId": "victory-bygone",
           "repo": "Xbygone/victory-bygone",
+          "sha": "f91c2d5",
+          "message": "perf: add surgical Rust recomp (victory-recomp), BMI2 BC7 decoder, TextureQueue due cursor, and lane core options",
+          "author": "Nihat Azak",
+          "at": "2026-12-05T14:42:40Z",
+          "url": "https://github.com/Xbygone/victory-bygone/commit/f91c2d5bf0e427161c438fb75b10635024d23ad9"
+        },
+        {
+          "projectId": "victory-bygone",
+          "repo": "Xbygone/victory-bygone",
           "sha": "54a87e1",
           "message": "docs: update README for bygone-v21.2 (HDR10, Alt+Enter DWM rebind, cursor hide, green CI)",
           "author": "Nihat Azak",
@@ -24893,15 +24902,6 @@
           "author": "Nihat Azak",
           "at": "2026-12-04T10:45:56Z",
           "url": "https://github.com/Xbygone/victory-bygone/commit/ec0b7bfb103a921e158cd0898afd2ca6fd14a3dd"
-        },
-        {
-          "projectId": "victory-bygone",
-          "repo": "Xbygone/victory-bygone",
-          "sha": "b73d73a",
-          "message": "feat(bygone-v18): Pure Native 1080p (1:1), Hardware DXR 1.1 + RDNA4 Wave32, zero FSR/FG, 16GB RAM tuning",
-          "author": "Nihat Azak",
-          "at": "2026-12-03T04:38:26Z",
-          "url": "https://github.com/Xbygone/victory-bygone/commit/b73d73aa59fa781e21ad8268d62b7fea66b0f30c"
         }
       ],
       "pulls": []
@@ -26845,6 +26845,28 @@
         {
           "projectId": "revictory",
           "repo": "ReTerryDavis/ReVIctory",
+          "number": 127,
+          "title": "ci: fix clippy errors, a test that did not compile, and a hang in loader tests",
+          "state": "open",
+          "draft": false,
+          "author": "rgroenewoudt",
+          "at": "2026-12-05T14:44:25Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/127"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "number": 126,
+          "title": "audio: configure XMA decoder thread priority",
+          "state": "closed",
+          "draft": false,
+          "author": "Solz1i",
+          "at": "2026-12-05T14:40:25Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/126"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
           "number": 126,
           "title": "audio: configure XMA decoder thread priority",
           "state": "open",
@@ -27039,28 +27061,6 @@
           "author": "SovietBearz0r",
           "at": "2026-12-05T12:40:26Z",
           "url": "https://github.com/ReTerryDavis/ReVIctory/pull/111"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 110,
-          "title": "gpu/queue: opt-in present release for the title (VICTORY_PRESENT_RELEASE)",
-          "state": "open",
-          "draft": false,
-          "author": "SovietBearz0r",
-          "at": "2026-12-05T12:40:24Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/110"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 109,
-          "title": "loader: align the FSR/DLSS render size to 8 (VICTORY_FFX_RENDER_ALIGN)",
-          "state": "open",
-          "draft": false,
-          "author": "SovietBearz0r",
-          "at": "2026-12-05T12:40:21Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/109"
         }
       ]
     },
@@ -28417,6 +28417,188 @@
   },
   "feed": [
     {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 551,
+      "title": "shader: narrow f16 results with one fp32 add, and widen them with legacyF16ToF32",
+      "state": "open",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-05T15:00:49Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/551"
+    },
+    {
+      "projectId": "xbgtasix",
+      "repo": "ljm-233/Xbgtasix",
+      "sha": "e4dda20",
+      "message": "feat(logs): 时间戳改为可选（XBGTASIX_LOG_TS=1），并补文档",
+      "author": "ljm-233",
+      "at": "2026-12-05T14:56:08Z",
+      "url": "https://github.com/ljm-233/Xbgtasix/commit/e4dda209e3cf4887bf6d7cdb30f66bb55680e5e9"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 552,
+      "title": "shader: count each lowering's instructions after the cleanup, and a census of how descriptors are reached",
+      "state": "open",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-05T14:55:33Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/552"
+    },
+    {
+      "projectId": "upstream",
+      "repo": "4lwayz/portwatch-vi",
+      "sha": "249f8c7",
+      "message": "lab: scores 2026-12-05 14:52 UTC",
+      "author": "portwatch-lab[bot]",
+      "at": "2026-12-05T14:52:38Z",
+      "url": "https://github.com/4lwayz/portwatch-vi/commit/249f8c79fb92dcde17e1c768450646dbdc0458cb"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 549,
+      "title": "Runners: larp 2026.12.05.3 is its author's release package, launched as its release does",
+      "state": "open",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-05T14:52:37Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/549"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 548,
+      "title": "telemetry: the verdict judges the frame path, names what holds a slow frame, and lists the background apart; F3 says the compile gate's state",
+      "state": "merged",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-05T14:51:55Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/548"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "sha": "d414b32",
+      "message": "telemetry: the verdict judges the frame path, names what holds a slow frame, and lists the background apart; F3 says the compile gate's state (#548)",
+      "author": "Zortos",
+      "at": "2026-12-05T14:51:54Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/d414b325f123e675776e5bebcc48d13e56af4c14"
+    },
+    {
+      "projectId": "xbgtasix",
+      "repo": "ljm-233/Xbgtasix",
+      "sha": "dcb4451",
+      "message": "fix(logs): 找到\"看不到颜色\"的真根因——GUI 子系统进程根本拿不到 stderr",
+      "author": "ljm-233",
+      "at": "2026-12-05T14:51:10Z",
+      "url": "https://github.com/ljm-233/Xbgtasix/commit/dcb4451f4f4b52760825aab9112a3937c6814058"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 542,
+      "title": "shader: write vector registers without the EXEC select where EXEC is provably whole",
+      "state": "open",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-05T14:50:35Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/542"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 535,
+      "title": "Core: run a compute pipeline the host refuses whole in parts (gpu.split_programs)",
+      "state": "open",
+      "draft": true,
+      "author": "zortos293",
+      "at": "2026-12-05T14:49:14Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/535"
+    },
+    {
+      "projectId": "slaktarnvi",
+      "repo": "Slaktarn700/SlaktarnVI",
+      "sha": "a6798ed",
+      "message": "Neutral grey instead of green or black for textures not made yet; rivers no longer drag the player",
+      "author": "Slaktarn700",
+      "at": "2026-12-05T14:45:17Z",
+      "url": "https://github.com/Slaktarn700/SlaktarnVI/commit/a6798edc07ea46799c8046e78574aac95ed73e0e"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 127,
+      "title": "ci: fix clippy errors, a test that did not compile, and a hang in loader tests",
+      "state": "open",
+      "draft": false,
+      "author": "rgroenewoudt",
+      "at": "2026-12-05T14:44:25Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/127"
+    },
+    {
+      "projectId": "victory-bygone",
+      "repo": "Xbygone/victory-bygone",
+      "sha": "f91c2d5",
+      "message": "perf: add surgical Rust recomp (victory-recomp), BMI2 BC7 decoder, TextureQueue due cursor, and lane core options",
+      "author": "Nihat Azak",
+      "at": "2026-12-05T14:42:40Z",
+      "url": "https://github.com/Xbygone/victory-bygone/commit/f91c2d5bf0e427161c438fb75b10635024d23ad9"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 126,
+      "title": "audio: configure XMA decoder thread priority",
+      "state": "closed",
+      "draft": false,
+      "author": "Solz1i",
+      "at": "2026-12-05T14:40:25Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/126"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 550,
+      "title": "launcher: Warm-up names the installed runner version, not the catalog pin",
+      "state": "open",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-05T14:39:28Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/550"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 547,
+      "title": "telemetry: the host pass runs on its own thread, splits host memory by protection, and takes no heap lock",
+      "state": "merged",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-05T14:39:07Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/547"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "sha": "2475365",
+      "message": "telemetry: the host pass runs on its own thread, splits host memory by protection, and takes no heap lock (#547)",
+      "author": "Zortos",
+      "at": "2026-12-05T14:39:07Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/24753650d684fdb40bedb5a49c7b1842218b39c9"
+    },
+    {
+      "projectId": "xbgtasix",
+      "repo": "ljm-233/Xbgtasix",
+      "sha": "df2675b",
+      "message": "fix(logs): 着色改成\"终端默认开\"，不再被环境里的 NO_COLOR 静默关掉",
+      "author": "ljm-233",
+      "at": "2026-12-05T14:33:37Z",
+      "url": "https://github.com/ljm-233/Xbgtasix/commit/df2675bacb3f969c89c623db88f06bdcf0ee7d5b"
+    },
+    {
       "projectId": "xbgtasix",
       "repo": "ljm-233/Xbgtasix",
       "sha": "cab1d89",
@@ -28424,28 +28606,6 @@
       "author": "ljm-233",
       "at": "2026-12-05T14:30:22Z",
       "url": "https://github.com/ljm-233/Xbgtasix/commit/cab1d896cd123dc89dad8d3422809ef31aeed405"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 547,
-      "title": "telemetry: the host pass runs on its own thread, splits host memory by protection, and takes no heap lock",
-      "state": "open",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-05T14:29:06Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/547"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 548,
-      "title": "telemetry: the verdict judges the frame path, names what holds a slow frame, and lists the background apart; F3 says the compile gate's state",
-      "state": "open",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-05T14:27:20Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/548"
     },
     {
       "projectId": "zortos",
@@ -28504,17 +28664,6 @@
       "url": "https://github.com/ljm-233/Xbgtasix/commit/0e706ce36d973d0b1c0ee902a189bda374b6f199"
     },
     {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 126,
-      "title": "audio: configure XMA decoder thread priority",
-      "state": "open",
-      "draft": false,
-      "author": "Solz1i",
-      "at": "2026-12-05T14:16:56Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/126"
-    },
-    {
       "projectId": "americaslauncher",
       "repo": "isaac-btw/AmericasLauncher",
       "sha": "4b24f60",
@@ -28567,17 +28716,6 @@
       "author": "Claude",
       "at": "2026-12-05T14:06:02Z",
       "url": "https://github.com/isaac-btw/AmericasLauncher/commit/31028181ff7a7575f451f82598394a1c806b7edf"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 535,
-      "title": "Core: run a compute pipeline the host refuses whole in parts (gpu.split_programs)",
-      "state": "open",
-      "draft": true,
-      "author": "zortos293",
-      "at": "2026-12-05T14:03:21Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/535"
     },
     {
       "projectId": "xbgtasix",
@@ -28663,17 +28801,6 @@
       "author": "Zortos",
       "at": "2026-12-05T13:42:13Z",
       "url": "https://github.com/zortos293/XSEmu/commit/61b3e6da94ce1119a3edb81a396c774e2510bd79"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 542,
-      "title": "shader: write vector registers without the EXEC select where EXEC is provably whole",
-      "state": "open",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-05T13:41:12Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/542"
     },
     {
       "projectId": "revictory",
@@ -29128,6 +29255,15 @@
     {
       "projectId": "zortos",
       "repo": "zortos293/XSEmu",
+      "sha": "1e6925d",
+      "message": "kernel: the commit-on-use fault handler takes no mapping lock; a fault waits only for a change over its address (#538)",
+      "author": "Zortos",
+      "at": "2026-12-05T12:33:59Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/1e6925d6376b9d4a2bb37ccec070baf79e18f5f7"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
       "number": 538,
       "title": "kernel: the commit-on-use fault handler takes no mapping lock; a fault waits only for a change over its address",
       "state": "merged",
@@ -29135,15 +29271,6 @@
       "author": "zortos293",
       "at": "2026-12-05T12:33:59Z",
       "url": "https://github.com/zortos293/XSEmu/pull/538"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "sha": "1e6925d",
-      "message": "kernel: the commit-on-use fault handler takes no mapping lock; a fault waits only for a change over its address (#538)",
-      "author": "Zortos",
-      "at": "2026-12-05T12:33:59Z",
-      "url": "https://github.com/zortos293/XSEmu/commit/1e6925d6376b9d4a2bb37ccec070baf79e18f5f7"
     },
     {
       "projectId": "revictory",
@@ -30762,138 +30889,25 @@
       "author": "Zortos",
       "at": "2026-12-05T03:18:55Z",
       "url": "https://github.com/zortos293/XSEmu/commit/cb8b7cd067f1271225afdedc5621b81dc6727f62"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 515,
-      "title": "shader: registers exchanged by s_xor keep their values in descriptor walks",
-      "state": "merged",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-05T03:09:18Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/515"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "sha": "adbc4b9",
-      "message": "shader: registers exchanged by s_xor keep their values in descriptor walks (#515)",
-      "author": "Zortos",
-      "at": "2026-12-05T03:09:17Z",
-      "url": "https://github.com/zortos293/XSEmu/commit/adbc4b9b448255f85616a48b66c79dc10597b98b"
-    },
-    {
-      "projectId": "upstream",
-      "repo": "4lwayz/portwatch-vi",
-      "sha": "d4a6fd2",
-      "message": "lab: scores 2026-12-05 03:05 UTC",
-      "author": "portwatch-lab[bot]",
-      "at": "2026-12-05T03:05:44Z",
-      "url": "https://github.com/4lwayz/portwatch-vi/commit/d4a6fd27a5765c2b81e463d9a49de4c35e3678c7"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 517,
-      "title": "shell, core: XSEMU_STACK_DUMP logs every title thread's stack at each stall-watch sample",
-      "state": "merged",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-05T03:04:00Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/517"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "sha": "564a5f0",
-      "message": "shell, core: XSEMU_STACK_DUMP logs every title thread's stack at each stall-watch sample (#517)",
-      "author": "Zortos",
-      "at": "2026-12-05T03:03:59Z",
-      "url": "https://github.com/zortos293/XSEmu/commit/564a5f007f2e4cd44d649925b6f6261fb264b5dd"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 513,
-      "title": "shader: 32-bit integer adds and subtractions with clamp saturate",
-      "state": "merged",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-05T02:59:55Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/513"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "sha": "357313a",
-      "message": "shader: 32-bit integer adds and subtractions with clamp saturate (#513)",
-      "author": "Zortos",
-      "at": "2026-12-05T02:59:54Z",
-      "url": "https://github.com/zortos293/XSEmu/commit/357313aa56675d29735bbcab14cc713f34f60c81"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "sha": "ec0ef49",
-      "message": "shader: trace a table address through spill lanes with the descriptors' walk (#511)",
-      "author": "Zortos",
-      "at": "2026-12-05T02:51:15Z",
-      "url": "https://github.com/zortos293/XSEmu/commit/ec0ef4998fb58a12fd4118e233420610ada4536c"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 511,
-      "title": "shader: trace a table address through spill lanes with the descriptors' walk",
-      "state": "merged",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-05T02:51:15Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/511"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 502,
-      "title": "gpu: only T# slots take host view pairs; buffers are read by address",
-      "state": "merged",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-05T02:35:56Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/502"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "sha": "dd257b1",
-      "message": "gpu: only T# slots take host view pairs; buffers are read by address (#502)",
-      "author": "Zortos",
-      "at": "2026-12-05T02:35:55Z",
-      "url": "https://github.com/zortos293/XSEmu/commit/dd257b16a57734758aaf501dbcf0de5cf3ba77ce"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 498,
-      "title": "gpu, shader: buffer V#s read title memory through the directory; known runs read their views from b1",
-      "state": "merged",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-05T02:24:09Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/498"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "sha": "c4ea874",
-      "message": "gpu, shader: buffer V#s read title memory through the directory; known runs read their views from b1 (#498)",
-      "author": "Zortos",
-      "at": "2026-12-05T02:24:08Z",
-      "url": "https://github.com/zortos293/XSEmu/commit/c4ea87461cfb239328a4d0d3d70f912a791fdb1a"
     }
   ],
   "discovered": [
+    {
+      "repo": "HUAXIANs/VIctory-RTX",
+      "description": "VIctory-RTX v3.0.0: GTA VI Xbox Series D3D12 runtime for NVIDIA RTX (Darner v2026.12.02.02+ base + Spotless Indoor GI + MiniVI #382/#376/#311 + 2.3x DXR 1.1 HW RT)",
+      "stars": 5,
+      "pushedAt": "2026-12-05T14:51:46Z",
+      "language": "Rust",
+      "url": "https://github.com/HUAXIANs/VIctory-RTX"
+    },
+    {
+      "repo": "ProtectorProvide71/gta-6-pc-port",
+      "description": "GTA 6 PC Port Cheat, GTA 6 PC Port Trainer, Cheat, Trainer, Cheat Menu, GTA 6 PC Port, gta 6 pc port, GTA 6 PC Port Windows, GTA 6 PC Port x64, GTA 6 PC Port 2026, GTA 6 PC Port Portable, GTA 6, GTA6,",
+      "stars": 62,
+      "pushedAt": "2026-12-05T14:43:10Z",
+      "language": "C++",
+      "url": "https://github.com/ProtectorProvide71/gta-6-pc-port"
+    },
     {
       "repo": "Guernica4u/GTA6-PC-Port-Archive",
       "description": "An archive of information about the Greater Toronto Area ",
@@ -30901,14 +30915,6 @@
       "pushedAt": "2026-12-05T14:11:22Z",
       "language": "Rust",
       "url": "https://github.com/Guernica4u/GTA6-PC-Port-Archive"
-    },
-    {
-      "repo": "ProtectorProvide71/gta-6-pc-port",
-      "description": "GTA 6 PC Port Cheat, GTA 6 PC Port Trainer, Cheat, Trainer, Cheat Menu, GTA 6 PC Port, gta 6 pc port, GTA 6 PC Port Windows, GTA 6 PC Port x64, GTA 6 PC Port 2026, GTA 6 PC Port Portable, GTA 6, GTA6,",
-      "stars": 62,
-      "pushedAt": "2026-12-05T13:57:38Z",
-      "language": "C++",
-      "url": "https://github.com/ProtectorProvide71/gta-6-pc-port"
     },
     {
       "repo": "Dividezurvision38/GTA-VI-Victory-Nvidia-AMD-Recompile",
@@ -30999,14 +31005,6 @@
       "url": "https://github.com/luannzin/port-gellhorn"
     },
     {
-      "repo": "HUAXIANs/VIctory-RTX",
-      "description": "VIctory-RTX v3.0.0: GTA VI Xbox Series D3D12 runtime for NVIDIA RTX (Darner v2026.12.02.02+ base + Spotless Indoor GI + MiniVI #382/#376/#311 + 2.3x DXR 1.1 HW RT)",
-      "stars": 5,
-      "pushedAt": "2026-12-04T19:47:46Z",
-      "language": "Rust",
-      "url": "https://github.com/HUAXIANs/VIctory-RTX"
-    },
-    {
       "repo": "eliosxie/PlayGlide",
       "description": "Play GTA 6 and other 30 fps console games at 60 fps on your Apple silicon Mac via a USB HDMI capture card — low-latency display for PlayStation, Xbox & Switch with 2× frame interpolation, HDR10, Metal",
       "stars": 2,
@@ -31025,7 +31023,7 @@
     {
       "repo": "GTA-Vl-Port-PC/.github",
       "description": "Grand Theft Auto VI takes players into the fictional state of Leonida, featuring the iconic Vice City alongside diverse environments, detailed streets, and an expansive criminal underworld.",
-      "stars": 612,
+      "stars": 713,
       "pushedAt": "2026-12-04T15:01:26Z",
       "language": null,
       "url": "https://github.com/GTA-Vl-Port-PC/.github"
