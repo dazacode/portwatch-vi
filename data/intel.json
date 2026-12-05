@@ -1,39 +1,39 @@
 {
-  "updated": "2026-12-05T16:20:35.833Z",
+  "updated": "2026-12-05T16:35:44.452Z",
   "baselineAt": "2026-11-26T04:38:24.588Z",
   "coverage": {
     "activity": {
-      "lastCursor": "2026-12-05T16:00:58.000Z",
-      "lastOkAt": "2026-12-05T16:20:35.833Z",
-      "seen": 226000,
-      "events": 5158,
+      "lastCursor": "2026-12-05T16:31:04.000Z",
+      "lastOkAt": "2026-12-05T16:35:44.452Z",
+      "seen": 226250,
+      "events": 5164,
       "errors": 0
     },
     "evidence": {
       "lastCursor": "2026-12-05T05:07:42.000Z",
-      "lastOkAt": "2026-12-05T16:20:35.833Z",
+      "lastOkAt": "2026-12-05T16:35:44.452Z",
       "seen": 96,
       "events": 87,
       "errors": 0
     },
     "milestones": {
       "lastCursor": "2026-12-05T11:10:19.984Z",
-      "lastOkAt": "2026-12-05T16:20:35.833Z",
-      "seen": 81566,
+      "lastOkAt": "2026-12-05T16:35:44.452Z",
+      "seen": 81674,
       "events": 71,
       "errors": 0
     },
     "news": {
-      "lastCursor": "2026-12-05T15:41:21.447Z",
-      "lastOkAt": "2026-12-05T16:20:35.833Z",
-      "seen": 361600,
+      "lastCursor": "2026-12-05T16:12:00.076Z",
+      "lastOkAt": "2026-12-05T16:35:44.452Z",
+      "seen": 362000,
       "events": 156,
       "errors": 0
     },
     "tracker": {
-      "lastCursor": "2026-12-05T04:20:35.833Z",
-      "lastOkAt": "2026-12-05T16:20:35.833Z",
-      "seen": 141461,
+      "lastCursor": "2026-12-05T04:35:44.452Z",
+      "lastOkAt": "2026-12-05T16:35:44.452Z",
+      "seen": 141641,
       "events": 36,
       "errors": 0
     }
@@ -51973,12 +51973,17 @@
           "at": "2026-12-05T10:20:26.360Z",
           "by": "desk",
           "note": "The item rests on a single Bluesky post, which is a weak source and does not plainly substantiate the one-line claim."
+        },
+        {
+          "at": "2026-12-05T16:35:44.452Z",
+          "by": "desk",
+          "note": "The item rests on a single Bluesky post with no primary source or independent corroboration, so the one-line claim is too thin to publish."
         }
       ],
       "heldReasons": [
         "low confidence"
       ],
-      "deskAt": "2026-12-05T10:20:26.360Z"
+      "deskAt": "2026-12-05T16:35:44.452Z"
     },
     {
       "id": "20261204t213344z-scene-d2319e2e",
@@ -53687,12 +53692,17 @@
           "at": "2026-12-05T10:35:22.791Z",
           "by": "desk",
           "note": "A single speculative outside headline does not plainly support the claim that a Take-Two DMCA notice indicates a GTA 6 PC release."
+        },
+        {
+          "at": "2026-12-05T16:35:44.452Z",
+          "by": "desk",
+          "note": "A single outside source with only a headline-level excerpt speculates that a DMCA notice “hints” at a PC release, which is too thin to plainly support the one-line claim."
         }
       ],
       "heldReasons": [
         "low confidence"
       ],
-      "deskAt": "2026-12-05T10:35:22.791Z"
+      "deskAt": "2026-12-05T16:35:44.452Z"
     },
     {
       "id": "20261205t111019z-cnf-e9e4a4a2",
@@ -54383,6 +54393,69 @@
         "a rate cap"
       ],
       "deskAt": "2026-12-05T16:07:16.260Z"
+    },
+    {
+      "id": "20261205t161712z-leonida-db23ac4b",
+      "key": "reference|leonida|activity|41585",
+      "kind": "duplicate",
+      "projectId": "leonida",
+      "projectName": "Leonida",
+      "at": "2026-12-05T16:17:12Z",
+      "detectedAt": "2026-12-05T16:35:44.452Z",
+      "title": "Leonida may duplicate leonida-continued",
+      "oneLine": "Project Leonida GTA VI Port: Static Recompilation Brings Vice City to PC",
+      "sources": [
+        {
+          "url": "https://github.com/aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
+          "at": "2026-12-05T16:17:12Z",
+          "kind": "primary"
+        }
+      ],
+      "fingerprint": {
+        "repo": "itsnotrexed/leonida",
+        "name": "leonida",
+        "words": [
+          "leonida"
+        ],
+        "hash": "97c52de7cc570005",
+        "projectId": "leonida"
+      },
+      "similar": [
+        {
+          "effortId": "leonida-continued",
+          "score": 0.8
+        },
+        {
+          "effortId": "leonida-continued",
+          "score": 0.8
+        },
+        {
+          "effortId": "leonida-continued",
+          "score": 0.79
+        }
+      ],
+      "confidence": {
+        "bucket": "moderate",
+        "score": 1,
+        "reasons": [
+          "the project’s own repository",
+          "a record the pipeline already read"
+        ],
+        "conflict": false
+      },
+      "status": "held",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:2406b673f8d62fbaac646865becbdb3e484baaff56d19005e8ab0436705748c8",
+      "reportId": null,
+      "discordAt": null,
+      "revisions": [],
+      "heldReasons": [
+        "duplicate build reference"
+      ]
     }
   ],
   "reports": [
