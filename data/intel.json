@@ -1,39 +1,39 @@
 {
-  "updated": "2026-12-05T12:50:41.050Z",
+  "updated": "2026-12-05T13:05:42.365Z",
   "baselineAt": "2026-11-26T04:38:24.588Z",
   "coverage": {
     "activity": {
-      "lastCursor": "2026-12-05T12:30:37.000Z",
-      "lastOkAt": "2026-12-05T12:50:41.050Z",
-      "seen": 222500,
-      "events": 5125,
+      "lastCursor": "2026-12-05T13:00:20.000Z",
+      "lastOkAt": "2026-12-05T13:05:42.365Z",
+      "seen": 222750,
+      "events": 5130,
       "errors": 0
     },
     "evidence": {
       "lastCursor": "2026-12-05T05:07:42.000Z",
-      "lastOkAt": "2026-12-05T12:50:41.050Z",
+      "lastOkAt": "2026-12-05T13:05:42.365Z",
       "seen": 96,
       "events": 87,
       "errors": 0
     },
     "milestones": {
       "lastCursor": "2026-12-05T11:10:19.984Z",
-      "lastOkAt": "2026-12-05T12:50:41.050Z",
-      "seen": 80054,
+      "lastOkAt": "2026-12-05T13:05:42.365Z",
+      "seen": 80162,
       "events": 71,
       "errors": 0
     },
     "news": {
       "lastCursor": "2026-12-05T12:10:19.345Z",
-      "lastOkAt": "2026-12-05T12:50:41.050Z",
-      "seen": 356000,
+      "lastOkAt": "2026-12-05T13:05:42.365Z",
+      "seen": 356400,
       "events": 155,
       "errors": 0
     },
     "tracker": {
-      "lastCursor": "2026-12-05T00:50:41.050Z",
-      "lastOkAt": "2026-12-05T12:50:41.050Z",
-      "seen": 138941,
+      "lastCursor": "2026-12-05T01:05:42.365Z",
+      "lastOkAt": "2026-12-05T13:05:42.365Z",
+      "seen": 139121,
       "events": 36,
       "errors": 0
     }
@@ -53205,12 +53205,17 @@
           "at": "2026-12-05T06:50:21.175Z",
           "by": "desk",
           "note": "The only stored source is the project’s own repository repeating the same crash claim, so it is primary but not independent and too thin to publish as verified evidence."
+        },
+        {
+          "at": "2026-12-05T13:05:42.365Z",
+          "by": "desk",
+          "note": "The GitHub primary-source excerpt directly and consistently supports the one-line claim, with no conflicting source present."
         }
       ],
       "heldReasons": [
         "a rate cap"
       ],
-      "deskAt": "2026-12-05T06:50:21.175Z"
+      "deskAt": "2026-12-05T13:05:42.365Z"
     },
     {
       "id": "20261205t065621z-leonida-400f75f0",
@@ -53961,6 +53966,63 @@
         "duplicate build reference",
         "low confidence"
       ]
+    },
+    {
+      "id": "20261205t125650z-americaslauncher-e785ff30",
+      "key": "update|americaslauncher|activity|41585",
+      "kind": "update",
+      "projectId": "americaslauncher",
+      "projectName": "AmericasLauncher",
+      "at": "2026-12-05T12:56:50Z",
+      "detectedAt": "2026-12-05T13:05:42.365Z",
+      "title": "AmericasLauncher opened pull request #239",
+      "oneLine": "ReVIctory page: Quick settings card and Developer mode (build from source)",
+      "sources": [
+        {
+          "url": "https://github.com/isaac-btw/AmericasLauncher/pull/239",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "ReVIctory page: Quick settings card and Developer mode (build from source)",
+          "at": "2026-12-05T12:56:50Z",
+          "kind": "primary"
+        }
+      ],
+      "fingerprint": {
+        "repo": "isaac-btw/americaslauncher",
+        "name": "americaslauncher",
+        "words": [
+          "americaslauncher"
+        ],
+        "hash": "85400a8e09652450",
+        "projectId": "americaslauncher"
+      },
+      "similar": [],
+      "confidence": {
+        "bucket": "moderate",
+        "score": 1,
+        "reasons": [
+          "the project’s own repository",
+          "a record the pipeline already read"
+        ],
+        "conflict": false
+      },
+      "status": "held",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:9624730128db00df0f661b93446e1f44eab03427d1824edbd818aaad28078ac7",
+      "reportId": null,
+      "discordAt": null,
+      "revisions": [
+        {
+          "at": "2026-12-05T13:05:42.365Z",
+          "by": "desk",
+          "note": "The only source is the project's own GitHub entry with an empty excerpt, so the one line is not plainly supported by stored material and rests on a non-independent primary source."
+        }
+      ],
+      "heldReasons": [
+        "a rate cap"
+      ],
+      "deskAt": "2026-12-05T13:05:42.365Z"
     }
   ],
   "reports": [
