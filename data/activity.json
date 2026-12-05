@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T13:30:21.713Z",
+  "updated": "2026-12-05T14:00:25.686Z",
   "projects": {
     "victory-gta6": {
       "openPrs": 20,
@@ -4951,6 +4951,33 @@
         {
           "projectId": "xbgtasix",
           "repo": "ljm-233/Xbgtasix",
+          "sha": "f76433b",
+          "message": "relay: 第五封——把帧节拍的测量结论交给 GPT（48=240/5 vsync 量化）",
+          "author": "ljm-233",
+          "at": "2026-12-05T13:59:14Z",
+          "url": "https://github.com/ljm-233/Xbgtasix/commit/f76433b76116c1aa39e56d59c12e193f8a4c0c58"
+        },
+        {
+          "projectId": "xbgtasix",
+          "repo": "ljm-233/Xbgtasix",
+          "sha": "58fed2e",
+          "message": "diag(d3d12_xs): 记录 PresentX 的 flags 与推导出的 sync_interval",
+          "author": "ljm-233",
+          "at": "2026-12-05T13:51:04Z",
+          "url": "https://github.com/ljm-233/Xbgtasix/commit/58fed2eaa906d1aad617817f3d261bebc5d388da"
+        },
+        {
+          "projectId": "xbgtasix",
+          "repo": "ljm-233/Xbgtasix",
+          "sha": "b8b47a1",
+          "message": "bench: 审核缓存策略后的修正 + 真实数据（R_median 稳定在 48，naive 算法波动 34%）",
+          "author": "ljm-233",
+          "at": "2026-12-05T13:36:18Z",
+          "url": "https://github.com/ljm-233/Xbgtasix/commit/b8b47a1e3b55d511afb29da593b4f7db19d1f7d3"
+        },
+        {
+          "projectId": "xbgtasix",
+          "repo": "ljm-233/Xbgtasix",
           "sha": "3d7ca74",
           "message": "bench: 修正第 1 步的 7 处缺陷，补 run/envdiff/compare（MVP 第 2-5 步）",
           "author": "ljm-233",
@@ -5055,33 +5082,6 @@
           "author": "ljm-233",
           "at": "2026-12-04T17:03:20Z",
           "url": "https://github.com/ljm-233/Xbgtasix/commit/b0ab3415918bcf796fd39be8cfa7931a268c4815"
-        },
-        {
-          "projectId": "xbgtasix",
-          "repo": "ljm-233/Xbgtasix",
-          "sha": "e93376e",
-          "message": "relay: 第二封信——xmem 提交页修复(AV 1512->0)、FATAL 日志更正、我犯的两个错",
-          "author": "ljm-233",
-          "at": "2026-12-04T16:59:06Z",
-          "url": "https://github.com/ljm-233/Xbgtasix/commit/e93376e96943df0de2db99e5a03d0a62349b507b"
-        },
-        {
-          "projectId": "xbgtasix",
-          "repo": "ljm-233/Xbgtasix",
-          "sha": "870d1da",
-          "message": "fix(xmem,trace): scatter 写前先提交页；FATAL 日志不再把已接管的异常算成崩溃",
-          "author": "ljm-233",
-          "at": "2026-12-04T16:58:58Z",
-          "url": "https://github.com/ljm-233/Xbgtasix/commit/870d1da7d4ff03d61c033c0850f5bee2375ead07"
-        },
-        {
-          "projectId": "xbgtasix",
-          "repo": "ljm-233/Xbgtasix",
-          "sha": "ffe05d3",
-          "message": "relay: 更正信件——70-77 拦截改为已提交(ecef80e)，补删探针后的实机数据",
-          "author": "ljm-233",
-          "at": "2026-12-04T16:42:38Z",
-          "url": "https://github.com/ljm-233/Xbgtasix/commit/ffe05d3ba3e4c81a1917e7e4ba205d8dbeea78d7"
         }
       ],
       "pulls": []
@@ -7957,6 +7957,15 @@
         {
           "projectId": "upstream",
           "repo": "4lwayz/portwatch-vi",
+          "sha": "8c01702",
+          "message": "lab: scores 2026-12-05 13:55 UTC",
+          "author": "portwatch-lab[bot]",
+          "at": "2026-12-05T13:55:47Z",
+          "url": "https://github.com/4lwayz/portwatch-vi/commit/8c01702ad924c0d64856f739f1a9e28f952d4a27"
+        },
+        {
+          "projectId": "upstream",
+          "repo": "4lwayz/portwatch-vi",
           "sha": "d001c54",
           "message": "scout: update 2026-12-05 13:21 UTC",
           "author": "portwatch-scout[bot]",
@@ -8079,15 +8088,6 @@
           "author": "portwatch-lab[bot]",
           "at": "2026-12-05T03:05:44Z",
           "url": "https://github.com/4lwayz/portwatch-vi/commit/d4a6fd27a5765c2b81e463d9a49de4c35e3678c7"
-        },
-        {
-          "projectId": "upstream",
-          "repo": "4lwayz/portwatch-vi",
-          "sha": "28ed7ab",
-          "message": "deals: prices 2026-12-05 02:11 UTC (from the PC)",
-          "author": "zygim",
-          "at": "2026-12-05T02:11:04Z",
-          "url": "https://github.com/4lwayz/portwatch-vi/commit/28ed7ab2cd38e51844e3d1b374cda6134750a117"
         }
       ],
       "pulls": [
@@ -9500,6 +9500,42 @@
         {
           "projectId": "gta-vi-astral",
           "repo": "Archivist-Atlas/gta-vi-astral",
+          "sha": "498c02f",
+          "message": "gpu: reset Viewport/Scissor to 1280x720 on YUV & BlitHDRToHDR backbuffer passes",
+          "author": "Archivist-Atlas",
+          "at": "2026-12-05T13:58:19Z",
+          "url": "https://github.com/Archivist-Atlas/gta-vi-astral/commit/498c02f4f2c2ba3128b145df8a20435cd78fad6a"
+        },
+        {
+          "projectId": "gta-vi-astral",
+          "repo": "Archivist-Atlas/gta-vi-astral",
+          "sha": "cc270cb",
+          "message": "gpu: add BlitHDRToHDRPSO for cross-resolution UI/video composites (3840x2160 -> 1280x720)",
+          "author": "Archivist-Atlas",
+          "at": "2026-12-05T13:55:03Z",
+          "url": "https://github.com/Archivist-Atlas/gta-vi-astral/commit/cc270cba0727b355fb82f5a07a94d60b2ea939f8"
+        },
+        {
+          "projectId": "gta-vi-astral",
+          "repo": "Archivist-Atlas/gta-vi-astral",
+          "sha": "7dba388",
+          "message": "shader: capture sDescSlot SSA before sbase overwrite (5MB full-screen 3D G-Buffer, dxil-v29)",
+          "author": "Archivist-Atlas",
+          "at": "2026-12-05T13:39:22Z",
+          "url": "https://github.com/Archivist-Atlas/gta-vi-astral/commit/7dba3881dd21f456a04329f9b661f6d484058aa6"
+        },
+        {
+          "projectId": "gta-vi-astral",
+          "repo": "Archivist-Atlas/gta-vi-astral",
+          "sha": "c5f206c",
+          "message": "gpu/hle: fix Texture2D UAV1 dim/dims (uav 0->694) & expand RTVHeap to 1024 slots",
+          "author": "Archivist-Atlas",
+          "at": "2026-12-05T13:31:19Z",
+          "url": "https://github.com/Archivist-Atlas/gta-vi-astral/commit/c5f206cb16b1f6b6da02832d3feba14f0c87784b"
+        },
+        {
+          "projectId": "gta-vi-astral",
+          "repo": "Archivist-Atlas/gta-vi-astral",
           "sha": "31ffdc6",
           "message": "shader/gpu: fix VOP2 0x2F pkrtz_f16, bindless soff, RootType 5/6 base=0, Table0 256 slots (dxil-v28)",
           "author": "Archivist-Atlas",
@@ -9595,42 +9631,6 @@
           "author": "Archivist-Atlas",
           "at": "2026-12-04T10:41:20Z",
           "url": "https://github.com/Archivist-Atlas/gta-vi-astral/commit/6e56c42784296d58b29798e4fecdb4b8cc57ce1d"
-        },
-        {
-          "projectId": "gta-vi-astral",
-          "repo": "Archivist-Atlas/gta-vi-astral",
-          "sha": "320776e",
-          "message": "gpu/hle/shader: accélérer les trames 3D x23 (cache VirtualQuery), activer UAV Texture2D, EncFLAT, descripteurs V#/T# et diagnostic 3D",
-          "author": "Archivist-Atlas",
-          "at": "2026-12-04T09:47:32Z",
-          "url": "https://github.com/Archivist-Atlas/gta-vi-astral/commit/320776e7a3b1b6f958b769618fcdf7766db56f56"
-        },
-        {
-          "projectId": "gta-vi-astral",
-          "repo": "Archivist-Atlas/gta-vi-astral",
-          "sha": "a8467df",
-          "message": "gpu/hle: corriger l'alignement 8B des Mesh PSOs (MS+PS & depth-only) et dédupliquer les compilations en vol",
-          "author": "Archivist-Atlas",
-          "at": "2026-12-04T08:56:20Z",
-          "url": "https://github.com/Archivist-Atlas/gta-vi-astral/commit/a8467dff7ec411f5d2dd8eeecdd37bb2f3b50668"
-        },
-        {
-          "projectId": "gta-vi-astral",
-          "repo": "Archivist-Atlas/gta-vi-astral",
-          "sha": "bf65b15",
-          "message": "shader/gpu/hle: activer les Mesh Shaders DXIL SM 6.6 (DispatchMesh), dédupliquer les 66k PSOs et supprimer les stalls VirtualQuery",
-          "author": "Archivist-Atlas",
-          "at": "2026-12-03T17:42:18Z",
-          "url": "https://github.com/Archivist-Atlas/gta-vi-astral/commit/bf65b153751ac7779b5bd281081d72834582994e"
-        },
-        {
-          "projectId": "gta-vi-astral",
-          "repo": "Archivist-Atlas/gta-vi-astral",
-          "sha": "fc56549",
-          "message": "gpu/hle: isoler l'état par command list, prioriser les PSO Graphics, parser AS/MS et cacher le DXIL sur disque",
-          "author": "Archivist-Atlas",
-          "at": "2026-12-03T16:47:21Z",
-          "url": "https://github.com/Archivist-Atlas/gta-vi-astral/commit/fc5654946621b26cae25769aded0ff4fa2e8dfa1"
         }
       ],
       "pulls": []
@@ -15685,6 +15685,15 @@
         {
           "projectId": "americaslauncher",
           "repo": "isaac-btw/AmericasLauncher",
+          "sha": "c11af48",
+          "message": "Settings: Runners card below Custom Runners, ordered list, FoxHound like the others",
+          "author": "Claude",
+          "at": "2026-12-05T13:51:17Z",
+          "url": "https://github.com/isaac-btw/AmericasLauncher/commit/c11af482c6b9f6916f3dde142b6c4e0128fa79a5"
+        },
+        {
+          "projectId": "americaslauncher",
+          "repo": "isaac-btw/AmericasLauncher",
           "sha": "1fff369",
           "message": "CNF save card: Refresh button and data folder path",
           "author": "Claude",
@@ -15807,15 +15816,6 @@
           "author": "Claude",
           "at": "2026-12-05T10:24:21Z",
           "url": "https://github.com/isaac-btw/AmericasLauncher/commit/088bd32b857b87004546c6658b2df5d92b68d4cc"
-        },
-        {
-          "projectId": "americaslauncher",
-          "repo": "isaac-btw/AmericasLauncher",
-          "sha": "a520bd9",
-          "message": "Darner: Change folder in the gear menu",
-          "author": "Claude",
-          "at": "2026-12-05T10:16:49Z",
-          "url": "https://github.com/isaac-btw/AmericasLauncher/commit/a520bd9d6e3eb315d26e1ce06dea9d7bc0c12d5c"
         }
       ],
       "pulls": [
@@ -20973,6 +20973,24 @@
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
+          "sha": "61b3e6d",
+          "message": "shader: merge and hoist reads of what a dispatch never writes, and fold known branch conditions (#544)",
+          "author": "Zortos",
+          "at": "2026-12-05T13:42:13Z",
+          "url": "https://github.com/zortos293/XSEmu/commit/61b3e6da94ce1119a3edb81a396c774e2510bd79"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "sha": "875ae6b",
+          "message": "kernel: memory.commit_at_map commits a page committed on use when the title maps it (#543)",
+          "author": "Zortos",
+          "at": "2026-12-05T13:40:08Z",
+          "url": "https://github.com/zortos293/XSEmu/commit/875ae6b13d834f3ba669e0d99304d7476f26f42f"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
           "sha": "ba4e70c",
           "message": "launcher: per-game overrides show what the game's runner takes, labelled; runner switches and the Core's settings per game (#541)",
           "author": "Zortos",
@@ -21086,38 +21104,9 @@
           "author": "Zortos",
           "at": "2026-12-05T06:36:05Z",
           "url": "https://github.com/zortos293/XSEmu/commit/6bc7eca8bdc399b5464edbfaeb4084b417a2c27b"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "sha": "314faa2",
-          "message": "gpu: compute root layouts past the 16 user SGPRs spill to a table, as the console's driver does (#524)",
-          "author": "Zortos",
-          "at": "2026-12-05T05:48:01Z",
-          "url": "https://github.com/zortos293/XSEmu/commit/314faa2ddffdfdceccbd327db175495ba1137e6f"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "sha": "a4c6bb4",
-          "message": "gpu: call times log the draws and dispatches that didn't record, by program and reason (#523)",
-          "author": "Zortos",
-          "at": "2026-12-05T05:22:01Z",
-          "url": "https://github.com/zortos293/XSEmu/commit/a4c6bb4e0a736933d4fe1008187c72ef39cd9696"
         }
       ],
       "pulls": [
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 542,
-          "title": "shader: write vector registers without the EXEC select where EXEC is provably whole",
-          "state": "open",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-05T13:27:54Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/542"
-        },
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
@@ -21126,8 +21115,41 @@
           "state": "open",
           "draft": false,
           "author": "dysgenicfreak",
-          "at": "2026-12-05T13:27:08Z",
+          "at": "2026-12-05T13:50:49Z",
           "url": "https://github.com/zortos293/XSEmu/pull/489"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 544,
+          "title": "shader: merge and hoist reads of what a dispatch never writes, and fold known branch conditions",
+          "state": "merged",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-05T13:42:13Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/544"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 542,
+          "title": "shader: write vector registers without the EXEC select where EXEC is provably whole",
+          "state": "open",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-05T13:41:12Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/542"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 543,
+          "title": "kernel: memory.commit_at_map commits a page committed on use when the title maps it",
+          "state": "merged",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-05T13:40:08Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/543"
         },
         {
           "projectId": "zortos",
@@ -21304,28 +21326,6 @@
           "author": "zortos293",
           "at": "2026-12-05T10:52:31Z",
           "url": "https://github.com/zortos293/XSEmu/pull/533"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 532,
-          "title": "gpu: a refused pipeline's log line says what it was built for",
-          "state": "merged",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-05T10:01:58Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/532"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 532,
-          "title": "gpu: a refused pipeline's log line says what it was built for",
-          "state": "open",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-05T09:54:45Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/532"
         }
       ]
     },
@@ -23399,7 +23399,7 @@
       "pulls": []
     },
     "juevi": {
-      "openPrs": 2,
+      "openPrs": 3,
       "commits": [
         {
           "projectId": "juevi",
@@ -23538,6 +23538,17 @@
         }
       ],
       "pulls": [
+        {
+          "projectId": "juevi",
+          "repo": "JuePort/JueVI",
+          "number": 3,
+          "title": "ci: bump the actions group with 2 updates",
+          "state": "open",
+          "draft": false,
+          "author": "dependabot[bot]",
+          "at": "2026-12-05T13:32:46Z",
+          "url": "https://github.com/JuePort/JueVI/pull/3"
+        },
         {
           "projectId": "juevi",
           "repo": "JuePort/JueVI",
@@ -26834,6 +26845,17 @@
         {
           "projectId": "revictory",
           "repo": "ReTerryDavis/ReVIctory",
+          "number": 93,
+          "title": "formats: real GFX10.3 XOR swizzle addressing (addrlib RB+ patterns)",
+          "state": "open",
+          "draft": false,
+          "author": "SovietBearz0r",
+          "at": "2026-12-05T13:40:42Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/93"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
           "number": 42,
           "title": "Killflash, Pt.2: Deals with the remaining rarer tree and scene flickering",
           "state": "open",
@@ -27039,17 +27061,6 @@
           "author": "SovietBearz0r",
           "at": "2026-12-05T12:40:18Z",
           "url": "https://github.com/ReTerryDavis/ReVIctory/pull/108"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 107,
-          "title": "gpu/watch: per-range title-memory mapping locks (VICTORY_MAPPING_RANGES)",
-          "state": "open",
-          "draft": false,
-          "author": "SovietBearz0r",
-          "at": "2026-12-05T12:37:35Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/107"
         }
       ]
     },
@@ -28406,6 +28417,171 @@
   },
   "feed": [
     {
+      "projectId": "xbgtasix",
+      "repo": "ljm-233/Xbgtasix",
+      "sha": "f76433b",
+      "message": "relay: 第五封——把帧节拍的测量结论交给 GPT（48=240/5 vsync 量化）",
+      "author": "ljm-233",
+      "at": "2026-12-05T13:59:14Z",
+      "url": "https://github.com/ljm-233/Xbgtasix/commit/f76433b76116c1aa39e56d59c12e193f8a4c0c58"
+    },
+    {
+      "projectId": "gta-vi-astral",
+      "repo": "Archivist-Atlas/gta-vi-astral",
+      "sha": "498c02f",
+      "message": "gpu: reset Viewport/Scissor to 1280x720 on YUV & BlitHDRToHDR backbuffer passes",
+      "author": "Archivist-Atlas",
+      "at": "2026-12-05T13:58:19Z",
+      "url": "https://github.com/Archivist-Atlas/gta-vi-astral/commit/498c02f4f2c2ba3128b145df8a20435cd78fad6a"
+    },
+    {
+      "projectId": "upstream",
+      "repo": "4lwayz/portwatch-vi",
+      "sha": "8c01702",
+      "message": "lab: scores 2026-12-05 13:55 UTC",
+      "author": "portwatch-lab[bot]",
+      "at": "2026-12-05T13:55:47Z",
+      "url": "https://github.com/4lwayz/portwatch-vi/commit/8c01702ad924c0d64856f739f1a9e28f952d4a27"
+    },
+    {
+      "projectId": "gta-vi-astral",
+      "repo": "Archivist-Atlas/gta-vi-astral",
+      "sha": "cc270cb",
+      "message": "gpu: add BlitHDRToHDRPSO for cross-resolution UI/video composites (3840x2160 -> 1280x720)",
+      "author": "Archivist-Atlas",
+      "at": "2026-12-05T13:55:03Z",
+      "url": "https://github.com/Archivist-Atlas/gta-vi-astral/commit/cc270cba0727b355fb82f5a07a94d60b2ea939f8"
+    },
+    {
+      "projectId": "americaslauncher",
+      "repo": "isaac-btw/AmericasLauncher",
+      "sha": "c11af48",
+      "message": "Settings: Runners card below Custom Runners, ordered list, FoxHound like the others",
+      "author": "Claude",
+      "at": "2026-12-05T13:51:17Z",
+      "url": "https://github.com/isaac-btw/AmericasLauncher/commit/c11af482c6b9f6916f3dde142b6c4e0128fa79a5"
+    },
+    {
+      "projectId": "xbgtasix",
+      "repo": "ljm-233/Xbgtasix",
+      "sha": "58fed2e",
+      "message": "diag(d3d12_xs): 记录 PresentX 的 flags 与推导出的 sync_interval",
+      "author": "ljm-233",
+      "at": "2026-12-05T13:51:04Z",
+      "url": "https://github.com/ljm-233/Xbgtasix/commit/58fed2eaa906d1aad617817f3d261bebc5d388da"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 489,
+      "title": "Saves: import the title's storage part into Victory runners",
+      "state": "open",
+      "draft": false,
+      "author": "dysgenicfreak",
+      "at": "2026-12-05T13:50:49Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/489"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 544,
+      "title": "shader: merge and hoist reads of what a dispatch never writes, and fold known branch conditions",
+      "state": "merged",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-05T13:42:13Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/544"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "sha": "61b3e6d",
+      "message": "shader: merge and hoist reads of what a dispatch never writes, and fold known branch conditions (#544)",
+      "author": "Zortos",
+      "at": "2026-12-05T13:42:13Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/61b3e6da94ce1119a3edb81a396c774e2510bd79"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 542,
+      "title": "shader: write vector registers without the EXEC select where EXEC is provably whole",
+      "state": "open",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-05T13:41:12Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/542"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 93,
+      "title": "formats: real GFX10.3 XOR swizzle addressing (addrlib RB+ patterns)",
+      "state": "open",
+      "draft": false,
+      "author": "SovietBearz0r",
+      "at": "2026-12-05T13:40:42Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/93"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 543,
+      "title": "kernel: memory.commit_at_map commits a page committed on use when the title maps it",
+      "state": "merged",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-05T13:40:08Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/543"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "sha": "875ae6b",
+      "message": "kernel: memory.commit_at_map commits a page committed on use when the title maps it (#543)",
+      "author": "Zortos",
+      "at": "2026-12-05T13:40:08Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/875ae6b13d834f3ba669e0d99304d7476f26f42f"
+    },
+    {
+      "projectId": "gta-vi-astral",
+      "repo": "Archivist-Atlas/gta-vi-astral",
+      "sha": "7dba388",
+      "message": "shader: capture sDescSlot SSA before sbase overwrite (5MB full-screen 3D G-Buffer, dxil-v29)",
+      "author": "Archivist-Atlas",
+      "at": "2026-12-05T13:39:22Z",
+      "url": "https://github.com/Archivist-Atlas/gta-vi-astral/commit/7dba3881dd21f456a04329f9b661f6d484058aa6"
+    },
+    {
+      "projectId": "xbgtasix",
+      "repo": "ljm-233/Xbgtasix",
+      "sha": "b8b47a1",
+      "message": "bench: 审核缓存策略后的修正 + 真实数据（R_median 稳定在 48，naive 算法波动 34%）",
+      "author": "ljm-233",
+      "at": "2026-12-05T13:36:18Z",
+      "url": "https://github.com/ljm-233/Xbgtasix/commit/b8b47a1e3b55d511afb29da593b4f7db19d1f7d3"
+    },
+    {
+      "projectId": "juevi",
+      "repo": "JuePort/JueVI",
+      "number": 3,
+      "title": "ci: bump the actions group with 2 updates",
+      "state": "open",
+      "draft": false,
+      "author": "dependabot[bot]",
+      "at": "2026-12-05T13:32:46Z",
+      "url": "https://github.com/JuePort/JueVI/pull/3"
+    },
+    {
+      "projectId": "gta-vi-astral",
+      "repo": "Archivist-Atlas/gta-vi-astral",
+      "sha": "c5f206c",
+      "message": "gpu/hle: fix Texture2D UAV1 dim/dims (uav 0->694) & expand RTVHeap to 1024 slots",
+      "author": "Archivist-Atlas",
+      "at": "2026-12-05T13:31:19Z",
+      "url": "https://github.com/Archivist-Atlas/gta-vi-astral/commit/c5f206cb16b1f6b6da02832d3feba14f0c87784b"
+    },
+    {
       "projectId": "revictory",
       "repo": "ReTerryDavis/ReVIctory",
       "number": 42,
@@ -28426,28 +28602,6 @@
       "author": "SovietBearz0r",
       "at": "2026-12-05T13:29:31Z",
       "url": "https://github.com/ReTerryDavis/ReVIctory/pull/125"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 542,
-      "title": "shader: write vector registers without the EXEC select where EXEC is provably whole",
-      "state": "open",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-05T13:27:54Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/542"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 489,
-      "title": "Saves: import the title's storage part into Victory runners",
-      "state": "open",
-      "draft": false,
-      "author": "dysgenicfreak",
-      "at": "2026-12-05T13:27:08Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/489"
     },
     {
       "projectId": "revictory",
@@ -28508,17 +28662,6 @@
       "author": "ljm-233",
       "at": "2026-12-05T13:19:29Z",
       "url": "https://github.com/ljm-233/Xbgtasix/commit/3d7ca74565a2ce0a76a8e87feef6dcad0533df27"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 544,
-      "title": "shader: merge and hoist reads of what a dispatch never writes, and fold known branch conditions",
-      "state": "open",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-05T13:18:55Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/544"
     },
     {
       "projectId": "revictory",
@@ -28614,17 +28757,6 @@
       "author": "SovietBearz0r",
       "at": "2026-12-05T13:05:39Z",
       "url": "https://github.com/ReTerryDavis/ReVIctory/pull/117"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 543,
-      "title": "kernel: memory.commit_at_map commits a page committed on use when the title maps it",
-      "state": "open",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-05T13:05:32Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/543"
     },
     {
       "projectId": "xbgtasix",
@@ -29266,17 +29398,6 @@
     {
       "projectId": "revictory",
       "repo": "ReTerryDavis/ReVIctory",
-      "number": 93,
-      "title": "formats: real GFX10.3 XOR swizzle addressing (addrlib RB+ patterns)",
-      "state": "open",
-      "draft": false,
-      "author": "SovietBearz0r",
-      "at": "2026-12-05T10:50:27Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/93"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
       "number": 52,
       "title": "RDNA 2: send the compare list in its own ExecuteCommandLists call (D3D12 ID 538, device removed)",
       "state": "open",
@@ -29500,6 +29621,15 @@
     {
       "projectId": "zortos",
       "repo": "zortos293/XSEmu",
+      "sha": "98786c2",
+      "message": "gpu: a refused pipeline's log line says what it was built for (#532)",
+      "author": "Zortos",
+      "at": "2026-12-05T10:01:58Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/98786c20a6e690db7325b194703609ef0ab73379"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
       "number": 532,
       "title": "gpu: a refused pipeline's log line says what it was built for",
       "state": "merged",
@@ -29507,15 +29637,6 @@
       "author": "zortos293",
       "at": "2026-12-05T10:01:58Z",
       "url": "https://github.com/zortos293/XSEmu/pull/532"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "sha": "98786c2",
-      "message": "gpu: a refused pipeline's log line says what it was built for (#532)",
-      "author": "Zortos",
-      "at": "2026-12-05T10:01:58Z",
-      "url": "https://github.com/zortos293/XSEmu/commit/98786c20a6e690db7325b194703609ef0ab73379"
     },
     {
       "projectId": "americaslauncher",
@@ -30772,127 +30893,17 @@
       "author": "zortos293",
       "at": "2026-12-05T01:17:57Z",
       "url": "https://github.com/zortos293/XSEmu/pull/506"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "sha": "4191f21",
-      "message": "shader: a table base copied round a loop or on one path is one definition (#506)",
-      "author": "Zortos",
-      "at": "2026-12-05T01:17:56Z",
-      "url": "https://github.com/zortos293/XSEmu/commit/4191f21fccb2fd1b8efd851917960848c618cf84"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 508,
-      "title": "gpu: every device's fills see the pages another device's submit took",
-      "state": "merged",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-05T01:11:36Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/508"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "sha": "ff00e83",
-      "message": "gpu: every device's fills see the pages another device's submit took (#508)",
-      "author": "Zortos",
-      "at": "2026-12-05T01:11:19Z",
-      "url": "https://github.com/zortos293/XSEmu/commit/ff00e8355d456082f2758a3aff07f2ed7363c878"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 501,
-      "title": "input: the PC's controllers reach the title while its window, or the launcher holding it, is in front",
-      "state": "merged",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-05T01:11:05Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/501"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "sha": "644ab64",
-      "message": "input: the PC's controllers reach the title while its window, or the launcher holding it, is in front (#501)",
-      "author": "Zortos",
-      "at": "2026-12-05T01:11:04Z",
-      "url": "https://github.com/zortos293/XSEmu/commit/644ab64e6c49ce83c95bed62e03bec64789aca90"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 505,
-      "title": "shader: fold constant S# words in VCC and ones carried round loops by copies",
-      "state": "merged",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-05T01:01:52Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/505"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "sha": "e2876f3",
-      "message": "shader: fold constant S# words written to VCC and carried round loops by copies (#505)",
-      "author": "Zortos",
-      "at": "2026-12-05T01:01:51Z",
-      "url": "https://github.com/zortos293/XSEmu/commit/e2876f382c593955df4729e1bcde7d28ff90f8de"
-    },
-    {
-      "projectId": "victory-lap",
-      "repo": "ReZOnGithub/VIctory-lap",
-      "sha": "06f5987",
-      "message": "The decoded requests kept grow only while the PC has memory available, not by commit alone",
-      "author": "ReZ",
-      "at": "2026-12-05T00:52:26Z",
-      "url": "https://github.com/ReZOnGithub/VIctory-lap/commit/06f5987fd3de31922ddf11256f3df3b395d642b4"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 504,
-      "title": "gpu: the console's dispatch argument type (105) runs as a dispatch",
-      "state": "merged",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-05T00:41:41Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/504"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "sha": "0afc16b",
-      "message": "gpu: the console's dispatch argument type (105) runs as a dispatch (#504)",
-      "author": "Zortos",
-      "at": "2026-12-05T00:41:40Z",
-      "url": "https://github.com/zortos293/XSEmu/commit/0afc16bd0ea62c766119408090dadc8cbf12cf57"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 78,
-      "title": "Ray tracing on host DXR ray queries (native walks, host structures, live top levels)",
-      "state": "closed",
-      "draft": true,
-      "author": "Nesyth",
-      "at": "2026-12-05T00:35:50Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/78"
-    },
-    {
-      "projectId": "upstream",
-      "repo": "4lwayz/portwatch-vi",
-      "sha": "714cf37",
-      "message": "lab: scores 2026-12-05 00:33 UTC",
-      "author": "portwatch-lab[bot]",
-      "at": "2026-12-05T00:33:46Z",
-      "url": "https://github.com/4lwayz/portwatch-vi/commit/714cf374acc2967273db1e3b65898e5c92765a73"
     }
   ],
   "discovered": [
+    {
+      "repo": "ProtectorProvide71/gta-6-pc-port",
+      "description": "GTA 6 PC Port Cheat, GTA 6 PC Port Trainer, Cheat, Trainer, Cheat Menu, GTA 6 PC Port, gta 6 pc port, GTA 6 PC Port Windows, GTA 6 PC Port x64, GTA 6 PC Port 2026, GTA 6 PC Port Portable, GTA 6, GTA6,",
+      "stars": 62,
+      "pushedAt": "2026-12-05T13:57:38Z",
+      "language": "C++",
+      "url": "https://github.com/ProtectorProvide71/gta-6-pc-port"
+    },
     {
       "repo": "Guernica4u/GTA6-PC-Port-Archive",
       "description": "An archive of information about the Greater Toronto Area ",
@@ -30900,14 +30911,6 @@
       "pushedAt": "2026-12-05T13:11:10Z",
       "language": "Rust",
       "url": "https://github.com/Guernica4u/GTA6-PC-Port-Archive"
-    },
-    {
-      "repo": "ProtectorProvide71/gta-6-pc-port",
-      "description": "GTA 6 PC Port Cheat, GTA 6 PC Port Trainer, Cheat, Trainer, Cheat Menu, GTA 6 PC Port, gta 6 pc port, GTA 6 PC Port Windows, GTA 6 PC Port x64, GTA 6 PC Port 2026, GTA 6 PC Port Portable, GTA 6, GTA6,",
-      "stars": 62,
-      "pushedAt": "2026-12-05T12:45:52Z",
-      "language": "C++",
-      "url": "https://github.com/ProtectorProvide71/gta-6-pc-port"
     },
     {
       "repo": "Dividezurvision38/GTA-VI-Victory-Nvidia-AMD-Recompile",
@@ -31024,7 +31027,7 @@
     {
       "repo": "GTA-Vl-Port-PC/.github",
       "description": "Grand Theft Auto VI takes players into the fictional state of Leonida, featuring the iconic Vice City alongside diverse environments, detailed streets, and an expansive criminal underworld.",
-      "stars": 229,
+      "stars": 422,
       "pushedAt": "2026-12-04T15:01:26Z",
       "language": null,
       "url": "https://github.com/GTA-Vl-Port-PC/.github"
