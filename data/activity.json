@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T20:30:21.930Z",
+  "updated": "2026-12-05T21:00:22.958Z",
   "projects": {
     "victory-gta6": {
       "openPrs": 20,
@@ -15685,6 +15685,15 @@
         {
           "projectId": "americaslauncher",
           "repo": "isaac-btw/AmericasLauncher",
+          "sha": "f8b49fe",
+          "message": "Translations: remaining user-facing messages in all languages",
+          "author": "Claude",
+          "at": "2026-12-05T20:41:39Z",
+          "url": "https://github.com/isaac-btw/AmericasLauncher/commit/f8b49fee169fec8c304a9f7d8382709096f962d4"
+        },
+        {
+          "projectId": "americaslauncher",
+          "repo": "isaac-btw/AmericasLauncher",
           "sha": "cddec7b",
           "message": "Persian: add CNF cache path entry",
           "author": "Claude",
@@ -15807,15 +15816,6 @@
           "author": "Claude",
           "at": "2026-12-05T18:12:24Z",
           "url": "https://github.com/isaac-btw/AmericasLauncher/commit/5702424e8c2615e02f749506fbabb5f1bb926fd7"
-        },
-        {
-          "projectId": "americaslauncher",
-          "repo": "isaac-btw/AmericasLauncher",
-          "sha": "fcdc695",
-          "message": "Add Persian localization and RTL layout",
-          "author": "Danial Shirali",
-          "at": "2026-12-05T17:29:40Z",
-          "url": "https://github.com/isaac-btw/AmericasLauncher/commit/fcdc69505fd563fdb905030c3ac2ef4f849fb534"
         }
       ],
       "pulls": [
@@ -19070,6 +19070,15 @@
         {
           "projectId": "victory-amd-4k",
           "repo": "elaboratecl/VIctory-AMD-4K",
+          "sha": "27d294c",
+          "message": "Hotfix: gate unsound State::bind dirty-mask early-return behind VICTORY_BIND_DIRTY_FAST=1 (default OFF) and restore compute early_textures",
+          "author": "elaboratecl",
+          "at": "2026-12-05T20:44:50Z",
+          "url": "https://github.com/elaboratecl/VIctory-AMD-4K/commit/27d294cd467349c9a0bd7025f8eee7a1fdc3d14e"
+        },
+        {
+          "projectId": "victory-amd-4k",
+          "repo": "elaboratecl/VIctory-AMD-4K",
           "sha": "54cdce9",
           "message": "Fix Issue #11 committed-texture residency PageFault + cache invalidation & update READMEs for Wave 34 / Native Leap",
           "author": "elaboratecl",
@@ -19192,15 +19201,6 @@
           "author": "elaboratecl",
           "at": "2026-12-01T22:18:32Z",
           "url": "https://github.com/elaboratecl/VIctory-AMD-4K/commit/dd99aff183878587ba56de0413b267d132fb1c73"
-        },
-        {
-          "projectId": "victory-amd-4k",
-          "repo": "elaboratecl/VIctory-AMD-4K",
-          "sha": "b0631e9",
-          "message": "fix(gpu): break HostHeap::kept refcount leak (textures/shadows/port1), cap sweep at 25ms, fix sparse slots_tabled",
-          "author": "elaboratecl",
-          "at": "2026-12-01T22:05:47Z",
-          "url": "https://github.com/elaboratecl/VIctory-AMD-4K/commit/b0631e9e625ba01b5eb8ad158156d81e57824d7a"
         }
       ],
       "pulls": [
@@ -20973,6 +20973,24 @@
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
+          "sha": "0d959c9",
+          "message": "memory: write-tracking faults open their 64 KiB unit at once, without the tracker's lock (#583)",
+          "author": "Zortos",
+          "at": "2026-12-05T20:44:20Z",
+          "url": "https://github.com/zortos293/XSEmu/commit/0d959c9d8e2ff4d671e87648d73239f9d2471095"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "sha": "fa7343b",
+          "message": "Core: threads running before the confinement get their title TLS (#585)",
+          "author": "Zortos",
+          "at": "2026-12-05T20:33:56Z",
+          "url": "https://github.com/zortos293/XSEmu/commit/fa7343b80c6083cab1fda8eab1cc30d952df4417"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
           "sha": "84c1418",
           "message": "gpu: implement ID3D12PipelineState slots 9-13 (GetInformationX scratch, SetOptionX, descriptions and PatchShadersX by name) (#584)",
           "author": "Zortos",
@@ -21086,27 +21104,42 @@
           "author": "Zortos",
           "at": "2026-12-05T16:45:38Z",
           "url": "https://github.com/zortos293/XSEmu/commit/a7107be9cee7f6d21a43fecfb07e2dee14d1fd0e"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "sha": "bdac6db",
-          "message": "memory: a run of pages armed again at once stays inside one mapped view (#563)",
-          "author": "Zortos",
-          "at": "2026-12-05T16:45:08Z",
-          "url": "https://github.com/zortos293/XSEmu/commit/bdac6dbfbdbdf3cbe1c71db9209a91265a900fe7"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "sha": "a3695cc",
-          "message": "gpu.queued_remaps: a queue's page remap returns once queued, applied in queue order (#558)",
-          "author": "Zortos",
-          "at": "2026-12-05T16:21:04Z",
-          "url": "https://github.com/zortos293/XSEmu/commit/a3695cc0a3d9807ef49f0bad6cf62ce620cdbcea"
         }
       ],
       "pulls": [
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 583,
+          "title": "memory: write-tracking faults open their 64 KiB unit at once, without the tracker's lock",
+          "state": "merged",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-05T20:44:20Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/583"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 586,
+          "title": "Core: scalar loads from a root table read through a known run found at bind",
+          "state": "open",
+          "draft": true,
+          "author": "zortos293",
+          "at": "2026-12-05T20:35:52Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/586"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 585,
+          "title": "Core: threads running before the confinement get their title TLS",
+          "state": "merged",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-05T20:33:56Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/585"
+        },
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
@@ -21292,39 +21325,6 @@
           "draft": false,
           "author": "zortos293",
           "at": "2026-12-05T18:20:53Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/560"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 573,
-          "title": "Core: xsemu-core warm-up builds a title's recorded pipelines before Play",
-          "state": "merged",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-05T18:02:57Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/573"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 573,
-          "title": "Core: xsemu-core warm-up builds a title's recorded pipelines before Play",
-          "state": "open",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-05T18:00:19Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/573"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 560,
-          "title": "Core: read V# word 3 from volatile tables at a bind, checked at each submit (gpu.specialize_volatile)",
-          "state": "open",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-05T17:56:01Z",
           "url": "https://github.com/zortos293/XSEmu/pull/560"
         }
       ]
@@ -22901,6 +22901,15 @@
         {
           "projectId": "slaktarnvi",
           "repo": "Slaktarn700/SlaktarnVI",
+          "sha": "5177642",
+          "message": "Indoor light and the sun with ray tracing off, a see-through stats panel, no frame cap",
+          "author": "Slaktarn700",
+          "at": "2026-12-05T20:42:19Z",
+          "url": "https://github.com/Slaktarn700/SlaktarnVI/commit/517764250a021448655fa34b825d2f69a86e0268"
+        },
+        {
+          "projectId": "slaktarnvi",
+          "repo": "Slaktarn700/SlaktarnVI",
           "sha": "f5168c5",
           "message": "Frame generation without the proxy swap chain: about 4-5% of the real rate instead of 10-15%",
           "author": "Slaktarn700",
@@ -23023,15 +23032,6 @@
           "author": "Slaktarn700",
           "at": "2026-12-02T16:12:25Z",
           "url": "https://github.com/Slaktarn700/SlaktarnVI/commit/2b77d7f0c8be3f1360f2d04b2b4735fdfdfc092f"
-        },
-        {
-          "projectId": "slaktarnvi",
-          "repo": "Slaktarn700/SlaktarnVI",
-          "sha": "56a1555",
-          "message": "Launcher: Start with less memory taken out again; the game needs 12 GB free, as before",
-          "author": "Slaktarn700",
-          "at": "2026-12-02T16:01:40Z",
-          "url": "https://github.com/Slaktarn700/SlaktarnVI/commit/56a1555450b85eb334d2b28996994ea83d945ec8"
         }
       ],
       "pulls": [
@@ -25875,6 +25875,42 @@
         {
           "projectId": "furrvi",
           "repo": "furrVIco/furrVI-launcher",
+          "sha": "7445795",
+          "message": "ASTRA: FSR frame generation from the release's bin\\fsr (a download button on cards without DLSS frame generation); Smooth Motion one-click writes into the exe's own driver profile",
+          "author": "furrVIco",
+          "at": "2026-12-05T20:46:31Z",
+          "url": "https://github.com/furrVIco/furrVI-launcher/commit/744579511968f8598866ee9861798e69a6565b54"
+        },
+        {
+          "projectId": "furrvi",
+          "repo": "furrVIco/furrVI-launcher",
+          "sha": "00098f7",
+          "message": "Runs: list MAX and ASTRA play logs and read their frame lines in reports",
+          "author": "furrVIco",
+          "at": "2026-12-05T20:34:02Z",
+          "url": "https://github.com/furrVIco/furrVI-launcher/commit/00098f7168acdf0186b1453d7d5de89da309357b"
+        },
+        {
+          "projectId": "furrvi",
+          "repo": "furrVIco/furrVI-launcher",
+          "sha": "b3de565",
+          "message": "1.0.38: OG theme art in high resolution: couple, badge and wordmark upscaled 4x, Jason's hair redrawn as swept strands, seamless city skyline, cards and backdrop at 2x",
+          "author": "furrVIco",
+          "at": "2026-12-05T20:28:56Z",
+          "url": "https://github.com/furrVIco/furrVI-launcher/commit/b3de5656fd5a89ec463ffc22f03407db621aafe8"
+        },
+        {
+          "projectId": "furrvi",
+          "repo": "furrVIco/furrVI-launcher",
+          "sha": "77bb004",
+          "message": "1.0.37: OG theme: Jason's hair repainted, MAX and ASTRA cards in their own shades",
+          "author": "furrVIco",
+          "at": "2026-12-05T20:04:18Z",
+          "url": "https://github.com/furrVIco/furrVI-launcher/commit/77bb004bbe9b2e87332df3101dae8a5f8ab922ab"
+        },
+        {
+          "projectId": "furrvi",
+          "repo": "furrVIco/furrVI-launcher",
           "sha": "acc6ad1",
           "message": "1.0.36: OG theme, made from the FurrVI GT-R livery",
           "author": "furrVIco",
@@ -25970,42 +26006,6 @@
           "author": "furrVIco",
           "at": "2026-12-04T07:12:56Z",
           "url": "https://github.com/furrVIco/furrVI-launcher/commit/47363b26f40201e91bb48d3fccbbd1278a2ceb7f"
-        },
-        {
-          "projectId": "furrvi",
-          "repo": "furrVIco/furrVI-launcher",
-          "sha": "f08c233",
-          "message": "1.0.27: MAX menu always gets the keyboard, FPS cap wins over saved rates, settings search, Update MAX only when behind",
-          "author": "furrVIco",
-          "at": "2026-12-04T06:55:30Z",
-          "url": "https://github.com/furrVIco/furrVI-launcher/commit/f08c23341bcf34146a6b59e1459b1135ac0e34d4"
-        },
-        {
-          "projectId": "furrvi",
-          "repo": "furrVIco/furrVI-launcher",
-          "sha": "d016ee4",
-          "message": "Launcher 1.0.26: ship a correctly linked FurrVI menu (no entry point); test that guards it",
-          "author": "furrVIco",
-          "at": "2026-12-04T06:31:07Z",
-          "url": "https://github.com/furrVIco/furrVI-launcher/commit/d016ee45c858b56c1d68bff6723d9a4b134d62dc"
-        },
-        {
-          "projectId": "furrvi",
-          "repo": "furrVIco/furrVI-launcher",
-          "sha": "65a5d51",
-          "message": "Launcher 1.0.25: MAX re-patches the menu with the bundled patcher; game folder accepted as the root; import/export settings for MID, HIGH and MAX",
-          "author": "furrVIco",
-          "at": "2026-12-04T06:22:34Z",
-          "url": "https://github.com/furrVIco/furrVI-launcher/commit/65a5d51dfee2cc2a2b6880c62cc42c99ea456986"
-        },
-        {
-          "projectId": "furrvi",
-          "repo": "furrVIco/furrVI-launcher",
-          "sha": "c22cddf",
-          "message": "Launcher 1.0.24: keep ScriptHook's overlay on (trainer.menu.off, not overlay.off) so the FurrVI menu shows under MAX; tested SHVI core and trainer",
-          "author": "furrVIco",
-          "at": "2026-12-04T05:57:22Z",
-          "url": "https://github.com/furrVIco/furrVI-launcher/commit/c22cddf7caf2b1aa1f2c260fb6b75c5624c0c800"
         }
       ],
       "pulls": [
@@ -26708,6 +26708,15 @@
         {
           "projectId": "revictory",
           "repo": "ReTerryDavis/ReVIctory",
+          "sha": "ca49e25",
+          "message": "kill me",
+          "author": "zeex64",
+          "at": "2026-12-05T20:56:07Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/ca49e25940b51315b5cb112380c91141294eeef3"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
           "sha": "8bff52b",
           "message": "gpu/live: use slice for ENTRIES to fix post-merge length mismatch",
           "author": "zeex64",
@@ -26830,18 +26839,119 @@
           "author": "ReTerryDavis",
           "at": "2026-12-05T17:40:18Z",
           "url": "https://github.com/ReTerryDavis/ReVIctory/commit/f4d71bede806565d365d178a8f1cce44c874c4bd"
+        }
+      ],
+      "pulls": [
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "number": 52,
+          "title": "RDNA 2: send the compare list in its own ExecuteCommandLists call (D3D12 ID 538, device removed)",
+          "state": "merged",
+          "draft": false,
+          "author": "YamoriCou",
+          "at": "2026-12-05T20:52:35Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/52"
         },
         {
           "projectId": "revictory",
           "repo": "ReTerryDavis/ReVIctory",
-          "sha": "a0b3054",
-          "message": "Merge pull request #130 from SovietBearz0r/ci-green",
-          "author": "ReTerryDavis",
-          "at": "2026-12-05T17:40:15Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/a0b3054fe92faddfacd3f710ad1745bd75bc3482"
-        }
-      ],
-      "pulls": [
+          "number": 174,
+          "title": "gpu/pool: drop retired blocks after the pool lock",
+          "state": "open",
+          "draft": false,
+          "author": "SovietBearz0r",
+          "at": "2026-12-05T20:51:10Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/174"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "number": 173,
+          "title": "gpu: a faster copy for the smallest title-memory pieces (VICTORY_SMALL_COPY_KB)",
+          "state": "open",
+          "draft": false,
+          "author": "SovietBearz0r",
+          "at": "2026-12-05T20:51:07Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/173"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "number": 172,
+          "title": "gpu/descriptor: read the texture queue without its lock and tell it in batches",
+          "state": "open",
+          "draft": false,
+          "author": "SovietBearz0r",
+          "at": "2026-12-05T20:51:05Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/172"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "number": 171,
+          "title": "gpu/host: expose the send-stage split as VICTORY_SUBMIT_SPLIT",
+          "state": "open",
+          "draft": false,
+          "author": "SovietBearz0r",
+          "at": "2026-12-05T20:51:03Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/171"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "number": 170,
+          "title": "gpu: F10 marks a render issue and saves the next frame before the HUD",
+          "state": "open",
+          "draft": false,
+          "author": "SovietBearz0r",
+          "at": "2026-12-05T20:51:00Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/170"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "number": 169,
+          "title": "framegen: take the FSR4 ML frame generation camera from the title's velocity pass",
+          "state": "open",
+          "draft": false,
+          "author": "SovietBearz0r",
+          "at": "2026-12-05T20:50:58Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/169"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "number": 168,
+          "title": "shader/dxil: mark the title-memory page-directory load as a pure read",
+          "state": "open",
+          "draft": false,
+          "author": "SovietBearz0r",
+          "at": "2026-12-05T20:50:56Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/168"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "number": 167,
+          "title": "gpu: say at startup when Resizable BAR / GPU upload heaps are unavailable",
+          "state": "open",
+          "draft": false,
+          "author": "SovietBearz0r",
+          "at": "2026-12-05T20:50:54Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/167"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "number": 4,
+          "title": "defaults to 640x480px as god intended",
+          "state": "closed",
+          "draft": false,
+          "author": "Bratzmeister",
+          "at": "2026-12-05T20:42:13Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/4"
+        },
         {
           "projectId": "revictory",
           "repo": "ReTerryDavis/ReVIctory",
@@ -26951,116 +27061,6 @@
           "author": "rgroenewoudt",
           "at": "2026-12-05T19:27:24Z",
           "url": "https://github.com/ReTerryDavis/ReVIctory/pull/92"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 94,
-          "title": "audio: opt-in loudness equalization of the title's Spatial Audio output (VICTORY_LOUDNESS_EQ)",
-          "state": "open",
-          "draft": false,
-          "author": "rgroenewoudt",
-          "at": "2026-12-05T19:26:33Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/94"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 128,
-          "title": "fix: The sky goes black for single frames with in-place level 2: title buffer copies ran early on the CPU",
-          "state": "merged",
-          "draft": false,
-          "author": "staticman256",
-          "at": "2026-12-05T19:23:40Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/128"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 161,
-          "title": "shader/emit: mark the SLOT_STRIDES/VIEW_SIZES loads as pure reads",
-          "state": "open",
-          "draft": false,
-          "author": "SovietBearz0r",
-          "at": "2026-12-05T19:10:33Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/161"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 49,
-          "title": "loader: interface by its root size below 4K (fixes phone screen, nearby missions, map icons)",
-          "state": "merged",
-          "draft": false,
-          "author": "GiovanniFadanelli",
-          "at": "2026-12-05T19:06:59Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/49"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 90,
-          "title": "overlay: hide the cursor inside the window (VICTORY_HIDE_CURSOR)",
-          "state": "merged",
-          "draft": false,
-          "author": "rgroenewoudt",
-          "at": "2026-12-05T19:02:19Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/90"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 127,
-          "title": "ci: fix clippy errors, a test that did not compile, and a hang in loader tests",
-          "state": "closed",
-          "draft": false,
-          "author": "rgroenewoudt",
-          "at": "2026-12-05T19:02:13Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/127"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 138,
-          "title": "dlss: shut Streamline down at process exit (VICTORY_DLSS_TEARDOWN)",
-          "state": "open",
-          "draft": true,
-          "author": "SovietBearz0r",
-          "at": "2026-12-05T18:55:40Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/138"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 134,
-          "title": "recomp: AVX-512 recompile of vic_SpatialSegmentCullAvx2",
-          "state": "open",
-          "draft": true,
-          "author": "SovietBearz0r",
-          "at": "2026-12-05T18:55:39Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/134"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 120,
-          "title": "shaders: MOVREL waterfall proof and exact cost rewrites (VICTORY_*)",
-          "state": "open",
-          "draft": true,
-          "author": "SovietBearz0r",
-          "at": "2026-12-05T18:55:38Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/120"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 104,
-          "title": "app: victory verify, a read-only audit of the game dump",
-          "state": "open",
-          "draft": true,
-          "author": "SovietBearz0r",
-          "at": "2026-12-05T18:52:37Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/104"
         }
       ]
     },
@@ -28419,6 +28419,221 @@
     {
       "projectId": "revictory",
       "repo": "ReTerryDavis/ReVIctory",
+      "sha": "ca49e25",
+      "message": "kill me",
+      "author": "zeex64",
+      "at": "2026-12-05T20:56:07Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/ca49e25940b51315b5cb112380c91141294eeef3"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 52,
+      "title": "RDNA 2: send the compare list in its own ExecuteCommandLists call (D3D12 ID 538, device removed)",
+      "state": "merged",
+      "draft": false,
+      "author": "YamoriCou",
+      "at": "2026-12-05T20:52:35Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/52"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 174,
+      "title": "gpu/pool: drop retired blocks after the pool lock",
+      "state": "open",
+      "draft": false,
+      "author": "SovietBearz0r",
+      "at": "2026-12-05T20:51:10Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/174"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 173,
+      "title": "gpu: a faster copy for the smallest title-memory pieces (VICTORY_SMALL_COPY_KB)",
+      "state": "open",
+      "draft": false,
+      "author": "SovietBearz0r",
+      "at": "2026-12-05T20:51:07Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/173"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 172,
+      "title": "gpu/descriptor: read the texture queue without its lock and tell it in batches",
+      "state": "open",
+      "draft": false,
+      "author": "SovietBearz0r",
+      "at": "2026-12-05T20:51:05Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/172"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 171,
+      "title": "gpu/host: expose the send-stage split as VICTORY_SUBMIT_SPLIT",
+      "state": "open",
+      "draft": false,
+      "author": "SovietBearz0r",
+      "at": "2026-12-05T20:51:03Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/171"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 170,
+      "title": "gpu: F10 marks a render issue and saves the next frame before the HUD",
+      "state": "open",
+      "draft": false,
+      "author": "SovietBearz0r",
+      "at": "2026-12-05T20:51:00Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/170"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 169,
+      "title": "framegen: take the FSR4 ML frame generation camera from the title's velocity pass",
+      "state": "open",
+      "draft": false,
+      "author": "SovietBearz0r",
+      "at": "2026-12-05T20:50:58Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/169"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 168,
+      "title": "shader/dxil: mark the title-memory page-directory load as a pure read",
+      "state": "open",
+      "draft": false,
+      "author": "SovietBearz0r",
+      "at": "2026-12-05T20:50:56Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/168"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 167,
+      "title": "gpu: say at startup when Resizable BAR / GPU upload heaps are unavailable",
+      "state": "open",
+      "draft": false,
+      "author": "SovietBearz0r",
+      "at": "2026-12-05T20:50:54Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/167"
+    },
+    {
+      "projectId": "furrvi",
+      "repo": "furrVIco/furrVI-launcher",
+      "sha": "7445795",
+      "message": "ASTRA: FSR frame generation from the release's bin\\fsr (a download button on cards without DLSS frame generation); Smooth Motion one-click writes into the exe's own driver profile",
+      "author": "furrVIco",
+      "at": "2026-12-05T20:46:31Z",
+      "url": "https://github.com/furrVIco/furrVI-launcher/commit/744579511968f8598866ee9861798e69a6565b54"
+    },
+    {
+      "projectId": "victory-amd-4k",
+      "repo": "elaboratecl/VIctory-AMD-4K",
+      "sha": "27d294c",
+      "message": "Hotfix: gate unsound State::bind dirty-mask early-return behind VICTORY_BIND_DIRTY_FAST=1 (default OFF) and restore compute early_textures",
+      "author": "elaboratecl",
+      "at": "2026-12-05T20:44:50Z",
+      "url": "https://github.com/elaboratecl/VIctory-AMD-4K/commit/27d294cd467349c9a0bd7025f8eee7a1fdc3d14e"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 583,
+      "title": "memory: write-tracking faults open their 64 KiB unit at once, without the tracker's lock",
+      "state": "merged",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-05T20:44:20Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/583"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "sha": "0d959c9",
+      "message": "memory: write-tracking faults open their 64 KiB unit at once, without the tracker's lock (#583)",
+      "author": "Zortos",
+      "at": "2026-12-05T20:44:20Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/0d959c9d8e2ff4d671e87648d73239f9d2471095"
+    },
+    {
+      "projectId": "slaktarnvi",
+      "repo": "Slaktarn700/SlaktarnVI",
+      "sha": "5177642",
+      "message": "Indoor light and the sun with ray tracing off, a see-through stats panel, no frame cap",
+      "author": "Slaktarn700",
+      "at": "2026-12-05T20:42:19Z",
+      "url": "https://github.com/Slaktarn700/SlaktarnVI/commit/517764250a021448655fa34b825d2f69a86e0268"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 4,
+      "title": "defaults to 640x480px as god intended",
+      "state": "closed",
+      "draft": false,
+      "author": "Bratzmeister",
+      "at": "2026-12-05T20:42:13Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/4"
+    },
+    {
+      "projectId": "americaslauncher",
+      "repo": "isaac-btw/AmericasLauncher",
+      "sha": "f8b49fe",
+      "message": "Translations: remaining user-facing messages in all languages",
+      "author": "Claude",
+      "at": "2026-12-05T20:41:39Z",
+      "url": "https://github.com/isaac-btw/AmericasLauncher/commit/f8b49fee169fec8c304a9f7d8382709096f962d4"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 586,
+      "title": "Core: scalar loads from a root table read through a known run found at bind",
+      "state": "open",
+      "draft": true,
+      "author": "zortos293",
+      "at": "2026-12-05T20:35:52Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/586"
+    },
+    {
+      "projectId": "furrvi",
+      "repo": "furrVIco/furrVI-launcher",
+      "sha": "00098f7",
+      "message": "Runs: list MAX and ASTRA play logs and read their frame lines in reports",
+      "author": "furrVIco",
+      "at": "2026-12-05T20:34:02Z",
+      "url": "https://github.com/furrVIco/furrVI-launcher/commit/00098f7168acdf0186b1453d7d5de89da309357b"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 585,
+      "title": "Core: threads running before the confinement get their title TLS",
+      "state": "merged",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-05T20:33:56Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/585"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "sha": "fa7343b",
+      "message": "Core: threads running before the confinement get their title TLS (#585)",
+      "author": "Zortos",
+      "at": "2026-12-05T20:33:56Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/fa7343b80c6083cab1fda8eab1cc30d952df4417"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
       "number": 164,
       "title": "shader: opt-in structure mask recipes (VICTORY_MASK_RECIPES=1, default off)",
       "state": "open",
@@ -28426,6 +28641,15 @@
       "author": "SovietBearz0r",
       "at": "2026-12-05T20:30:54Z",
       "url": "https://github.com/ReTerryDavis/ReVIctory/pull/164"
+    },
+    {
+      "projectId": "furrvi",
+      "repo": "furrVIco/furrVI-launcher",
+      "sha": "b3de565",
+      "message": "1.0.38: OG theme art in high resolution: couple, badge and wordmark upscaled 4x, Jason's hair redrawn as swept strands, seamless city skyline, cards and backdrop at 2x",
+      "author": "furrVIco",
+      "at": "2026-12-05T20:28:56Z",
+      "url": "https://github.com/furrVIco/furrVI-launcher/commit/b3de5656fd5a89ec463ffc22f03407db621aafe8"
     },
     {
       "projectId": "americaslauncher",
@@ -28444,17 +28668,6 @@
       "author": "Claude",
       "at": "2026-12-05T20:28:31Z",
       "url": "https://github.com/isaac-btw/AmericasLauncher/commit/7f5e55cd601cb625a9e3f1af86a6164f363742ba"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 583,
-      "title": "memory: write-tracking faults open their 64 KiB unit at once, without the tracker's lock",
-      "state": "open",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-05T20:26:25Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/583"
     },
     {
       "projectId": "victory-lap",
@@ -28504,17 +28717,6 @@
       "author": "SovietBearz0r",
       "at": "2026-12-05T20:24:08Z",
       "url": "https://github.com/ReTerryDavis/ReVIctory/pull/166"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 585,
-      "title": "Core: threads running before the confinement get their title TLS",
-      "state": "open",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-05T20:22:51Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/585"
     },
     {
       "projectId": "americaslauncher",
@@ -28597,6 +28799,15 @@
       "author": "Claude",
       "at": "2026-12-05T20:04:26Z",
       "url": "https://github.com/isaac-btw/AmericasLauncher/commit/65b1205658b7929ceb62bfda5dc99239722fd7af"
+    },
+    {
+      "projectId": "furrvi",
+      "repo": "furrVIco/furrVI-launcher",
+      "sha": "77bb004",
+      "message": "1.0.37: OG theme: Jason's hair repainted, MAX and ASTRA cards in their own shades",
+      "author": "furrVIco",
+      "at": "2026-12-05T20:04:18Z",
+      "url": "https://github.com/furrVIco/furrVI-launcher/commit/77bb004bbe9b2e87332df3101dae8a5f8ab922ab"
     },
     {
       "projectId": "victory-amd-4k",
@@ -29160,17 +29371,6 @@
       "author": "elaboratecl",
       "at": "2026-12-05T18:51:26Z",
       "url": "https://github.com/elaboratecl/VIctory-AMD-4K/commit/775cb106c8ba74f862c6fb270488abe4785a1b26"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 52,
-      "title": "RDNA 2: send the compare list in its own ExecuteCommandLists call (D3D12 ID 538, device removed)",
-      "state": "merged",
-      "draft": false,
-      "author": "YamoriCou",
-      "at": "2026-12-05T18:50:45Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/52"
     },
     {
       "projectId": "furrvi",
@@ -30709,193 +30909,17 @@
       "author": "Slaktarn700",
       "at": "2026-12-05T14:45:17Z",
       "url": "https://github.com/Slaktarn700/SlaktarnVI/commit/a6798edc07ea46799c8046e78574aac95ed73e0e"
-    },
-    {
-      "projectId": "victory-bygone",
-      "repo": "Xbygone/victory-bygone",
-      "sha": "f91c2d5",
-      "message": "perf: add surgical Rust recomp (victory-recomp), BMI2 BC7 decoder, TextureQueue due cursor, and lane core options",
-      "author": "Nihat Azak",
-      "at": "2026-12-05T14:42:40Z",
-      "url": "https://github.com/Xbygone/victory-bygone/commit/f91c2d5bf0e427161c438fb75b10635024d23ad9"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "sha": "2475365",
-      "message": "telemetry: the host pass runs on its own thread, splits host memory by protection, and takes no heap lock (#547)",
-      "author": "Zortos",
-      "at": "2026-12-05T14:39:07Z",
-      "url": "https://github.com/zortos293/XSEmu/commit/24753650d684fdb40bedb5a49c7b1842218b39c9"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 547,
-      "title": "telemetry: the host pass runs on its own thread, splits host memory by protection, and takes no heap lock",
-      "state": "merged",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-05T14:39:07Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/547"
-    },
-    {
-      "projectId": "xbgtasix",
-      "repo": "ljm-233/Xbgtasix",
-      "sha": "df2675b",
-      "message": "fix(logs): 着色改成\"终端默认开\"，不再被环境里的 NO_COLOR 静默关掉",
-      "author": "ljm-233",
-      "at": "2026-12-05T14:33:37Z",
-      "url": "https://github.com/ljm-233/Xbgtasix/commit/df2675bacb3f969c89c623db88f06bdcf0ee7d5b"
-    },
-    {
-      "projectId": "xbgtasix",
-      "repo": "ljm-233/Xbgtasix",
-      "sha": "cab1d89",
-      "message": "feat(logs): 加 CLICOLOR_FORCE=1 强制上色，覆盖环境里的 NO_COLOR",
-      "author": "ljm-233",
-      "at": "2026-12-05T14:30:22Z",
-      "url": "https://github.com/ljm-233/Xbgtasix/commit/cab1d896cd123dc89dad8d3422809ef31aeed405"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 546,
-      "title": "gpu: skip the acceleration-structure builder's compute with ray tracing off; spill user data by default",
-      "state": "merged",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-05T14:27:06Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/546"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "sha": "9d98aaa",
-      "message": "gpu: skip the acceleration-structure builder's compute with ray tracing off; spill user data by default (#546)",
-      "author": "Zortos",
-      "at": "2026-12-05T14:27:05Z",
-      "url": "https://github.com/zortos293/XSEmu/commit/9d98aaac0cc1367a2d2e08e89cf6e715380fd484"
-    },
-    {
-      "projectId": "xbgtasix",
-      "repo": "ljm-233/Xbgtasix",
-      "sha": "b0e16a9",
-      "message": "feat: 默认不限时 + 日志着色；第七封交两条新 ABI 线索",
-      "author": "ljm-233",
-      "at": "2026-12-05T14:25:09Z",
-      "url": "https://github.com/ljm-233/Xbgtasix/commit/b0e16a944ed70f7148d65147c5c889b459a20240"
-    },
-    {
-      "projectId": "americaslauncher",
-      "repo": "isaac-btw/AmericasLauncher",
-      "sha": "4cbfcc5",
-      "message": "Recommended Runners: NVIDIA list is CNF, Darner and FoxHound",
-      "author": "Claude",
-      "at": "2026-12-05T14:22:55Z",
-      "url": "https://github.com/isaac-btw/AmericasLauncher/commit/4cbfcc5cc2921bec0ee536df697dc4f56b5af1ba"
-    },
-    {
-      "projectId": "gta-vi-astral",
-      "repo": "Archivist-Atlas/gta-vi-astral",
-      "sha": "de8b606",
-      "message": "gpu/hle: upgrade DepthTex/DSVCache to R32_TYPELESS + R32_FLOAT bindless SRV for Deferred Lighting",
-      "author": "Archivist-Atlas",
-      "at": "2026-12-05T14:21:01Z",
-      "url": "https://github.com/Archivist-Atlas/gta-vi-astral/commit/de8b606b35418e74a06d76414ca61fafc7eb5d6c"
-    },
-    {
-      "projectId": "xbgtasix",
-      "repo": "ljm-233/Xbgtasix",
-      "sha": "0e706ce",
-      "message": "fix(tools): run_game.sh 退出时清理进程组，关脚本不再留下游戏窗口",
-      "author": "ljm-233",
-      "at": "2026-12-05T14:17:26Z",
-      "url": "https://github.com/ljm-233/Xbgtasix/commit/0e706ce36d973d0b1c0ee902a189bda374b6f199"
-    },
-    {
-      "projectId": "americaslauncher",
-      "repo": "isaac-btw/AmericasLauncher",
-      "sha": "4b24f60",
-      "message": "Release notes for v2.3.0",
-      "author": "Claude",
-      "at": "2026-12-05T14:11:18Z",
-      "url": "https://github.com/isaac-btw/AmericasLauncher/commit/4b24f60741fb563bd8046b7b976f015e84f16745"
-    },
-    {
-      "projectId": "upstream",
-      "repo": "4lwayz/portwatch-vi",
-      "sha": "6a58c7b",
-      "message": "deals: prices 2026-12-05 14:11 UTC (from the PC)",
-      "author": "zygim",
-      "at": "2026-12-05T14:11:03Z",
-      "url": "https://github.com/4lwayz/portwatch-vi/commit/6a58c7bb47432172423c1a96e50eff6eeb37b6c5"
-    },
-    {
-      "projectId": "americaslauncher",
-      "repo": "isaac-btw/AmericasLauncher",
-      "sha": "d9088d9",
-      "message": "CNF: Game settings starts closed, the log scrolls with the page",
-      "author": "Claude",
-      "at": "2026-12-05T14:10:06Z",
-      "url": "https://github.com/isaac-btw/AmericasLauncher/commit/d9088d9fa537cd5da7b52cf777c99973a6fb5859"
-    },
-    {
-      "projectId": "xbgtasix",
-      "repo": "ljm-233/Xbgtasix",
-      "sha": "a678dfb",
-      "message": "relay: 第六封——把基准的用法交给 GPT（A/B 流程与四个坑）",
-      "author": "ljm-233",
-      "at": "2026-12-05T14:08:38Z",
-      "url": "https://github.com/ljm-233/Xbgtasix/commit/a678dfb6919ee9b251a2975936ae81359c775a73"
-    },
-    {
-      "projectId": "gta-vi-astral",
-      "repo": "Archivist-Atlas/gta-vi-astral",
-      "sha": "9a12099",
-      "message": "shader: fix StagePS SV_Position v2..v5 live-in detection for fullscreen passes (dxil-v30)",
-      "author": "Archivist-Atlas",
-      "at": "2026-12-05T14:06:44Z",
-      "url": "https://github.com/Archivist-Atlas/gta-vi-astral/commit/9a120994174d56b34fa8fef8026f1151a9014088"
-    },
-    {
-      "projectId": "americaslauncher",
-      "repo": "isaac-btw/AmericasLauncher",
-      "sha": "3102818",
-      "message": "CNF: 3. Game settings from the F10 menu options, cmd closes when the game exits",
-      "author": "Claude",
-      "at": "2026-12-05T14:06:02Z",
-      "url": "https://github.com/isaac-btw/AmericasLauncher/commit/31028181ff7a7575f451f82598394a1c806b7edf"
-    },
-    {
-      "projectId": "xbgtasix",
-      "repo": "ljm-233/Xbgtasix",
-      "sha": "f76433b",
-      "message": "relay: 第五封——把帧节拍的测量结论交给 GPT（48=240/5 vsync 量化）",
-      "author": "ljm-233",
-      "at": "2026-12-05T13:59:14Z",
-      "url": "https://github.com/ljm-233/Xbgtasix/commit/f76433b76116c1aa39e56d59c12e193f8a4c0c58"
-    },
-    {
-      "projectId": "gta-vi-astral",
-      "repo": "Archivist-Atlas/gta-vi-astral",
-      "sha": "498c02f",
-      "message": "gpu: reset Viewport/Scissor to 1280x720 on YUV & BlitHDRToHDR backbuffer passes",
-      "author": "Archivist-Atlas",
-      "at": "2026-12-05T13:58:19Z",
-      "url": "https://github.com/Archivist-Atlas/gta-vi-astral/commit/498c02f4f2c2ba3128b145df8a20435cd78fad6a"
-    },
-    {
-      "projectId": "upstream",
-      "repo": "4lwayz/portwatch-vi",
-      "sha": "8c01702",
-      "message": "lab: scores 2026-12-05 13:55 UTC",
-      "author": "portwatch-lab[bot]",
-      "at": "2026-12-05T13:55:47Z",
-      "url": "https://github.com/4lwayz/portwatch-vi/commit/8c01702ad924c0d64856f739f1a9e28f952d4a27"
     }
   ],
   "discovered": [
+    {
+      "repo": "ProtectorProvide71/gta-6-pc-port",
+      "description": "GTA 6 PC Port Cheat, GTA 6 PC Port Trainer, Cheat, Trainer, Cheat Menu, GTA 6 PC Port, gta 6 pc port, GTA 6 PC Port Windows, GTA 6 PC Port x64, GTA 6 PC Port 2026, GTA 6 PC Port Portable, GTA 6, GTA6,",
+      "stars": 62,
+      "pushedAt": "2026-12-05T20:39:26Z",
+      "language": "C++",
+      "url": "https://github.com/ProtectorProvide71/gta-6-pc-port"
+    },
     {
       "repo": "luannzin/port-gellhorn",
       "description": "GTA VI's Xbox Series build on a small Windows PC: Radeon RX 7600 8 GB, Xeon E5-2680 v4, 16 GB RAM. About 27 fps rendered (22 in release 0.1.1), 29 (up to 31.6) on ReVIctory 0.5.0 in the work, 40 shown",
@@ -30911,14 +30935,6 @@
       "pushedAt": "2026-12-05T20:09:38Z",
       "language": "Rust",
       "url": "https://github.com/Guernica4u/GTA6-PC-Port-Archive"
-    },
-    {
-      "repo": "ProtectorProvide71/gta-6-pc-port",
-      "description": "GTA 6 PC Port Cheat, GTA 6 PC Port Trainer, Cheat, Trainer, Cheat Menu, GTA 6 PC Port, gta 6 pc port, GTA 6 PC Port Windows, GTA 6 PC Port x64, GTA 6 PC Port 2026, GTA 6 PC Port Portable, GTA 6, GTA6,",
-      "stars": 62,
-      "pushedAt": "2026-12-05T19:44:41Z",
-      "language": "C++",
-      "url": "https://github.com/ProtectorProvide71/gta-6-pc-port"
     },
     {
       "repo": "Dividezurvision38/GTA-VI-Victory-Nvidia-AMD-Recompile",
@@ -30971,7 +30987,7 @@
     {
       "repo": "fixafail/Legend",
       "description": "Fidelity C++20 Xbox Series X compatibility layer & RDNA2-to-DXIL shader recompiler running GTA VI (game_scarlett_master.exe) natively on Windows/D3D12 (Agility SDK 1.614.1, SM 6.6). Includes xmem, Dir",
-      "stars": 3,
+      "stars": 4,
       "pushedAt": "2026-12-05T08:22:26Z",
       "language": "C++",
       "url": "https://github.com/fixafail/Legend"
@@ -30987,7 +31003,7 @@
     {
       "repo": "NotHGM/save-garage",
       "description": "Free, open-source save editor for GTA VI story mode: PS5 saves through the console's own Data Transfer, no jailbreak, and experimental support for Xbox, VIctory and Whiplash saves. In your browser or ",
-      "stars": 120,
+      "stars": 121,
       "pushedAt": "2026-12-05T06:30:58Z",
       "language": "Python",
       "url": "https://github.com/NotHGM/save-garage"
