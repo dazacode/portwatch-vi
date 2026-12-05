@@ -7134,6 +7134,64 @@
         "findingsSource": "From the project's README, 29 Nov 2026"
       },
       "changes": []
+    },
+    {
+      "effort": {
+        "tier": "tracked",
+        "verification": "self-reported",
+        "repo": null,
+        "related": [],
+        "basedOn": [
+          "marvis"
+        ],
+        "highlights": [
+          "About 16 fps average over a nine-minute logged session",
+          "Ray tracing on, DLSS Quality upscaling, frame generation off",
+          "Ranked first on BuildWatch's board on 5 Dec"
+        ],
+        "blockers": [
+          "No public code; its base isn't named, so it is listed under VIctory, where nearly every Windows build starts",
+          "Only BuildWatch has measured it; nobody else has reproduced the run",
+          "The benchmark log doesn't identify the PC it ran on"
+        ],
+        "gta": {
+          "loads": 1,
+          "boots": 1,
+          "menu": 1,
+          "world": 1,
+          "playable": 1,
+          "story": 0,
+          "render": 0.75,
+          "fps": 16,
+          "stability": "unknown"
+        },
+        "stats": {},
+        "assessedAt": "2026-12-05",
+        "assessedBy": "claude",
+        "claims": [],
+        "name": "CNF",
+        "evidence": "Benchmark log published by BuildWatch",
+        "byline": "CNF · private build, no public code",
+        "target": "GTA VI only",
+        "summary": "CNF is a private build that BuildWatch ranks first on its own board. BuildWatch's benchmark log has it holding about 16 fps for nine minutes in the world with ray tracing on and DLSS Quality, frame generation off, on an RTX 5060 Ti. Its code isn't public and the build it starts from isn't named. No mission has been shown.",
+        "id": "cnf",
+        "findings": [
+          {
+            "text": "BuildWatch's benchmark log (play.log) for CNF: 6,340 frames over 75 samples in about nine minutes, averaging 16.3 fps (median 16.1, low 9.1, peak 34.6) with a 60 fps cap and a median frame time of 63.8 ms. BuildWatch notes the log itself doesn't identify the PC.",
+            "url": "https://buildwatch.online/"
+          },
+          {
+            "text": "BuildWatch's test settings: 4K output from a 1440p render with DLSS Quality, frame generation off and ray tracing on, on an RTX 5060 Ti 16 GB, Ryzen 5 7600X and 32 GB of RAM. Video memory in use climbed from 10.4 GB to 13.7 GB over the session.",
+            "url": "https://buildwatch.online/"
+          },
+          {
+            "text": "BuildWatch marks CNF verified and ranks it first on its board at 92, with graphics 92% and stability 90%; it gives no story score. It lists no code repository for the build.",
+            "url": "https://buildwatch.online/"
+          }
+        ],
+        "findingsSource": "From BuildWatch's data for CNF, 5 Dec."
+      },
+      "changes": []
     }
   ],
   "pick": null,
