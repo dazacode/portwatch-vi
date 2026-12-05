@@ -14,7 +14,7 @@ concurrency:
 
 jobs:
   scout:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, shasta]
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
@@ -22,7 +22,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-          cache: pnpm
+          package-manager-cache: false
       - run: pnpm install --frozen-lockfile
 
       # Upstream's scout does this every three hours, and upstream-sync.yml brings it here. Running it as

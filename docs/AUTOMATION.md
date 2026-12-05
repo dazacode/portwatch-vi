@@ -2,20 +2,20 @@
 
 What upstream did by hand, and what runs it here. Limits were checked on 24 November 2026.
 
-| Job                                             | Upstream                              | Here                                                                  | Runs on                |
-| ----------------------------------------------- | ------------------------------------- | --------------------------------------------------------------------- | ---------------------- |
-| Who is live                                     | Not tracked                           | Platform APIs, refreshed by visits                                    | ISR on shasta, 60 s    |
-| New streams                                     | Not tracked                           | Category and keyword search with a title filter                       | ISR on shasta          |
-| Which channels to follow                        | Not tracked                           | Links in project READMEs, added and dropped                           | GitHub Actions, 3 h    |
-| Repo stats, new projects, takedowns, headlines  | Scout                                 | Upstream's scout, read live                                           | ISR on shasta, 60 s    |
-| News, commits and pull requests                 | Not tracked                           | Harvester over feeds, GitHub and communities                          | GitHub Actions, 30 min |
-| Claims                                          | Claude editor on a PC, plus the owner | Upstream's, read live, plus `overrides.json`                          | ISR on shasta, 60 s    |
-| Score and ranking                               | The claim                             | Our own, from claims and evidence                                     | When a page is built   |
-| Publishing data                                 | Full deploy each run                  | Read from the repo at runtime, no deploy                              | Webhook, seconds       |
-| Articles                                        | Claude and the owner                  | Automated editor, at most two a day; `NEWS_DESK=1` is the older route | GitHub Actions, 1 h    |
-| Intelligence feed                               | Not tracked                           | Deterministic ledger from the harvest, gated, audited, with reports   | GitHub Actions, 15 min |
-| Findings, re-scores, candidates, private builds | Claude editor on a PC, plus the owner | Automated editor through `./pw` with the playbook's guardrails        | GitHub Actions, 1 h    |
-| Pinned message, dashboard, board                | Owner                                 | Removed                                                               |                        |
+| Job                                             | Upstream                              | Here                                                                  | Runs on               |
+| ----------------------------------------------- | ------------------------------------- | --------------------------------------------------------------------- | --------------------- |
+| Who is live                                     | Not tracked                           | Platform APIs, refreshed by visits                                    | ISR on shasta, 60 s   |
+| New streams                                     | Not tracked                           | Category and keyword search with a title filter                       | ISR on shasta         |
+| Which channels to follow                        | Not tracked                           | Links in project READMEs, added and dropped                           | shasta runner, 3 h    |
+| Repo stats, new projects, takedowns, headlines  | Scout                                 | Upstream's scout, read live                                           | ISR on shasta, 60 s   |
+| News, commits and pull requests                 | Not tracked                           | Harvester over feeds, GitHub and communities                          | shasta runner, 30 min |
+| Claims                                          | Claude editor on a PC, plus the owner | Upstream's, read live, plus `overrides.json`                          | ISR on shasta, 60 s   |
+| Score and ranking                               | The claim                             | Our own, from claims and evidence                                     | When a page is built  |
+| Publishing data                                 | Full deploy each run                  | Read from the repo at runtime, no deploy                              | Webhook, seconds      |
+| Articles                                        | Claude and the owner                  | Automated editor, at most two a day; `NEWS_DESK=1` is the older route | shasta runner, 1 h    |
+| Intelligence feed                               | Not tracked                           | Deterministic ledger from the harvest, gated, audited, with reports   | shasta runner, 15 min |
+| Findings, re-scores, candidates, private builds | Claude editor on a PC, plus the owner | Automated editor through `./pw` with the playbook's guardrails        | shasta runner, 1 h    |
+| Pinned message, dashboard, board                | Owner                                 | Removed                                                               |                       |
 
 Our own scout is off, because upstream's does the same work. If upstream stops, set the repository
 variable `OWN_SCOUT` to 1, disable `upstream-sync.yml` and set `UPSTREAM_DATA=off` on shasta
@@ -42,6 +42,11 @@ To change the secret, change it there and in `/etc/viportlive/viportlive.env` on
 `sudo systemctl restart viportlive`.
 
 ## What starts the jobs
+
+The workflows run on two self-hosted runners on shasta (`shasta-1`, `shasta-2`, label `shasta`), not on
+GitHub's machines, so they cost no Actions minutes and keep Node, the pnpm store and the checkout between
+runs. Pull requests still run CI on GitHub's machines, because a fork's code must never run on the server.
+Setup and limits are in [deploy/shasta/README.md](../deploy/shasta/README.md).
 
 GitHub doesn't run this fork's schedules, so `timer/worker.mjs`, a Cloudflare Worker, starts the same workflows
 on a five-minute tick. It leaves a job that has just run, so it does no harm if GitHub's schedules wake up.

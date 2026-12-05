@@ -17,7 +17,7 @@ concurrency:
 jobs:
   record:
     if: github.event.label.name == 'verified' && github.event.sender.login == github.repository_owner
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, shasta]
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4

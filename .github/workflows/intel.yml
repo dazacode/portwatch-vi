@@ -22,7 +22,7 @@ concurrency:
 
 jobs:
   intel:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, shasta]
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v5

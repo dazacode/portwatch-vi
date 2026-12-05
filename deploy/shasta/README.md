@@ -18,6 +18,19 @@ visitor → Cloudflare (DNS, TLS, www → apex) → tunnel shasta-backend → 12
   because the site reads `data/` from GitHub at runtime. If the new build doesn't answer, it goes back
   to `viportlive:previous`. See what it did with `journalctl -u viportlive-update`.
 
+## GitHub Actions
+
+All workflows run on two self-hosted runners here, `shasta-1` and `shasta-2` (label `shasta`), as the
+system user `gha` (home `/var/lib/gha`, no sudo, no Docker). Each runner service has
+`gha-hardening.conf` as a drop-in: it can write only to `/var/lib/gha`, runs at low CPU and I/O priority
+behind the site, and is capped at 6 GB. The Cloudflare Worker in `timer/` still starts the scheduled
+workflows. Pull requests run CI on GitHub's machines (`ci.yml`), so code from forks never runs here.
+
+- Status: `systemctl status 'actions.runner.dazacode-portwatch-vi.shasta-*'`, or the repository's
+  Settings, Actions, Runners.
+- Runners don't update themselves (`--disableupdate`). To update, install the new release with
+  `install-runner.sh` after removing the old ones (`./svc.sh uninstall`, `./config.sh remove`).
+
 ## Set it up again
 
 ```sh
