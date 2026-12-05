@@ -3,14 +3,10 @@ import { newestCommit } from "@/lib/atom"
 /** Everything read from data/ in the repo. /api/refresh drops it when something there is pushed. */
 export const DATA_TAG = "data"
 
-// On Vercel the data is read from the repo, so a commit there reaches the site without a deploy.
-const {
-  DATA_URL,
-  VERCEL_GIT_REPO_OWNER: owner,
-  VERCEL_GIT_REPO_SLUG: slug,
-  VERCEL_GIT_COMMIT_REF: ref,
-} = process.env
-export const REPO = owner && slug && ref ? { name: `${owner}/${slug}`, ref } : null
+// The data is read from the repo, so a commit there reaches the site without a deploy. On shasta,
+// deploy/shasta/Dockerfile sets DATA_REPO; without it the site uses the copy it was built with.
+const { DATA_URL, DATA_REPO, DATA_REF = "main" } = process.env
+export const REPO = DATA_REPO ? { name: DATA_REPO, ref: DATA_REF } : null
 
 /** The commits that touched data/, newest first. */
 export const dataFeed = (repo: { name: string; ref: string }) =>

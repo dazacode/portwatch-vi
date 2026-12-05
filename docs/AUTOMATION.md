@@ -4,12 +4,12 @@ What upstream did by hand, and what runs it here. Limits were checked on 24 Nove
 
 | Job                                             | Upstream                              | Here                                                                  | Runs on                |
 | ----------------------------------------------- | ------------------------------------- | --------------------------------------------------------------------- | ---------------------- |
-| Who is live                                     | Not tracked                           | Platform APIs, refreshed by visits                                    | Vercel ISR, every 60 s |
-| New streams                                     | Not tracked                           | Category and keyword search with a title filter                       | Vercel ISR             |
+| Who is live                                     | Not tracked                           | Platform APIs, refreshed by visits                                    | ISR on shasta, 60 s    |
+| New streams                                     | Not tracked                           | Category and keyword search with a title filter                       | ISR on shasta          |
 | Which channels to follow                        | Not tracked                           | Links in project READMEs, added and dropped                           | GitHub Actions, 3 h    |
-| Repo stats, new projects, takedowns, headlines  | Scout                                 | Upstream's scout, read live                                           | Vercel ISR, 60 s       |
+| Repo stats, new projects, takedowns, headlines  | Scout                                 | Upstream's scout, read live                                           | ISR on shasta, 60 s    |
 | News, commits and pull requests                 | Not tracked                           | Harvester over feeds, GitHub and communities                          | GitHub Actions, 30 min |
-| Claims                                          | Claude editor on a PC, plus the owner | Upstream's, read live, plus `overrides.json`                          | Vercel ISR, 60 s       |
+| Claims                                          | Claude editor on a PC, plus the owner | Upstream's, read live, plus `overrides.json`                          | ISR on shasta, 60 s    |
 | Score and ranking                               | The claim                             | Our own, from claims and evidence                                     | When a page is built   |
 | Publishing data                                 | Full deploy each run                  | Read from the repo at runtime, no deploy                              | Webhook, seconds       |
 | Articles                                        | Claude and the owner                  | Automated editor, at most two a day; `NEWS_DESK=1` is the older route | GitHub Actions, 1 h    |
@@ -18,7 +18,8 @@ What upstream did by hand, and what runs it here. Limits were checked on 24 Nove
 | Pinned message, dashboard, board                | Owner                                 | Removed                                                               |                        |
 
 Our own scout is off, because upstream's does the same work. If upstream stops, set the repository
-variable `OWN_SCOUT` to 1, disable `upstream-sync.yml` and set `UPSTREAM_DATA=off` on Vercel. With
+variable `OWN_SCOUT` to 1, disable `upstream-sync.yml` and set `UPSTREAM_DATA=off` on shasta
+(`/etc/viportlive/viportlive.env`). With
 `ANTHROPIC_API_KEY` it reviews at most 12 projects a run, and a milestone only rises if the model quotes
 text that is really in the repo.
 
@@ -37,7 +38,8 @@ next visitor gets the new data. If the webhook fails, the 60 seconds still apply
 branch is read, and after that the copy in the build.
 
 The webhook is in the repository's settings: JSON, push events only, to `https://viportlive.com/api/refresh`.
-To change the secret, change it there and on Vercel, then redeploy.
+To change the secret, change it there and in `/etc/viportlive/viportlive.env` on shasta, then run
+`sudo systemctl restart viportlive`.
 
 ## What starts the jobs
 
@@ -113,8 +115,8 @@ news show. Pages only read that file. No visitor ever causes a call to a model.
 
 ## Live status without a cron job
 
-Vercel's Hobby plan runs cron jobs at most [once a day](https://vercel.com/docs/cron-jobs/usage-and-pricing),
-and Pro once a minute. GitHub Actions schedules start late. So nothing is scheduled: `/api/live` is
+GitHub Actions schedules start late, and a cron job on shasta would call the platforms even with nobody
+watching. So nothing is scheduled: `/api/live` is
 a static route that regenerates at most every 60 seconds when someone asks for it. One visitor or ten
 thousand cause the same number of calls, there is no database, and with no visitors nothing runs.
 Upstream's Supabase board was [taken down by traffic](https://github.com/4lwayz/portwatch-vi); this
@@ -143,7 +145,7 @@ in between.
 
 `pulse.yml` still writes the same commit list to the `pulse` branch as a fallback, in case GitHub
 blocks Atom reads. It is manual only now: its five-minute schedule was most of the fork's Actions usage,
-and GitHub suspends forks for that. Run it by hand when Atom fails. If `GITHUB_TOKEN` is set on Vercel,
+and GitHub suspends forks for that. Run it by hand when Atom fails. If `GITHUB_TOKEN` is set on shasta,
 the API falls back to one GraphQL request instead of the branch. GitHub's robots.txt disallows the `.atom` paths;
 browsers and feed readers have always fetched them anyway.
 
@@ -240,7 +242,7 @@ make `youtube()` in `lib/live/youtube.ts` return `youtubeOfficial(channels)`.
 
 ## What breaks first
 
-Rumble is the fragile one. It may refuse Vercel's addresses, and its markup can change. Either way the
+Rumble is the fragile one. It may refuse a server's addresses, shasta's included, and its markup can change. Either way the
 channel shows "not known", never a false "offline". Don't work around a block: ask the streamer for
 their own Live Stream API URL instead.
 

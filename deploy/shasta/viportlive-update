@@ -1,0 +1,36 @@
+#!/bin/bash
+# Deploys dazacode/portwatch-vi main to the viportlive container when code outside data/ changed.
+# data/ is read live from GitHub by the site, so data-only commits need no build.
+set -euo pipefail
+exec 9>/run/lock/viportlive-update.lock
+flock -n 9 || exit 0
+D=/opt/viportlive
+cd "$D/src"
+deployed=$(cat "$D/deploy/deployed-sha" 2>/dev/null || echo none)
+git fetch -q origin main
+new=$(git rev-parse origin/main)
+[ "$new" = "$deployed" ] && exit 0
+if [ "$deployed" != none ] && git cat-file -e "$deployed^{commit}" 2>/dev/null \
+   && git diff --quiet "$deployed" "$new" -- . ':(exclude)data'; then
+  echo "$new" > "$D/deploy/deployed-sha"
+  exit 0
+fi
+echo "Building $new (was $deployed)"
+git reset -q --hard "$new"
+docker build -q -t viportlive:build -f "$D/src/deploy/shasta/Dockerfile" "$D/src"
+docker tag viportlive:current viportlive:previous 2>/dev/null || true
+docker tag viportlive:build viportlive:current
+systemctl restart viportlive
+for i in $(seq 1 45); do
+  if curl -fsS -o /dev/null -H 'Host: viportlive.com' http://127.0.0.1:3200/; then
+    echo "$new" > "$D/deploy/deployed-sha"
+    docker image prune -f --filter label=app=viportlive >/dev/null
+    echo "Live: $new"
+    exit 0
+  fi
+  sleep 2
+done
+echo "New build failed its health check; rolling back" >&2
+docker tag viportlive:previous viportlive:current
+systemctl restart viportlive
+exit 1

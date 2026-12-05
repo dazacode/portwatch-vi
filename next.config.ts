@@ -27,7 +27,7 @@ const nextConfig: NextConfig = {
   redirects: async () => [
     {
       source:
-        "/:path((?!$|robots\\.txt$|sitemap\\.xml$|og\\.png$|icon\\.svg$|favicon\\.ico$|_next/|_vercel/).*)",
+        "/:path((?!$|robots\\.txt$|sitemap\\.xml$|og\\.png$|icon\\.svg$|favicon\\.ico$|_next/).*)",
       has: onAnswer,
       destination: "https://viportlive.com/:path",
       permanent: false,

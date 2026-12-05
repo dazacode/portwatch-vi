@@ -287,7 +287,8 @@ git push origin HEAD:main
 ```
 
 The scout also writes this file. If the push is refused, `git pull --rebase`, run `./pw check` and push
-again. Vercel builds whenever anything outside `data/` changed since its last deploy.
+again. shasta rebuilds the site whenever anything outside `data/` changed since its last deploy
+(`viportlive-update.timer`, every 3 minutes).
 
 ## Troubleshooting
 

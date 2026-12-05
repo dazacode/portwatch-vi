@@ -40,9 +40,13 @@ minutes.
 
 ## Deploy
 
-1. Import the repo in Vercel. The defaults work.
-2. Add the keys from `.env.example` that you have.
-3. In GitHub, open the Actions tab and enable workflows. GitHub turns them off in forks.
+The site runs on the shasta VPS (`ssh shasta`) in Docker, behind a Cloudflare tunnel. Every 3 minutes
+shasta checks `main` and rebuilds when anything outside `data/` changed; data is read live and needs no
+deploy. The files, and how to set them up again, are in [deploy/shasta/](deploy/shasta/README.md).
+
+1. Keys from `.env.example` go in `/etc/viportlive/viportlive.env` on shasta, then
+   `sudo systemctl restart viportlive`.
+2. In GitHub, open the Actions tab and enable workflows. GitHub turns them off in forks.
 
 ## Rules
 
