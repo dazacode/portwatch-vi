@@ -1,39 +1,39 @@
 {
-  "updated": "2026-12-05T06:50:21.175Z",
+  "updated": "2026-12-05T07:06:52.732Z",
   "baselineAt": "2026-11-26T04:38:24.588Z",
   "coverage": {
     "activity": {
-      "lastCursor": "2026-12-05T06:30:41.000Z",
-      "lastOkAt": "2026-12-05T06:50:21.175Z",
-      "seen": 216500,
-      "events": 5076,
+      "lastCursor": "2026-12-05T06:56:21.000Z",
+      "lastOkAt": "2026-12-05T07:06:52.732Z",
+      "seen": 216750,
+      "events": 5084,
       "errors": 0
     },
     "evidence": {
       "lastCursor": "2026-12-05T05:07:42.000Z",
-      "lastOkAt": "2026-12-05T06:50:21.175Z",
+      "lastOkAt": "2026-12-05T07:06:52.732Z",
       "seen": 96,
       "events": 87,
       "errors": 0
     },
     "milestones": {
-      "lastCursor": "2026-12-04T18:50:21.175Z",
-      "lastOkAt": "2026-12-05T06:50:21.175Z",
-      "seen": 77479,
+      "lastCursor": "2026-12-04T19:06:52.732Z",
+      "lastOkAt": "2026-12-05T07:06:52.732Z",
+      "seen": 77586,
       "events": 70,
       "errors": 0
     },
     "news": {
-      "lastCursor": "2026-12-05T06:21:11.000Z",
-      "lastOkAt": "2026-12-05T06:50:21.175Z",
-      "seen": 346400,
+      "lastCursor": "2026-12-05T06:27:28.000Z",
+      "lastOkAt": "2026-12-05T07:06:52.732Z",
+      "seen": 346800,
       "events": 149,
       "errors": 0
     },
     "tracker": {
       "lastCursor": "2026-12-05T00:00:00.000Z",
-      "lastOkAt": "2026-12-05T06:50:21.175Z",
-      "seen": 134639,
+      "lastOkAt": "2026-12-05T07:06:52.732Z",
+      "seen": 134818,
       "events": 36,
       "errors": 0
     }
@@ -51551,12 +51551,17 @@
           "at": "2026-12-05T00:35:23.623Z",
           "by": "desk",
           "note": "A single outside outlet with only a headline-level excerpt cannot independently support a claim that Take-Two confirmed commercial GTA 6 PC plans, and no primary or corroborating source is present."
+        },
+        {
+          "at": "2026-12-05T07:06:52.732Z",
+          "by": "desk",
+          "note": "The item rests on a single outside headline-only source with no primary confirmation or independent corroboration for the specific claims."
         }
       ],
       "heldReasons": [
         "low confidence"
       ],
-      "deskAt": "2026-12-05T00:35:23.623Z"
+      "deskAt": "2026-12-05T07:06:52.732Z"
     },
     {
       "id": "20261204t190319z-scene-af27d9ff",
@@ -53081,6 +53086,126 @@
         "a rate cap"
       ],
       "deskAt": "2026-12-05T06:50:21.175Z"
+    },
+    {
+      "id": "20261205t065621z-leonida-400f75f0",
+      "key": "reference|leonida|activity|41584",
+      "kind": "duplicate",
+      "projectId": "leonida",
+      "projectName": "Leonida",
+      "at": "2026-12-05T06:56:21Z",
+      "detectedAt": "2026-12-05T07:06:52.732Z",
+      "title": "Leonida may duplicate leonida-continued",
+      "oneLine": "Project Leonida GTA VI Port: Static Recompilation Brings Vice City to PC",
+      "sources": [
+        {
+          "url": "https://github.com/aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
+          "at": "2026-12-05T06:56:21Z",
+          "kind": "primary"
+        }
+      ],
+      "fingerprint": {
+        "repo": "itsnotrexed/leonida",
+        "name": "leonida",
+        "words": [
+          "leonida"
+        ],
+        "hash": "97c52de7cc570005",
+        "projectId": "leonida"
+      },
+      "similar": [
+        {
+          "effortId": "leonida-continued",
+          "score": 0.8
+        },
+        {
+          "effortId": "leonida-continued",
+          "score": 0.8
+        },
+        {
+          "effortId": "leonida-continued",
+          "score": 0.8
+        }
+      ],
+      "confidence": {
+        "bucket": "moderate",
+        "score": 1,
+        "reasons": [
+          "the project’s own repository",
+          "a record the pipeline already read"
+        ],
+        "conflict": false
+      },
+      "status": "held",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:2975fbc53d8c3448f8fade9f883b9ea53ed1af9319fd78f51695eec6624aa921",
+      "reportId": null,
+      "discordAt": null,
+      "revisions": [],
+      "heldReasons": [
+        "duplicate build reference"
+      ]
+    },
+    {
+      "id": "20261205t065527z-victory-lap-e54f5f6d",
+      "key": "update|victory-lap|activity|41584",
+      "kind": "update",
+      "projectId": "victory-lap",
+      "projectName": "VIctory-lap",
+      "at": "2026-12-05T06:55:27Z",
+      "detectedAt": "2026-12-05T07:06:52.732Z",
+      "title": "VIctory-lap pushed 2 commits",
+      "oneLine": "High-entropy addresses back (DLSS fell to 6 fps without them); a full low range is asked for room once a second",
+      "sources": [
+        {
+          "url": "https://github.com/ReZOnGithub/VIctory-lap/commit/b6be31b3bf821decf7efe710f1bed1e3004fa591",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "High-entropy addresses back (DLSS fell to 6 fps without them); a full low range is asked for room once a second",
+          "at": "2026-12-05T06:34:42Z",
+          "kind": "primary"
+        }
+      ],
+      "fingerprint": {
+        "repo": "rezongithub/victory-lap",
+        "name": "victory-lap",
+        "words": [
+          "victory-lap"
+        ],
+        "hash": "2c08d1bfa171cc06",
+        "projectId": "victory-lap"
+      },
+      "similar": [],
+      "confidence": {
+        "bucket": "moderate",
+        "score": 1,
+        "reasons": [
+          "the project’s own repository",
+          "a record the pipeline already read"
+        ],
+        "conflict": false
+      },
+      "status": "held",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:d2c3c1380895c6a5cadd5e8ad8e63d4f77d66309a9f868cc241348d879955970",
+      "reportId": null,
+      "discordAt": null,
+      "revisions": [
+        {
+          "at": "2026-12-05T07:06:52.732Z",
+          "by": "desk",
+          "note": "The only source is the project’s own GitHub repository with no excerpt, so the specific performance and address-range claims are not plainly supported by stored source text."
+        }
+      ],
+      "heldReasons": [
+        "a rate cap"
+      ],
+      "deskAt": "2026-12-05T07:06:52.732Z"
     }
   ],
   "reports": [
