@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T03:30:30.463Z",
+  "updated": "2026-12-05T04:00:17.332Z",
   "projects": {
     "victory-gta6": {
       "openPrs": 20,
@@ -20962,6 +20962,33 @@
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
+          "sha": "fddf9a3",
+          "message": "gpu: call times name programs by a hash of their code and give the longest dispatch's groups (#519)",
+          "author": "Zortos",
+          "at": "2026-12-05T03:52:05Z",
+          "url": "https://github.com/zortos293/XSEmu/commit/fddf9a3f09193430de7b4aa2e072d2d678c1502c"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "sha": "652fafa",
+          "message": "shader: a spill lane is defined only by the writes of that lane (#516)",
+          "author": "Zortos",
+          "at": "2026-12-05T03:42:34Z",
+          "url": "https://github.com/zortos293/XSEmu/commit/652fafa7decbfbcfe85babe92346120f63230911"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "sha": "f44e369",
+          "message": "gpu: gpu.time_calls times each draw and dispatch and logs the costliest programs (#518)",
+          "author": "Zortos",
+          "at": "2026-12-05T03:33:06Z",
+          "url": "https://github.com/zortos293/XSEmu/commit/f44e3698fba68781a0820d2517d8f0c870a979d1"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
           "sha": "59b5af7",
           "message": "shader: gathers at a level other than 0 take texel offsets (#512)",
           "author": "Zortos",
@@ -21066,36 +21093,53 @@
           "author": "Zortos",
           "at": "2026-12-05T01:11:19Z",
           "url": "https://github.com/zortos293/XSEmu/commit/ff00e8355d456082f2758a3aff07f2ed7363c878"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "sha": "644ab64",
-          "message": "input: the PC's controllers reach the title while its window, or the launcher holding it, is in front (#501)",
-          "author": "Zortos",
-          "at": "2026-12-05T01:11:04Z",
-          "url": "https://github.com/zortos293/XSEmu/commit/644ab64e6c49ce83c95bed62e03bec64789aca90"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "sha": "e2876f3",
-          "message": "shader: fold constant S# words written to VCC and carried round loops by copies (#505)",
-          "author": "Zortos",
-          "at": "2026-12-05T01:01:51Z",
-          "url": "https://github.com/zortos293/XSEmu/commit/e2876f382c593955df4729e1bcde7d28ff90f8de"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "sha": "0afc16b",
-          "message": "gpu: the console's dispatch argument type (105) runs as a dispatch (#504)",
-          "author": "Zortos",
-          "at": "2026-12-05T00:41:40Z",
-          "url": "https://github.com/zortos293/XSEmu/commit/0afc16bd0ea62c766119408090dadc8cbf12cf57"
         }
       ],
       "pulls": [
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 520,
+          "title": "gpu, shader: binds that find an image read and a store apart build without the write-view copy",
+          "state": "open",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-05T04:01:03Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/520"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 519,
+          "title": "gpu: call times name programs by their code and give the longest dispatch's groups",
+          "state": "merged",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-05T03:52:06Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/519"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 516,
+          "title": "shader: a spill lane is defined only by the writes of that lane",
+          "state": "merged",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-05T03:42:35Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/516"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 518,
+          "title": "gpu: gpu.time_calls times each draw and dispatch and logs the costliest programs",
+          "state": "merged",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-05T03:33:07Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/518"
+        },
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
@@ -21271,50 +21315,6 @@
           "author": "zortos293",
           "at": "2026-12-05T02:20:49Z",
           "url": "https://github.com/zortos293/XSEmu/pull/513"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 509,
-          "title": "diag: section-window unmap flake loop (do not merge)",
-          "state": "closed",
-          "draft": true,
-          "author": "zortos293",
-          "at": "2026-12-05T01:52:10Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/509"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 498,
-          "title": "gpu, shader: buffer V#s read title memory through the directory; known runs read their views from b1",
-          "state": "open",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-05T01:48:30Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/498"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 473,
-          "title": "gpu: Map gives the address of any resource placed on title memory",
-          "state": "open",
-          "draft": true,
-          "author": "zortos293",
-          "at": "2026-12-05T01:47:07Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/473"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 511,
-          "title": "shader: trace a table address through spill lanes with the descriptors' walk",
-          "state": "open",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-05T01:45:25Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/511"
         }
       ]
     },
@@ -22749,6 +22749,15 @@
         {
           "projectId": "victory-lap",
           "repo": "ReZOnGithub/VIctory-lap",
+          "sha": "b808cf8",
+          "message": "Diagnostics: the memory map lists the large private allocations one by one",
+          "author": "ReZ",
+          "at": "2026-12-05T03:35:08Z",
+          "url": "https://github.com/ReZOnGithub/VIctory-lap/commit/b808cf8069890242f8ec9635bc8de7881703b43c"
+        },
+        {
+          "projectId": "victory-lap",
+          "repo": "ReZOnGithub/VIctory-lap",
           "sha": "06f5987",
           "message": "The decoded requests kept grow only while the PC has memory available, not by commit alone",
           "author": "ReZ",
@@ -22871,15 +22880,6 @@
           "author": "ReZ",
           "at": "2026-12-03T23:04:57Z",
           "url": "https://github.com/ReZOnGithub/VIctory-lap/commit/b18124ab5397162a0ccd59a1d4e60f52c54bbb72"
-        },
-        {
-          "projectId": "victory-lap",
-          "repo": "ReZOnGithub/VIctory-lap",
-          "sha": "5afb28d",
-          "message": "README: heavy scenes on Windows 11 with the memory at its rated speed and card memory the processor maps",
-          "author": "ReZ",
-          "at": "2026-12-03T22:53:33Z",
-          "url": "https://github.com/ReZOnGithub/VIctory-lap/commit/5afb28d3e1d040992d77b4f16c1e7bd23e2c53f0"
         }
       ],
       "pulls": []
@@ -26779,6 +26779,61 @@
         {
           "projectId": "revictory",
           "repo": "ReTerryDavis/ReVIctory",
+          "number": 83,
+          "title": "ambient: bound indoor air and glass froxels over windows (VICTORY_AMBIENT_WINDOW_AIR)",
+          "state": "open",
+          "draft": false,
+          "author": "TheoGegout",
+          "at": "2026-12-05T03:58:01Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/83"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "number": 49,
+          "title": "loader: interface by its root size below 4K (fixes phone screen, nearby missions, map icons)",
+          "state": "open",
+          "draft": false,
+          "author": "GiovanniFadanelli",
+          "at": "2026-12-05T03:57:04Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/49"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "number": 82,
+          "title": "ambient: port Darner's indoor light controls (HOLD, PROBE_NEUTRAL, AIR_ROOM)",
+          "state": "open",
+          "draft": false,
+          "author": "scriptnapps",
+          "at": "2026-12-05T03:53:39Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/82"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "number": 52,
+          "title": "RDNA 2: send the compare list in its own ExecuteCommandLists call (D3D12 ID 538, device removed)",
+          "state": "open",
+          "draft": false,
+          "author": "YamoriCou",
+          "at": "2026-12-05T03:45:42Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/52"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "number": 81,
+          "title": "scripts: add Windows build setup and launcher opener",
+          "state": "closed",
+          "draft": false,
+          "author": "scriptnapps",
+          "at": "2026-12-05T03:41:18Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/81"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
           "number": 80,
           "title": "Hardware ray tracing behind VICTORY_HW_RT=1 (DXR 1.1 ray queries)",
           "state": "open",
@@ -26940,61 +26995,6 @@
           "author": "SovietBearz0r",
           "at": "2026-12-04T23:47:03Z",
           "url": "https://github.com/ReTerryDavis/ReVIctory/pull/70"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 69,
-          "title": "gpu: drop top mip levels from placed texture copies (VICTORY_TEXTURE_MIP_DROP)",
-          "state": "merged",
-          "draft": false,
-          "author": "SovietBearz0r",
-          "at": "2026-12-04T23:45:38Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/69"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 71,
-          "title": "shader: bound LDS accesses to the program's shared memory (VICTORY_LDS_BOUNDS)",
-          "state": "open",
-          "draft": false,
-          "author": "SovietBearz0r",
-          "at": "2026-12-04T23:40:04Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/71"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 66,
-          "title": "gpu: show a partly mapped texture from its first whole level (VICTORY_PARTLY_CLAMP)",
-          "state": "merged",
-          "draft": false,
-          "author": "SovietBearz0r",
-          "at": "2026-12-04T23:39:04Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/66"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 65,
-          "title": "shader: scrub NaN on pixel outputs and image stores (VICTORY_NAN_SCRUB)",
-          "state": "merged",
-          "draft": false,
-          "author": "SovietBearz0r",
-          "at": "2026-12-04T23:37:25Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/65"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 68,
-          "title": "gpu: a 256 KiB level floor on small cards, and VICTORY_LEVELS_ALL",
-          "state": "merged",
-          "draft": false,
-          "author": "SovietBearz0r",
-          "at": "2026-12-04T23:35:59Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/68"
         }
       ]
     },
@@ -28353,13 +28353,137 @@
     {
       "projectId": "zortos",
       "repo": "zortos293/XSEmu",
-      "number": 516,
-      "title": "shader: a spill lane is defined only by the writes of that lane",
+      "number": 520,
+      "title": "gpu, shader: binds that find an image read and a store apart build without the write-view copy",
       "state": "open",
       "draft": false,
       "author": "zortos293",
-      "at": "2026-12-05T03:31:05Z",
+      "at": "2026-12-05T04:01:03Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/520"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 83,
+      "title": "ambient: bound indoor air and glass froxels over windows (VICTORY_AMBIENT_WINDOW_AIR)",
+      "state": "open",
+      "draft": false,
+      "author": "TheoGegout",
+      "at": "2026-12-05T03:58:01Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/83"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 49,
+      "title": "loader: interface by its root size below 4K (fixes phone screen, nearby missions, map icons)",
+      "state": "open",
+      "draft": false,
+      "author": "GiovanniFadanelli",
+      "at": "2026-12-05T03:57:04Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/49"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 82,
+      "title": "ambient: port Darner's indoor light controls (HOLD, PROBE_NEUTRAL, AIR_ROOM)",
+      "state": "open",
+      "draft": false,
+      "author": "scriptnapps",
+      "at": "2026-12-05T03:53:39Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/82"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 519,
+      "title": "gpu: call times name programs by their code and give the longest dispatch's groups",
+      "state": "merged",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-05T03:52:06Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/519"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "sha": "fddf9a3",
+      "message": "gpu: call times name programs by a hash of their code and give the longest dispatch's groups (#519)",
+      "author": "Zortos",
+      "at": "2026-12-05T03:52:05Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/fddf9a3f09193430de7b4aa2e072d2d678c1502c"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 52,
+      "title": "RDNA 2: send the compare list in its own ExecuteCommandLists call (D3D12 ID 538, device removed)",
+      "state": "open",
+      "draft": false,
+      "author": "YamoriCou",
+      "at": "2026-12-05T03:45:42Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/52"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 516,
+      "title": "shader: a spill lane is defined only by the writes of that lane",
+      "state": "merged",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-05T03:42:35Z",
       "url": "https://github.com/zortos293/XSEmu/pull/516"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "sha": "652fafa",
+      "message": "shader: a spill lane is defined only by the writes of that lane (#516)",
+      "author": "Zortos",
+      "at": "2026-12-05T03:42:34Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/652fafa7decbfbcfe85babe92346120f63230911"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 81,
+      "title": "scripts: add Windows build setup and launcher opener",
+      "state": "closed",
+      "draft": false,
+      "author": "scriptnapps",
+      "at": "2026-12-05T03:41:18Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/81"
+    },
+    {
+      "projectId": "victory-lap",
+      "repo": "ReZOnGithub/VIctory-lap",
+      "sha": "b808cf8",
+      "message": "Diagnostics: the memory map lists the large private allocations one by one",
+      "author": "ReZ",
+      "at": "2026-12-05T03:35:08Z",
+      "url": "https://github.com/ReZOnGithub/VIctory-lap/commit/b808cf8069890242f8ec9635bc8de7881703b43c"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 518,
+      "title": "gpu: gpu.time_calls times each draw and dispatch and logs the costliest programs",
+      "state": "merged",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-05T03:33:07Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/518"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "sha": "f44e369",
+      "message": "gpu: gpu.time_calls times each draw and dispatch and logs the costliest programs (#518)",
+      "author": "Zortos",
+      "at": "2026-12-05T03:33:06Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/f44e3698fba68781a0820d2517d8f0c870a979d1"
     },
     {
       "projectId": "zortos",
@@ -28380,17 +28504,6 @@
       "author": "Zortos",
       "at": "2026-12-05T03:30:51Z",
       "url": "https://github.com/zortos293/XSEmu/commit/59b5af7b9f5203da18696def3c78bb80e5b1fdf0"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 518,
-      "title": "gpu: gpu.time_calls times each draw and dispatch and logs the costliest programs",
-      "state": "open",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-05T03:27:03Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/518"
     },
     {
       "projectId": "slaktarnvi",
@@ -29322,6 +29435,15 @@
     {
       "projectId": "revictory",
       "repo": "ReTerryDavis/ReVIctory",
+      "sha": "91f3a04",
+      "message": "Merge pull request #66 from SovietBearz0r/partly-clamp",
+      "author": "ReTerryDavis",
+      "at": "2026-12-04T23:39:04Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/91f3a04749feb9ab4eb610d4967944542c453633"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
       "number": 66,
       "title": "gpu: show a partly mapped texture from its first whole level (VICTORY_PARTLY_CLAMP)",
       "state": "merged",
@@ -29329,15 +29451,6 @@
       "author": "SovietBearz0r",
       "at": "2026-12-04T23:39:04Z",
       "url": "https://github.com/ReTerryDavis/ReVIctory/pull/66"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "sha": "91f3a04",
-      "message": "Merge pull request #66 from SovietBearz0r/partly-clamp",
-      "author": "ReTerryDavis",
-      "at": "2026-12-04T23:39:04Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/91f3a04749feb9ab4eb610d4967944542c453633"
     },
     {
       "projectId": "victory-lap",
@@ -30160,17 +30273,6 @@
     {
       "projectId": "revictory",
       "repo": "ReTerryDavis/ReVIctory",
-      "number": 52,
-      "title": "RDNA 2: send the compare list in its own ExecuteCommandLists call (D3D12 ID 538, device removed)",
-      "state": "open",
-      "draft": false,
-      "author": "YamoriCou",
-      "at": "2026-12-04T21:24:59Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/52"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
       "sha": "1f3a33c",
       "message": "ci: keep the ISA test on hardware and stop two timing tests racing",
       "author": "SovietBearz0r",
@@ -30695,103 +30797,17 @@
       "author": "Zortos",
       "at": "2026-12-04T17:41:37Z",
       "url": "https://github.com/zortos293/XSEmu/commit/051bd4448d1f38123de6473e3ac3396b682247ae"
-    },
-    {
-      "projectId": "whibwhi-own",
-      "repo": "ExCorvus/whibwhi-own",
-      "sha": "2eca244",
-      "message": "2026-12-04 18:36 - which of the program's memory Windows' own Direct3D 12 opens for the card, checked outside the game: committed memory and the sections that hold the program's pa",
-      "author": "whiwhi",
-      "at": "2026-12-04T17:36:44Z",
-      "url": "https://github.com/ExCorvus/whibwhi-own/commit/2eca2448328282f663253d6a3843b80669d582aa"
-    },
-    {
-      "projectId": "upstream",
-      "repo": "4lwayz/portwatch-vi",
-      "sha": "dce1357",
-      "message": "lab: scores 2026-12-04 17:32 UTC",
-      "author": "portwatch-lab[bot]",
-      "at": "2026-12-04T17:32:09Z",
-      "url": "https://github.com/4lwayz/portwatch-vi/commit/dce13579d7c5ab77fb2c99aa7aec0d789848c657"
-    },
-    {
-      "projectId": "americaslauncher",
-      "repo": "isaac-btw/AmericasLauncher",
-      "sha": "6e655f2",
-      "message": "Auto Mod Installer: ViceX-Darner install, update, check and GitHub button; v2.2.3",
-      "author": "Claude",
-      "at": "2026-12-04T17:31:33Z",
-      "url": "https://github.com/isaac-btw/AmericasLauncher/commit/6e655f2705cb0007e0ae9fd1ab997d47f8bbf63d"
-    },
-    {
-      "projectId": "vesper",
-      "repo": "monte-alt/vesper",
-      "sha": "104c895",
-      "message": "perf(gpu): canonicalize placed-view shapes to eliminate 16.7x VIEWS.shapes leak and write-lock contention",
-      "author": "monte-alt",
-      "at": "2026-12-04T17:30:09Z",
-      "url": "https://github.com/monte-alt/vesper/commit/104c89594bd9eae11d37340b402ff74496aa59c0"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "sha": "208967f",
-      "message": "Keep Series X TileHeap pool >= 2048 MB and default <=8GB GPUs to Series S",
-      "author": "zeex64",
-      "at": "2026-12-04T17:27:50Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/208967fe6ba8038e4cf52ec36aa19b7d7858963e"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 479,
-      "title": "gpu: ClearUnorderedAccessViewUint and Float clear through the host's view of the slot",
-      "state": "merged",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-04T17:26:09Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/479"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "sha": "b34389f",
-      "message": "gpu: ClearUnorderedAccessViewUint and Float clear through the host's view of the slot (#479)",
-      "author": "Zortos",
-      "at": "2026-12-04T17:26:08Z",
-      "url": "https://github.com/zortos293/XSEmu/commit/b34389fd8c53dd437702eff3e2b96a7e341a377f"
-    },
-    {
-      "projectId": "foxhound",
-      "repo": "readmet3xt-lab/foxhound",
-      "number": 605,
-      "title": "refactor(loader): preserve pointer provenance in LoadedImage and validate entry point early",
-      "state": "open",
-      "draft": false,
-      "author": "angryduck1",
-      "at": "2026-12-04T17:23:07Z",
-      "url": "https://github.com/readmet3xt-lab/foxhound/pull/605"
-    },
-    {
-      "projectId": "victory-rtx2080",
-      "repo": "GiovannaSGuerrera/Victory-RTX2080",
-      "sha": "a8a7f02",
-      "message": "VIctory Engine Deck RTX 2080 Edition (8GB VRAM)",
-      "author": "GiovannaSGuerrera",
-      "at": "2026-12-04T17:18:25Z",
-      "url": "https://github.com/GiovannaSGuerrera/Victory-RTX2080/commit/a8a7f020699e534e878236f825945e507b15b60a"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "sha": "264c5f8",
-      "message": "Update vram idle window unit test to match 60s policy",
-      "author": "zeex64",
-      "at": "2026-12-04T17:18:08Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/264c5f8029d4f74ead6ad0c5dc91f64726f119ab"
     }
   ],
   "discovered": [
+    {
+      "repo": "ProtectorProvide71/gta-6-pc-port",
+      "description": "GTA 6 PC Port Cheat, GTA 6 PC Port Trainer, Cheat, Trainer, Cheat Menu, GTA 6 PC Port, gta 6 pc port, GTA 6 PC Port Windows, GTA 6 PC Port x64, GTA 6 PC Port 2026, GTA 6 PC Port Portable, GTA 6, GTA6,",
+      "stars": 62,
+      "pushedAt": "2026-12-05T03:50:23Z",
+      "language": "C++",
+      "url": "https://github.com/ProtectorProvide71/gta-6-pc-port"
+    },
     {
       "repo": "luannzin/port-gellhorn",
       "description": "GTA VI's Xbox Series build on a small Windows PC: Radeon RX 7600 8 GB, Xeon E5-2680 v4, 16 GB of RAM. About 27 fps rendered in release 0.1.1, 29 (up to 31.6) on ReVIctory 0.5.0 in the work, 40 shown w",
@@ -30809,17 +30825,9 @@
       "url": "https://github.com/Guernica4u/GTA6-PC-Port-Archive"
     },
     {
-      "repo": "ProtectorProvide71/gta-6-pc-port",
-      "description": "GTA 6 PC Port Cheat, GTA 6 PC Port Trainer, Cheat, Trainer, Cheat Menu, GTA 6 PC Port, gta 6 pc port, GTA 6 PC Port Windows, GTA 6 PC Port x64, GTA 6 PC Port 2026, GTA 6 PC Port Portable, GTA 6, GTA6,",
-      "stars": 62,
-      "pushedAt": "2026-12-05T02:25:02Z",
-      "language": "C++",
-      "url": "https://github.com/ProtectorProvide71/gta-6-pc-port"
-    },
-    {
       "repo": "tshadofr/Leila",
       "description": "GTA 6 on PC with one click. All the public port work merged with my own, in one launcher.",
-      "stars": 617,
+      "stars": 627,
       "pushedAt": "2026-12-05T00:29:16Z",
       "language": "Rust",
       "url": "https://github.com/tshadofr/Leila"
@@ -30995,7 +31003,7 @@
     {
       "repo": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
       "description": "Curated list of open-source GTA VI (GTA 6) reverse engineering tools, RAGE 9 / RPF9 archive explorers, TTPF texture & ADAT/AWC audio decoders, format docs, and Xbox Series / PS5 translation layers.",
-      "stars": 1050,
+      "stars": 1051,
       "pushedAt": "2026-12-04T01:16:27Z",
       "language": "HTML",
       "url": "https://github.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering"
