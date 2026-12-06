@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T02:00:22.173Z",
+  "updated": "2026-12-06T02:32:10.696Z",
   "projects": {
     "victory-gta6": {
       "openPrs": 20,
@@ -7968,6 +7968,15 @@
         {
           "projectId": "upstream",
           "repo": "4lwayz/portwatch-vi",
+          "sha": "ca341f6",
+          "message": "lab: scores 2026-12-06 02:26 UTC",
+          "author": "portwatch-lab[bot]",
+          "at": "2026-12-06T02:26:18Z",
+          "url": "https://github.com/4lwayz/portwatch-vi/commit/ca341f65b98a3f937c2dbe833daa6e2a1565763e"
+        },
+        {
+          "projectId": "upstream",
+          "repo": "4lwayz/portwatch-vi",
           "sha": "c32b2d2",
           "message": "scout: update 2026-12-06 01:30 UTC",
           "author": "portwatch-scout[bot]",
@@ -8090,15 +8099,6 @@
           "author": "zygim",
           "at": "2026-12-05T17:16:48Z",
           "url": "https://github.com/4lwayz/portwatch-vi/commit/7606bd16c3c5572779016ecb65a0a96da3822101"
-        },
-        {
-          "projectId": "upstream",
-          "repo": "4lwayz/portwatch-vi",
-          "sha": "9ad1790",
-          "message": "Lab: CNF warning no longer names a Fluxer server",
-          "author": "4lwayz",
-          "at": "2026-12-05T17:04:15Z",
-          "url": "https://github.com/4lwayz/portwatch-vi/commit/9ad179077013ae55882bc93ffcde0ad424895f2c"
         }
       ],
       "pulls": [
@@ -20995,6 +20995,15 @@
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
+          "sha": "8b46814",
+          "message": "gpu: a skipped bind says what its pipeline waits for (#608)",
+          "author": "Zortos",
+          "at": "2026-12-06T02:21:53Z",
+          "url": "https://github.com/zortos293/XSEmu/commit/8b4681446a5577c05a53113f8e64de22cb25b3e5"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
           "sha": "6c2943d",
           "message": "gpu: with ray tracing off, programs that trace rays run with every ray missing (gpu.ray_misses) (#606)",
           "author": "Zortos",
@@ -21117,18 +21126,31 @@
           "author": "Zortos",
           "at": "2026-12-05T23:12:01Z",
           "url": "https://github.com/zortos293/XSEmu/commit/7bfb50574adcda3fc619b997f4f896444fba0a10"
+        }
+      ],
+      "pulls": [
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 609,
+          "title": "gpu: a build made at its first bind queues its driver compile gated by size, so a large one never parks a thread",
+          "state": "open",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-06T02:32:25Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/609"
         },
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
-          "sha": "652c379",
-          "message": "gpu.untile_verify: check one GPU untile in N against the CPU's (diagnostics) (#589)",
-          "author": "Zortos",
-          "at": "2026-12-05T22:53:02Z",
-          "url": "https://github.com/zortos293/XSEmu/commit/652c379cbc47b2ea41d9d382c018a54a008e9dd1"
-        }
-      ],
-      "pulls": [
+          "number": 608,
+          "title": "gpu: a skipped bind says what its pipeline waits for",
+          "state": "merged",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-06T02:21:53Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/608"
+        },
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
@@ -21137,7 +21159,7 @@
           "state": "open",
           "draft": false,
           "author": "zortos293",
-          "at": "2026-12-06T02:00:33Z",
+          "at": "2026-12-06T02:09:05Z",
           "url": "https://github.com/zortos293/XSEmu/pull/601"
         },
         {
@@ -21326,28 +21348,6 @@
           "author": "zortos293",
           "at": "2026-12-06T00:00:26Z",
           "url": "https://github.com/zortos293/XSEmu/pull/600"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 598,
-          "title": "gpu: leave descriptor slots rewritten from one non-T# to another alone in the sync (70% fewer slot mirrors)",
-          "state": "merged",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-05T23:46:53Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/598"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 597,
-          "title": "Core: scalar buffer loads read through known runs, guarded V#s checked against their run's words (compile 44.0 → 34.2 s, 36.2 → 28.3 s)",
-          "state": "merged",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-05T23:32:53Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/597"
         }
       ]
     },
@@ -28452,12 +28452,52 @@
     {
       "projectId": "zortos",
       "repo": "zortos293/XSEmu",
+      "number": 609,
+      "title": "gpu: a build made at its first bind queues its driver compile gated by size, so a large one never parks a thread",
+      "state": "open",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-06T02:32:25Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/609"
+    },
+    {
+      "projectId": "upstream",
+      "repo": "4lwayz/portwatch-vi",
+      "sha": "ca341f6",
+      "message": "lab: scores 2026-12-06 02:26 UTC",
+      "author": "portwatch-lab[bot]",
+      "at": "2026-12-06T02:26:18Z",
+      "url": "https://github.com/4lwayz/portwatch-vi/commit/ca341f65b98a3f937c2dbe833daa6e2a1565763e"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 608,
+      "title": "gpu: a skipped bind says what its pipeline waits for",
+      "state": "merged",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-06T02:21:53Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/608"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "sha": "8b46814",
+      "message": "gpu: a skipped bind says what its pipeline waits for (#608)",
+      "author": "Zortos",
+      "at": "2026-12-06T02:21:53Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/8b4681446a5577c05a53113f8e64de22cb25b3e5"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
       "number": 601,
       "title": "Core: warm-up --check counts the recorded pipelines no warm-up has tried for this Core, GPU and driver",
       "state": "open",
       "draft": false,
       "author": "zortos293",
-      "at": "2026-12-06T02:00:33Z",
+      "at": "2026-12-06T02:09:05Z",
       "url": "https://github.com/zortos293/XSEmu/pull/601"
     },
     {
@@ -30894,51 +30934,25 @@
       "author": "Zortos",
       "at": "2026-12-05T18:02:56Z",
       "url": "https://github.com/zortos293/XSEmu/commit/9cd478f78d575f41bae2b40694571747ff04fab4"
-    },
-    {
-      "projectId": "xbgtasix",
-      "repo": "ljm-233/Xbgtasix",
-      "sha": "93525b3",
-      "message": "fix(d3d12_xs): Present 目标窗口失效时改绑游戏窗口（GPT 的窗口替换修复）",
-      "author": "ljm-233",
-      "at": "2026-12-05T18:02:44Z",
-      "url": "https://github.com/ljm-233/Xbgtasix/commit/93525b3c97374b0384dc4465b8e13d86a47325a2"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 153,
-      "title": "loader: fix the title range allocator lock gap and -1 sentinel (VICTORY_RANGE_ALLOCATOR_FIX)",
-      "state": "open",
-      "draft": false,
-      "author": "SovietBearz0r",
-      "at": "2026-12-05T18:02:34Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/153"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 116,
-      "title": "upload: stop named_in_upload's scan at the end of the request (≈10 fps with RT in dense areas)",
-      "state": "merged",
-      "draft": false,
-      "author": "vicky-revicky001",
-      "at": "2026-12-05T18:01:49Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/116"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 86,
-      "title": "Title memory by address: make a rehydration's inputs ready before it runs",
-      "state": "open",
-      "draft": false,
-      "author": "Mbappinho",
-      "at": "2026-12-05T18:01:48Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/86"
     }
   ],
   "discovered": [
+    {
+      "repo": "Guernica4u/GTA6-PC-Port-Archive",
+      "description": "An archive of information about the Greater Toronto Area ",
+      "stars": 94,
+      "pushedAt": "2026-12-06T02:11:38Z",
+      "language": "Rust",
+      "url": "https://github.com/Guernica4u/GTA6-PC-Port-Archive"
+    },
+    {
+      "repo": "ProtectorProvide71/gta-6-pc-port",
+      "description": "GTA 6 PC Port Cheat, GTA 6 PC Port Trainer, Cheat, Trainer, Cheat Menu, GTA 6 PC Port, gta 6 pc port, GTA 6 PC Port Windows, GTA 6 PC Port x64, GTA 6 PC Port 2026, GTA 6 PC Port Portable, GTA 6, GTA6,",
+      "stars": 62,
+      "pushedAt": "2026-12-06T02:02:19Z",
+      "language": "C++",
+      "url": "https://github.com/ProtectorProvide71/gta-6-pc-port"
+    },
     {
       "repo": "luannzin/port-gellhorn",
       "description": "GTA VI's Xbox Series build on a small Windows PC: Radeon RX 7600 8 GB, Xeon E5-2680 v4, 16 GB RAM. About 27 fps rendered (22 in release 0.1.1), 29 (up to 31.6) on ReVIctory 0.5.0 in the work, 40 shown",
@@ -30946,14 +30960,6 @@
       "pushedAt": "2026-12-06T01:31:35Z",
       "language": "Rust",
       "url": "https://github.com/luannzin/port-gellhorn"
-    },
-    {
-      "repo": "Guernica4u/GTA6-PC-Port-Archive",
-      "description": "An archive of information about the Greater Toronto Area ",
-      "stars": 94,
-      "pushedAt": "2026-12-06T01:11:33Z",
-      "language": "Rust",
-      "url": "https://github.com/Guernica4u/GTA6-PC-Port-Archive"
     },
     {
       "repo": "NotHGM/gta6-hash-database",
@@ -30964,17 +30970,9 @@
       "url": "https://github.com/NotHGM/gta6-hash-database"
     },
     {
-      "repo": "ProtectorProvide71/gta-6-pc-port",
-      "description": "GTA 6 PC Port Cheat, GTA 6 PC Port Trainer, Cheat, Trainer, Cheat Menu, GTA 6 PC Port, gta 6 pc port, GTA 6 PC Port Windows, GTA 6 PC Port x64, GTA 6 PC Port 2026, GTA 6 PC Port Portable, GTA 6, GTA6,",
-      "stars": 62,
-      "pushedAt": "2026-12-06T00:39:22Z",
-      "language": "C++",
-      "url": "https://github.com/ProtectorProvide71/gta-6-pc-port"
-    },
-    {
       "repo": "NotHGM/save-garage",
       "description": "Free, open-source save editor for GTA VI story mode: PS5 saves through the console's own Data Transfer, no jailbreak, and experimental support for Xbox, VIctory and Whiplash saves. In your browser or ",
-      "stars": 125,
+      "stars": 126,
       "pushedAt": "2026-12-06T00:33:25Z",
       "language": "Python",
       "url": "https://github.com/NotHGM/save-garage"
@@ -31158,7 +31156,7 @@
     {
       "repo": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
       "description": "Curated list of open-source GTA VI (GTA 6) reverse engineering tools, RAGE 9 / RPF9 archive explorers, TTPF texture & ADAT/AWC audio decoders, format docs, and Xbox Series / PS5 translation layers.",
-      "stars": 1061,
+      "stars": 1062,
       "pushedAt": "2026-12-05T08:16:35Z",
       "language": "HTML",
       "url": "https://github.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering"
