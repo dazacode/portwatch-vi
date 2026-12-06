@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T03:00:22.375Z",
+  "updated": "2026-12-06T03:30:18.557Z",
   "projects": {
     "victory-gta6": {
       "openPrs": 20,
@@ -20995,6 +20995,24 @@
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
+          "sha": "a63dec5",
+          "message": "gpu: a present that fails on a removed device reports the removal reason and DRED (#612)",
+          "author": "Zortos",
+          "at": "2026-12-06T03:22:53Z",
+          "url": "https://github.com/zortos293/XSEmu/commit/a63dec59919a3ce9263924337b9f7da163a19c69"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "sha": "f67ad6c",
+          "message": "gpu.frame_diag_min_size: frame diagnosis copies only large textures (#613)",
+          "author": "Zortos",
+          "at": "2026-12-06T03:11:52Z",
+          "url": "https://github.com/zortos293/XSEmu/commit/f67ad6ce5f322f726b42e801bfca0592dbf7f306"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
           "sha": "2e811ba",
           "message": "gpu: the analysis lane has gpu.analysis_threads threads (0: hardware threads less 4) (#610)",
           "author": "Zortos",
@@ -21108,27 +21126,53 @@
           "author": "Zortos",
           "at": "2026-12-05T23:32:52Z",
           "url": "https://github.com/zortos293/XSEmu/commit/82f1b770c21e532bead1afd29b59adde2f78339f"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "sha": "0e10b3b",
-          "message": "runners: add larp (AMD), iceboerg00/larp-amd at v2026.12.05-amd-4.2 (#596)",
-          "author": "Zortos",
-          "at": "2026-12-05T23:20:38Z",
-          "url": "https://github.com/zortos293/XSEmu/commit/0e10b3baf6e3479c5fa2f713ed9978cb9c414839"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "sha": "1740cbf",
-          "message": "launcher: Play asks to warm up while XSEmu Core's check finds recorded pipelines no warm-up built (#593)",
-          "author": "Zortos",
-          "at": "2026-12-05T23:20:34Z",
-          "url": "https://github.com/zortos293/XSEmu/commit/1740cbfbb092b4c05ef53e8d0c70632cc31cbe30"
         }
       ],
       "pulls": [
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 611,
+          "title": "gpu: title memory with write-tracked pages opens as a heap",
+          "state": "open",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-06T03:24:13Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/611"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 612,
+          "title": "gpu: a failed present reports why the device was removed",
+          "state": "merged",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-06T03:22:53Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/612"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 601,
+          "title": "Core: warm-up --check counts the recorded pipelines no warm-up has tried for this Core, GPU and driver",
+          "state": "open",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-06T03:21:35Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/601"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 613,
+          "title": "gpu.frame_diag_min_size: frame diagnosis copies only large textures",
+          "state": "merged",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-06T03:11:53Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/613"
+        },
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
@@ -21165,17 +21209,6 @@
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
-          "number": 611,
-          "title": "gpu: title memory with write-tracked pages opens as a heap",
-          "state": "open",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-06T02:52:59Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/611"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
           "number": 609,
           "title": "gpu: a build made at its first bind queues its driver compile gated by size, so a large one never parks a thread",
           "state": "open",
@@ -21194,17 +21227,6 @@
           "author": "zortos293",
           "at": "2026-12-06T02:21:53Z",
           "url": "https://github.com/zortos293/XSEmu/pull/608"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 601,
-          "title": "Core: warm-up --check counts the recorded pipelines no warm-up has tried for this Core, GPU and driver",
-          "state": "open",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-06T02:09:05Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/601"
         },
         {
           "projectId": "zortos",
@@ -21326,28 +21348,6 @@
           "author": "zortos293",
           "at": "2026-12-06T00:54:53Z",
           "url": "https://github.com/zortos293/XSEmu/pull/604"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 599,
-          "title": "gpu: placed raw buffer views hold directory pages, no resource per view",
-          "state": "open",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-06T00:53:28Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/599"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 602,
-          "title": "gpu.frame_diag: one presented frame call by call, with the textures it writes and its planes read back (diagnostics, off by default)",
-          "state": "merged",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-06T00:39:33Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/602"
         }
       ]
     },
@@ -26730,6 +26730,24 @@
         {
           "projectId": "revictory",
           "repo": "ReTerryDavis/ReVIctory",
+          "sha": "22c60db",
+          "message": "recomp: add Wave 2 (+26 functions, 78 total: core_rt, jobs, stream_gc, sync, lookup, alloc, spatial)",
+          "author": "zeex64",
+          "at": "2026-12-06T03:28:38Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/22c60db0c0a1f5b8a4a03d5feafac5f71c67feda"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "sha": "52ed5a1",
+          "message": "recomp: add 20 surgical recomps (52 total) and tune alias hot rest to 150ms",
+          "author": "zeex64",
+          "at": "2026-12-06T03:07:28Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/52ed5a104d1fdee72e690a345d62074b45e2ee35"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
           "sha": "f413fda",
           "message": "Merge pull request #176 from Zalthor/gpu/dual-ccd-l3-isolation",
           "author": "ReTerryDavis",
@@ -26843,27 +26861,31 @@
           "author": "zeex64",
           "at": "2026-12-05T17:45:36Z",
           "url": "https://github.com/ReTerryDavis/ReVIctory/commit/8bff52bec3f6be9934f8e18eeb8e16f413677167"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "sha": "76d56bb",
-          "message": "Merge pull request #83 from TheoGegout/fix/window-haze-indoors",
-          "author": "ReTerryDavis",
-          "at": "2026-12-05T17:40:59Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/76d56bb6df4fd19e0dab0406ef5c16ecab771371"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "sha": "458cf91",
-          "message": "Merge pull request #73 from SovietBearz0r/discord-presence",
-          "author": "ReTerryDavis",
-          "at": "2026-12-05T17:40:55Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/458cf91020849dbc0e4c0f17db41201f8139b56f"
         }
       ],
       "pulls": [
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "number": 87,
+          "title": "framegen: FSR frame generation on async compute (live switch, on by default)",
+          "state": "open",
+          "draft": false,
+          "author": "JonasGMorsch",
+          "at": "2026-12-06T03:17:19Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/87"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "number": 113,
+          "title": "loader: opt-in RAGE 9 shadow/volumetric/tree/world-distance switches",
+          "state": "open",
+          "draft": true,
+          "author": "SovietBearz0r",
+          "at": "2026-12-06T03:16:49Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/113"
+        },
         {
           "projectId": "revictory",
           "repo": "ReTerryDavis/ReVIctory",
@@ -26907,17 +26929,6 @@
           "author": "Suxto",
           "at": "2026-12-06T00:41:10Z",
           "url": "https://github.com/ReTerryDavis/ReVIctory/pull/182"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 87,
-          "title": "framegen: FSR frame generation on async compute (live switch, on by default)",
-          "state": "open",
-          "draft": false,
-          "author": "JonasGMorsch",
-          "at": "2026-12-06T00:37:58Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/87"
         },
         {
           "projectId": "revictory",
@@ -27072,17 +27083,6 @@
           "author": "staticman256",
           "at": "2026-12-05T23:05:34Z",
           "url": "https://github.com/ReTerryDavis/ReVIctory/pull/178"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 183,
-          "title": "hle: implement the xapu conversion kinds (Opus decode+convert, PCM convert)",
-          "state": "open",
-          "draft": false,
-          "author": "SovietBearz0r",
-          "at": "2026-12-05T22:55:57Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/183"
         }
       ]
     },
@@ -28450,15 +28450,106 @@
   },
   "feed": [
     {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "sha": "22c60db",
+      "message": "recomp: add Wave 2 (+26 functions, 78 total: core_rt, jobs, stream_gc, sync, lookup, alloc, spatial)",
+      "author": "zeex64",
+      "at": "2026-12-06T03:28:38Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/22c60db0c0a1f5b8a4a03d5feafac5f71c67feda"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 611,
+      "title": "gpu: title memory with write-tracked pages opens as a heap",
+      "state": "open",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-06T03:24:13Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/611"
+    },
+    {
       "projectId": "zortos",
       "repo": "zortos293/XSEmu",
       "number": 612,
       "title": "gpu: a failed present reports why the device was removed",
+      "state": "merged",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-06T03:22:53Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/612"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "sha": "a63dec5",
+      "message": "gpu: a present that fails on a removed device reports the removal reason and DRED (#612)",
+      "author": "Zortos",
+      "at": "2026-12-06T03:22:53Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/a63dec59919a3ce9263924337b9f7da163a19c69"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 601,
+      "title": "Core: warm-up --check counts the recorded pipelines no warm-up has tried for this Core, GPU and driver",
       "state": "open",
       "draft": false,
       "author": "zortos293",
-      "at": "2026-12-06T03:01:21Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/612"
+      "at": "2026-12-06T03:21:35Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/601"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 87,
+      "title": "framegen: FSR frame generation on async compute (live switch, on by default)",
+      "state": "open",
+      "draft": false,
+      "author": "JonasGMorsch",
+      "at": "2026-12-06T03:17:19Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/87"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 113,
+      "title": "loader: opt-in RAGE 9 shadow/volumetric/tree/world-distance switches",
+      "state": "open",
+      "draft": true,
+      "author": "SovietBearz0r",
+      "at": "2026-12-06T03:16:49Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/113"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 613,
+      "title": "gpu.frame_diag_min_size: frame diagnosis copies only large textures",
+      "state": "merged",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-06T03:11:53Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/613"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "sha": "f67ad6c",
+      "message": "gpu.frame_diag_min_size: frame diagnosis copies only large textures (#613)",
+      "author": "Zortos",
+      "at": "2026-12-06T03:11:52Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/f67ad6ce5f322f726b42e801bfca0592dbf7f306"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "sha": "52ed5a1",
+      "message": "recomp: add 20 surgical recomps (52 total) and tune alias hot rest to 150ms",
+      "author": "zeex64",
+      "at": "2026-12-06T03:07:28Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/52ed5a104d1fdee72e690a345d62074b45e2ee35"
     },
     {
       "projectId": "zortos",
@@ -28479,28 +28570,6 @@
       "author": "Zortos",
       "at": "2026-12-06T03:00:35Z",
       "url": "https://github.com/zortos293/XSEmu/commit/2e811ba3b523004486cdf0f9b4914f875bd00d4e"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 613,
-      "title": "gpu.frame_diag_min_size: frame diagnosis copies only large textures",
-      "state": "open",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-06T03:00:27Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/613"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 611,
-      "title": "gpu: title memory with write-tracked pages opens as a heap",
-      "state": "open",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-06T02:52:59Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/611"
     },
     {
       "projectId": "victory-lap",
@@ -28606,17 +28675,6 @@
       "author": "Zortos",
       "at": "2026-12-06T02:21:53Z",
       "url": "https://github.com/zortos293/XSEmu/commit/8b4681446a5577c05a53113f8e64de22cb25b3e5"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 601,
-      "title": "Core: warm-up --check counts the recorded pipelines no warm-up has tried for this Core, GPU and driver",
-      "state": "open",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-06T02:09:05Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/601"
     },
     {
       "projectId": "miranda",
@@ -28897,6 +28955,15 @@
     {
       "projectId": "zortos",
       "repo": "zortos293/XSEmu",
+      "sha": "172b65d",
+      "message": "gpu.frame_diag: one presented frame call by call, with the textures it writes and its planes read back (diagnostics, off by default) (#602)",
+      "author": "Zortos",
+      "at": "2026-12-06T00:39:33Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/172b65d16ea2833b17e7bcd9935695d9ff23665d"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
       "number": 602,
       "title": "gpu.frame_diag: one presented frame call by call, with the textures it writes and its planes read back (diagnostics, off by default)",
       "state": "merged",
@@ -28906,15 +28973,6 @@
       "url": "https://github.com/zortos293/XSEmu/pull/602"
     },
     {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "sha": "172b65d",
-      "message": "gpu.frame_diag: one presented frame call by call, with the textures it writes and its planes read back (diagnostics, off by default) (#602)",
-      "author": "Zortos",
-      "at": "2026-12-06T00:39:33Z",
-      "url": "https://github.com/zortos293/XSEmu/commit/172b65d16ea2833b17e7bcd9935695d9ff23665d"
-    },
-    {
       "projectId": "revictory",
       "repo": "ReTerryDavis/ReVIctory",
       "sha": "c403309",
@@ -28922,17 +28980,6 @@
       "author": "ReTerryDavis",
       "at": "2026-12-06T00:38:32Z",
       "url": "https://github.com/ReTerryDavis/ReVIctory/commit/c40330951c4071c0222d20a3c0a00acdbe8ce13a"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 87,
-      "title": "framegen: FSR frame generation on async compute (live switch, on by default)",
-      "state": "open",
-      "draft": false,
-      "author": "JonasGMorsch",
-      "at": "2026-12-06T00:37:58Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/87"
     },
     {
       "projectId": "revictory",
@@ -30676,17 +30723,6 @@
     {
       "projectId": "revictory",
       "repo": "ReTerryDavis/ReVIctory",
-      "number": 113,
-      "title": "loader: opt-in RAGE 9 shadow/volumetric/tree/world-distance switches",
-      "state": "open",
-      "draft": true,
-      "author": "SovietBearz0r",
-      "at": "2026-12-05T18:52:33Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/113"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
       "number": 106,
       "title": "hle/lifecycle: F12 toggles borderless fullscreen at runtime",
       "state": "open",
@@ -30886,50 +30922,6 @@
       "author": "SovietBearz0r",
       "at": "2026-12-05T18:27:42Z",
       "url": "https://github.com/ReTerryDavis/ReVIctory/pull/111"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 160,
-      "title": "gpu: opt-in shared-memory pressure reaction (VICTORY_SEGMENT_TIGHT, review fixes)",
-      "state": "open",
-      "draft": false,
-      "author": "SovietBearz0r",
-      "at": "2026-12-05T18:27:24Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/160"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 159,
-      "title": "gpu: opt-in working-set trim of cold title memory (VICTORY_TRIM_BELOW_MB, review fixes)",
-      "state": "open",
-      "draft": false,
-      "author": "SovietBearz0r",
-      "at": "2026-12-05T18:27:21Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/159"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 158,
-      "title": "gpu: opt-in trim of mapped driver shader-cache pages (review fixes)",
-      "state": "open",
-      "draft": false,
-      "author": "SovietBearz0r",
-      "at": "2026-12-05T18:27:19Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/158"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 157,
-      "title": "gpu/shadow: skip unchanged 256-byte blocks when copying (opt-in, review fixes)",
-      "state": "open",
-      "draft": false,
-      "author": "SovietBearz0r",
-      "at": "2026-12-05T18:27:17Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/157"
     }
   ],
   "discovered": [
@@ -30937,7 +30929,7 @@
       "repo": "Guernica4u/GTA6-PC-Port-Archive",
       "description": "An archive of information about the Greater Toronto Area ",
       "stars": 94,
-      "pushedAt": "2026-12-06T02:11:38Z",
+      "pushedAt": "2026-12-06T03:12:21Z",
       "language": "Rust",
       "url": "https://github.com/Guernica4u/GTA6-PC-Port-Archive"
     },
