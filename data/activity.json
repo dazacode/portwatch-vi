@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T05:00:20.555Z",
+  "updated": "2026-12-06T05:30:20.389Z",
   "projects": {
     "victory-gta6": {
       "openPrs": 20,
@@ -21007,6 +21007,15 @@
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
+          "sha": "697a1a5",
+          "message": "shader: image and sampler descriptors from no table load are looked up by their words (#615)",
+          "author": "Zortos",
+          "at": "2026-12-06T05:27:58Z",
+          "url": "https://github.com/zortos293/XSEmu/commit/697a1a51b2cf6f13f20c306a1e53f83fb73a6da6"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
           "sha": "859f1ec",
           "message": "gpu, memory: a chunk is reopened once its allocation's base has been released, never handed to the next allocation there (#619)",
           "author": "Zortos",
@@ -21129,18 +21138,42 @@
           "author": "Zortos",
           "at": "2026-12-06T01:09:38Z",
           "url": "https://github.com/zortos293/XSEmu/commit/2a10cbbdfc667ef783e4e94b9ce9084571db21c4"
+        }
+      ],
+      "pulls": [
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 616,
+          "title": "gpu: the dynamic table's host side: requested descriptors mirrored into kept remap entries",
+          "state": "open",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-06T05:30:43Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/616"
         },
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
-          "sha": "8454861",
-          "message": "gpu: a pipeline the compiled-pipeline cache holds skips the compile memory gate (#604)",
-          "author": "Zortos",
-          "at": "2026-12-06T00:54:53Z",
-          "url": "https://github.com/zortos293/XSEmu/commit/84548613ddf63d380fa329bf79ebf8375eb1a41d"
-        }
-      ],
-      "pulls": [
+          "number": 615,
+          "title": "shader: image and sampler descriptors from no table load are looked up by their words",
+          "state": "merged",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-06T05:27:59Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/615"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 620,
+          "title": "gpu: an allocation not committed and read-write throughout is refused before the host is asked",
+          "state": "open",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-06T05:25:22Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/620"
+        },
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
@@ -21149,7 +21182,7 @@
           "state": "open",
           "draft": true,
           "author": "zortos293",
-          "at": "2026-12-06T04:51:30Z",
+          "at": "2026-12-06T05:13:11Z",
           "url": "https://github.com/zortos293/XSEmu/pull/617"
         },
         {
@@ -21162,17 +21195,6 @@
           "author": "zortos293",
           "at": "2026-12-06T04:44:17Z",
           "url": "https://github.com/zortos293/XSEmu/pull/619"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 616,
-          "title": "gpu: the dynamic table's host side: requested descriptors mirrored into kept remap entries",
-          "state": "open",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-06T04:36:09Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/616"
         },
         {
           "projectId": "zortos",
@@ -21338,28 +21360,6 @@
           "author": "zortos293",
           "at": "2026-12-06T03:00:27Z",
           "url": "https://github.com/zortos293/XSEmu/pull/613"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 608,
-          "title": "gpu: a skipped bind says what its pipeline waits for",
-          "state": "merged",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-06T02:21:53Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/608"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 606,
-          "title": "gpu: with ray tracing off, programs that trace rays run with every ray missing (gpu.ray_misses)",
-          "state": "merged",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-06T01:43:58Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/606"
         }
       ]
     },
@@ -26742,6 +26742,15 @@
         {
           "projectId": "revictory",
           "repo": "ReTerryDavis/ReVIctory",
+          "sha": "0b64e1e",
+          "message": "shader+gpu: fix terrain VT integer/UAV image ops, symmetric bindless barriers, and shared-pool GPU residency",
+          "author": "zeex64",
+          "at": "2026-12-06T05:24:00Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/0b64e1e03fe365212b8549c8da1ba300f8f74615"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
           "sha": "22c60db",
           "message": "recomp: add Wave 2 (+26 functions, 78 total: core_rt, jobs, stream_gc, sync, lookup, alloc, spatial)",
           "author": "zeex64",
@@ -26864,18 +26873,31 @@
           "author": "zeex64",
           "at": "2026-12-05T20:56:07Z",
           "url": "https://github.com/ReTerryDavis/ReVIctory/commit/ca49e25940b51315b5cb112380c91141294eeef3"
+        }
+      ],
+      "pulls": [
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "number": 190,
+          "title": "host: run the sweep beside young flights instead of settling them every 1.5 s (frame-graph heartbeat)",
+          "state": "open",
+          "draft": false,
+          "author": "JonasGMorsch",
+          "at": "2026-12-06T05:22:59Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/190"
         },
         {
           "projectId": "revictory",
           "repo": "ReTerryDavis/ReVIctory",
-          "sha": "8bff52b",
-          "message": "gpu/live: use slice for ENTRIES to fix post-merge length mismatch",
-          "author": "zeex64",
-          "at": "2026-12-05T17:45:36Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/8bff52bec3f6be9934f8e18eeb8e16f413677167"
-        }
-      ],
-      "pulls": [
+          "number": 189,
+          "title": "pipeline: log the host pipelines that take long to make (VICTORY_PIPELINE_SLOW_LOG_MS)",
+          "state": "open",
+          "draft": false,
+          "author": "pew404",
+          "at": "2026-12-06T05:08:33Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/189"
+        },
         {
           "projectId": "revictory",
           "repo": "ReTerryDavis/ReVIctory",
@@ -27073,28 +27095,6 @@
           "author": "SovietBearz0r",
           "at": "2026-12-05T23:44:42Z",
           "url": "https://github.com/ReTerryDavis/ReVIctory/pull/188"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 187,
-          "title": "launcher: show the last run's fps summary when the game ends",
-          "state": "open",
-          "draft": false,
-          "author": "pew404",
-          "at": "2026-12-05T23:37:31Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/187"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 178,
-          "title": "killflash v3: the one-frame tree blink fixed at its cause, with no waiting (replaces #42)",
-          "state": "open",
-          "draft": false,
-          "author": "staticman256",
-          "at": "2026-12-05T23:05:34Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/178"
         }
       ]
     },
@@ -28464,13 +28464,86 @@
     {
       "projectId": "zortos",
       "repo": "zortos293/XSEmu",
+      "number": 616,
+      "title": "gpu: the dynamic table's host side: requested descriptors mirrored into kept remap entries",
+      "state": "open",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-06T05:30:43Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/616"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 615,
+      "title": "shader: image and sampler descriptors from no table load are looked up by their words",
+      "state": "merged",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-06T05:27:59Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/615"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "sha": "697a1a5",
+      "message": "shader: image and sampler descriptors from no table load are looked up by their words (#615)",
+      "author": "Zortos",
+      "at": "2026-12-06T05:27:58Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/697a1a51b2cf6f13f20c306a1e53f83fb73a6da6"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 620,
+      "title": "gpu: an allocation not committed and read-write throughout is refused before the host is asked",
+      "state": "open",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-06T05:25:22Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/620"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "sha": "0b64e1e",
+      "message": "shader+gpu: fix terrain VT integer/UAV image ops, symmetric bindless barriers, and shared-pool GPU residency",
+      "author": "zeex64",
+      "at": "2026-12-06T05:24:00Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/0b64e1e03fe365212b8549c8da1ba300f8f74615"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 190,
+      "title": "host: run the sweep beside young flights instead of settling them every 1.5 s (frame-graph heartbeat)",
+      "state": "open",
+      "draft": false,
+      "author": "JonasGMorsch",
+      "at": "2026-12-06T05:22:59Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/190"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
       "number": 617,
       "title": "telemetry, kernel: XSEMU_HEAP_CENSUS splits host.heaps (heap census, the title's heap calls counted)",
       "state": "open",
       "draft": true,
       "author": "zortos293",
-      "at": "2026-12-06T04:51:30Z",
+      "at": "2026-12-06T05:13:11Z",
       "url": "https://github.com/zortos293/XSEmu/pull/617"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 189,
+      "title": "pipeline: log the host pipelines that take long to make (VICTORY_PIPELINE_SLOW_LOG_MS)",
+      "state": "open",
+      "draft": false,
+      "author": "pew404",
+      "at": "2026-12-06T05:08:33Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/189"
     },
     {
       "projectId": "zortos",
@@ -28509,28 +28582,6 @@
       "author": "portwatch-lab[bot]",
       "at": "2026-12-06T04:39:57Z",
       "url": "https://github.com/4lwayz/portwatch-vi/commit/6a40991dd7f96743862d17c4a02fa5b720b7f616"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 616,
-      "title": "gpu: the dynamic table's host side: requested descriptors mirrored into kept remap entries",
-      "state": "open",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-06T04:36:09Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/616"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 615,
-      "title": "shader: image and sampler descriptors from no table load are looked up by their words",
-      "state": "open",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-06T04:33:10Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/615"
     },
     {
       "projectId": "zortos",
@@ -28878,6 +28929,15 @@
     {
       "projectId": "zortos",
       "repo": "zortos293/XSEmu",
+      "sha": "8b46814",
+      "message": "gpu: a skipped bind says what its pipeline waits for (#608)",
+      "author": "Zortos",
+      "at": "2026-12-06T02:21:53Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/8b4681446a5577c05a53113f8e64de22cb25b3e5"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
       "number": 608,
       "title": "gpu: a skipped bind says what its pipeline waits for",
       "state": "merged",
@@ -28885,15 +28945,6 @@
       "author": "zortos293",
       "at": "2026-12-06T02:21:53Z",
       "url": "https://github.com/zortos293/XSEmu/pull/608"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "sha": "8b46814",
-      "message": "gpu: a skipped bind says what its pipeline waits for (#608)",
-      "author": "Zortos",
-      "at": "2026-12-06T02:21:53Z",
-      "url": "https://github.com/zortos293/XSEmu/commit/8b4681446a5577c05a53113f8e64de22cb25b3e5"
     },
     {
       "projectId": "miranda",
@@ -30861,77 +30912,14 @@
       "author": "SovietBearz0r",
       "at": "2026-12-05T18:55:40Z",
       "url": "https://github.com/ReTerryDavis/ReVIctory/pull/138"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 134,
-      "title": "recomp: AVX-512 recompile of vic_SpatialSegmentCullAvx2",
-      "state": "open",
-      "draft": true,
-      "author": "SovietBearz0r",
-      "at": "2026-12-05T18:55:39Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/134"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 120,
-      "title": "shaders: MOVREL waterfall proof and exact cost rewrites (VICTORY_*)",
-      "state": "open",
-      "draft": true,
-      "author": "SovietBearz0r",
-      "at": "2026-12-05T18:55:38Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/120"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 104,
-      "title": "app: victory verify, a read-only audit of the game dump",
-      "state": "open",
-      "draft": true,
-      "author": "SovietBearz0r",
-      "at": "2026-12-05T18:52:37Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/104"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 99,
-      "title": "scripts: a profile-guided optimisation build of victory.exe",
-      "state": "open",
-      "draft": true,
-      "author": "SovietBearz0r",
-      "at": "2026-12-05T18:52:36Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/99"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 123,
-      "title": "gpu: opt-in texture park for copies the card has no room for (VICTORY_TEX_PARK)",
-      "state": "open",
-      "draft": true,
-      "author": "SovietBearz0r",
-      "at": "2026-12-05T18:52:34Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/123"
     }
   ],
   "discovered": [
     {
-      "repo": "ProtectorProvide71/gta-6-pc-port",
-      "description": "GTA 6 PC Port Cheat, GTA 6 PC Port Trainer, Cheat, Trainer, Cheat Menu, GTA 6 PC Port, gta 6 pc port, GTA 6 PC Port Windows, GTA 6 PC Port x64, GTA 6 PC Port 2026, GTA 6 PC Port Portable, GTA 6, GTA6,",
-      "stars": 62,
-      "pushedAt": "2026-12-06T04:52:51Z",
-      "language": "C++",
-      "url": "https://github.com/ProtectorProvide71/gta-6-pc-port"
-    },
-    {
       "repo": "luannzin/port-gellhorn",
       "description": "GTA VI's Xbox Series build on a small Windows PC: Radeon RX 7600 8 GB, Xeon E5-2680 v4, 16 GB RAM. About 27 fps rendered (22 in release 0.1.1), 29 (up to 31.6) on ReVIctory 0.5.0 in the work, 40 shown",
       "stars": 8,
-      "pushedAt": "2026-12-06T04:52:12Z",
+      "pushedAt": "2026-12-06T05:16:39Z",
       "language": "Rust",
       "url": "https://github.com/luannzin/port-gellhorn"
     },
@@ -30939,9 +30927,17 @@
       "repo": "Guernica4u/GTA6-PC-Port-Archive",
       "description": "An archive of information about the Greater Toronto Area ",
       "stars": 94,
-      "pushedAt": "2026-12-06T04:12:08Z",
+      "pushedAt": "2026-12-06T05:12:00Z",
       "language": "Rust",
       "url": "https://github.com/Guernica4u/GTA6-PC-Port-Archive"
+    },
+    {
+      "repo": "ProtectorProvide71/gta-6-pc-port",
+      "description": "GTA 6 PC Port Cheat, GTA 6 PC Port Trainer, Cheat, Trainer, Cheat Menu, GTA 6 PC Port, gta 6 pc port, GTA 6 PC Port Windows, GTA 6 PC Port x64, GTA 6 PC Port 2026, GTA 6 PC Port Portable, GTA 6, GTA6,",
+      "stars": 62,
+      "pushedAt": "2026-12-06T04:52:51Z",
+      "language": "C++",
+      "url": "https://github.com/ProtectorProvide71/gta-6-pc-port"
     },
     {
       "repo": "Oceannodusk38/GTA-VI-Victory-Nvidia-AMD-Recompile",
