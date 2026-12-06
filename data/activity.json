@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T14:30:22.050Z",
+  "updated": "2026-12-06T15:00:25.412Z",
   "projects": {
     "victory-gta6": {
       "openPrs": 20,
@@ -5104,7 +5104,7 @@
           "state": "open",
           "draft": true,
           "author": "Mustayot",
-          "at": "2026-12-06T14:29:05Z",
+          "at": "2026-12-06T14:58:12Z",
           "url": "https://github.com/ljm-233/Xbgtasix/pull/6"
         },
         {
@@ -8134,6 +8134,15 @@
         {
           "projectId": "upstream",
           "repo": "4lwayz/portwatch-vi",
+          "sha": "4010b5d",
+          "message": "lab: scores 2026-12-06 14:38 UTC",
+          "author": "portwatch-lab[bot]",
+          "at": "2026-12-06T14:38:03Z",
+          "url": "https://github.com/4lwayz/portwatch-vi/commit/4010b5db0cd2e82b533ed27861d93b68bcb19486"
+        },
+        {
+          "projectId": "upstream",
+          "repo": "4lwayz/portwatch-vi",
           "sha": "cbf7a0a",
           "message": "lab: scores 2026-12-06 13:52 UTC",
           "author": "portwatch-lab[bot]",
@@ -8256,15 +8265,6 @@
           "author": "portwatch-lab[bot]",
           "at": "2026-12-06T04:39:57Z",
           "url": "https://github.com/4lwayz/portwatch-vi/commit/6a40991dd7f96743862d17c4a02fa5b720b7f616"
-        },
-        {
-          "projectId": "upstream",
-          "repo": "4lwayz/portwatch-vi",
-          "sha": "9acb1f2",
-          "message": "scout: update 2026-12-06 04:14 UTC",
-          "author": "portwatch-scout[bot]",
-          "at": "2026-12-06T04:14:48Z",
-          "url": "https://github.com/4lwayz/portwatch-vi/commit/9acb1f286694462ee893a827d94c8f0684f7d3de"
         }
       ],
       "pulls": [
@@ -15460,7 +15460,7 @@
           "state": "open",
           "draft": false,
           "author": "modpapi",
-          "at": "2026-12-06T14:21:46Z",
+          "at": "2026-12-06T14:54:38Z",
           "url": "https://github.com/modpapi/scripthook-vi/pull/19"
         },
         {
@@ -21199,6 +21199,42 @@
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
+          "sha": "630bc4e",
+          "message": "gpu.time_calls times the Core's own work on the lists by kind and sums every kind by queue (#641)",
+          "author": "Zortos",
+          "at": "2026-12-06T14:46:18Z",
+          "url": "https://github.com/zortos293/XSEmu/commit/630bc4e533680a25bc1bbd67321e8a680d25d933"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "sha": "5a2e666",
+          "message": "storage: log every failed request with why, and start one again when its failure can pass (#644)",
+          "author": "Zortos",
+          "at": "2026-12-06T14:45:56Z",
+          "url": "https://github.com/zortos293/XSEmu/commit/5a2e666ee58983a4bcea46a654d42048c28b5b8b"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "sha": "a74786d",
+          "message": "gpu: the pool wait test counts its own thread's waits, not every test's (#646)",
+          "author": "Zortos",
+          "at": "2026-12-06T14:45:16Z",
+          "url": "https://github.com/zortos293/XSEmu/commit/a74786da601d34184ff94507a49f2420ad4df38c"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "sha": "391ef17",
+          "message": "gpu: gpu.binds_diag logs each dispatch reaching a watched buffer and whether it ran or was dropped (#640)",
+          "author": "Zortos",
+          "at": "2026-12-06T14:37:01Z",
+          "url": "https://github.com/zortos293/XSEmu/commit/391ef1765cf70d8bdffb32cf0e5d1785daddab5e"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
           "sha": "c97b3de",
           "message": "telemetry: memory by call site (telemetry.memory_sites, off by default) (#642)",
           "author": "Zortos",
@@ -21294,45 +21330,31 @@
           "author": "Zortos",
           "at": "2026-12-06T11:42:23Z",
           "url": "https://github.com/zortos293/XSEmu/commit/2a974c2da157e58acae5ea4457b319b82f8cd872"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "sha": "40a0b10",
-          "message": "gpu: compile threads reserve a 64 MB stack (gpu.compile_stack_mb) (#625)",
-          "author": "Zortos",
-          "at": "2026-12-06T11:28:10Z",
-          "url": "https://github.com/zortos293/XSEmu/commit/40a0b10a73ebbc89f7026081e15fb44b8ebe891c"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "sha": "c320ca2",
-          "message": "shader, gpu: a bind builds image accesses for the common case until the program reports otherwise (#621)",
-          "author": "Zortos",
-          "at": "2026-12-06T11:11:15Z",
-          "url": "https://github.com/zortos293/XSEmu/commit/c320ca29061eb2688d16b69b3f4a30ef5504a79c"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "sha": "64bc8bd",
-          "message": "shader: a ray misses a triangle node at +inf, not with a NaN distance a rejection-form range test takes; a box node's miss stays four invalid pointers (#628)",
-          "author": "Zortos",
-          "at": "2026-12-06T10:42:29Z",
-          "url": "https://github.com/zortos293/XSEmu/commit/64bc8bd0286a1da7513043ff5c37917d45e8c9f3"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "sha": "d7ca2cd",
-          "message": "gpu.frame_diag: buffers a chosen call binds, R9G9B9E5 textures beside their aliases, watched title memory at each submit (#626)",
-          "author": "Zortos",
-          "at": "2026-12-06T10:31:54Z",
-          "url": "https://github.com/zortos293/XSEmu/commit/d7ca2cddee49419edc9e40a7acec22d8ff829be6"
         }
       ],
       "pulls": [
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 643,
+          "title": "warm-up: a new device each time the host's heaps grow warmup.recycle_mb",
+          "state": "open",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-06T14:59:03Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/643"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 645,
+          "title": "gpu.frame_diag: copy a call's input from another list's last transition of it",
+          "state": "open",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-06T14:55:58Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/645"
+        },
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
@@ -21341,8 +21363,52 @@
           "state": "open",
           "draft": false,
           "author": "zortos293",
-          "at": "2026-12-06T14:31:03Z",
+          "at": "2026-12-06T14:50:25Z",
           "url": "https://github.com/zortos293/XSEmu/pull/637"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 641,
+          "title": "gpu.time_calls times the Core's own work on the lists by kind and sums every kind by queue",
+          "state": "merged",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-06T14:46:19Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/641"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 644,
+          "title": "storage: log every failed request with why, and start one again when its failure can pass",
+          "state": "merged",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-06T14:45:57Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/644"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 646,
+          "title": "gpu: the pool wait test counts its own thread's waits, not every test's",
+          "state": "merged",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-06T14:45:16Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/646"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 640,
+          "title": "gpu: gpu.binds_diag logs each dispatch reaching a watched buffer and whether it ran or was dropped",
+          "state": "merged",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-06T14:37:01Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/640"
         },
         {
           "projectId": "zortos",
@@ -21354,17 +21420,6 @@
           "author": "zortos293",
           "at": "2026-12-06T14:30:45Z",
           "url": "https://github.com/zortos293/XSEmu/pull/644"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 643,
-          "title": "warm-up: a new device each time the host's heaps grow warmup.recycle_mb",
-          "state": "open",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-06T14:30:28Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/643"
         },
         {
           "projectId": "zortos",
@@ -21497,61 +21552,6 @@
           "author": "zortos293",
           "at": "2026-12-06T12:30:27Z",
           "url": "https://github.com/zortos293/XSEmu/pull/634"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 633,
-          "title": "shader: 16-bit interpolation takes the output modifier and clamp",
-          "state": "merged",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-06T12:27:11Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/633"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 632,
-          "title": "warm-up: build image programs for their common case, as a run's first binds do",
-          "state": "merged",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-06T12:26:51Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/632"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 627,
-          "title": "gpu: an indirect guard checks each indirect dispatch record against a per-list thread budget and logs every one it changes",
-          "state": "merged",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-06T12:25:56Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/627"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 631,
-          "title": "gpu: identical host pipelines compile once a run, and the driver compiles are counted by what each came to",
-          "state": "merged",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-06T12:06:51Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/631"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 633,
-          "title": "shader: 16-bit interpolation takes the output modifier and clamp",
-          "state": "open",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-06T12:01:32Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/633"
         }
       ]
     },
@@ -26101,6 +26101,15 @@
         {
           "projectId": "furrvi",
           "repo": "furrVIco/furrVI-launcher",
+          "sha": "b5d390b",
+          "message": "1.0.51: POTATO card (larp tuned for RTX 30-series, ray tracing kept), texture detail and frame-time spike limit options",
+          "author": "furrVIco",
+          "at": "2026-12-06T14:35:45Z",
+          "url": "https://github.com/furrVIco/furrVI-launcher/commit/b5d390b4bbe484e823d6959519ea666a76e7aece"
+        },
+        {
+          "projectId": "furrvi",
+          "repo": "furrVIco/furrVI-launcher",
           "sha": "21edbd5",
           "message": "1.0.50: ASTRA MVFG and DittoSR frame generation, Install frame generator files",
           "author": "furrVIco",
@@ -26223,15 +26232,6 @@
           "author": "furrVIco",
           "at": "2026-12-05T23:57:03Z",
           "url": "https://github.com/furrVIco/furrVI-launcher/commit/f002bb5fe8007d14d64c5c2efb35ebf9d13e00fd"
-        },
-        {
-          "projectId": "furrvi",
-          "repo": "furrVIco/furrVI-launcher",
-          "sha": "0df6402",
-          "message": "Custom builds: a ready-to-run larp release folder imports as is and plays with its own cache and saves (bin\\dlss used for DLSS)",
-          "author": "furrVIco",
-          "at": "2026-12-05T23:57:03Z",
-          "url": "https://github.com/furrVIco/furrVI-launcher/commit/0df6402cb0304dec0362d9a88d540726a5db4b78"
         }
       ],
       "pulls": [
@@ -27071,13 +27071,24 @@
         {
           "projectId": "revictory",
           "repo": "ReTerryDavis/ReVIctory",
-          "number": 166,
-          "title": "bench: warm up with play.ps1 before measuring, and flag shader translation during spots",
+          "number": 175,
+          "title": "gpu: avoid three AMD device removals (alias default, aside flight, enhanced barriers)",
           "state": "open",
           "draft": false,
-          "author": "SovietBearz0r",
-          "at": "2026-12-06T14:30:38Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/166"
+          "author": "scarlett7023",
+          "at": "2026-12-06T14:44:22Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/175"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "number": 179,
+          "title": "gpu: indirect-clamp batch ping-pong, default VICTORY_BATCH_PFP, and universal <=4 MiB buffer pooling",
+          "state": "open",
+          "draft": false,
+          "author": "Zalthor",
+          "at": "2026-12-06T14:44:12Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/179"
         },
         {
           "projectId": "revictory",
@@ -27085,10 +27096,32 @@
           "number": 209,
           "title": "Killflash Pt. 4: surfaces no longer flash white with surgical recomp's memory group",
           "state": "open",
-          "draft": false,
+          "draft": true,
           "author": "PillowFullOfBricks",
-          "at": "2026-12-06T13:58:48Z",
+          "at": "2026-12-06T14:35:39Z",
           "url": "https://github.com/ReTerryDavis/ReVIctory/pull/209"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "number": 79,
+          "title": "resolution: enable 4K split UI plane at 1080p",
+          "state": "closed",
+          "draft": false,
+          "author": "benlann",
+          "at": "2026-12-06T14:31:37Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/79"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "number": 166,
+          "title": "bench: warm up with play.ps1 before measuring, and flag shader translation during spots",
+          "state": "open",
+          "draft": false,
+          "author": "SovietBearz0r",
+          "at": "2026-12-06T14:30:38Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/166"
         },
         {
           "projectId": "revictory",
@@ -27254,39 +27287,6 @@
           "author": "SovietBearz0r",
           "at": "2026-12-06T11:54:06Z",
           "url": "https://github.com/ReTerryDavis/ReVIctory/pull/165"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 204,
-          "title": "overlay: an I/O row in the Dev tab with DirectStorage requests and file read rate",
-          "state": "open",
-          "draft": false,
-          "author": "rgroenewoudt",
-          "at": "2026-12-06T11:47:14Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/204"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 198,
-          "title": "gpu/watch: only a block written right after its rest grows hotter",
-          "state": "open",
-          "draft": false,
-          "author": "Mbappinho",
-          "at": "2026-12-06T11:47:01Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/198"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 92,
-          "title": "hdr: opt-in HDR10 output (VICTORY_HDR)",
-          "state": "open",
-          "draft": false,
-          "author": "rgroenewoudt",
-          "at": "2026-12-06T11:42:22Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/92"
         }
       ]
     },
@@ -28656,24 +28656,199 @@
     {
       "projectId": "zortos",
       "repo": "zortos293/XSEmu",
+      "number": 643,
+      "title": "warm-up: a new device each time the host's heaps grow warmup.recycle_mb",
+      "state": "open",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-06T14:59:03Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/643"
+    },
+    {
+      "projectId": "xbgtasix",
+      "repo": "ljm-233/Xbgtasix",
+      "number": 6,
+      "title": "fix(launcher): prevent DLL loss when backups fail",
+      "state": "open",
+      "draft": true,
+      "author": "Mustayot",
+      "at": "2026-12-06T14:58:12Z",
+      "url": "https://github.com/ljm-233/Xbgtasix/pull/6"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 645,
+      "title": "gpu.frame_diag: copy a call's input from another list's last transition of it",
+      "state": "open",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-06T14:55:58Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/645"
+    },
+    {
+      "projectId": "scripthook-vi",
+      "repo": "modpapi/scripthook-vi",
+      "number": 19,
+      "title": "Trainer: in-game test pass, owner tick (ABI 1.9), native-lock recovery",
+      "state": "open",
+      "draft": false,
+      "author": "modpapi",
+      "at": "2026-12-06T14:54:38Z",
+      "url": "https://github.com/modpapi/scripthook-vi/pull/19"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
       "number": 637,
       "title": "launcher: Play offers the XSEmu Core warm-up by default, with a Settings switch to turn it off",
       "state": "open",
       "draft": false,
       "author": "zortos293",
-      "at": "2026-12-06T14:31:03Z",
+      "at": "2026-12-06T14:50:25Z",
       "url": "https://github.com/zortos293/XSEmu/pull/637"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 641,
+      "title": "gpu.time_calls times the Core's own work on the lists by kind and sums every kind by queue",
+      "state": "merged",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-06T14:46:19Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/641"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "sha": "630bc4e",
+      "message": "gpu.time_calls times the Core's own work on the lists by kind and sums every kind by queue (#641)",
+      "author": "Zortos",
+      "at": "2026-12-06T14:46:18Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/630bc4e533680a25bc1bbd67321e8a680d25d933"
     },
     {
       "projectId": "zortos",
       "repo": "zortos293/XSEmu",
       "number": 644,
       "title": "storage: log every failed request with why, and start one again when its failure can pass",
-      "state": "open",
+      "state": "merged",
       "draft": false,
       "author": "zortos293",
-      "at": "2026-12-06T14:30:45Z",
+      "at": "2026-12-06T14:45:57Z",
       "url": "https://github.com/zortos293/XSEmu/pull/644"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "sha": "5a2e666",
+      "message": "storage: log every failed request with why, and start one again when its failure can pass (#644)",
+      "author": "Zortos",
+      "at": "2026-12-06T14:45:56Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/5a2e666ee58983a4bcea46a654d42048c28b5b8b"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 646,
+      "title": "gpu: the pool wait test counts its own thread's waits, not every test's",
+      "state": "merged",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-06T14:45:16Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/646"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "sha": "a74786d",
+      "message": "gpu: the pool wait test counts its own thread's waits, not every test's (#646)",
+      "author": "Zortos",
+      "at": "2026-12-06T14:45:16Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/a74786da601d34184ff94507a49f2420ad4df38c"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 175,
+      "title": "gpu: avoid three AMD device removals (alias default, aside flight, enhanced barriers)",
+      "state": "open",
+      "draft": false,
+      "author": "scarlett7023",
+      "at": "2026-12-06T14:44:22Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/175"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 179,
+      "title": "gpu: indirect-clamp batch ping-pong, default VICTORY_BATCH_PFP, and universal <=4 MiB buffer pooling",
+      "state": "open",
+      "draft": false,
+      "author": "Zalthor",
+      "at": "2026-12-06T14:44:12Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/179"
+    },
+    {
+      "projectId": "upstream",
+      "repo": "4lwayz/portwatch-vi",
+      "sha": "4010b5d",
+      "message": "lab: scores 2026-12-06 14:38 UTC",
+      "author": "portwatch-lab[bot]",
+      "at": "2026-12-06T14:38:03Z",
+      "url": "https://github.com/4lwayz/portwatch-vi/commit/4010b5db0cd2e82b533ed27861d93b68bcb19486"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 640,
+      "title": "gpu: gpu.binds_diag logs each dispatch reaching a watched buffer and whether it ran or was dropped",
+      "state": "merged",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-06T14:37:01Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/640"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "sha": "391ef17",
+      "message": "gpu: gpu.binds_diag logs each dispatch reaching a watched buffer and whether it ran or was dropped (#640)",
+      "author": "Zortos",
+      "at": "2026-12-06T14:37:01Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/391ef1765cf70d8bdffb32cf0e5d1785daddab5e"
+    },
+    {
+      "projectId": "furrvi",
+      "repo": "furrVIco/furrVI-launcher",
+      "sha": "b5d390b",
+      "message": "1.0.51: POTATO card (larp tuned for RTX 30-series, ray tracing kept), texture detail and frame-time spike limit options",
+      "author": "furrVIco",
+      "at": "2026-12-06T14:35:45Z",
+      "url": "https://github.com/furrVIco/furrVI-launcher/commit/b5d390b4bbe484e823d6959519ea666a76e7aece"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 209,
+      "title": "Killflash Pt. 4: surfaces no longer flash white with surgical recomp's memory group",
+      "state": "open",
+      "draft": true,
+      "author": "PillowFullOfBricks",
+      "at": "2026-12-06T14:35:39Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/209"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 79,
+      "title": "resolution: enable 4K split UI plane at 1080p",
+      "state": "closed",
+      "draft": false,
+      "author": "benlann",
+      "at": "2026-12-06T14:31:37Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/79"
     },
     {
       "projectId": "revictory",
@@ -28685,17 +28860,6 @@
       "author": "SovietBearz0r",
       "at": "2026-12-06T14:30:38Z",
       "url": "https://github.com/ReTerryDavis/ReVIctory/pull/166"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 643,
-      "title": "warm-up: a new device each time the host's heaps grow warmup.recycle_mb",
-      "state": "open",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-06T14:30:28Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/643"
     },
     {
       "projectId": "zortos",
@@ -28720,39 +28884,6 @@
     {
       "projectId": "zortos",
       "repo": "zortos293/XSEmu",
-      "number": 641,
-      "title": "gpu.time_calls times the Core's own work on the lists by kind and sums every kind by queue",
-      "state": "open",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-06T14:29:19Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/641"
-    },
-    {
-      "projectId": "xbgtasix",
-      "repo": "ljm-233/Xbgtasix",
-      "number": 6,
-      "title": "fix(launcher): prevent DLL loss when backups fail",
-      "state": "open",
-      "draft": true,
-      "author": "Mustayot",
-      "at": "2026-12-06T14:29:05Z",
-      "url": "https://github.com/ljm-233/Xbgtasix/pull/6"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 640,
-      "title": "gpu: gpu.binds_diag logs each dispatch reaching a watched buffer and whether it ran or was dropped",
-      "state": "open",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-06T14:25:05Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/640"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
       "number": 639,
       "title": "gpu: the indirect guard's log names each program, hashing program code while the guard is on",
       "state": "merged",
@@ -28771,17 +28902,6 @@
       "url": "https://github.com/zortos293/XSEmu/commit/c20774153c036584897b74ceabd64921f01fe83a"
     },
     {
-      "projectId": "scripthook-vi",
-      "repo": "modpapi/scripthook-vi",
-      "number": 19,
-      "title": "Trainer: in-game test pass, owner tick (ABI 1.9), native-lock recovery",
-      "state": "open",
-      "draft": false,
-      "author": "modpapi",
-      "at": "2026-12-06T14:21:46Z",
-      "url": "https://github.com/modpapi/scripthook-vi/pull/19"
-    },
-    {
       "projectId": "americaslauncher",
       "repo": "isaac-btw/AmericasLauncher",
       "number": 315,
@@ -28791,17 +28911,6 @@
       "author": "Skid-ster",
       "at": "2026-12-06T14:17:29Z",
       "url": "https://github.com/isaac-btw/AmericasLauncher/pull/315"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 209,
-      "title": "Killflash Pt. 4: surfaces no longer flash white with surgical recomp's memory group",
-      "state": "open",
-      "draft": false,
-      "author": "PillowFullOfBricks",
-      "at": "2026-12-06T13:58:48Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/209"
     },
     {
       "projectId": "xbgtasix",
@@ -29139,6 +29248,15 @@
     {
       "projectId": "zortos",
       "repo": "zortos293/XSEmu",
+      "sha": "4555c77",
+      "message": "shader: 16-bit interpolation takes the output modifier and clamp (#633)",
+      "author": "Zortos",
+      "at": "2026-12-06T12:27:11Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/4555c7765a2a4776a1d41bd897ec74e896ffd335"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
       "number": 633,
       "title": "shader: 16-bit interpolation takes the output modifier and clamp",
       "state": "merged",
@@ -29150,11 +29268,11 @@
     {
       "projectId": "zortos",
       "repo": "zortos293/XSEmu",
-      "sha": "4555c77",
-      "message": "shader: 16-bit interpolation takes the output modifier and clamp (#633)",
+      "sha": "390ea28",
+      "message": "warm-up: build image programs for their common case, as a run's first binds do (#632)",
       "author": "Zortos",
-      "at": "2026-12-06T12:27:11Z",
-      "url": "https://github.com/zortos293/XSEmu/commit/4555c7765a2a4776a1d41bd897ec74e896ffd335"
+      "at": "2026-12-06T12:26:51Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/390ea280e47df7d1ee6e22a6c022f388e92b65fc"
     },
     {
       "projectId": "zortos",
@@ -29166,15 +29284,6 @@
       "author": "zortos293",
       "at": "2026-12-06T12:26:51Z",
       "url": "https://github.com/zortos293/XSEmu/pull/632"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "sha": "390ea28",
-      "message": "warm-up: build image programs for their common case, as a run's first binds do (#632)",
-      "author": "Zortos",
-      "at": "2026-12-06T12:26:51Z",
-      "url": "https://github.com/zortos293/XSEmu/commit/390ea280e47df7d1ee6e22a6c022f388e92b65fc"
     },
     {
       "projectId": "zortos",
@@ -29221,6 +29330,15 @@
     {
       "projectId": "zortos",
       "repo": "zortos293/XSEmu",
+      "sha": "b0187fa",
+      "message": "gpu: identical host pipelines compile once a run, and the driver compiles are counted by what each came to (#631)",
+      "author": "Zortos",
+      "at": "2026-12-06T12:06:51Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/b0187fa2df0caa68e38327836c2283eb59815e33"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
       "number": 631,
       "title": "gpu: identical host pipelines compile once a run, and the driver compiles are counted by what each came to",
       "state": "merged",
@@ -29228,15 +29346,6 @@
       "author": "zortos293",
       "at": "2026-12-06T12:06:51Z",
       "url": "https://github.com/zortos293/XSEmu/pull/631"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "sha": "b0187fa",
-      "message": "gpu: identical host pipelines compile once a run, and the driver compiles are counted by what each came to (#631)",
-      "author": "Zortos",
-      "at": "2026-12-06T12:06:51Z",
-      "url": "https://github.com/zortos293/XSEmu/commit/b0187fa2df0caa68e38327836c2283eb59815e33"
     },
     {
       "projectId": "revictory",
@@ -30997,116 +31106,25 @@
       "author": "zortos293",
       "at": "2026-12-06T01:31:51Z",
       "url": "https://github.com/zortos293/XSEmu/pull/605"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "sha": "1e112f0",
-      "message": "gpu: compile jobs a draw was skipped for most recently go first (#605)",
-      "author": "Zortos",
-      "at": "2026-12-06T01:31:50Z",
-      "url": "https://github.com/zortos293/XSEmu/commit/1e112f07a0c89194cd8d125b8fb449dd1b181d1a"
-    },
-    {
-      "projectId": "upstream",
-      "repo": "4lwayz/portwatch-vi",
-      "sha": "c32b2d2",
-      "message": "scout: update 2026-12-06 01:30 UTC",
-      "author": "portwatch-scout[bot]",
-      "at": "2026-12-06T01:30:27Z",
-      "url": "https://github.com/4lwayz/portwatch-vi/commit/c32b2d22a720fd76628c1eb07b1fb4a737ea597b"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 592,
-      "title": "gpu: a buffer placed on title memory costs 104 bytes, its shared parts interned and the rest made on first use",
-      "state": "closed",
-      "draft": true,
-      "author": "zortos293",
-      "at": "2026-12-06T01:22:25Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/592"
-    },
-    {
-      "projectId": "dedsec",
-      "repo": "Hylanderry/DedSec",
-      "number": 8,
-      "title": "ci: bump actions/setup-node from 4.4.0 to 7.2.0 in the actions group",
-      "state": "open",
-      "draft": false,
-      "author": "dependabot[bot]",
-      "at": "2026-12-06T01:22:22Z",
-      "url": "https://github.com/Hylanderry/DedSec/pull/8"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 599,
-      "title": "gpu: placed raw buffer views hold directory pages, no resource per view",
-      "state": "merged",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-06T01:22:12Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/599"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "sha": "00690b1",
-      "message": "gpu: placed raw buffer views hold directory pages, no resource per view (#599)",
-      "author": "Zortos",
-      "at": "2026-12-06T01:22:11Z",
-      "url": "https://github.com/zortos293/XSEmu/commit/00690b1753c885ab54010759e9d8e46c9a03df8a"
-    },
-    {
-      "projectId": "upstream",
-      "repo": "4lwayz/portwatch-vi",
-      "sha": "5b51c06",
-      "message": "lab: scores 2026-12-06 01:11 UTC",
-      "author": "portwatch-lab[bot]",
-      "at": "2026-12-06T01:11:45Z",
-      "url": "https://github.com/4lwayz/portwatch-vi/commit/5b51c0659c43dd4b35c860c8c452a58b81d10ae9"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 603,
-      "title": "gpu: a large compile held for memory stays queued instead of parking a compile thread",
-      "state": "merged",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-06T01:10:57Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/603"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "sha": "2a10cbb",
-      "message": "gpu: a large compile held for memory stays queued instead of parking a compile thread (#603)",
-      "author": "Zortos",
-      "at": "2026-12-06T01:09:38Z",
-      "url": "https://github.com/zortos293/XSEmu/commit/2a10cbbdfc667ef783e4e94b9ce9084571db21c4"
-    },
-    {
-      "projectId": "victory-lap",
-      "repo": "ReZOnGithub/VIctory-lap",
-      "sha": "f93dc79",
-      "message": "Host ray tracing: top levels shown in the title's slots, bottom levels held by the top levels that name them",
-      "author": "ReZ",
-      "at": "2026-12-06T01:05:11Z",
-      "url": "https://github.com/ReZOnGithub/VIctory-lap/commit/f93dc79d51ce6041d8320f18515f7ced887a1caf"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "sha": "8454861",
-      "message": "gpu: a pipeline the compiled-pipeline cache holds skips the compile memory gate (#604)",
-      "author": "Zortos",
-      "at": "2026-12-06T00:54:53Z",
-      "url": "https://github.com/zortos293/XSEmu/commit/84548613ddf63d380fa329bf79ebf8375eb1a41d"
     }
   ],
   "discovered": [
+    {
+      "repo": "ProtectorProvide71/gta-6-pc-port",
+      "description": "GTA 6 PC Port Cheat, GTA 6 PC Port Trainer, Cheat, Trainer, Cheat Menu, GTA 6 PC Port, gta 6 pc port, GTA 6 PC Port Windows, GTA 6 PC Port x64, GTA 6 PC Port 2026, GTA 6 PC Port Portable, GTA 6, GTA6,",
+      "stars": 62,
+      "pushedAt": "2026-12-06T14:39:34Z",
+      "language": "C++",
+      "url": "https://github.com/ProtectorProvide71/gta-6-pc-port"
+    },
+    {
+      "repo": "eliosxie/PlayGlide",
+      "description": "Play GTA 6 and other 30 fps console games at 60 fps on your Apple silicon Mac via a USB HDMI capture card — low-latency display for PlayStation, Xbox & Switch with 2× frame interpolation, HDR10, Metal",
+      "stars": 2,
+      "pushedAt": "2026-12-06T14:34:31Z",
+      "language": "Swift",
+      "url": "https://github.com/eliosxie/PlayGlide"
+    },
     {
       "repo": "Guernica4u/GTA6-PC-Port-Archive",
       "description": "An archive of information about the Greater Toronto Area ",
@@ -31122,14 +31140,6 @@
       "pushedAt": "2026-12-06T14:09:19Z",
       "language": null,
       "url": "https://github.com/Oceannodusk38/GTA-VI-Victory-Nvidia-AMD-Recompile"
-    },
-    {
-      "repo": "ProtectorProvide71/gta-6-pc-port",
-      "description": "GTA 6 PC Port Cheat, GTA 6 PC Port Trainer, Cheat, Trainer, Cheat Menu, GTA 6 PC Port, gta 6 pc port, GTA 6 PC Port Windows, GTA 6 PC Port x64, GTA 6 PC Port 2026, GTA 6 PC Port Portable, GTA 6, GTA6,",
-      "stars": 62,
-      "pushedAt": "2026-12-06T13:55:03Z",
-      "language": "C++",
-      "url": "https://github.com/ProtectorProvide71/gta-6-pc-port"
     },
     {
       "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
@@ -31150,7 +31160,7 @@
     {
       "repo": "NotHGM/save-garage",
       "description": "Free, open-source save editor for GTA VI story mode: PS5 saves through the console's own Data Transfer, no jailbreak, and experimental support for Xbox, VIctory and Whiplash saves. In your browser or ",
-      "stars": 141,
+      "stars": 142,
       "pushedAt": "2026-12-06T08:35:15Z",
       "language": "Python",
       "url": "https://github.com/NotHGM/save-garage"
@@ -31316,14 +31326,6 @@
       "url": "https://github.com/HUAXIANs/VIctory-RTX"
     },
     {
-      "repo": "eliosxie/PlayGlide",
-      "description": "Play GTA 6 and other 30 fps console games at 60 fps on your Apple silicon Mac via a USB HDMI capture card — low-latency display for PlayStation, Xbox & Switch with 2× frame interpolation, HDR10, Metal",
-      "stars": 2,
-      "pushedAt": "2026-12-05T16:42:12Z",
-      "language": "Swift",
-      "url": "https://github.com/eliosxie/PlayGlide"
-    },
-    {
       "repo": "fixafail/Legend",
       "description": "Fidelity C++20 Xbox Series X compatibility layer & RDNA2-to-DXIL shader recompiler running GTA VI (game_scarlett_master.exe) natively on Windows/D3D12 (Agility SDK 1.614.1, SM 6.6). Includes xmem, Dir",
       "stars": 4,
@@ -31398,7 +31400,7 @@
     {
       "repo": "SailmakerSave/portwatch-vi-toolkit",
       "description": "Community fork of portwatch-vi — daily tracking of GTA VI PC recompilation and emulation efforts, shipped as a portable desktop tracker with offline cache and release notifications.",
-      "stars": 205,
+      "stars": 204,
       "pushedAt": "2026-12-04T01:04:20Z",
       "language": null,
       "url": "https://github.com/SailmakerSave/portwatch-vi-toolkit"
