@@ -1,39 +1,39 @@
 {
-  "updated": "2026-12-06T04:20:36.401Z",
+  "updated": "2026-12-06T04:35:36.713Z",
   "baselineAt": "2026-11-26T04:38:24.588Z",
   "coverage": {
     "activity": {
-      "lastCursor": "2026-12-06T03:59:43.000Z",
-      "lastOkAt": "2026-12-06T04:20:36.401Z",
-      "seen": 237750,
-      "events": 5276,
+      "lastCursor": "2026-12-06T04:30:26.000Z",
+      "lastOkAt": "2026-12-06T04:35:36.713Z",
+      "seen": 238000,
+      "events": 5281,
       "errors": 0
     },
     "evidence": {
       "lastCursor": "2026-12-05T17:17:48.000Z",
-      "lastOkAt": "2026-12-06T04:20:36.401Z",
+      "lastOkAt": "2026-12-06T04:35:36.713Z",
       "seen": 97,
       "events": 88,
       "errors": 0
     },
     "milestones": {
-      "lastCursor": "2026-12-05T16:20:36.401Z",
-      "lastOkAt": "2026-12-06T04:20:36.401Z",
-      "seen": 86642,
+      "lastCursor": "2026-12-05T16:35:36.713Z",
+      "lastOkAt": "2026-12-06T04:35:36.713Z",
+      "seen": 86750,
       "events": 71,
       "errors": 0
     },
     "news": {
-      "lastCursor": "2026-12-06T03:43:58.000Z",
-      "lastOkAt": "2026-12-06T04:20:36.401Z",
-      "seen": 380400,
+      "lastCursor": "2026-12-06T04:13:23.841Z",
+      "lastOkAt": "2026-12-06T04:35:36.713Z",
+      "seen": 380800,
       "events": 160,
       "errors": 0
     },
     "tracker": {
       "lastCursor": "2026-12-06T00:00:00.000Z",
-      "lastOkAt": "2026-12-06T04:20:36.401Z",
-      "seen": 149921,
+      "lastOkAt": "2026-12-06T04:35:36.713Z",
+      "seen": 150101,
       "events": 39,
       "errors": 0
     }
@@ -54717,12 +54717,17 @@
           "at": "2026-12-05T22:20:38.570Z",
           "by": "desk",
           "note": "The project's own repository directly records PR #36 with that exact title, and the claim is only that the PR was opened, so independence is not required and no source contradicts it."
+        },
+        {
+          "at": "2026-12-06T04:35:36.713Z",
+          "by": "desk",
+          "note": "The only stored source is the project’s own GitHub item with no excerpt, so it is primary but not independent and too thin to plainly verify the one-line claim."
         }
       ],
       "heldReasons": [
         "a rate cap"
       ],
-      "deskAt": "2026-12-05T22:20:38.570Z"
+      "deskAt": "2026-12-06T04:35:36.713Z"
     },
     {
       "id": "20261205t161712z-leonida-db23ac4b",
@@ -56155,6 +56160,57 @@
       "revisions": [],
       "heldReasons": [
         "duplicate build reference"
+      ]
+    },
+    {
+      "id": "20261206t040200z-marvis-d18e4287",
+      "key": "reference|marvis|activity|41586",
+      "kind": "reference",
+      "projectId": "marvis",
+      "projectName": "VIctory",
+      "at": "2026-12-06T04:02:00Z",
+      "detectedAt": "2026-12-06T04:35:36.713Z",
+      "title": "New reference to VIctory",
+      "oneLine": "VIctory is an experimental, open-source compatibility layer written in Rust that enables the Xbox Series X|S version of Grand Theft Auto VI to run on Windows PCs.",
+      "sources": [
+        {
+          "url": "https://github.com/Oceannodusk38/GTA-VI-Victory-Nvidia-AMD-Recompile",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "Oceannodusk38/GTA-VI-Victory-Nvidia-AMD-Recompile",
+          "at": "2026-12-06T04:02:00Z",
+          "kind": "primary"
+        }
+      ],
+      "fingerprint": {
+        "repo": "marvisak/victory",
+        "name": "victory",
+        "words": [
+          "victory",
+          "marvis"
+        ],
+        "hash": "54c5fc4b2685aa4b",
+        "projectId": "marvis"
+      },
+      "similar": [],
+      "confidence": {
+        "bucket": "moderate",
+        "score": 1,
+        "reasons": [
+          "the project’s own repository",
+          "a record the pipeline already read"
+        ],
+        "conflict": false
+      },
+      "status": "held",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:22d4ea9b2a49b7a2a3ab1a5ad9b5888f0a4203c0b1cd9b110979a5ae3a520c33",
+      "reportId": null,
+      "discordAt": null,
+      "revisions": [],
+      "heldReasons": [
+        "a rate cap"
       ]
     }
   ],
