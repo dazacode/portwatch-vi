@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T01:30:21.649Z",
+  "updated": "2026-12-06T02:00:22.173Z",
   "projects": {
     "victory-gta6": {
       "openPrs": 20,
@@ -15844,6 +15844,17 @@
         {
           "projectId": "americaslauncher",
           "repo": "isaac-btw/AmericasLauncher",
+          "number": 275,
+          "title": "Fix Settings tab being clipped out of the sidebar on small windows",
+          "state": "open",
+          "draft": false,
+          "author": "Skid-ster",
+          "at": "2026-12-06T01:38:23Z",
+          "url": "https://github.com/isaac-btw/AmericasLauncher/pull/275"
+        },
+        {
+          "projectId": "americaslauncher",
+          "repo": "isaac-btw/AmericasLauncher",
           "number": 270,
           "title": "CNF community fix: ignore loose root files when finding the zip wrapper",
           "state": "closed",
@@ -16048,17 +16059,6 @@
           "draft": false,
           "author": "360900",
           "at": "2026-12-03T21:35:04Z",
-          "url": "https://github.com/isaac-btw/AmericasLauncher/pull/175"
-        },
-        {
-          "projectId": "americaslauncher",
-          "repo": "isaac-btw/AmericasLauncher",
-          "number": 175,
-          "title": "Add Linux support",
-          "state": "open",
-          "draft": false,
-          "author": "360900",
-          "at": "2026-12-03T21:05:59Z",
           "url": "https://github.com/isaac-btw/AmericasLauncher/pull/175"
         }
       ]
@@ -20995,6 +20995,33 @@
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
+          "sha": "6c2943d",
+          "message": "gpu: with ray tracing off, programs that trace rays run with every ray missing (gpu.ray_misses) (#606)",
+          "author": "Zortos",
+          "at": "2026-12-06T01:43:57Z",
+          "url": "https://github.com/zortos293/XSEmu/commit/6c2943d8af7a0179eb56fc1b3e37955b3fa2cd2f"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "sha": "5e1912e",
+          "message": "shader: image_bvh_intersect_ray as a ray that misses every node (translate/rt/) (#607)",
+          "author": "Zortos",
+          "at": "2026-12-06T01:32:10Z",
+          "url": "https://github.com/zortos293/XSEmu/commit/5e1912ee35d4f346a165c68b7a1db8900ce15956"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "sha": "1e112f0",
+          "message": "gpu: compile jobs a draw was skipped for most recently go first (#605)",
+          "author": "Zortos",
+          "at": "2026-12-06T01:31:50Z",
+          "url": "https://github.com/zortos293/XSEmu/commit/1e112f07a0c89194cd8d125b8fb449dd1b181d1a"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
           "sha": "00690b1",
           "message": "gpu: placed raw buffer views hold directory pages, no resource per view (#599)",
           "author": "Zortos",
@@ -21099,36 +21126,53 @@
           "author": "Zortos",
           "at": "2026-12-05T22:53:02Z",
           "url": "https://github.com/zortos293/XSEmu/commit/652c379cbc47b2ea41d9d382c018a54a008e9dd1"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "sha": "dd28d88",
-          "message": "gpu: place a raw view's resource without the raw views locked (descriptor sync 41.7 s → 12.3 s per 240 s run) (#590)",
-          "author": "Zortos",
-          "at": "2026-12-05T22:39:50Z",
-          "url": "https://github.com/zortos293/XSEmu/commit/dd28d88c65940efd89bcf47e8da6dbf6165124ff"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "sha": "1627265",
-          "message": "gpu.untile_pool_windows: textures on page-pool pages untiled on the GPU through 2 MiB pool windows (#588)",
-          "author": "Zortos",
-          "at": "2026-12-05T22:28:20Z",
-          "url": "https://github.com/zortos293/XSEmu/commit/1627265e07ff43f40e8db0aaebdb5ff742239882"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "sha": "acf22e0",
-          "message": "gpu.untile_on_gpu: placed textures untiled on the GPU from title memory in place, CPU untile kept as the fallback (#587)",
-          "author": "Zortos",
-          "at": "2026-12-05T22:14:06Z",
-          "url": "https://github.com/zortos293/XSEmu/commit/acf22e0299fa6ed999e9c3bbfed8bf03624b80b9"
         }
       ],
       "pulls": [
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 601,
+          "title": "Core: warm-up --check counts the recorded pipelines no warm-up has tried for this Core, GPU and driver",
+          "state": "open",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-06T02:00:33Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/601"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 606,
+          "title": "gpu: with ray tracing off, programs that trace rays run with every ray missing (gpu.ray_misses)",
+          "state": "merged",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-06T01:43:58Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/606"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 607,
+          "title": "shader: image_bvh_intersect_ray as a ray that misses every node (translate/rt/)",
+          "state": "merged",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-06T01:32:10Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/607"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 605,
+          "title": "gpu: compile jobs a draw was skipped for most recently go first",
+          "state": "merged",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-06T01:31:51Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/605"
+        },
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
@@ -21264,17 +21308,6 @@
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
-          "number": 601,
-          "title": "Core: warm-up --check counts the recorded pipelines no warm-up has tried for this Core, GPU and driver",
-          "state": "open",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-06T00:10:40Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/601"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
           "number": 591,
           "title": "Core: a bind's V# analysis runs on a thread of its own, ahead of driver compiles (gpu.analysis_lane)",
           "state": "merged",
@@ -21314,39 +21347,6 @@
           "draft": false,
           "author": "zortos293",
           "at": "2026-12-05T23:32:53Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/597"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 598,
-          "title": "gpu: leave descriptor slots rewritten from one non-T# to another alone in the sync (70% fewer slot mirrors)",
-          "state": "open",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-05T23:28:48Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/598"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 600,
-          "title": "Runners: recommend larp for NVIDIA GPUs",
-          "state": "open",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-05T23:27:28Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/600"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 597,
-          "title": "Core: scalar buffer loads read through known runs, guarded V#s checked against their run's words (compile 44.0 → 34.2 s, 36.2 → 28.3 s)",
-          "state": "open",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-05T23:26:50Z",
           "url": "https://github.com/zortos293/XSEmu/pull/597"
         }
       ]
@@ -27454,6 +27454,33 @@
         {
           "projectId": "miranda",
           "repo": "OBERON-gg/miranda",
+          "sha": "0c39348",
+          "message": "docs(input): the up arrow opens the phone, checked in the game",
+          "author": "rrxlb",
+          "at": "2026-12-06T01:54:55Z",
+          "url": "https://github.com/OBERON-gg/miranda/commit/0c3934879b74e6ec52a58e9df0a76f995b6d36b8"
+        },
+        {
+          "projectId": "miranda",
+          "repo": "OBERON-gg/miranda",
+          "sha": "3451adc",
+          "message": "docs(input): the controls in bindings.ini and the README, with what was checked in the game",
+          "author": "rrxlb",
+          "at": "2026-12-06T01:54:38Z",
+          "url": "https://github.com/OBERON-gg/miranda/commit/3451adcc41e9a0bedf5910630282518dbe07ddfa"
+        },
+        {
+          "projectId": "miranda",
+          "repo": "OBERON-gg/miranda",
+          "sha": "8a9722e",
+          "message": "fix(input): key caps in the button prompts while mouse and keyboard is on",
+          "author": "rrxlb",
+          "at": "2026-12-06T01:53:28Z",
+          "url": "https://github.com/OBERON-gg/miranda/commit/8a9722eef1c76a222f10ada6d7e4ad00a1b0a42e"
+        },
+        {
+          "projectId": "miranda",
+          "repo": "OBERON-gg/miranda",
           "sha": "1c34a09",
           "message": "docs: the project's logo at the top of the README, for dark and light mode",
           "author": "rrxlb",
@@ -27558,33 +27585,6 @@
           "author": "rrxlb",
           "at": "2026-12-01T07:18:05Z",
           "url": "https://github.com/OBERON-gg/miranda/commit/8e28aa29d30740bd8f7eb73cd37f00c086b14648"
-        },
-        {
-          "projectId": "miranda",
-          "repo": "OBERON-gg/miranda",
-          "sha": "fedac9d",
-          "message": "perf(gpu): copy a fresh table's descriptors together",
-          "author": "rrxlb",
-          "at": "2026-12-01T06:29:31Z",
-          "url": "https://github.com/OBERON-gg/miranda/commit/fedac9da26da077486e2756258a9a99725e5218e"
-        },
-        {
-          "projectId": "miranda",
-          "repo": "OBERON-gg/miranda",
-          "sha": "5d0b863",
-          "message": "perf(gpu): drop retired objects on a thread of their own",
-          "author": "rrxlb",
-          "at": "2026-12-01T02:53:23Z",
-          "url": "https://github.com/OBERON-gg/miranda/commit/5d0b863bb9eeae7efd74150b6e550fe3d9bae783"
-        },
-        {
-          "projectId": "miranda",
-          "repo": "OBERON-gg/miranda",
-          "sha": "4a1a0a9",
-          "message": "perf(gpu): leave out uploads of CPU-written planes that didn't change",
-          "author": "rrxlb",
-          "at": "2026-12-01T00:08:41Z",
-          "url": "https://github.com/OBERON-gg/miranda/commit/4a1a0a9339f0cfc273edcc847ae339d545c22350"
         }
       ],
       "pulls": [
@@ -28450,6 +28450,115 @@
   },
   "feed": [
     {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 601,
+      "title": "Core: warm-up --check counts the recorded pipelines no warm-up has tried for this Core, GPU and driver",
+      "state": "open",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-06T02:00:33Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/601"
+    },
+    {
+      "projectId": "miranda",
+      "repo": "OBERON-gg/miranda",
+      "sha": "0c39348",
+      "message": "docs(input): the up arrow opens the phone, checked in the game",
+      "author": "rrxlb",
+      "at": "2026-12-06T01:54:55Z",
+      "url": "https://github.com/OBERON-gg/miranda/commit/0c3934879b74e6ec52a58e9df0a76f995b6d36b8"
+    },
+    {
+      "projectId": "miranda",
+      "repo": "OBERON-gg/miranda",
+      "sha": "3451adc",
+      "message": "docs(input): the controls in bindings.ini and the README, with what was checked in the game",
+      "author": "rrxlb",
+      "at": "2026-12-06T01:54:38Z",
+      "url": "https://github.com/OBERON-gg/miranda/commit/3451adcc41e9a0bedf5910630282518dbe07ddfa"
+    },
+    {
+      "projectId": "miranda",
+      "repo": "OBERON-gg/miranda",
+      "sha": "8a9722e",
+      "message": "fix(input): key caps in the button prompts while mouse and keyboard is on",
+      "author": "rrxlb",
+      "at": "2026-12-06T01:53:28Z",
+      "url": "https://github.com/OBERON-gg/miranda/commit/8a9722eef1c76a222f10ada6d7e4ad00a1b0a42e"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 606,
+      "title": "gpu: with ray tracing off, programs that trace rays run with every ray missing (gpu.ray_misses)",
+      "state": "merged",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-06T01:43:58Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/606"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "sha": "6c2943d",
+      "message": "gpu: with ray tracing off, programs that trace rays run with every ray missing (gpu.ray_misses) (#606)",
+      "author": "Zortos",
+      "at": "2026-12-06T01:43:57Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/6c2943d8af7a0179eb56fc1b3e37955b3fa2cd2f"
+    },
+    {
+      "projectId": "americaslauncher",
+      "repo": "isaac-btw/AmericasLauncher",
+      "number": 275,
+      "title": "Fix Settings tab being clipped out of the sidebar on small windows",
+      "state": "open",
+      "draft": false,
+      "author": "Skid-ster",
+      "at": "2026-12-06T01:38:23Z",
+      "url": "https://github.com/isaac-btw/AmericasLauncher/pull/275"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 607,
+      "title": "shader: image_bvh_intersect_ray as a ray that misses every node (translate/rt/)",
+      "state": "merged",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-06T01:32:10Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/607"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "sha": "5e1912e",
+      "message": "shader: image_bvh_intersect_ray as a ray that misses every node (translate/rt/) (#607)",
+      "author": "Zortos",
+      "at": "2026-12-06T01:32:10Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/5e1912ee35d4f346a165c68b7a1db8900ce15956"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 605,
+      "title": "gpu: compile jobs a draw was skipped for most recently go first",
+      "state": "merged",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-06T01:31:51Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/605"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "sha": "1e112f0",
+      "message": "gpu: compile jobs a draw was skipped for most recently go first (#605)",
+      "author": "Zortos",
+      "at": "2026-12-06T01:31:50Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/1e112f07a0c89194cd8d125b8fb449dd1b181d1a"
+    },
+    {
       "projectId": "upstream",
       "repo": "4lwayz/portwatch-vi",
       "sha": "c32b2d2",
@@ -28468,39 +28577,6 @@
       "author": "PillowFullOfBricks",
       "at": "2026-12-06T01:30:02Z",
       "url": "https://github.com/ReTerryDavis/ReVIctory/pull/178"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 607,
-      "title": "shader: image_bvh_intersect_ray as a ray that misses every node (translate/rt/)",
-      "state": "open",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-06T01:26:58Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/607"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 606,
-      "title": "gpu: with ray tracing off, programs that trace rays run with every ray missing (gpu.ray_misses)",
-      "state": "open",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-06T01:26:10Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/606"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 605,
-      "title": "gpu: compile jobs a draw was skipped for most recently go first",
-      "state": "open",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-06T01:23:59Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/605"
     },
     {
       "projectId": "zortos",
@@ -28812,17 +28888,6 @@
       "author": "Zalthor",
       "at": "2026-12-06T00:17:55Z",
       "url": "https://github.com/ReTerryDavis/ReVIctory/pull/181"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 601,
-      "title": "Core: warm-up --check counts the recorded pipelines no warm-up has tried for this Core, GPU and driver",
-      "state": "open",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-06T00:10:40Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/601"
     },
     {
       "projectId": "victory-amd-4k",
@@ -30871,76 +30936,17 @@
       "author": "Mbappinho",
       "at": "2026-12-05T18:01:48Z",
       "url": "https://github.com/ReTerryDavis/ReVIctory/pull/86"
-    },
-    {
-      "projectId": "xbgtasix",
-      "repo": "ljm-233/Xbgtasix",
-      "sha": "6dec3eb",
-      "message": "relay: 第十八封——IASetVertexBuffers 在槽 48，但有一半绑定走\"打包\"分支绕开 vtable",
-      "author": "ljm-233",
-      "at": "2026-12-05T17:58:01Z",
-      "url": "https://github.com/ljm-233/Xbgtasix/commit/6dec3ebb08619ff19215146d2a24c70ba1480ffa"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 152,
-      "title": "shader: NVIDIA float forms as the card's own (VICTORY_HOST_FLOAT, off)",
-      "state": "open",
-      "draft": false,
-      "author": "SovietBearz0r",
-      "at": "2026-12-05T17:55:47Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/152"
-    },
-    {
-      "projectId": "victory-bygone",
-      "repo": "Xbygone/victory-bygone",
-      "sha": "e88a31b",
-      "message": "feat(ui,perf,shader): port 1080p legacy UI layout & 82MB pool, skip debug draw counters, and water mosaic fix",
-      "author": "Nihat Azak",
-      "at": "2026-12-05T17:55:31Z",
-      "url": "https://github.com/Xbygone/victory-bygone/commit/e88a31b21e05d0cb18b4fb4837f73bc4be968af6"
-    },
-    {
-      "projectId": "victory-amd-4k",
-      "repo": "elaboratecl/VIctory-AMD-4K",
-      "sha": "d974b5c",
-      "message": "Wave 34 + Leap Phase 1: dev-fast 6.7x profile, rtas.rs crash fix, Leap 2/3 live RX 6800 probes",
-      "author": "elaboratecl",
-      "at": "2026-12-05T17:53:51Z",
-      "url": "https://github.com/elaboratecl/VIctory-AMD-4K/commit/d974b5cac32ec5e3b2d631e6f948a984d0671ea9"
-    },
-    {
-      "projectId": "furrvi",
-      "repo": "furrVIco/furrVI-launcher",
-      "sha": "62bc9b4",
-      "message": "Show launch blockers on hover in v1.0.32",
-      "author": "Rami Badr",
-      "at": "2026-12-05T17:50:39Z",
-      "url": "https://github.com/furrVIco/furrVI-launcher/commit/62bc9b408901817a563196d23c3746ba393aabf7"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 574,
-      "title": "launcher: Warm-up gives the XSEmu Core the game's folder and its Core settings",
-      "state": "merged",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-05T17:48:27Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/574"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "sha": "09eeffc",
-      "message": "launcher: Warm-up gives the XSEmu Core the game's folder and its Core settings (#574)",
-      "author": "Zortos",
-      "at": "2026-12-05T17:48:24Z",
-      "url": "https://github.com/zortos293/XSEmu/commit/09eeffcd306bf5b71b69d3fc598d0a79385293b4"
     }
   ],
   "discovered": [
+    {
+      "repo": "luannzin/port-gellhorn",
+      "description": "GTA VI's Xbox Series build on a small Windows PC: Radeon RX 7600 8 GB, Xeon E5-2680 v4, 16 GB RAM. About 27 fps rendered (22 in release 0.1.1), 29 (up to 31.6) on ReVIctory 0.5.0 in the work, 40 shown",
+      "stars": 8,
+      "pushedAt": "2026-12-06T01:31:35Z",
+      "language": "Rust",
+      "url": "https://github.com/luannzin/port-gellhorn"
+    },
     {
       "repo": "Guernica4u/GTA6-PC-Port-Archive",
       "description": "An archive of information about the Greater Toronto Area ",
@@ -30958,14 +30964,6 @@
       "url": "https://github.com/NotHGM/gta6-hash-database"
     },
     {
-      "repo": "luannzin/port-gellhorn",
-      "description": "GTA VI's Xbox Series build on a small Windows PC: Radeon RX 7600 8 GB, Xeon E5-2680 v4, 16 GB RAM. About 27 fps rendered (22 in release 0.1.1), 29 (up to 31.6) on ReVIctory 0.5.0 in the work, 40 shown",
-      "stars": 8,
-      "pushedAt": "2026-12-06T00:54:40Z",
-      "language": "Rust",
-      "url": "https://github.com/luannzin/port-gellhorn"
-    },
-    {
       "repo": "ProtectorProvide71/gta-6-pc-port",
       "description": "GTA 6 PC Port Cheat, GTA 6 PC Port Trainer, Cheat, Trainer, Cheat Menu, GTA 6 PC Port, gta 6 pc port, GTA 6 PC Port Windows, GTA 6 PC Port x64, GTA 6 PC Port 2026, GTA 6 PC Port Portable, GTA 6, GTA6,",
       "stars": 62,
@@ -30976,7 +30974,7 @@
     {
       "repo": "NotHGM/save-garage",
       "description": "Free, open-source save editor for GTA VI story mode: PS5 saves through the console's own Data Transfer, no jailbreak, and experimental support for Xbox, VIctory and Whiplash saves. In your browser or ",
-      "stars": 124,
+      "stars": 125,
       "pushedAt": "2026-12-06T00:33:25Z",
       "language": "Python",
       "url": "https://github.com/NotHGM/save-garage"
@@ -31160,7 +31158,7 @@
     {
       "repo": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
       "description": "Curated list of open-source GTA VI (GTA 6) reverse engineering tools, RAGE 9 / RPF9 archive explorers, TTPF texture & ADAT/AWC audio decoders, format docs, and Xbox Series / PS5 translation layers.",
-      "stars": 1060,
+      "stars": 1061,
       "pushedAt": "2026-12-05T08:16:35Z",
       "language": "HTML",
       "url": "https://github.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering"
