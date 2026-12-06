@@ -1,39 +1,39 @@
 {
-  "updated": "2026-12-06T00:20:37.995Z",
+  "updated": "2026-12-06T00:35:42.132Z",
   "baselineAt": "2026-11-26T04:38:24.588Z",
   "coverage": {
     "activity": {
-      "lastCursor": "2026-12-06T00:01:09.000Z",
-      "lastOkAt": "2026-12-06T00:20:37.995Z",
-      "seen": 234000,
-      "events": 5244,
+      "lastCursor": "2026-12-06T00:30:54.000Z",
+      "lastOkAt": "2026-12-06T00:35:42.132Z",
+      "seen": 234250,
+      "events": 5249,
       "errors": 0
     },
     "evidence": {
       "lastCursor": "2026-12-05T17:17:48.000Z",
-      "lastOkAt": "2026-12-06T00:20:37.995Z",
+      "lastOkAt": "2026-12-06T00:35:42.132Z",
       "seen": 97,
       "events": 88,
       "errors": 0
     },
     "milestones": {
-      "lastCursor": "2026-12-05T12:20:37.995Z",
-      "lastOkAt": "2026-12-06T00:20:37.995Z",
-      "seen": 85022,
+      "lastCursor": "2026-12-05T12:35:42.132Z",
+      "lastOkAt": "2026-12-06T00:35:42.132Z",
+      "seen": 85130,
       "events": 71,
       "errors": 0
     },
     "news": {
-      "lastCursor": "2026-12-05T23:55:38.050Z",
-      "lastOkAt": "2026-12-06T00:20:37.995Z",
-      "seen": 374400,
+      "lastCursor": "2026-12-06T00:25:40.342Z",
+      "lastOkAt": "2026-12-06T00:35:42.132Z",
+      "seen": 374800,
       "events": 160,
       "errors": 0
     },
     "tracker": {
-      "lastCursor": "2026-12-05T12:20:37.995Z",
-      "lastOkAt": "2026-12-06T00:20:37.995Z",
-      "seen": 147221,
+      "lastCursor": "2026-12-05T12:35:42.132Z",
+      "lastOkAt": "2026-12-06T00:35:42.132Z",
+      "seen": 147401,
       "events": 36,
       "errors": 0
     }
@@ -54047,12 +54047,17 @@
           "at": "2026-12-05T18:20:42.252Z",
           "by": "desk",
           "note": "The only stored source is the project’s own pull-request title with no excerpt or independent corroboration, so it is too thin to plainly support the one-line claim."
+        },
+        {
+          "at": "2026-12-06T00:35:42.132Z",
+          "by": "desk",
+          "note": "The only source is the project’s own repository entry with an empty excerpt, so it is primary but not independent and does not plainly substantiate the technical claim beyond its title."
         }
       ],
       "heldReasons": [
         "a rate cap"
       ],
-      "deskAt": "2026-12-05T18:20:42.252Z"
+      "deskAt": "2026-12-06T00:35:42.132Z"
     },
     {
       "id": "20261205t123037z-revictory-1fbf5723",
@@ -55473,6 +55478,110 @@
       "revisions": [],
       "note": "model: overview has 270, which is not in a source; changed has 270, which is not in a source",
       "publishedAt": "2026-12-06T00:05:36.676Z",
+      "heldReasons": []
+    },
+    {
+      "id": "20261206t002231z-scene-d00aca1d",
+      "key": "reference|-|activity|41586",
+      "kind": "reference",
+      "projectId": null,
+      "projectName": null,
+      "at": "2026-12-06T00:22:31Z",
+      "detectedAt": "2026-12-06T00:35:42.132Z",
+      "title": "New public repository: mthblnnn/KovaGTA6",
+      "oneLine": "KovaGTA6 - Grand Theft Auto VI Native PC Port (D3D12) | Xbox Unified Memory, 1440p (2K) Series X Quality, Zero Black Textures, Zero-Flicker, PGO+LTO+AVX-512 | Made by Mth (Discord: mth.blnn) & Gemini",
+      "sources": [
+        {
+          "url": "https://github.com/mthblnnn/KovaGTA6",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "mthblnnn/KovaGTA6",
+          "at": "2026-12-06T00:22:31Z",
+          "kind": "official"
+        }
+      ],
+      "fingerprint": {
+        "repo": null,
+        "name": "",
+        "words": [],
+        "hash": "8862c9a726594ed5",
+        "projectId": null
+      },
+      "similar": [],
+      "confidence": {
+        "bucket": "low",
+        "score": 1,
+        "reasons": [
+          "1 outside source"
+        ],
+        "conflict": false
+      },
+      "status": "held",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:34a714d131bbf67e3f8fb2cbf0782a49765dc764de26f7997f752398fbcebdb1",
+      "reportId": null,
+      "discordAt": null,
+      "revisions": [
+        {
+          "at": "2026-12-06T00:35:42.132Z",
+          "by": "desk",
+          "note": "The only source is the project's own GitHub repository, which is a primary but non-independent source, and it alone cannot substantiate the extraordinary claim of a native GTA VI PC port."
+        }
+      ],
+      "heldReasons": [
+        "low confidence"
+      ],
+      "deskAt": "2026-12-06T00:35:42.132Z"
+    },
+    {
+      "id": "20261206t001800z-revictory-b2725cfe",
+      "key": "update|revictory|activity|41586",
+      "kind": "update",
+      "projectId": "revictory",
+      "projectName": "ReVIctory",
+      "at": "2026-12-06T00:18:00Z",
+      "detectedAt": "2026-12-06T00:35:42.132Z",
+      "title": "ReVIctory opened pull request #180",
+      "oneLine": "dxil/shader: dominator-scoped LDS range bounds coalescing and split-reciprocal format_load",
+      "sources": [
+        {
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/180",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "dxil/shader: dominator-scoped LDS range bounds coalescing and split-reciprocal format_load",
+          "at": "2026-12-06T00:18:00Z",
+          "kind": "primary"
+        }
+      ],
+      "fingerprint": {
+        "repo": "reterrydavis/revictory",
+        "name": "revictory",
+        "words": [
+          "revictory"
+        ],
+        "hash": "d0049f0344b1c800",
+        "projectId": "revictory"
+      },
+      "similar": [],
+      "confidence": {
+        "bucket": "moderate",
+        "score": 1,
+        "reasons": [
+          "the project’s own repository",
+          "a record the pipeline already read"
+        ],
+        "conflict": false
+      },
+      "status": "published",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:8df46410088a0aa85c0e8fb61c0941ed1ff674b36c26ddc1f16989eeeb2dc984",
+      "reportId": "20261206t001800z-revictory-b2725cfe-report",
+      "discordAt": "2026-12-06T00:36:28.469Z",
+      "revisions": [],
+      "note": "model: overview has 180, which is not in a source",
+      "publishedAt": "2026-12-06T00:35:42.132Z",
       "heldReasons": []
     }
   ],
@@ -57209,6 +57318,27 @@
           "outlet": "GitHub",
           "title": "CNF community fix: ignore loose root files when finding the zip wrapper",
           "at": "2026-12-05T23:53:59Z",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "20261206t001800z-revictory-b2725cfe-report",
+      "itemId": "20261206t001800z-revictory-b2725cfe",
+      "publishedAt": "2026-12-06T00:35:42.132Z",
+      "by": "rules",
+      "confidence": "moderate",
+      "overview": "ReVIctory has a change to its build record on VIPortLive. The entry is logged from public material and carries its confidence and sources below.",
+      "changed": "The project’s record moved. dxil/shader: dominator-scoped LDS range bounds coalescing and split-reciprocal format_load.",
+      "evidence": "The entry rests on one stored source, GitHub. dxil/shader: dominator-scoped LDS range bounds coalescing and split-reciprocal format_load.",
+      "unknown": "The build’s authenticity is not established by this entry, and neither is what it means for a release. Any figure above is what a source said, not a measurement we took.",
+      "sources": [
+        {
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/180",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "dxil/shader: dominator-scoped LDS range bounds coalescing and split-reciprocal format_load",
+          "at": "2026-12-06T00:18:00Z",
           "kind": "primary"
         }
       ]
