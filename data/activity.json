@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T16:30:18.864Z",
+  "updated": "2026-12-06T17:00:23.932Z",
   "projects": {
     "victory-gta6": {
       "openPrs": 20,
@@ -21199,6 +21199,24 @@
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
+          "sha": "1d5f354",
+          "message": "gpu: an indirect call gathers its arguments only when its bind could run it (#652)",
+          "author": "Zortos",
+          "at": "2026-12-06T16:58:36Z",
+          "url": "https://github.com/zortos293/XSEmu/commit/1d5f354c360b9641fa6201433c1f31462058caa4"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "sha": "79d4b53",
+          "message": "gpu: the passes that make what's presented wait for their pipelines, found backwards from the presented planes (gpu.wait_feeding_passes) (#651)",
+          "author": "Zortos",
+          "at": "2026-12-06T16:41:33Z",
+          "url": "https://github.com/zortos293/XSEmu/commit/79d4b5320c89236e02482f16f83e378c722b3c85"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
           "sha": "a6e653f",
           "message": "gpu: a draw or dispatch that waits for its pipeline gives up after gpu.wait_limit_ms, and the pipeline is skipped while it compiles from then on (#650)",
           "author": "Zortos",
@@ -21312,27 +21330,64 @@
           "author": "Zortos",
           "at": "2026-12-06T13:19:51Z",
           "url": "https://github.com/zortos293/XSEmu/commit/88be9c9b1e15519e8215b6c8ad9e48400362b376"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "sha": "73c6595",
-          "message": "Core: warm-up --check counts the recorded pipelines no warm-up has tried for this Core, GPU and driver (#601)",
-          "author": "Zortos",
-          "at": "2026-12-06T13:04:55Z",
-          "url": "https://github.com/zortos293/XSEmu/commit/73c65953e687981ac0629fbddba90c90f29f6b6d"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "sha": "3a09989",
-          "message": "Runners: add larp (GIMZZY) 2.0.0 (#634)",
-          "author": "Zortos",
-          "at": "2026-12-06T12:36:29Z",
-          "url": "https://github.com/zortos293/XSEmu/commit/3a09989c2c821d6f0b264861a222d8c5c2dffda5"
         }
       ],
       "pulls": [
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 654,
+          "title": "gpu: pipeline waits share a per-frame budget, gpu.wait_budget_ms (8 ms); past it the frame's other waits skip with their jobs still first",
+          "state": "open",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-06T17:01:00Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/654"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 653,
+          "title": "gpu: cap a program's shapes across pipelines at four",
+          "state": "open",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-06T16:59:34Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/653"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 652,
+          "title": "gpu: an indirect call gathers its arguments only when its bind could run it",
+          "state": "merged",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-06T16:59:21Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/652"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 651,
+          "title": "gpu: the passes that make what's presented wait for their pipelines, found backwards from the presented planes (gpu.wait_feeding_passes)",
+          "state": "merged",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-06T16:41:34Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/651"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 643,
+          "title": "warm-up: a new warm-up process each time the host's heaps grow warmup.restart_mb",
+          "state": "open",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-06T16:32:06Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/643"
+        },
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
@@ -21376,17 +21431,6 @@
           "author": "zortos293",
           "at": "2026-12-06T16:14:01Z",
           "url": "https://github.com/zortos293/XSEmu/pull/649"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 643,
-          "title": "warm-up: a new warm-up process each time the host's heaps grow warmup.restart_mb",
-          "state": "open",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-06T15:58:33Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/643"
         },
         {
           "projectId": "zortos",
@@ -21508,50 +21552,6 @@
           "author": "zortos293",
           "at": "2026-12-06T14:30:24Z",
           "url": "https://github.com/zortos293/XSEmu/pull/642"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 641,
-          "title": "gpu.time_calls times the Core's own work on the lists by kind and sums every kind by queue",
-          "state": "open",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-06T14:29:19Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/641"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 640,
-          "title": "gpu: gpu.binds_diag logs each dispatch reaching a watched buffer and whether it ran or was dropped",
-          "state": "open",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-06T14:25:05Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/640"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 639,
-          "title": "gpu: the indirect guard's log names each program, hashing program code while the guard is on",
-          "state": "merged",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-06T14:22:33Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/639"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 638,
-          "title": "Urgent: withdraw the larp (GIMZZY) runner (malware reports, unverifiable binaries)",
-          "state": "closed",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-06T13:46:42Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/638"
         }
       ]
     },
@@ -26934,140 +26934,162 @@
         {
           "projectId": "revictory",
           "repo": "ReTerryDavis/ReVIctory",
-          "sha": "985d218",
-          "message": "gpu+hle: soft-page in-flight guards, texture stand-ins & mip unclamping, dstorage staging bump, freecam sync, and glass debug",
-          "author": "zeex64",
-          "at": "2026-12-06T08:27:01Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/985d218aefff00dcafc3327a280ad5cad5a252fc"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "sha": "0b64e1e",
-          "message": "shader+gpu: fix terrain VT integer/UAV image ops, symmetric bindless barriers, and shared-pool GPU residency",
-          "author": "zeex64",
-          "at": "2026-12-06T05:24:00Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/0b64e1e03fe365212b8549c8da1ba300f8f74615"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "sha": "22c60db",
-          "message": "recomp: add Wave 2 (+26 functions, 78 total: core_rt, jobs, stream_gc, sync, lookup, alloc, spatial)",
-          "author": "zeex64",
-          "at": "2026-12-06T03:28:38Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/22c60db0c0a1f5b8a4a03d5feafac5f71c67feda"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "sha": "52ed5a1",
-          "message": "recomp: add 20 surgical recomps (52 total) and tune alias hot rest to 150ms",
-          "author": "zeex64",
-          "at": "2026-12-06T03:07:28Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/52ed5a104d1fdee72e690a345d62074b45e2ee35"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "sha": "f413fda",
-          "message": "Merge pull request #176 from Zalthor/gpu/dual-ccd-l3-isolation",
+          "sha": "dff5d31",
+          "message": "Merge pull request #192 from SovietBearz0r/dstorage-staging-account",
           "author": "ReTerryDavis",
-          "at": "2026-12-06T02:44:44Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/f413fda2b7d27679463a884332c828f5fb2783c4"
+          "at": "2026-12-06T16:58:25Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/dff5d319779c0783afc686ae48ab56bac9208604"
         },
         {
           "projectId": "revictory",
           "repo": "ReTerryDavis/ReVIctory",
-          "sha": "6e4a980",
-          "message": "gpu/hle/overlay: frametime & streaming fixes, dynamic descriptor release worker, cheats/UI updates",
-          "author": "zeex64",
-          "at": "2026-12-06T02:43:36Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/6e4a98035000dad38189b61757b5f6ffbe98fa4b"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "sha": "cc122df",
-          "message": "Merge pull request #182 from Suxto/fix/safe-teleport-and-cjk-font",
+          "sha": "e64de6b",
+          "message": "Merge pull request #197 from SovietBearz0r/ci-clippy-main",
           "author": "ReTerryDavis",
-          "at": "2026-12-06T00:41:09Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/cc122dfe275a9f0b0d467cbe4b7bdd9c221f44be"
+          "at": "2026-12-06T16:57:27Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/e64de6b86f20095a6f9f635037dead4f510ec085"
         },
         {
           "projectId": "revictory",
           "repo": "ReTerryDavis/ReVIctory",
-          "sha": "c403309",
-          "message": "Merge pull request #178 from staticman256/table-writes",
+          "sha": "8968c7f",
+          "message": "Merge pull request #201 from SovietBearz0r/aim-vignette",
           "author": "ReTerryDavis",
-          "at": "2026-12-06T00:38:32Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/c40330951c4071c0222d20a3c0a00acdbe8ce13a"
+          "at": "2026-12-06T16:57:08Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/8968c7fa04a24403eda1e5a723d7a9319be6db58"
         },
         {
           "projectId": "revictory",
           "repo": "ReTerryDavis/ReVIctory",
-          "sha": "7e83ebd",
-          "message": "Merge pull request #185 from pew404/first-run-pipelines",
+          "sha": "a566e25",
+          "message": "Merge branch 'main' into aim-vignette",
           "author": "ReTerryDavis",
-          "at": "2026-12-06T00:37:48Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/7e83ebde9d54461a69558c01335d5a557c914267"
+          "at": "2026-12-06T16:56:57Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/a566e254ebae51d751ece70a290634174bb3684c"
         },
         {
           "projectId": "revictory",
           "repo": "ReTerryDavis/ReVIctory",
-          "sha": "8255542",
-          "message": "Merge pull request #187 from pew404/last-run-summary",
+          "sha": "48439ce",
+          "message": "Merge pull request #204 from rgroenewoudt/hud-io-row",
           "author": "ReTerryDavis",
-          "at": "2026-12-06T00:37:28Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/8255542a8163ffbfada0181a9cfb8d118d20c466"
+          "at": "2026-12-06T16:55:19Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/48439cefbab0a5b1b4f333817693442265db740c"
         },
         {
           "projectId": "revictory",
           "repo": "ReTerryDavis/ReVIctory",
-          "sha": "c56d0b9",
-          "message": "cheats/overlay: ground-streamed waypoint teleport and CJK font fallback",
-          "author": "Suxton",
-          "at": "2026-12-05T21:45:42Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/c56d0b98624e9122c75431838da0f8e6a844a309"
+          "sha": "88c2f89",
+          "message": "Merge pull request #195 from SovietBearz0r/pipeline-budget-keep",
+          "author": "ReTerryDavis",
+          "at": "2026-12-06T16:55:04Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/88c2f89d419b3c25402f86ab40a551ac01ade14c"
         },
         {
           "projectId": "revictory",
           "repo": "ReTerryDavis/ReVIctory",
-          "sha": "5c93f6d",
-          "message": "launcher: show the last run's fps summary when the game ends",
-          "author": "pew404",
-          "at": "2026-12-05T21:45:07Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/5c93f6d4bf6f02fd07ea4d5ad2ce79d76a54d966"
+          "sha": "d322f43",
+          "message": "Merge pull request #213 from SovietBearz0r/fix/t4-watchdog-default",
+          "author": "ReTerryDavis",
+          "at": "2026-12-06T16:54:11Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/d322f4372c332bcbbb53e4a11bb1cc44ded5fcb3"
         },
         {
           "projectId": "revictory",
           "repo": "ReTerryDavis/ReVIctory",
-          "sha": "8b65db8",
-          "message": "launcher: say the first run records pipelines when none is recorded yet",
-          "author": "pew404",
-          "at": "2026-12-05T21:43:50Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/8b65db87faeaa1868ca73e4c2ce78fcfe2032af8"
+          "sha": "303d464",
+          "message": "Merge pull request #194 from SovietBearz0r/larp-tint-loop-fix",
+          "author": "ReTerryDavis",
+          "at": "2026-12-06T16:53:30Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/303d464c5509f9d4f596f5c03586479316486821"
         },
         {
           "projectId": "revictory",
           "repo": "ReTerryDavis/ReVIctory",
-          "sha": "190cc36",
-          "message": "gpu/cores: symmetric dual-CCD L3 isolation and automatic lane_core/translator cap",
-          "author": "Zalthor",
-          "at": "2026-12-05T21:24:38Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/190cc364379fbda7ad6311bb936f08110d581b7e"
+          "sha": "e5b0bf6",
+          "message": "Merge branch 'main' into larp-tint-loop-fix",
+          "author": "ReTerryDavis",
+          "at": "2026-12-06T16:53:19Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/e5b0bf6b54ff3f0d6eca4ae11d199afba9b223c8"
         },
         {
           "projectId": "revictory",
           "repo": "ReTerryDavis/ReVIctory",
-          "sha": "d772bee",
-          "message": "gpu/descriptor: make a buffer view at once when the title writes it into a table slot a draw of the frame has read (VICTORY_TABLE_WRITES)",
-          "author": "staticman256",
-          "at": "2026-12-05T21:09:56Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/d772beec8e114d0db80f77f0bf83037e9649fd09"
+          "sha": "5a23c7b",
+          "message": "Merge pull request #193 from SovietBearz0r/exit-game-end",
+          "author": "ReTerryDavis",
+          "at": "2026-12-06T16:52:29Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/5a23c7be1239217bc16da8cc2d81d92aef59acd1"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "sha": "c9176f8",
+          "message": "Merge branch 'main' into exit-game-end",
+          "author": "ReTerryDavis",
+          "at": "2026-12-06T16:52:19Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/c9176f8718c9376d1f896e905a7d7eff6c5bdeb7"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "sha": "d767578",
+          "message": "Merge pull request #214 from SovietBearz0r/fix/t4-autowarm",
+          "author": "ReTerryDavis",
+          "at": "2026-12-06T16:50:18Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/d7675785202d2cea0e934cebbc0103ba93ecac35"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "sha": "50d8921",
+          "message": "Merge pull request #206 from SovietBearz0r/fix/t15-licences",
+          "author": "ReTerryDavis",
+          "at": "2026-12-06T16:48:37Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/50d8921cd9d874ea776de38bba5d17648e94b7d0"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "sha": "0f55775",
+          "message": "Merge pull request #208 from SovietBearz0r/fix/t15-taa-bypass",
+          "author": "ReTerryDavis",
+          "at": "2026-12-06T16:47:48Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/0f55775e0c1e1c94c74826d3510f07546fc009e8"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "sha": "7202330",
+          "message": "Merge pull request #215 from PillowFullOfBricks/sweep-round",
+          "author": "ReTerryDavis",
+          "at": "2026-12-06T16:46:07Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/720233037689cf8cef59995ebf13a5d3653188a9"
         }
       ],
       "pulls": [
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "number": 192,
+          "title": "hle/dstorage: charge the two-stage decode intermediate in the staging gate",
+          "state": "merged",
+          "draft": false,
+          "author": "SovietBearz0r",
+          "at": "2026-12-06T16:58:25Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/192"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "number": 215,
+          "title": "Killflash v5: Textures no longer turn white and stay white in long sessions",
+          "state": "merged",
+          "draft": false,
+          "author": "PillowFullOfBricks",
+          "at": "2026-12-06T16:58:05Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/215"
+        },
         {
           "projectId": "revictory",
           "repo": "ReTerryDavis/ReVIctory",
@@ -27076,8 +27098,129 @@
           "state": "closed",
           "draft": true,
           "author": "PillowFullOfBricks",
-          "at": "2026-12-06T16:28:30Z",
+          "at": "2026-12-06T16:58:03Z",
           "url": "https://github.com/ReTerryDavis/ReVIctory/pull/209"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "number": 197,
+          "title": "ci: fix the clippy lints and the broken stand-in test left on main",
+          "state": "merged",
+          "draft": false,
+          "author": "SovietBearz0r",
+          "at": "2026-12-06T16:57:28Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/197"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "number": 201,
+          "title": "postfx: opt-in aim vignette and dark edges",
+          "state": "merged",
+          "draft": false,
+          "author": "SovietBearz0r",
+          "at": "2026-12-06T16:57:09Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/201"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "number": 204,
+          "title": "overlay: an I/O row in the Dev tab with DirectStorage requests and file read rate",
+          "state": "merged",
+          "draft": false,
+          "author": "rgroenewoudt",
+          "at": "2026-12-06T16:55:20Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/204"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "number": 195,
+          "title": "gpu/pipeline: never budget-drop one-time LUT/decoration pipelines",
+          "state": "merged",
+          "draft": false,
+          "author": "SovietBearz0r",
+          "at": "2026-12-06T16:55:05Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/195"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "number": 213,
+          "title": "hle/loader: disarm the title's hang watchdog by default",
+          "state": "merged",
+          "draft": false,
+          "author": "SovietBearz0r",
+          "at": "2026-12-06T16:54:12Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/213"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "number": 194,
+          "title": "loader: fix the tint-lookup infinite loop (house-repairs freeze)",
+          "state": "merged",
+          "draft": false,
+          "author": "SovietBearz0r",
+          "at": "2026-12-06T16:53:31Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/194"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "number": 216,
+          "title": "gpu/shadow: a page a refresh's range ends in is taken whole (VICTORY_PAGE_TAKE_UNION)",
+          "state": "open",
+          "draft": true,
+          "author": "SovietBearz0r",
+          "at": "2026-12-06T16:52:42Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/216"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "number": 193,
+          "title": "hle: Exit Game in the pause menu ends the title",
+          "state": "merged",
+          "draft": false,
+          "author": "SovietBearz0r",
+          "at": "2026-12-06T16:52:30Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/193"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "number": 214,
+          "title": "play: warm the pipelines earlier runs drew with before starting the title",
+          "state": "merged",
+          "draft": false,
+          "author": "SovietBearz0r",
+          "at": "2026-12-06T16:50:18Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/214"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "number": 206,
+          "title": "hle(xstore): licences for owned add-ons (VICTORY_OWNED, Ultimate Edition)",
+          "state": "merged",
+          "draft": false,
+          "author": "SovietBearz0r",
+          "at": "2026-12-06T16:48:37Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/206"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "number": 208,
+          "title": "gpu/hle: bypass the title's TAA when an external upscaler is active (VICTORY_KEEP_GAME_TAA)",
+          "state": "merged",
+          "draft": false,
+          "author": "SovietBearz0r",
+          "at": "2026-12-06T16:47:49Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/208"
         },
         {
           "projectId": "revictory",
@@ -27144,149 +27287,6 @@
           "author": "SovietBearz0r",
           "at": "2026-12-06T15:29:36Z",
           "url": "https://github.com/ReTerryDavis/ReVIctory/pull/166"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 175,
-          "title": "gpu: avoid three AMD device removals (alias default, aside flight, enhanced barriers)",
-          "state": "open",
-          "draft": false,
-          "author": "scarlett7023",
-          "at": "2026-12-06T14:44:22Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/175"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 179,
-          "title": "gpu: indirect-clamp batch ping-pong, default VICTORY_BATCH_PFP, and universal <=4 MiB buffer pooling",
-          "state": "open",
-          "draft": false,
-          "author": "Zalthor",
-          "at": "2026-12-06T14:44:12Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/179"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 209,
-          "title": "Killflash Pt. 4: surfaces no longer flash white with surgical recomp's memory group",
-          "state": "open",
-          "draft": true,
-          "author": "PillowFullOfBricks",
-          "at": "2026-12-06T14:35:39Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/209"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 79,
-          "title": "resolution: enable 4K split UI plane at 1080p",
-          "state": "closed",
-          "draft": false,
-          "author": "benlann",
-          "at": "2026-12-06T14:31:37Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/79"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 188,
-          "title": "shader: opt-in AMD loop-exit and join-edges passes (draft spike, offline-validated)",
-          "state": "open",
-          "draft": true,
-          "author": "SovietBearz0r",
-          "at": "2026-12-06T13:36:31Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/188"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 117,
-          "title": "achievements: keep the title's achievements on PC (card, chime, F1 tab)",
-          "state": "open",
-          "draft": false,
-          "author": "SovietBearz0r",
-          "at": "2026-12-06T13:20:28Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/117"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 210,
-          "title": "hle/input: native 1:1 mouse camera (VICTORY_MOUSE_CAMERA=direct)",
-          "state": "open",
-          "draft": false,
-          "author": "SovietBearz0r",
-          "at": "2026-12-06T13:10:48Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/210"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 212,
-          "title": "hle/input: keyboard driving and a free vehicle camera (stacked on #210)",
-          "state": "open",
-          "draft": false,
-          "author": "SovietBearz0r",
-          "at": "2026-12-06T13:10:33Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/212"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 211,
-          "title": "hle/input: raw-input mouse counts for the KB+M layer (VICTORY_MOUSE_RAW)",
-          "state": "open",
-          "draft": false,
-          "author": "SovietBearz0r",
-          "at": "2026-12-06T13:07:56Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/211"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 208,
-          "title": "gpu/hle: bypass the title's TAA when an external upscaler is active (VICTORY_KEEP_GAME_TAA)",
-          "state": "open",
-          "draft": false,
-          "author": "SovietBearz0r",
-          "at": "2026-12-06T12:40:56Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/208"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 207,
-          "title": "app: native mods\\ loader and the victory_on_title_mapped host ABI",
-          "state": "open",
-          "draft": false,
-          "author": "SovietBearz0r",
-          "at": "2026-12-06T12:40:55Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/207"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 206,
-          "title": "hle(xstore): licences for owned add-ons (VICTORY_OWNED, Ultimate Edition)",
-          "state": "open",
-          "draft": false,
-          "author": "SovietBearz0r",
-          "at": "2026-12-06T12:40:53Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/206"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 199,
-          "title": "gpu/pipeline: size compile workers by processors and RAM (VICTORY_PIPELINE_WORKERS uncapped)",
-          "state": "open",
-          "draft": false,
-          "author": "SovietBearz0r",
-          "at": "2026-12-06T12:40:52Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/199"
         }
       ]
     },
@@ -28656,13 +28656,364 @@
     {
       "projectId": "zortos",
       "repo": "zortos293/XSEmu",
-      "number": 651,
-      "title": "gpu: the passes that make what's presented wait for their pipelines, found backwards from the presented planes (gpu.wait_feeding_passes)",
+      "number": 654,
+      "title": "gpu: pipeline waits share a per-frame budget, gpu.wait_budget_ms (8 ms); past it the frame's other waits skip with their jobs still first",
       "state": "open",
       "draft": false,
       "author": "zortos293",
-      "at": "2026-12-06T16:30:13Z",
+      "at": "2026-12-06T17:01:00Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/654"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 653,
+      "title": "gpu: cap a program's shapes across pipelines at four",
+      "state": "open",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-06T16:59:34Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/653"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 652,
+      "title": "gpu: an indirect call gathers its arguments only when its bind could run it",
+      "state": "merged",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-06T16:59:21Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/652"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "sha": "1d5f354",
+      "message": "gpu: an indirect call gathers its arguments only when its bind could run it (#652)",
+      "author": "Zortos",
+      "at": "2026-12-06T16:58:36Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/1d5f354c360b9641fa6201433c1f31462058caa4"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 192,
+      "title": "hle/dstorage: charge the two-stage decode intermediate in the staging gate",
+      "state": "merged",
+      "draft": false,
+      "author": "SovietBearz0r",
+      "at": "2026-12-06T16:58:25Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/192"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "sha": "dff5d31",
+      "message": "Merge pull request #192 from SovietBearz0r/dstorage-staging-account",
+      "author": "ReTerryDavis",
+      "at": "2026-12-06T16:58:25Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/dff5d319779c0783afc686ae48ab56bac9208604"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 215,
+      "title": "Killflash v5: Textures no longer turn white and stay white in long sessions",
+      "state": "merged",
+      "draft": false,
+      "author": "PillowFullOfBricks",
+      "at": "2026-12-06T16:58:05Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/215"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 209,
+      "title": "Killflash Pt. 4: surfaces no longer flash white with surgical recomp's memory group",
+      "state": "closed",
+      "draft": true,
+      "author": "PillowFullOfBricks",
+      "at": "2026-12-06T16:58:03Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/209"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 197,
+      "title": "ci: fix the clippy lints and the broken stand-in test left on main",
+      "state": "merged",
+      "draft": false,
+      "author": "SovietBearz0r",
+      "at": "2026-12-06T16:57:28Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/197"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "sha": "e64de6b",
+      "message": "Merge pull request #197 from SovietBearz0r/ci-clippy-main",
+      "author": "ReTerryDavis",
+      "at": "2026-12-06T16:57:27Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/e64de6b86f20095a6f9f635037dead4f510ec085"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 201,
+      "title": "postfx: opt-in aim vignette and dark edges",
+      "state": "merged",
+      "draft": false,
+      "author": "SovietBearz0r",
+      "at": "2026-12-06T16:57:09Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/201"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "sha": "8968c7f",
+      "message": "Merge pull request #201 from SovietBearz0r/aim-vignette",
+      "author": "ReTerryDavis",
+      "at": "2026-12-06T16:57:08Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/8968c7fa04a24403eda1e5a723d7a9319be6db58"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "sha": "a566e25",
+      "message": "Merge branch 'main' into aim-vignette",
+      "author": "ReTerryDavis",
+      "at": "2026-12-06T16:56:57Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/a566e254ebae51d751ece70a290634174bb3684c"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 204,
+      "title": "overlay: an I/O row in the Dev tab with DirectStorage requests and file read rate",
+      "state": "merged",
+      "draft": false,
+      "author": "rgroenewoudt",
+      "at": "2026-12-06T16:55:20Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/204"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "sha": "48439ce",
+      "message": "Merge pull request #204 from rgroenewoudt/hud-io-row",
+      "author": "ReTerryDavis",
+      "at": "2026-12-06T16:55:19Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/48439cefbab0a5b1b4f333817693442265db740c"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 195,
+      "title": "gpu/pipeline: never budget-drop one-time LUT/decoration pipelines",
+      "state": "merged",
+      "draft": false,
+      "author": "SovietBearz0r",
+      "at": "2026-12-06T16:55:05Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/195"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "sha": "88c2f89",
+      "message": "Merge pull request #195 from SovietBearz0r/pipeline-budget-keep",
+      "author": "ReTerryDavis",
+      "at": "2026-12-06T16:55:04Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/88c2f89d419b3c25402f86ab40a551ac01ade14c"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 213,
+      "title": "hle/loader: disarm the title's hang watchdog by default",
+      "state": "merged",
+      "draft": false,
+      "author": "SovietBearz0r",
+      "at": "2026-12-06T16:54:12Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/213"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "sha": "d322f43",
+      "message": "Merge pull request #213 from SovietBearz0r/fix/t4-watchdog-default",
+      "author": "ReTerryDavis",
+      "at": "2026-12-06T16:54:11Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/d322f4372c332bcbbb53e4a11bb1cc44ded5fcb3"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 194,
+      "title": "loader: fix the tint-lookup infinite loop (house-repairs freeze)",
+      "state": "merged",
+      "draft": false,
+      "author": "SovietBearz0r",
+      "at": "2026-12-06T16:53:31Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/194"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "sha": "303d464",
+      "message": "Merge pull request #194 from SovietBearz0r/larp-tint-loop-fix",
+      "author": "ReTerryDavis",
+      "at": "2026-12-06T16:53:30Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/303d464c5509f9d4f596f5c03586479316486821"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "sha": "e5b0bf6",
+      "message": "Merge branch 'main' into larp-tint-loop-fix",
+      "author": "ReTerryDavis",
+      "at": "2026-12-06T16:53:19Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/e5b0bf6b54ff3f0d6eca4ae11d199afba9b223c8"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 216,
+      "title": "gpu/shadow: a page a refresh's range ends in is taken whole (VICTORY_PAGE_TAKE_UNION)",
+      "state": "open",
+      "draft": true,
+      "author": "SovietBearz0r",
+      "at": "2026-12-06T16:52:42Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/216"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 193,
+      "title": "hle: Exit Game in the pause menu ends the title",
+      "state": "merged",
+      "draft": false,
+      "author": "SovietBearz0r",
+      "at": "2026-12-06T16:52:30Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/193"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "sha": "5a23c7b",
+      "message": "Merge pull request #193 from SovietBearz0r/exit-game-end",
+      "author": "ReTerryDavis",
+      "at": "2026-12-06T16:52:29Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/5a23c7be1239217bc16da8cc2d81d92aef59acd1"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "sha": "c9176f8",
+      "message": "Merge branch 'main' into exit-game-end",
+      "author": "ReTerryDavis",
+      "at": "2026-12-06T16:52:19Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/c9176f8718c9376d1f896e905a7d7eff6c5bdeb7"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 214,
+      "title": "play: warm the pipelines earlier runs drew with before starting the title",
+      "state": "merged",
+      "draft": false,
+      "author": "SovietBearz0r",
+      "at": "2026-12-06T16:50:18Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/214"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "sha": "d767578",
+      "message": "Merge pull request #214 from SovietBearz0r/fix/t4-autowarm",
+      "author": "ReTerryDavis",
+      "at": "2026-12-06T16:50:18Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/d7675785202d2cea0e934cebbc0103ba93ecac35"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 206,
+      "title": "hle(xstore): licences for owned add-ons (VICTORY_OWNED, Ultimate Edition)",
+      "state": "merged",
+      "draft": false,
+      "author": "SovietBearz0r",
+      "at": "2026-12-06T16:48:37Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/206"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "sha": "50d8921",
+      "message": "Merge pull request #206 from SovietBearz0r/fix/t15-licences",
+      "author": "ReTerryDavis",
+      "at": "2026-12-06T16:48:37Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/50d8921cd9d874ea776de38bba5d17648e94b7d0"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 208,
+      "title": "gpu/hle: bypass the title's TAA when an external upscaler is active (VICTORY_KEEP_GAME_TAA)",
+      "state": "merged",
+      "draft": false,
+      "author": "SovietBearz0r",
+      "at": "2026-12-06T16:47:49Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/208"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "sha": "0f55775",
+      "message": "Merge pull request #208 from SovietBearz0r/fix/t15-taa-bypass",
+      "author": "ReTerryDavis",
+      "at": "2026-12-06T16:47:48Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/0f55775e0c1e1c94c74826d3510f07546fc009e8"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "sha": "7202330",
+      "message": "Merge pull request #215 from PillowFullOfBricks/sweep-round",
+      "author": "ReTerryDavis",
+      "at": "2026-12-06T16:46:07Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/720233037689cf8cef59995ebf13a5d3653188a9"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 651,
+      "title": "gpu: the passes that make what's presented wait for their pipelines, found backwards from the presented planes (gpu.wait_feeding_passes)",
+      "state": "merged",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-06T16:41:34Z",
       "url": "https://github.com/zortos293/XSEmu/pull/651"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "sha": "79d4b53",
+      "message": "gpu: the passes that make what's presented wait for their pipelines, found backwards from the presented planes (gpu.wait_feeding_passes) (#651)",
+      "author": "Zortos",
+      "at": "2026-12-06T16:41:33Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/79d4b5320c89236e02482f16f83e378c722b3c85"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 643,
+      "title": "warm-up: a new warm-up process each time the host's heaps grow warmup.restart_mb",
+      "state": "open",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-06T16:32:06Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/643"
     },
     {
       "projectId": "zortos",
@@ -28683,28 +29034,6 @@
       "author": "Zortos",
       "at": "2026-12-06T16:28:45Z",
       "url": "https://github.com/zortos293/XSEmu/commit/a6e653fe9f78220424ea80568e0779fc3bd7c53c"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 209,
-      "title": "Killflash Pt. 4: surfaces no longer flash white with surgical recomp's memory group",
-      "state": "closed",
-      "draft": true,
-      "author": "PillowFullOfBricks",
-      "at": "2026-12-06T16:28:30Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/209"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 215,
-      "title": "Killflash v5: Textures no longer turn white and stay white in long sessions",
-      "state": "open",
-      "draft": false,
-      "author": "PillowFullOfBricks",
-      "at": "2026-12-06T16:27:59Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/215"
     },
     {
       "projectId": "upstream",
@@ -28734,17 +29063,6 @@
       "author": "Zortos",
       "at": "2026-12-06T16:22:46Z",
       "url": "https://github.com/zortos293/XSEmu/commit/8ae791fa8f0e94ff533160942c9b179218c91120"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 214,
-      "title": "play: warm the pipelines earlier runs drew with before starting the title",
-      "state": "open",
-      "draft": false,
-      "author": "SovietBearz0r",
-      "at": "2026-12-06T16:22:26Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/214"
     },
     {
       "projectId": "scripthook-vi",
@@ -28796,28 +29114,6 @@
       "author": "portwatch-scout[bot]",
       "at": "2026-12-06T16:01:32Z",
       "url": "https://github.com/4lwayz/portwatch-vi/commit/7c80cc5201d6f754eb3d00f3144b8a0a540bc894"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 213,
-      "title": "hle/loader: disarm the title's hang watchdog by default",
-      "state": "open",
-      "draft": false,
-      "author": "SovietBearz0r",
-      "at": "2026-12-06T15:59:41Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/213"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 643,
-      "title": "warm-up: a new warm-up process each time the host's heaps grow warmup.restart_mb",
-      "state": "open",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-06T15:58:33Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/643"
     },
     {
       "projectId": "americaslauncher",
@@ -29460,17 +29756,6 @@
     {
       "projectId": "revictory",
       "repo": "ReTerryDavis/ReVIctory",
-      "number": 208,
-      "title": "gpu/hle: bypass the title's TAA when an external upscaler is active (VICTORY_KEEP_GAME_TAA)",
-      "state": "open",
-      "draft": false,
-      "author": "SovietBearz0r",
-      "at": "2026-12-06T12:40:56Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/208"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
       "number": 207,
       "title": "app: native mods\\ loader and the victory_on_title_mapped host ABI",
       "state": "open",
@@ -29478,17 +29763,6 @@
       "author": "SovietBearz0r",
       "at": "2026-12-06T12:40:55Z",
       "url": "https://github.com/ReTerryDavis/ReVIctory/pull/207"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 206,
-      "title": "hle(xstore): licences for owned add-ons (VICTORY_OWNED, Ultimate Edition)",
-      "state": "open",
-      "draft": false,
-      "author": "SovietBearz0r",
-      "at": "2026-12-06T12:40:53Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/206"
     },
     {
       "projectId": "revictory",
@@ -29624,17 +29898,6 @@
       "url": "https://github.com/zortos293/XSEmu/pull/631"
     },
     {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 193,
-      "title": "hle: Exit Game in the pause menu ends the title",
-      "state": "open",
-      "draft": false,
-      "author": "SovietBearz0r",
-      "at": "2026-12-06T11:56:46Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/193"
-    },
-    {
       "projectId": "zortos",
       "repo": "zortos293/XSEmu",
       "number": 630,
@@ -29684,17 +29947,6 @@
       "author": "portwatch-lab[bot]",
       "at": "2026-12-06T11:51:35Z",
       "url": "https://github.com/4lwayz/portwatch-vi/commit/c643128639434587f9ec08d7756c16a5edafae8c"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 204,
-      "title": "overlay: an I/O row in the Dev tab with DirectStorage requests and file read rate",
-      "state": "open",
-      "draft": false,
-      "author": "rgroenewoudt",
-      "at": "2026-12-06T11:47:14Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/204"
     },
     {
       "projectId": "revictory",
@@ -29801,17 +30053,6 @@
       "author": "SovietBearz0r",
       "at": "2026-12-06T11:24:29Z",
       "url": "https://github.com/ReTerryDavis/ReVIctory/pull/203"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 201,
-      "title": "postfx: opt-in aim vignette and dark edges",
-      "state": "open",
-      "draft": false,
-      "author": "SovietBearz0r",
-      "at": "2026-12-06T11:24:26Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/201"
     },
     {
       "projectId": "scripthook-vi",
@@ -29990,39 +30231,6 @@
       "url": "https://github.com/ReTerryDavis/ReVIctory/pull/191"
     },
     {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 192,
-      "title": "hle/dstorage: charge the two-stage decode intermediate in the staging gate",
-      "state": "open",
-      "draft": false,
-      "author": "SovietBearz0r",
-      "at": "2026-12-06T10:19:11Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/192"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 194,
-      "title": "loader: fix the tint-lookup infinite loop (house-repairs freeze)",
-      "state": "open",
-      "draft": false,
-      "author": "SovietBearz0r",
-      "at": "2026-12-06T10:19:09Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/194"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 195,
-      "title": "gpu/pipeline: never budget-drop one-time LUT/decoration pipelines",
-      "state": "open",
-      "draft": false,
-      "author": "SovietBearz0r",
-      "at": "2026-12-06T10:19:08Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/195"
-    },
-    {
       "projectId": "upstream",
       "repo": "4lwayz/portwatch-vi",
       "sha": "a70d662",
@@ -30093,17 +30301,6 @@
       "author": "Claude",
       "at": "2026-12-06T09:43:55Z",
       "url": "https://github.com/isaac-btw/AmericasLauncher/commit/8e11b01e33ab0af7345978a7a026612c34db1fac"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 197,
-      "title": "ci: fix the clippy lints and the broken stand-in test left on main",
-      "state": "open",
-      "draft": false,
-      "author": "SovietBearz0r",
-      "at": "2026-12-06T09:42:49Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/197"
     },
     {
       "projectId": "americaslauncher",
@@ -30905,214 +31102,17 @@
       "author": "pew404",
       "at": "2026-12-06T05:08:33Z",
       "url": "https://github.com/ReTerryDavis/ReVIctory/pull/189"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 619,
-      "title": "gpu, memory: a chunk is reopened once its allocation's base has been released, never handed to the next allocation there",
-      "state": "merged",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-06T04:44:17Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/619"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "sha": "859f1ec",
-      "message": "gpu, memory: a chunk is reopened once its allocation's base has been released, never handed to the next allocation there (#619)",
-      "author": "Zortos",
-      "at": "2026-12-06T04:43:25Z",
-      "url": "https://github.com/zortos293/XSEmu/commit/859f1ec65db3eda677a49cfca004719c429d6bdb"
-    },
-    {
-      "projectId": "upstream",
-      "repo": "4lwayz/portwatch-vi",
-      "sha": "9adb390",
-      "message": "deals: prices 2026-12-06 04:42 UTC",
-      "author": "portwatch-deals[bot]",
-      "at": "2026-12-06T04:42:13Z",
-      "url": "https://github.com/4lwayz/portwatch-vi/commit/9adb390293b39502f73159d86785a028d5c329dc"
-    },
-    {
-      "projectId": "upstream",
-      "repo": "4lwayz/portwatch-vi",
-      "sha": "6a40991",
-      "message": "lab: scores 2026-12-06 04:39 UTC",
-      "author": "portwatch-lab[bot]",
-      "at": "2026-12-06T04:39:57Z",
-      "url": "https://github.com/4lwayz/portwatch-vi/commit/6a40991dd7f96743862d17c4a02fa5b720b7f616"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 618,
-      "title": "Revert \"gpu: title memory with write-tracked pages opens as a heap (#611)\"",
-      "state": "merged",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-06T04:27:55Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/618"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "sha": "3b9944b",
-      "message": "Revert \"gpu: title memory with write-tracked pages opens as a heap (#611)\" (#618)",
-      "author": "Zortos",
-      "at": "2026-12-06T04:27:54Z",
-      "url": "https://github.com/zortos293/XSEmu/commit/3b9944b475111ccc9cf7ea9297d3962b9af48a0b"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 614,
-      "title": "gpu: cheaper fill planning: shared layouts, empty refills dropped, GPU sources cached (gpu.fill_plans)",
-      "state": "merged",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-06T04:16:08Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/614"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "sha": "9555c71",
-      "message": "gpu: cheaper fill planning: shared layouts, empty refills dropped, GPU sources cached (gpu.fill_plans) (#614)",
-      "author": "Zortos",
-      "at": "2026-12-06T04:16:07Z",
-      "url": "https://github.com/zortos293/XSEmu/commit/9555c7123338ab14b4c97a77229eee10685699dd"
-    },
-    {
-      "projectId": "upstream",
-      "repo": "4lwayz/portwatch-vi",
-      "sha": "9acb1f2",
-      "message": "scout: update 2026-12-06 04:14 UTC",
-      "author": "portwatch-scout[bot]",
-      "at": "2026-12-06T04:14:48Z",
-      "url": "https://github.com/4lwayz/portwatch-vi/commit/9acb1f286694462ee893a827d94c8f0684f7d3de"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 187,
-      "title": "launcher: show the last run's fps summary when the game ends",
-      "state": "merged",
-      "draft": false,
-      "author": "pew404",
-      "at": "2026-12-06T04:08:23Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/187"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 185,
-      "title": "launcher: say the first run records pipelines when none is recorded yet",
-      "state": "merged",
-      "draft": false,
-      "author": "pew404",
-      "at": "2026-12-06T04:08:14Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/185"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 609,
-      "title": "gpu: a build made at its first bind queues its driver compile gated by size, so a large one never parks a thread",
-      "state": "merged",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-06T04:04:59Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/609"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "sha": "74a0ec7",
-      "message": "gpu: a build made at its first bind queues its driver compile as a gated job of its own, so a large one never parks a thread (#609)",
-      "author": "Zortos",
-      "at": "2026-12-06T04:04:58Z",
-      "url": "https://github.com/zortos293/XSEmu/commit/74a0ec7de49d656edc61c870314eb017e88fd974"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 611,
-      "title": "gpu: title memory with write-tracked pages opens as a heap",
-      "state": "merged",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-06T03:36:53Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/611"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "sha": "6aec803",
-      "message": "gpu: title memory with write-tracked pages opens as a heap (#611)",
-      "author": "Zortos",
-      "at": "2026-12-06T03:36:52Z",
-      "url": "https://github.com/zortos293/XSEmu/commit/6aec80333bef105133d6eace20f4e71cafe0c06e"
-    },
-    {
-      "projectId": "upstream",
-      "repo": "4lwayz/portwatch-vi",
-      "sha": "a602039",
-      "message": "lab: scores 2026-12-06 03:32 UTC",
-      "author": "portwatch-lab[bot]",
-      "at": "2026-12-06T03:32:11Z",
-      "url": "https://github.com/4lwayz/portwatch-vi/commit/a60203917eb7a755e0355e877427267481935348"
-    },
-    {
-      "projectId": "furrvi",
-      "repo": "furrVIco/furrVI-launcher",
-      "sha": "2e7b150",
-      "message": "1.0.49: ASTRA pre-compiles a changed build by itself; MAX and ASTRA in Settings → Updates",
-      "author": "furrVIco",
-      "at": "2026-12-06T03:29:44Z",
-      "url": "https://github.com/furrVIco/furrVI-launcher/commit/2e7b1509ca515d9c988f3f7c1228f00320ec484d"
-    },
-    {
-      "projectId": "furrvi",
-      "repo": "furrVIco/furrVI-launcher",
-      "sha": "ca7d7e9",
-      "message": "ASTRA: pre-compile a changed build by itself in the background (once per larp.exe, off with Options → Shaders); Play stops it",
-      "author": "furrVIco",
-      "at": "2026-12-06T03:28:54Z",
-      "url": "https://github.com/furrVIco/furrVI-launcher/commit/ca7d7e93b038916166cf1a13b5fe5c74f48d84c8"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "sha": "22c60db",
-      "message": "recomp: add Wave 2 (+26 functions, 78 total: core_rt, jobs, stream_gc, sync, lookup, alloc, spatial)",
-      "author": "zeex64",
-      "at": "2026-12-06T03:28:38Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/22c60db0c0a1f5b8a4a03d5feafac5f71c67feda"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "sha": "a63dec5",
-      "message": "gpu: a present that fails on a removed device reports the removal reason and DRED (#612)",
-      "author": "Zortos",
-      "at": "2026-12-06T03:22:53Z",
-      "url": "https://github.com/zortos293/XSEmu/commit/a63dec59919a3ce9263924337b9f7da163a19c69"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 612,
-      "title": "gpu: a failed present reports why the device was removed",
-      "state": "merged",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-06T03:22:53Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/612"
     }
   ],
   "discovered": [
+    {
+      "repo": "ProtectorProvide71/gta-6-pc-port",
+      "description": "GTA 6 PC Port Cheat, GTA 6 PC Port Trainer, Cheat, Trainer, Cheat Menu, GTA 6 PC Port, gta 6 pc port, GTA 6 PC Port Windows, GTA 6 PC Port x64, GTA 6 PC Port 2026, GTA 6 PC Port Portable, GTA 6, GTA6,",
+      "stars": 62,
+      "pushedAt": "2026-12-06T16:36:59Z",
+      "language": "C++",
+      "url": "https://github.com/ProtectorProvide71/gta-6-pc-port"
+    },
     {
       "repo": "Guernica4u/GTA6-PC-Port-Archive",
       "description": "An archive of information about the Greater Toronto Area ",
@@ -31136,14 +31136,6 @@
       "pushedAt": "2026-12-06T15:37:53Z",
       "language": "C++",
       "url": "https://github.com/fixafail/Legend"
-    },
-    {
-      "repo": "ProtectorProvide71/gta-6-pc-port",
-      "description": "GTA 6 PC Port Cheat, GTA 6 PC Port Trainer, Cheat, Trainer, Cheat Menu, GTA 6 PC Port, gta 6 pc port, GTA 6 PC Port Windows, GTA 6 PC Port x64, GTA 6 PC Port 2026, GTA 6 PC Port Portable, GTA 6, GTA6,",
-      "stars": 62,
-      "pushedAt": "2026-12-06T15:37:19Z",
-      "language": "C++",
-      "url": "https://github.com/ProtectorProvide71/gta-6-pc-port"
     },
     {
       "repo": "Oceannodusk38/GTA-VI-Victory-Nvidia-AMD-Recompile",
@@ -31172,7 +31164,7 @@
     {
       "repo": "NotHGM/save-garage",
       "description": "Free, open-source save editor for GTA VI story mode: PS5 saves through the console's own Data Transfer, no jailbreak, and experimental support for Xbox, VIctory and Whiplash saves. In your browser or ",
-      "stars": 145,
+      "stars": 146,
       "pushedAt": "2026-12-06T08:35:15Z",
       "language": "Python",
       "url": "https://github.com/NotHGM/save-garage"
