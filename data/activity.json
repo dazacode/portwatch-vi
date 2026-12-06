@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T17:30:22.946Z",
+  "updated": "2026-12-06T18:00:25.021Z",
   "projects": {
     "victory-gta6": {
       "openPrs": 20,
@@ -8129,7 +8129,7 @@
       ]
     },
     "upstream": {
-      "openPrs": 1,
+      "openPrs": 20,
       "commits": [
         {
           "projectId": "upstream",
@@ -15911,6 +15911,15 @@
         {
           "projectId": "americaslauncher",
           "repo": "isaac-btw/AmericasLauncher",
+          "sha": "3c3d22b",
+          "message": "CNF: split into three runner cards",
+          "author": "Claude",
+          "at": "2026-12-06T17:58:37Z",
+          "url": "https://github.com/isaac-btw/AmericasLauncher/commit/3c3d22b8d3ebd7e12c1e471bdb3f86452d348aa6"
+        },
+        {
+          "projectId": "americaslauncher",
+          "repo": "isaac-btw/AmericasLauncher",
           "sha": "20cd1fe",
           "message": "CNF: community fix is shown as broken; its buttons are disabled",
           "author": "Claude",
@@ -16033,18 +16042,20 @@
           "author": "Claude",
           "at": "2026-12-06T09:14:42Z",
           "url": "https://github.com/isaac-btw/AmericasLauncher/commit/803c6445d97756a8ad92a7184fa8341091c1ac48"
-        },
-        {
-          "projectId": "americaslauncher",
-          "repo": "isaac-btw/AmericasLauncher",
-          "sha": "dc1b1cd",
-          "message": "CNF install: large bold warning when the Game Folder is not set",
-          "author": "Claude",
-          "at": "2026-12-06T09:01:41Z",
-          "url": "https://github.com/isaac-btw/AmericasLauncher/commit/dc1b1cd67708a5f1fec8b6ababe6b84c992bbb99"
         }
       ],
       "pulls": [
+        {
+          "projectId": "americaslauncher",
+          "repo": "isaac-btw/AmericasLauncher",
+          "number": 325,
+          "title": "UI: Fluent v2 dark theme (design-system dictionary, update-safe implicit styles)",
+          "state": "open",
+          "draft": false,
+          "author": "Skid-ster",
+          "at": "2026-12-06T17:58:22Z",
+          "url": "https://github.com/isaac-btw/AmericasLauncher/pull/325"
+        },
         {
           "projectId": "americaslauncher",
           "repo": "isaac-btw/AmericasLauncher",
@@ -16252,17 +16263,6 @@
           "draft": false,
           "author": "Tuxeeee",
           "at": "2026-12-04T10:52:56Z",
-          "url": "https://github.com/isaac-btw/AmericasLauncher/pull/185"
-        },
-        {
-          "projectId": "americaslauncher",
-          "repo": "isaac-btw/AmericasLauncher",
-          "number": 185,
-          "title": "Fix unbounded memory growth in the log view",
-          "state": "open",
-          "draft": false,
-          "author": "Tuxeeee",
-          "at": "2026-12-04T08:47:06Z",
           "url": "https://github.com/isaac-btw/AmericasLauncher/pull/185"
         }
       ]
@@ -21199,6 +21199,33 @@
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
+          "sha": "27bf59e",
+          "message": "gpu.feeds: past 256 marks, a new mark replaces a stale or deeper one, and a mark moves nearer when found nearer (#656)",
+          "author": "Zortos",
+          "at": "2026-12-06T17:52:00Z",
+          "url": "https://github.com/zortos293/XSEmu/commit/27bf59e46b172022e6d46145657056a72164f52f"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "sha": "78003b4",
+          "message": "gpu: a program is built for at most four shapes across pipelines; past them a new shape builds it for none (#653)",
+          "author": "Zortos",
+          "at": "2026-12-06T17:36:43Z",
+          "url": "https://github.com/zortos293/XSEmu/commit/78003b459da2241e7400680a15a81937631d940b"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "sha": "1a5c095",
+          "message": "shader: scalar loads through a V# of any range mode read a known run; a typed store whose V# word 3 the build knows writes only its format's dwords (#655)",
+          "author": "Zortos",
+          "at": "2026-12-06T17:34:28Z",
+          "url": "https://github.com/zortos293/XSEmu/commit/1a5c0952fb4fb3487ef36958f0334ad8f88d36b6"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
           "sha": "c9a6cdd",
           "message": "gpu: pipeline waits share a per-frame budget, gpu.wait_budget_ms (8 ms); past it the frame's other waits skip with their jobs still first (#654)",
           "author": "Zortos",
@@ -21303,36 +21330,64 @@
           "author": "Zortos",
           "at": "2026-12-06T14:45:16Z",
           "url": "https://github.com/zortos293/XSEmu/commit/a74786da601d34184ff94507a49f2420ad4df38c"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "sha": "391ef17",
-          "message": "gpu: gpu.binds_diag logs each dispatch reaching a watched buffer and whether it ran or was dropped (#640)",
-          "author": "Zortos",
-          "at": "2026-12-06T14:37:01Z",
-          "url": "https://github.com/zortos293/XSEmu/commit/391ef1765cf70d8bdffb32cf0e5d1785daddab5e"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "sha": "c97b3de",
-          "message": "telemetry: memory by call site (telemetry.memory_sites, off by default) (#642)",
-          "author": "Zortos",
-          "at": "2026-12-06T14:30:23Z",
-          "url": "https://github.com/zortos293/XSEmu/commit/c97b3def398debc83ce8583d1eaeeff9cd07f6ae"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "sha": "c207741",
-          "message": "gpu: the indirect guard's log names each program, hashing program code while the guard is on (#639)",
-          "author": "Zortos",
-          "at": "2026-12-06T14:22:32Z",
-          "url": "https://github.com/zortos293/XSEmu/commit/c20774153c036584897b74ceabd64921f01fe83a"
         }
       ],
       "pulls": [
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 658,
+          "title": "warm-up: read back kept pipelines once per executable name and driver",
+          "state": "open",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-06T18:00:49Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/658"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 656,
+          "title": "gpu.feeds: past 256 marks, a new mark replaces a stale or deeper one, and a mark moves nearer when found nearer",
+          "state": "merged",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-06T17:52:01Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/656"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 657,
+          "title": "gpu: translate a bind's build on the analysis lane, so translations never queue behind driver compiles",
+          "state": "open",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-06T17:49:16Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/657"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 653,
+          "title": "gpu: cap a program's shapes across pipelines at four",
+          "state": "merged",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-06T17:36:44Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/653"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 655,
+          "title": "shader: scalar loads read a known run through V#s of every range mode; typed stores write only their known format's dwords",
+          "state": "merged",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-06T17:34:28Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/655"
+        },
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
@@ -21497,61 +21552,6 @@
           "author": "zortos293",
           "at": "2026-12-06T15:01:35Z",
           "url": "https://github.com/zortos293/XSEmu/pull/645"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 645,
-          "title": "gpu.frame_diag: copy a call's input from another list's last transition of it",
-          "state": "open",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-06T14:55:58Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/645"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 637,
-          "title": "launcher: Play offers the XSEmu Core warm-up by default, with a Settings switch to turn it off",
-          "state": "open",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-06T14:50:25Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/637"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 641,
-          "title": "gpu.time_calls times the Core's own work on the lists by kind and sums every kind by queue",
-          "state": "merged",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-06T14:46:19Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/641"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 644,
-          "title": "storage: log every failed request with why, and start one again when its failure can pass",
-          "state": "merged",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-06T14:45:57Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/644"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 646,
-          "title": "gpu: the pool wait test counts its own thread's waits, not every test's",
-          "state": "merged",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-06T14:45:16Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/646"
         }
       ]
     },
@@ -27071,6 +27071,39 @@
         {
           "projectId": "revictory",
           "repo": "ReTerryDavis/ReVIctory",
+          "number": 217,
+          "title": "gpu: release texture host copies after upload when their title memory is final (draft: inert on the route)",
+          "state": "open",
+          "draft": true,
+          "author": "SovietBearz0r",
+          "at": "2026-12-06T17:33:41Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/217"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "number": 215,
+          "title": "Killflash v5: Textures no longer turn white and stay white in long sessions",
+          "state": "merged",
+          "draft": false,
+          "author": "PillowFullOfBricks",
+          "at": "2026-12-06T17:32:32Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/215"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "number": 208,
+          "title": "gpu/hle: bypass the title's TAA when an external upscaler is active (VICTORY_KEEP_GAME_TAA)",
+          "state": "merged",
+          "draft": false,
+          "author": "SovietBearz0r",
+          "at": "2026-12-06T17:32:31Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/208"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
           "number": 198,
           "title": "gpu/watch: only a block written right after its rest grows hotter",
           "state": "open",
@@ -27093,17 +27126,6 @@
         {
           "projectId": "revictory",
           "repo": "ReTerryDavis/ReVIctory",
-          "number": 208,
-          "title": "gpu/hle: bypass the title's TAA when an external upscaler is active (VICTORY_KEEP_GAME_TAA)",
-          "state": "merged",
-          "draft": false,
-          "author": "SovietBearz0r",
-          "at": "2026-12-06T17:13:07Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/208"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
           "number": 192,
           "title": "hle/dstorage: charge the two-stage decode intermediate in the staging gate",
           "state": "merged",
@@ -27111,17 +27133,6 @@
           "author": "SovietBearz0r",
           "at": "2026-12-06T16:58:25Z",
           "url": "https://github.com/ReTerryDavis/ReVIctory/pull/192"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 215,
-          "title": "Killflash v5: Textures no longer turn white and stay white in long sessions",
-          "state": "merged",
-          "draft": false,
-          "author": "PillowFullOfBricks",
-          "at": "2026-12-06T16:58:05Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/215"
         },
         {
           "projectId": "revictory",
@@ -27276,17 +27287,6 @@
           "author": "SovietBearz0r",
           "at": "2026-12-06T15:59:41Z",
           "url": "https://github.com/ReTerryDavis/ReVIctory/pull/213"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 92,
-          "title": "hdr: opt-in HDR10 output (VICTORY_HDR)",
-          "state": "open",
-          "draft": false,
-          "author": "rgroenewoudt",
-          "at": "2026-12-06T15:49:53Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/92"
         }
       ]
     },
@@ -28656,35 +28656,137 @@
     {
       "projectId": "zortos",
       "repo": "zortos293/XSEmu",
-      "number": 655,
-      "title": "shader: scalar loads read a known run through V#s of every range mode; typed stores write only their known format's dwords",
+      "number": 658,
+      "title": "warm-up: read back kept pipelines once per executable name and driver",
       "state": "open",
       "draft": false,
       "author": "zortos293",
-      "at": "2026-12-06T17:31:21Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/655"
+      "at": "2026-12-06T18:00:49Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/658"
     },
     {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 653,
-      "title": "gpu: cap a program's shapes across pipelines at four",
+      "projectId": "americaslauncher",
+      "repo": "isaac-btw/AmericasLauncher",
+      "sha": "3c3d22b",
+      "message": "CNF: split into three runner cards",
+      "author": "Claude",
+      "at": "2026-12-06T17:58:37Z",
+      "url": "https://github.com/isaac-btw/AmericasLauncher/commit/3c3d22b8d3ebd7e12c1e471bdb3f86452d348aa6"
+    },
+    {
+      "projectId": "americaslauncher",
+      "repo": "isaac-btw/AmericasLauncher",
+      "number": 325,
+      "title": "UI: Fluent v2 dark theme (design-system dictionary, update-safe implicit styles)",
       "state": "open",
       "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-06T17:30:26Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/653"
+      "author": "Skid-ster",
+      "at": "2026-12-06T17:58:22Z",
+      "url": "https://github.com/isaac-btw/AmericasLauncher/pull/325"
     },
     {
       "projectId": "zortos",
       "repo": "zortos293/XSEmu",
       "number": 656,
       "title": "gpu.feeds: past 256 marks, a new mark replaces a stale or deeper one, and a mark moves nearer when found nearer",
+      "state": "merged",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-06T17:52:01Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/656"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "sha": "27bf59e",
+      "message": "gpu.feeds: past 256 marks, a new mark replaces a stale or deeper one, and a mark moves nearer when found nearer (#656)",
+      "author": "Zortos",
+      "at": "2026-12-06T17:52:00Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/27bf59e46b172022e6d46145657056a72164f52f"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 657,
+      "title": "gpu: translate a bind's build on the analysis lane, so translations never queue behind driver compiles",
       "state": "open",
       "draft": false,
       "author": "zortos293",
-      "at": "2026-12-06T17:29:04Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/656"
+      "at": "2026-12-06T17:49:16Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/657"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 653,
+      "title": "gpu: cap a program's shapes across pipelines at four",
+      "state": "merged",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-06T17:36:44Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/653"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "sha": "78003b4",
+      "message": "gpu: a program is built for at most four shapes across pipelines; past them a new shape builds it for none (#653)",
+      "author": "Zortos",
+      "at": "2026-12-06T17:36:43Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/78003b459da2241e7400680a15a81937631d940b"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 655,
+      "title": "shader: scalar loads read a known run through V#s of every range mode; typed stores write only their known format's dwords",
+      "state": "merged",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-06T17:34:28Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/655"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "sha": "1a5c095",
+      "message": "shader: scalar loads through a V# of any range mode read a known run; a typed store whose V# word 3 the build knows writes only its format's dwords (#655)",
+      "author": "Zortos",
+      "at": "2026-12-06T17:34:28Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/1a5c0952fb4fb3487ef36958f0334ad8f88d36b6"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 217,
+      "title": "gpu: release texture host copies after upload when their title memory is final (draft: inert on the route)",
+      "state": "open",
+      "draft": true,
+      "author": "SovietBearz0r",
+      "at": "2026-12-06T17:33:41Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/217"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 215,
+      "title": "Killflash v5: Textures no longer turn white and stay white in long sessions",
+      "state": "merged",
+      "draft": false,
+      "author": "PillowFullOfBricks",
+      "at": "2026-12-06T17:32:32Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/215"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 208,
+      "title": "gpu/hle: bypass the title's TAA when an external upscaler is active (VICTORY_KEEP_GAME_TAA)",
+      "state": "merged",
+      "draft": false,
+      "author": "SovietBearz0r",
+      "at": "2026-12-06T17:32:31Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/208"
     },
     {
       "projectId": "revictory",
@@ -28747,17 +28849,6 @@
       "url": "https://github.com/zortos293/XSEmu/commit/c9a6cddb63970e10a2a53fe7bac34c015a2282d0"
     },
     {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 208,
-      "title": "gpu/hle: bypass the title's TAA when an external upscaler is active (VICTORY_KEEP_GAME_TAA)",
-      "state": "merged",
-      "draft": false,
-      "author": "SovietBearz0r",
-      "at": "2026-12-06T17:13:07Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/208"
-    },
-    {
       "projectId": "zortos",
       "repo": "zortos293/XSEmu",
       "number": 652,
@@ -28796,17 +28887,6 @@
       "author": "ReTerryDavis",
       "at": "2026-12-06T16:58:25Z",
       "url": "https://github.com/ReTerryDavis/ReVIctory/commit/dff5d319779c0783afc686ae48ab56bac9208604"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 215,
-      "title": "Killflash v5: Textures no longer turn white and stay white in long sessions",
-      "state": "merged",
-      "draft": false,
-      "author": "PillowFullOfBricks",
-      "at": "2026-12-06T16:58:05Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/215"
     },
     {
       "projectId": "revictory",
@@ -29427,6 +29507,15 @@
     {
       "projectId": "zortos",
       "repo": "zortos293/XSEmu",
+      "sha": "a74786d",
+      "message": "gpu: the pool wait test counts its own thread's waits, not every test's (#646)",
+      "author": "Zortos",
+      "at": "2026-12-06T14:45:16Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/a74786da601d34184ff94507a49f2420ad4df38c"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
       "number": 646,
       "title": "gpu: the pool wait test counts its own thread's waits, not every test's",
       "state": "merged",
@@ -29434,15 +29523,6 @@
       "author": "zortos293",
       "at": "2026-12-06T14:45:16Z",
       "url": "https://github.com/zortos293/XSEmu/pull/646"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "sha": "a74786d",
-      "message": "gpu: the pool wait test counts its own thread's waits, not every test's (#646)",
-      "author": "Zortos",
-      "at": "2026-12-06T14:45:16Z",
-      "url": "https://github.com/zortos293/XSEmu/commit/a74786da601d34184ff94507a49f2420ad4df38c"
     },
     {
       "projectId": "revictory",
@@ -31028,78 +31108,6 @@
       "author": "Zortos",
       "at": "2026-12-06T05:43:58Z",
       "url": "https://github.com/zortos293/XSEmu/commit/a3586085fa574d88a6a4ddfc4f28e2f0906a0534"
-    },
-    {
-      "projectId": "upstream",
-      "repo": "4lwayz/portwatch-vi",
-      "sha": "8a82378",
-      "message": "lab: scores 2026-12-06 05:43 UTC",
-      "author": "portwatch-lab[bot]",
-      "at": "2026-12-06T05:43:46Z",
-      "url": "https://github.com/4lwayz/portwatch-vi/commit/8a82378c27b8415a4aa8f62d5cb256c84a63b021"
-    },
-    {
-      "projectId": "xbgtasix",
-      "repo": "ljm-233/Xbgtasix",
-      "sha": "2daf256",
-      "message": "relay: 重写第十八封——VB 槽位、三处 C++ 缺陷、PR #4 撞车，合成一封",
-      "author": "ljm-233",
-      "at": "2026-12-06T05:42:15Z",
-      "url": "https://github.com/ljm-233/Xbgtasix/commit/2daf256de82f8dddbc121e97c17aaede533a8cda"
-    },
-    {
-      "projectId": "xbgtasix",
-      "repo": "ljm-233/Xbgtasix",
-      "sha": "6be6af1",
-      "message": "relay: 把外部审查那部分并进第十八封，删掉单独的两封",
-      "author": "ljm-233",
-      "at": "2026-12-06T05:39:22Z",
-      "url": "https://github.com/ljm-233/Xbgtasix/commit/6be6af1453c6f9632fe702633227e42c7acee91e"
-    },
-    {
-      "projectId": "xbgtasix",
-      "repo": "ljm-233/Xbgtasix",
-      "sha": "0937583",
-      "message": "relay: 修订第十九封——删掉\"工具层我已修\"的错误说法",
-      "author": "ljm-233",
-      "at": "2026-12-06T05:37:52Z",
-      "url": "https://github.com/ljm-233/Xbgtasix/commit/0937583d19df1dd3ea6dc58e7dd1f9ceadf3e3d4"
-    },
-    {
-      "projectId": "xbgtasix",
-      "repo": "ljm-233/Xbgtasix",
-      "sha": "ca93135",
-      "message": "revert: 回滚我自己重做的工具层修复，位置让给外部审查者的分支",
-      "author": "ljm-233",
-      "at": "2026-12-06T05:37:04Z",
-      "url": "https://github.com/ljm-233/Xbgtasix/commit/ca93135603fe0a72ee3949049326d30284c738f2"
-    },
-    {
-      "projectId": "xbgtasix",
-      "repo": "ljm-233/Xbgtasix",
-      "sha": "860db9e",
-      "message": "Revert \"fix(tools): 按外部静态审查修工具层四个真问题（进程误杀/共享缓存/隔离降级/退出码）\"",
-      "author": "ljm-233",
-      "at": "2026-12-06T05:37:01Z",
-      "url": "https://github.com/ljm-233/Xbgtasix/commit/860db9e6218e6b71579797fca591b8101ff2785b"
-    },
-    {
-      "projectId": "xbgtasix",
-      "repo": "ljm-233/Xbgtasix",
-      "sha": "e801456",
-      "message": "relay: 第十九封——外部静态审查的 C++ 三条，在我们树上逐条核实成立",
-      "author": "ljm-233",
-      "at": "2026-12-06T05:36:02Z",
-      "url": "https://github.com/ljm-233/Xbgtasix/commit/e801456d12dd34913b8cbcf1741fb9d71c17eda7"
-    },
-    {
-      "projectId": "xbgtasix",
-      "repo": "ljm-233/Xbgtasix",
-      "sha": "197416b",
-      "message": "fix(tools): 按外部静态审查修工具层四个真问题（进程误杀/共享缓存/隔离降级/退出码）",
-      "author": "ljm-233",
-      "at": "2026-12-06T05:35:53Z",
-      "url": "https://github.com/ljm-233/Xbgtasix/commit/197416bcf093dca60976200e240cfd6c24362765"
     }
   ],
   "discovered": [
@@ -31107,9 +31115,17 @@
       "repo": "fixafail/Legend",
       "description": "Fidelity C++20 Xbox Series X compatibility layer & RDNA2-to-DXIL shader recompiler running GTA VI (game_scarlett_master.exe) natively on Windows/D3D12 (Agility SDK 1.614.1, SM 6.6). Includes xmem, Dir",
       "stars": 4,
-      "pushedAt": "2026-12-06T17:19:55Z",
+      "pushedAt": "2026-12-06T17:56:10Z",
       "language": "C++",
       "url": "https://github.com/fixafail/Legend"
+    },
+    {
+      "repo": "ProtectorProvide71/gta-6-pc-port",
+      "description": "GTA 6 PC Port Cheat, GTA 6 PC Port Trainer, Cheat, Trainer, Cheat Menu, GTA 6 PC Port, gta 6 pc port, GTA 6 PC Port Windows, GTA 6 PC Port x64, GTA 6 PC Port 2026, GTA 6 PC Port Portable, GTA 6, GTA6,",
+      "stars": 55,
+      "pushedAt": "2026-12-06T17:35:56Z",
+      "language": "C++",
+      "url": "https://github.com/ProtectorProvide71/gta-6-pc-port"
     },
     {
       "repo": "Guernica4u/GTA6-PC-Port-Archive",
@@ -31118,14 +31134,6 @@
       "pushedAt": "2026-12-06T17:18:31Z",
       "language": "Rust",
       "url": "https://github.com/Guernica4u/GTA6-PC-Port-Archive"
-    },
-    {
-      "repo": "ProtectorProvide71/gta-6-pc-port",
-      "description": "GTA 6 PC Port Cheat, GTA 6 PC Port Trainer, Cheat, Trainer, Cheat Menu, GTA 6 PC Port, gta 6 pc port, GTA 6 PC Port Windows, GTA 6 PC Port x64, GTA 6 PC Port 2026, GTA 6 PC Port Portable, GTA 6, GTA6,",
-      "stars": 62,
-      "pushedAt": "2026-12-06T16:36:59Z",
-      "language": "C++",
-      "url": "https://github.com/ProtectorProvide71/gta-6-pc-port"
     },
     {
       "repo": "eliosxie/PlayGlide",
@@ -31162,7 +31170,7 @@
     {
       "repo": "NotHGM/save-garage",
       "description": "Free, open-source save editor for GTA VI story mode: PS5 saves through the console's own Data Transfer, no jailbreak, and experimental support for Xbox, VIctory and Whiplash saves. In your browser or ",
-      "stars": 148,
+      "stars": 149,
       "pushedAt": "2026-12-06T08:35:15Z",
       "language": "Python",
       "url": "https://github.com/NotHGM/save-garage"
