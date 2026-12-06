@@ -1,39 +1,39 @@
 {
-  "updated": "2026-12-06T01:20:35.122Z",
+  "updated": "2026-12-06T01:35:35.893Z",
   "baselineAt": "2026-11-26T04:38:24.588Z",
   "coverage": {
     "activity": {
-      "lastCursor": "2026-12-06T00:59:05.000Z",
-      "lastOkAt": "2026-12-06T01:20:35.122Z",
-      "seen": 234750,
-      "events": 5256,
+      "lastCursor": "2026-12-06T01:30:27.000Z",
+      "lastOkAt": "2026-12-06T01:35:35.893Z",
+      "seen": 235000,
+      "events": 5260,
       "errors": 0
     },
     "evidence": {
       "lastCursor": "2026-12-05T17:17:48.000Z",
-      "lastOkAt": "2026-12-06T01:20:35.122Z",
+      "lastOkAt": "2026-12-06T01:35:35.893Z",
       "seen": 97,
       "events": 88,
       "errors": 0
     },
     "milestones": {
-      "lastCursor": "2026-12-05T13:20:35.122Z",
-      "lastOkAt": "2026-12-06T01:20:35.122Z",
-      "seen": 85346,
+      "lastCursor": "2026-12-05T13:35:35.893Z",
+      "lastOkAt": "2026-12-06T01:35:35.893Z",
+      "seen": 85454,
       "events": 71,
       "errors": 0
     },
     "news": {
       "lastCursor": "2026-12-06T00:25:40.342Z",
-      "lastOkAt": "2026-12-06T01:20:35.122Z",
-      "seen": 375600,
+      "lastOkAt": "2026-12-06T01:35:35.893Z",
+      "seen": 376000,
       "events": 160,
       "errors": 0
     },
     "tracker": {
-      "lastCursor": "2026-12-05T13:20:35.122Z",
-      "lastOkAt": "2026-12-06T01:20:35.122Z",
-      "seen": 147761,
+      "lastCursor": "2026-12-05T13:35:35.893Z",
+      "lastOkAt": "2026-12-06T01:35:35.893Z",
+      "seen": 147941,
       "events": 36,
       "errors": 0
     }
@@ -55732,6 +55732,56 @@
       "note": "model: overview has 5, which is not in a source; changed has 1, which is not in a source",
       "publishedAt": "2026-12-06T01:20:35.122Z",
       "heldReasons": []
+    },
+    {
+      "id": "20261206t012222z-dedsec-30ac2d5c",
+      "key": "update|dedsec|activity|41586",
+      "kind": "update",
+      "projectId": "dedsec",
+      "projectName": "DedSec",
+      "at": "2026-12-06T01:22:22Z",
+      "detectedAt": "2026-12-06T01:35:35.893Z",
+      "title": "DedSec opened pull request #8",
+      "oneLine": "ci: bump actions/setup-node from 4.4.0 to 7.2.0 in the actions group",
+      "sources": [
+        {
+          "url": "https://github.com/Hylanderry/DedSec/pull/8",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "ci: bump actions/setup-node from 4.4.0 to 7.2.0 in the actions group",
+          "at": "2026-12-06T01:22:22Z",
+          "kind": "primary"
+        }
+      ],
+      "fingerprint": {
+        "repo": "hylanderry/dedsec",
+        "name": "dedsec",
+        "words": [
+          "dedsec"
+        ],
+        "hash": "950208c04c440140",
+        "projectId": "dedsec"
+      },
+      "similar": [],
+      "confidence": {
+        "bucket": "moderate",
+        "score": 1,
+        "reasons": [
+          "the project’s own repository",
+          "a record the pipeline already read"
+        ],
+        "conflict": false
+      },
+      "status": "published",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:f02040ccd8529896cbcdf8d25ab3ef101f4853ab14fbb0607b0a7c4e0d06a362",
+      "reportId": "20261206t012222z-dedsec-30ac2d5c-report",
+      "discordAt": "2026-12-06T01:36:51.624Z",
+      "revisions": [],
+      "note": "model: overview has 8, which is not in a source; changed has 8, which is not in a source",
+      "publishedAt": "2026-12-06T01:35:35.893Z",
+      "heldReasons": []
     }
   ],
   "reports": [
@@ -57530,6 +57580,27 @@
           "outlet": "GitHub",
           "title": "NotHGM/save-garage",
           "at": "2026-12-06T00:33:25Z",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "20261206t012222z-dedsec-30ac2d5c-report",
+      "itemId": "20261206t012222z-dedsec-30ac2d5c",
+      "publishedAt": "2026-12-06T01:35:35.893Z",
+      "by": "rules",
+      "confidence": "moderate",
+      "overview": "DedSec has a change to its build record on VIPortLive. The entry is logged from public material and carries its confidence and sources below.",
+      "changed": "The project’s record moved. ci: bump actions/setup-node from 4.4.0 to 7.2.0 in the actions group.",
+      "evidence": "The entry rests on one stored source, GitHub. ci: bump actions/setup-node from 4.4.0 to 7.2.0 in the actions group.",
+      "unknown": "The build’s authenticity is not established by this entry, and neither is what it means for a release. Any figure above is what a source said, not a measurement we took.",
+      "sources": [
+        {
+          "url": "https://github.com/Hylanderry/DedSec/pull/8",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "ci: bump actions/setup-node from 4.4.0 to 7.2.0 in the actions group",
+          "at": "2026-12-06T01:22:22Z",
           "kind": "primary"
         }
       ]
