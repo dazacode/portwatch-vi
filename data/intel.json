@@ -1,39 +1,39 @@
 {
-  "updated": "2026-12-05T23:50:34.557Z",
+  "updated": "2026-12-06T00:05:36.676Z",
   "baselineAt": "2026-11-26T04:38:24.588Z",
   "coverage": {
     "activity": {
-      "lastCursor": "2026-12-05T23:29:05.000Z",
-      "lastOkAt": "2026-12-05T23:50:34.557Z",
-      "seen": 233500,
-      "events": 5238,
+      "lastCursor": "2026-12-06T00:01:09.000Z",
+      "lastOkAt": "2026-12-06T00:05:36.676Z",
+      "seen": 233750,
+      "events": 5244,
       "errors": 0
     },
     "evidence": {
       "lastCursor": "2026-12-05T17:17:48.000Z",
-      "lastOkAt": "2026-12-05T23:50:34.557Z",
+      "lastOkAt": "2026-12-06T00:05:36.676Z",
       "seen": 97,
       "events": 88,
       "errors": 0
     },
     "milestones": {
-      "lastCursor": "2026-12-05T11:50:34.557Z",
-      "lastOkAt": "2026-12-05T23:50:34.557Z",
-      "seen": 84806,
+      "lastCursor": "2026-12-05T12:05:36.676Z",
+      "lastOkAt": "2026-12-06T00:05:36.676Z",
+      "seen": 84914,
       "events": 71,
       "errors": 0
     },
     "news": {
-      "lastCursor": "2026-12-05T22:58:35.149Z",
-      "lastOkAt": "2026-12-05T23:50:34.557Z",
-      "seen": 373600,
+      "lastCursor": "2026-12-05T23:55:38.050Z",
+      "lastOkAt": "2026-12-06T00:05:36.676Z",
+      "seen": 374000,
       "events": 160,
       "errors": 0
     },
     "tracker": {
-      "lastCursor": "2026-12-05T11:50:34.557Z",
-      "lastOkAt": "2026-12-05T23:50:34.557Z",
-      "seen": 146861,
+      "lastCursor": "2026-12-05T12:05:36.676Z",
+      "lastOkAt": "2026-12-06T00:05:36.676Z",
+      "seen": 147041,
       "events": 36,
       "errors": 0
     }
@@ -52239,12 +52239,17 @@
           "at": "2026-12-05T16:50:41.453Z",
           "by": "desk",
           "note": "The item rests on a single thin outside source whose excerpt only repeats the headline, so it does not plainly support the one-line claim."
+        },
+        {
+          "at": "2026-12-06T00:05:36.676Z",
+          "by": "desk",
+          "note": "The only stored source is a single outside headline with no supporting detail, which is too thin to substantiate the takedown claim."
         }
       ],
       "heldReasons": [
         "low confidence"
       ],
-      "deskAt": "2026-12-05T16:50:41.453Z"
+      "deskAt": "2026-12-06T00:05:36.676Z"
     },
     {
       "id": "20261204t213210z-slaktarnvi-fea9d2af",
@@ -53974,12 +53979,17 @@
           "at": "2026-12-05T17:50:46.754Z",
           "by": "desk",
           "note": "The only stored source is the project's own repository with an empty excerpt, so nothing in hand plainly substantiates the specific 0% to 64.7% figures or the 'playable' framing."
+        },
+        {
+          "at": "2026-12-06T00:05:36.676Z",
+          "by": "desk",
+          "note": "The only source is VIPortLive's own record, which merely repeats data the pipeline already read and offers no primary project repository or independent confirmation of the 0% to 64.7% move."
         }
       ],
       "heldReasons": [
         "a rate cap"
       ],
-      "deskAt": "2026-12-05T17:50:46.754Z"
+      "deskAt": "2026-12-06T00:05:36.676Z"
     },
     {
       "id": "20261205t120012z-zortos-43ac512d",
@@ -55353,6 +55363,107 @@
         "a rate cap"
       ],
       "deskAt": "2026-12-05T22:50:39.078Z"
+    },
+    {
+      "id": "20261206t000109z-zortos-f805559b",
+      "key": "update|zortos|activity|41586",
+      "kind": "update",
+      "projectId": "zortos",
+      "projectName": "XSEmu",
+      "at": "2026-12-06T00:01:09Z",
+      "detectedAt": "2026-12-06T00:05:36.676Z",
+      "title": "XSEmu opened pull request #599",
+      "oneLine": "gpu: placed raw buffer views hold directory pages, no resource per view",
+      "sources": [
+        {
+          "url": "https://github.com/zortos293/XSEmu/pull/599",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "gpu: placed raw buffer views hold directory pages, no resource per view",
+          "at": "2026-12-06T00:01:09Z",
+          "kind": "primary"
+        }
+      ],
+      "fingerprint": {
+        "repo": "zortos293/xsemu",
+        "name": "xsemu",
+        "words": [
+          "xsemu",
+          "zortos"
+        ],
+        "hash": "010346affd410c8d",
+        "projectId": "zortos"
+      },
+      "similar": [],
+      "confidence": {
+        "bucket": "moderate",
+        "score": 1,
+        "reasons": [
+          "the project’s own repository",
+          "a record the pipeline already read"
+        ],
+        "conflict": false
+      },
+      "status": "published",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:5294e3b2d4d0e2f62569599093350542b6ec6803ae7528dc0b5bc55db28c009f",
+      "reportId": "20261206t000109z-zortos-f805559b-report",
+      "discordAt": "2026-12-06T00:06:56.325Z",
+      "revisions": [],
+      "note": "model: overview has 599, which is not in a source",
+      "publishedAt": "2026-12-06T00:05:36.676Z",
+      "heldReasons": []
+    },
+    {
+      "id": "20261206t000029z-americaslauncher-6dd680e8",
+      "key": "update|americaslauncher|activity|41586",
+      "kind": "update",
+      "projectId": "americaslauncher",
+      "projectName": "AmericasLauncher",
+      "at": "2026-12-06T00:00:29Z",
+      "detectedAt": "2026-12-06T00:05:36.676Z",
+      "title": "AmericasLauncher opened pull request #270",
+      "oneLine": "CNF community fix: ignore loose root files when finding the zip wrapper",
+      "sources": [
+        {
+          "url": "https://github.com/isaac-btw/AmericasLauncher/pull/270",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "CNF community fix: ignore loose root files when finding the zip wrapper",
+          "at": "2026-12-05T23:53:59Z",
+          "kind": "primary"
+        }
+      ],
+      "fingerprint": {
+        "repo": "isaac-btw/americaslauncher",
+        "name": "americaslauncher",
+        "words": [
+          "americaslauncher"
+        ],
+        "hash": "0c860a9ad8788a11",
+        "projectId": "americaslauncher"
+      },
+      "similar": [],
+      "confidence": {
+        "bucket": "moderate",
+        "score": 1,
+        "reasons": [
+          "the project’s own repository",
+          "a record the pipeline already read"
+        ],
+        "conflict": false
+      },
+      "status": "published",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:0ae0c7974aa18d2abe235e3879870adc742f484d5982bc55c07fd73167e49c85",
+      "reportId": "20261206t000029z-americaslauncher-6dd680e8-report",
+      "discordAt": "2026-12-06T00:06:56.325Z",
+      "revisions": [],
+      "note": "model: overview has 270, which is not in a source; changed has 270, which is not in a source",
+      "publishedAt": "2026-12-06T00:05:36.676Z",
+      "heldReasons": []
     }
   ],
   "reports": [
@@ -57046,6 +57157,48 @@
           "outlet": "GitHub",
           "title": "NotHGM/save-garage",
           "at": "2026-12-05T06:29:27Z",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "20261206t000109z-zortos-f805559b-report",
+      "itemId": "20261206t000109z-zortos-f805559b",
+      "publishedAt": "2026-12-06T00:05:36.676Z",
+      "by": "rules",
+      "confidence": "moderate",
+      "overview": "XSEmu has a change to its build record on VIPortLive. The entry is logged from public material and carries its confidence and sources below.",
+      "changed": "The project’s record moved. gpu: placed raw buffer views hold directory pages, no resource per view.",
+      "evidence": "The entry rests on one stored source, GitHub. gpu: placed raw buffer views hold directory pages, no resource per view.",
+      "unknown": "The build’s authenticity is not established by this entry, and neither is what it means for a release. Any figure above is what a source said, not a measurement we took.",
+      "sources": [
+        {
+          "url": "https://github.com/zortos293/XSEmu/pull/599",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "gpu: placed raw buffer views hold directory pages, no resource per view",
+          "at": "2026-12-06T00:01:09Z",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "20261206t000029z-americaslauncher-6dd680e8-report",
+      "itemId": "20261206t000029z-americaslauncher-6dd680e8",
+      "publishedAt": "2026-12-06T00:05:36.676Z",
+      "by": "rules",
+      "confidence": "moderate",
+      "overview": "AmericasLauncher has a change to its build record on VIPortLive. The entry is logged from public material and carries its confidence and sources below.",
+      "changed": "The project’s record moved. CNF community fix: ignore loose root files when finding the zip wrapper.",
+      "evidence": "The entry rests on one stored source, GitHub. CNF community fix: ignore loose root files when finding the zip wrapper.",
+      "unknown": "The build’s authenticity is not established by this entry, and neither is what it means for a release. Any figure above is what a source said, not a measurement we took.",
+      "sources": [
+        {
+          "url": "https://github.com/isaac-btw/AmericasLauncher/pull/270",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "CNF community fix: ignore loose root files when finding the zip wrapper",
+          "at": "2026-12-05T23:53:59Z",
           "kind": "primary"
         }
       ]
