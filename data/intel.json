@@ -1,39 +1,39 @@
 {
-  "updated": "2026-12-06T11:50:38.580Z",
+  "updated": "2026-12-06T12:05:41.001Z",
   "baselineAt": "2026-11-26T04:38:24.588Z",
   "coverage": {
     "activity": {
-      "lastCursor": "2026-12-06T11:31:01.000Z",
-      "lastOkAt": "2026-12-06T11:50:38.580Z",
-      "seen": 245500,
-      "events": 5332,
+      "lastCursor": "2026-12-06T12:01:32.000Z",
+      "lastOkAt": "2026-12-06T12:05:41.001Z",
+      "seen": 245750,
+      "events": 5335,
       "errors": 0
     },
     "evidence": {
-      "lastCursor": "2026-12-05T23:50:38.580Z",
-      "lastOkAt": "2026-12-06T11:50:38.580Z",
+      "lastCursor": "2026-12-06T00:05:41.001Z",
+      "lastOkAt": "2026-12-06T12:05:41.001Z",
       "seen": 97,
       "events": 88,
       "errors": 0
     },
     "milestones": {
-      "lastCursor": "2026-12-05T23:50:38.580Z",
-      "lastOkAt": "2026-12-06T11:50:38.580Z",
-      "seen": 89990,
+      "lastCursor": "2026-12-06T00:05:41.001Z",
+      "lastOkAt": "2026-12-06T12:05:41.001Z",
+      "seen": 90098,
       "events": 71,
       "errors": 0
     },
     "news": {
-      "lastCursor": "2026-12-06T10:38:58.745Z",
-      "lastOkAt": "2026-12-06T11:50:38.580Z",
-      "seen": 392800,
+      "lastCursor": "2026-12-06T11:34:15.000Z",
+      "lastOkAt": "2026-12-06T12:05:41.001Z",
+      "seen": 393200,
       "events": 162,
       "errors": 0
     },
     "tracker": {
-      "lastCursor": "2026-12-06T00:00:00.000Z",
-      "lastOkAt": "2026-12-06T11:50:38.580Z",
-      "seen": 155501,
+      "lastCursor": "2026-12-06T00:05:41.001Z",
+      "lastOkAt": "2026-12-06T12:05:41.001Z",
+      "seen": 155681,
       "events": 39,
       "errors": 0
     }
@@ -54738,12 +54738,17 @@
           "at": "2026-12-06T05:50:40.515Z",
           "by": "desk",
           "note": "The only source is a single Bluesky social post making a speculative claim (\"may have just hinted\"), which is too weak and thin to support the one line without independent corroboration."
+        },
+        {
+          "at": "2026-12-06T12:05:41.001Z",
+          "by": "desk",
+          "note": "The item rests on a single Bluesky post with no primary takedown notice or independent corroboration, so it is too thin to publish."
         }
       ],
       "heldReasons": [
         "low confidence"
       ],
-      "deskAt": "2026-12-06T05:50:40.515Z"
+      "deskAt": "2026-12-06T12:05:41.001Z"
     },
     {
       "id": "20261205t150809z-victory-amd-4k-fef91d98",
@@ -56678,6 +56683,64 @@
         "a rate cap"
       ],
       "deskAt": "2026-12-06T10:35:37.075Z"
+    },
+    {
+      "id": "20261206t120132z-zortos-133ba2ea",
+      "key": "update|zortos|activity|41587",
+      "kind": "update",
+      "projectId": "zortos",
+      "projectName": "XSEmu",
+      "at": "2026-12-06T12:01:32Z",
+      "detectedAt": "2026-12-06T12:05:41.001Z",
+      "title": "XSEmu opened pull request #633",
+      "oneLine": "shader: 16-bit interpolation takes the output modifier and clamp",
+      "sources": [
+        {
+          "url": "https://github.com/zortos293/XSEmu/pull/633",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "shader: 16-bit interpolation takes the output modifier and clamp",
+          "at": "2026-12-06T12:01:32Z",
+          "kind": "primary"
+        }
+      ],
+      "fingerprint": {
+        "repo": "zortos293/xsemu",
+        "name": "xsemu",
+        "words": [
+          "xsemu",
+          "zortos"
+        ],
+        "hash": "010346affd410c8d",
+        "projectId": "zortos"
+      },
+      "similar": [],
+      "confidence": {
+        "bucket": "moderate",
+        "score": 1,
+        "reasons": [
+          "the project’s own repository",
+          "a record the pipeline already read"
+        ],
+        "conflict": false
+      },
+      "status": "held",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:9a32c3bfd1af938f1bf2167aa05c0680f0d9456b7b60dc7f2871a574b3c22d62",
+      "reportId": null,
+      "discordAt": null,
+      "revisions": [
+        {
+          "at": "2026-12-06T12:05:41.001Z",
+          "by": "desk",
+          "note": "The only support is the project's own repository entry with an empty excerpt, which is primary but not independent and too thin to plainly verify the one line."
+        }
+      ],
+      "heldReasons": [
+        "a rate cap"
+      ],
+      "deskAt": "2026-12-06T12:05:41.001Z"
     }
   ],
   "reports": [
