@@ -1,39 +1,39 @@
 {
-  "updated": "2026-12-06T18:50:40.170Z",
+  "updated": "2026-12-06T19:05:43.248Z",
   "baselineAt": "2026-11-26T04:38:24.588Z",
   "coverage": {
     "activity": {
-      "lastCursor": "2026-12-06T18:30:59.000Z",
-      "lastOkAt": "2026-12-06T18:50:40.170Z",
-      "seen": 252500,
-      "events": 5399,
+      "lastCursor": "2026-12-06T19:01:09.000Z",
+      "lastOkAt": "2026-12-06T19:05:43.248Z",
+      "seen": 252750,
+      "events": 5406,
       "errors": 0
     },
     "evidence": {
-      "lastCursor": "2026-12-06T06:50:40.170Z",
-      "lastOkAt": "2026-12-06T18:50:40.170Z",
+      "lastCursor": "2026-12-06T07:05:43.248Z",
+      "lastOkAt": "2026-12-06T19:05:43.248Z",
       "seen": 97,
       "events": 88,
       "errors": 0
     },
     "milestones": {
-      "lastCursor": "2026-12-06T06:50:40.170Z",
-      "lastOkAt": "2026-12-06T18:50:40.170Z",
-      "seen": 93014,
+      "lastCursor": "2026-12-06T07:05:43.248Z",
+      "lastOkAt": "2026-12-06T19:05:43.248Z",
+      "seen": 93122,
       "events": 71,
       "errors": 0
     },
     "news": {
       "lastCursor": "2026-12-06T18:27:58.000Z",
-      "lastOkAt": "2026-12-06T18:50:40.170Z",
-      "seen": 404000,
+      "lastOkAt": "2026-12-06T19:05:43.248Z",
+      "seen": 404400,
       "events": 163,
       "errors": 0
     },
     "tracker": {
-      "lastCursor": "2026-12-06T06:50:40.170Z",
-      "lastOkAt": "2026-12-06T18:50:40.170Z",
-      "seen": 160541,
+      "lastCursor": "2026-12-06T07:05:43.248Z",
+      "lastOkAt": "2026-12-06T19:05:43.248Z",
+      "seen": 160721,
       "events": 39,
       "errors": 0
     }
@@ -57115,12 +57115,17 @@
           "at": "2026-12-06T13:05:40.645Z",
           "by": "desk",
           "note": "The only source is the project's own repository with an empty excerpt, so the claim rests on a single non-independent, thin record whose relevance to GTA VI on PC is unstated."
+        },
+        {
+          "at": "2026-12-06T19:05:43.248Z",
+          "by": "desk",
+          "note": "The only support is the project's own repository with an empty excerpt, and the one-line summary merely restates a vague PR title without any verifiable detail."
         }
       ],
       "heldReasons": [
         "a rate cap"
       ],
-      "deskAt": "2026-12-06T13:05:40.645Z"
+      "deskAt": "2026-12-06T19:05:43.248Z"
     },
     {
       "id": "20261206t130357z-leonida-b10f9193",
@@ -57469,6 +57474,63 @@
         "low confidence"
       ],
       "deskAt": "2026-12-06T16:35:40.099Z"
+    },
+    {
+      "id": "20261206t183232z-victory-bygone-c9001faa",
+      "key": "update|victory-bygone|activity|41587",
+      "kind": "update",
+      "projectId": "victory-bygone",
+      "projectName": "victory-bygone",
+      "at": "2026-12-06T18:32:32Z",
+      "detectedAt": "2026-12-06T19:05:43.248Z",
+      "title": "victory-bygone pushed 1 commit",
+      "oneLine": "fix(shader): make VICTORY_HEAP_FIRST_LANE opt-in (off by default on RDNA 4 to prevent wave mosaic corruption)",
+      "sources": [
+        {
+          "url": "https://github.com/Xbygone/victory-bygone/commit/76c5035ff715a6fdd484e54e0e5ae25447d1e68d",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "fix(shader): make VICTORY_HEAP_FIRST_LANE opt-in (off by default on RDNA 4 to prevent wave mosaic corruption)",
+          "at": "2026-12-06T18:32:32Z",
+          "kind": "primary"
+        }
+      ],
+      "fingerprint": {
+        "repo": "xbygone/victory-bygone",
+        "name": "victory-bygone",
+        "words": [
+          "victory-bygone"
+        ],
+        "hash": "81047e40fa1c619b",
+        "projectId": "victory-bygone"
+      },
+      "similar": [],
+      "confidence": {
+        "bucket": "moderate",
+        "score": 1,
+        "reasons": [
+          "the project’s own repository",
+          "a record the pipeline already read"
+        ],
+        "conflict": false
+      },
+      "status": "held",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:cc88ed6554e36e3cd29c185ac64d7fb0ba04586c5c154021baac8a53b9c125e4",
+      "reportId": null,
+      "discordAt": null,
+      "revisions": [
+        {
+          "at": "2026-12-06T19:05:43.248Z",
+          "by": "desk",
+          "note": "The commit record in the project's own repository directly and solely supports the one line, and no stored source contradicts it."
+        }
+      ],
+      "heldReasons": [
+        "a rate cap"
+      ],
+      "deskAt": "2026-12-06T19:05:43.248Z"
     }
   ],
   "reports": [
