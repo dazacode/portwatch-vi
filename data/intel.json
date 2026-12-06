@@ -1,39 +1,39 @@
 {
-  "updated": "2026-12-06T13:20:38.873Z",
+  "updated": "2026-12-06T13:35:41.859Z",
   "baselineAt": "2026-11-26T04:38:24.588Z",
   "coverage": {
     "activity": {
-      "lastCursor": "2026-12-06T13:00:50.000Z",
-      "lastOkAt": "2026-12-06T13:20:38.873Z",
-      "seen": 247000,
-      "events": 5343,
+      "lastCursor": "2026-12-06T13:30:02.000Z",
+      "lastOkAt": "2026-12-06T13:35:41.859Z",
+      "seen": 247250,
+      "events": 5348,
       "errors": 0
     },
     "evidence": {
-      "lastCursor": "2026-12-06T01:20:38.873Z",
-      "lastOkAt": "2026-12-06T13:20:38.873Z",
+      "lastCursor": "2026-12-06T01:35:41.859Z",
+      "lastOkAt": "2026-12-06T13:35:41.859Z",
       "seen": 97,
       "events": 88,
       "errors": 0
     },
     "milestones": {
-      "lastCursor": "2026-12-06T01:20:38.873Z",
-      "lastOkAt": "2026-12-06T13:20:38.873Z",
-      "seen": 90638,
+      "lastCursor": "2026-12-06T01:35:41.859Z",
+      "lastOkAt": "2026-12-06T13:35:41.859Z",
+      "seen": 90746,
       "events": 71,
       "errors": 0
     },
     "news": {
-      "lastCursor": "2026-12-06T12:14:50.000Z",
-      "lastOkAt": "2026-12-06T13:20:38.873Z",
-      "seen": 395200,
+      "lastCursor": "2026-12-06T13:08:49.000Z",
+      "lastOkAt": "2026-12-06T13:35:41.859Z",
+      "seen": 395600,
       "events": 162,
       "errors": 0
     },
     "tracker": {
-      "lastCursor": "2026-12-06T01:20:38.873Z",
-      "lastOkAt": "2026-12-06T13:20:38.873Z",
-      "seen": 156581,
+      "lastCursor": "2026-12-06T01:35:41.859Z",
+      "lastOkAt": "2026-12-06T13:35:41.859Z",
+      "seen": 156761,
       "events": 39,
       "errors": 0
     }
@@ -54109,12 +54109,17 @@
           "at": "2026-12-06T06:05:40.380Z",
           "by": "desk",
           "note": "The only stored source is VIPortLive's own record with an empty excerpt, so the 0%→64.7% move is asserted by the pipeline itself rather than corroborated by any independent or primary evidence."
+        },
+        {
+          "at": "2026-12-06T13:35:41.859Z",
+          "by": "desk",
+          "note": "The only source is the tracker's own bare record with an empty excerpt, so the 0%→64.7% move is asserted rather than evidenced and nothing independent corroborates it."
         }
       ],
       "heldReasons": [
         "a rate cap"
       ],
-      "deskAt": "2026-12-06T06:05:40.380Z"
+      "deskAt": "2026-12-06T13:35:41.859Z"
     },
     {
       "id": "20261205t120012z-zortos-43ac512d",
@@ -56645,12 +56650,17 @@
           "at": "2026-12-06T07:35:39.470Z",
           "by": "desk",
           "note": "The only source is the project’s own GitHub entry with no excerpt, so the one-line release claim is not plainly supported by stored source text."
+        },
+        {
+          "at": "2026-12-06T13:35:41.859Z",
+          "by": "desk",
+          "note": "The only source is the project’s own GitHub pull request with an empty excerpt, so the stored evidence is too thin to plainly support the one-line update."
         }
       ],
       "heldReasons": [
         "a rate cap"
       ],
-      "deskAt": "2026-12-06T07:35:39.470Z"
+      "deskAt": "2026-12-06T13:35:41.859Z"
     },
     {
       "id": "20261206t102954z-scripthook-vi-9a6634e6",
@@ -56941,6 +56951,69 @@
         "a rate cap"
       ],
       "deskAt": "2026-12-06T13:05:40.645Z"
+    },
+    {
+      "id": "20261206t130357z-leonida-b10f9193",
+      "key": "reference|leonida|activity|41587",
+      "kind": "duplicate",
+      "projectId": "leonida",
+      "projectName": "Leonida",
+      "at": "2026-12-06T13:03:57Z",
+      "detectedAt": "2026-12-06T13:35:41.859Z",
+      "title": "Leonida may duplicate leonida-continued",
+      "oneLine": "Project Leonida GTA VI Port: Static Recompilation Brings Vice City to PC",
+      "sources": [
+        {
+          "url": "https://github.com/aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
+          "at": "2026-12-06T13:03:57Z",
+          "kind": "primary"
+        }
+      ],
+      "fingerprint": {
+        "repo": "itsnotrexed/leonida",
+        "name": "leonida",
+        "words": [
+          "leonida"
+        ],
+        "hash": "97c52de7cc570005",
+        "projectId": "leonida"
+      },
+      "similar": [
+        {
+          "effortId": "leonida-continued",
+          "score": 0.8
+        },
+        {
+          "effortId": "leonida-continued",
+          "score": 0.8
+        },
+        {
+          "effortId": "leonida-continued",
+          "score": 0.79
+        }
+      ],
+      "confidence": {
+        "bucket": "moderate",
+        "score": 1,
+        "reasons": [
+          "the project’s own repository",
+          "a record the pipeline already read"
+        ],
+        "conflict": false
+      },
+      "status": "held",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:18757fbca7bba9bb3d1b0ae75274ad1ee7b2f1ad7e99df0842dbc2e13a075773",
+      "reportId": null,
+      "discordAt": null,
+      "revisions": [],
+      "heldReasons": [
+        "duplicate build reference"
+      ]
     }
   ],
   "reports": [
