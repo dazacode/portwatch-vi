@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T00:30:18.557Z",
+  "updated": "2026-12-06T01:00:21.481Z",
   "projects": {
     "victory-gta6": {
       "openPrs": 20,
@@ -20984,6 +20984,24 @@
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
+          "sha": "8454861",
+          "message": "gpu: a pipeline the compiled-pipeline cache holds skips the compile memory gate (#604)",
+          "author": "Zortos",
+          "at": "2026-12-06T00:54:53Z",
+          "url": "https://github.com/zortos293/XSEmu/commit/84548613ddf63d380fa329bf79ebf8375eb1a41d"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "sha": "172b65d",
+          "message": "gpu.frame_diag: one presented frame call by call, with the textures it writes and its planes read back (diagnostics, off by default) (#602)",
+          "author": "Zortos",
+          "at": "2026-12-06T00:39:33Z",
+          "url": "https://github.com/zortos293/XSEmu/commit/172b65d16ea2833b17e7bcd9935695d9ff23665d"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
           "sha": "b122dfb",
           "message": "core: a bind's V# analysis runs on a thread of its own, ahead of driver compiles (gpu.analysis_lane) (#591)",
           "author": "Zortos",
@@ -21097,27 +21115,64 @@
           "author": "Zortos",
           "at": "2026-12-05T21:45:54Z",
           "url": "https://github.com/zortos293/XSEmu/commit/67c9d57f63e40bc213cb9c159c37aca27ed0069e"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "sha": "444312d",
-          "message": "Core: audio DSP convolves through half-size FFTs, skips silent blocks and windows (#575)",
-          "author": "Zortos",
-          "at": "2026-12-05T21:33:08Z",
-          "url": "https://github.com/zortos293/XSEmu/commit/444312df527e62524f2b92cd13113a830a653eaa"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "sha": "f14fc3d",
-          "message": "Core: DirectStorage reads unbuffered by default, issuers only start reads (#570)",
-          "author": "Zortos",
-          "at": "2026-12-05T21:33:04Z",
-          "url": "https://github.com/zortos293/XSEmu/commit/f14fc3d416a8989e0c3cf1a77ec956ba12fca61c"
         }
       ],
       "pulls": [
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 603,
+          "title": "gpu: a large compile held for memory stays queued instead of parking a compile thread",
+          "state": "open",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-06T00:59:05Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/603"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 605,
+          "title": "gpu: compile jobs a draw was skipped for most recently go first",
+          "state": "open",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-06T00:58:25Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/605"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 604,
+          "title": "gpu: a pipeline the compiled-pipeline cache holds skips the compile memory gate",
+          "state": "merged",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-06T00:54:53Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/604"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 599,
+          "title": "gpu: placed raw buffer views hold directory pages, no resource per view",
+          "state": "open",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-06T00:53:28Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/599"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 602,
+          "title": "gpu.frame_diag: one presented frame call by call, with the textures it writes and its planes read back (diagnostics, off by default)",
+          "state": "merged",
+          "draft": false,
+          "author": "zortos293",
+          "at": "2026-12-06T00:39:33Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/602"
+        },
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
@@ -21128,17 +21183,6 @@
           "author": "zortos293",
           "at": "2026-12-06T00:30:54Z",
           "url": "https://github.com/zortos293/XSEmu/pull/604"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 603,
-          "title": "gpu: a large compile held for memory stays queued instead of parking a compile thread",
-          "state": "open",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-06T00:30:22Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/603"
         },
         {
           "projectId": "zortos",
@@ -21161,17 +21205,6 @@
           "author": "zortos293",
           "at": "2026-12-06T00:10:40Z",
           "url": "https://github.com/zortos293/XSEmu/pull/601"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 599,
-          "title": "gpu: placed raw buffer views hold directory pages, no resource per view",
-          "state": "open",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-06T00:10:00Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/599"
         },
         {
           "projectId": "zortos",
@@ -21304,39 +21337,6 @@
           "author": "zortos293",
           "at": "2026-12-05T22:55:15Z",
           "url": "https://github.com/zortos293/XSEmu/pull/594"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 589,
-          "title": "gpu.untile_verify: check one GPU untile in N against the CPU's (diagnostics)",
-          "state": "merged",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-05T22:53:02Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/589"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 592,
-          "title": "gpu: a buffer placed on title memory costs 104 bytes, its shared parts interned and the rest made on first use",
-          "state": "open",
-          "draft": true,
-          "author": "zortos293",
-          "at": "2026-12-05T22:46:49Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/592"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 596,
-          "title": "Runners: add larp (AMD), pinned to v2026.12.05-amd-4.2",
-          "state": "open",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-05T22:46:33Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/596"
         }
       ]
     },
@@ -25886,6 +25886,42 @@
         {
           "projectId": "furrvi",
           "repo": "furrVIco/furrVI-launcher",
+          "sha": "6cca50c",
+          "message": "larp releases with the Mod menu on: play through FurrVI's build of the same larp release with the menu patch (downloaded once into bin\\furrvi-menu)",
+          "author": "furrVIco",
+          "at": "2026-12-06T00:39:45Z",
+          "url": "https://github.com/furrVIco/furrVI-launcher/commit/6cca50c14c77a73ab2414e5dbac78f7848dc389a"
+        },
+        {
+          "projectId": "furrvi",
+          "repo": "furrVIco/furrVI-launcher",
+          "sha": "9d31a17",
+          "message": "ASTRA: FurrVI's untested-setting picks (lod_scale 0.75) put into larp's settings.ini once, only over the game's default; marked in the options",
+          "author": "furrVIco",
+          "at": "2026-12-06T00:36:22Z",
+          "url": "https://github.com/furrVIco/furrVI-launcher/commit/9d31a1788e6918f0964d9ec0dec51707a9097f05"
+        },
+        {
+          "projectId": "furrvi",
+          "repo": "furrVIco/furrVI-launcher",
+          "sha": "0fcf803",
+          "message": "1.0.47: larp releases on AMD cards (FSR), without FurrVI's menu loader, and their game folder",
+          "author": "furrVIco",
+          "at": "2026-12-06T00:19:16Z",
+          "url": "https://github.com/furrVIco/furrVI-launcher/commit/0fcf803a17887759b6908def657ab89af842aa8f"
+        },
+        {
+          "projectId": "furrvi",
+          "repo": "furrVIco/furrVI-launcher",
+          "sha": "186543a",
+          "message": "larp builds: FSR (not DLSS) and no NVIDIA steps on other cards, the release's game-dir.txt, no menu patch for a larp without the trainer loader, larp's own text and save folder on ",
+          "author": "furrVIco",
+          "at": "2026-12-06T00:19:16Z",
+          "url": "https://github.com/furrVIco/furrVI-launcher/commit/186543a03fc64eb50ee7e7a56a587c843a0b5f40"
+        },
+        {
+          "projectId": "furrvi",
+          "repo": "furrVIco/furrVI-launcher",
           "sha": "7263ec1",
           "message": "Players' MID / HIGH download and update by themselves (HIGH only on RTX); a missing build shows one plain reason instead of the developer's paths",
           "author": "furrVIco",
@@ -25981,42 +26017,6 @@
           "author": "furrVIco",
           "at": "2026-12-05T21:57:25Z",
           "url": "https://github.com/furrVIco/furrVI-launcher/commit/e8a3f7e4fb35f264e4ed347ddb4165358ff12a9e"
-        },
-        {
-          "projectId": "furrvi",
-          "repo": "furrVIco/furrVI-launcher",
-          "sha": "f587aeb",
-          "message": "1.0.40: OG theme: Jason as drawn (no painted hair), the couple much bigger with the art's cut on the top edge",
-          "author": "furrVIco",
-          "at": "2026-12-05T21:14:24Z",
-          "url": "https://github.com/furrVIco/furrVI-launcher/commit/f587aeb1716c68678730316c3978c308b4424dac"
-        },
-        {
-          "projectId": "furrvi",
-          "repo": "furrVIco/furrVI-launcher",
-          "sha": "be8503a",
-          "message": "ASTRA: the launcher downloads AMD's FSR runtime into bin\\fsr by itself on cards without DLSS frame generation",
-          "author": "furrVIco",
-          "at": "2026-12-05T21:05:39Z",
-          "url": "https://github.com/furrVIco/furrVI-launcher/commit/be8503a45e9d08b80681c29651473ef80e18980b"
-        },
-        {
-          "projectId": "furrvi",
-          "repo": "furrVIco/furrVI-launcher",
-          "sha": "a05f49a",
-          "message": "1.0.39: ASTRA's FSR download shows its progress and why it failed",
-          "author": "furrVIco",
-          "at": "2026-12-05T21:01:14Z",
-          "url": "https://github.com/furrVIco/furrVI-launcher/commit/a05f49a8972b3302773bc33e5d44f62a53c83e48"
-        },
-        {
-          "projectId": "furrvi",
-          "repo": "furrVIco/furrVI-launcher",
-          "sha": "7445795",
-          "message": "ASTRA: FSR frame generation from the release's bin\\fsr (a download button on cards without DLSS frame generation); Smooth Motion one-click writes into the exe's own driver profile",
-          "author": "furrVIco",
-          "at": "2026-12-05T20:46:31Z",
-          "url": "https://github.com/furrVIco/furrVI-launcher/commit/744579511968f8598866ee9861798e69a6565b54"
         }
       ],
       "pulls": [
@@ -26719,6 +26719,78 @@
         {
           "projectId": "revictory",
           "repo": "ReTerryDavis/ReVIctory",
+          "sha": "cc122df",
+          "message": "Merge pull request #182 from Suxto/fix/safe-teleport-and-cjk-font",
+          "author": "ReTerryDavis",
+          "at": "2026-12-06T00:41:09Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/cc122dfe275a9f0b0d467cbe4b7bdd9c221f44be"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "sha": "c403309",
+          "message": "Merge pull request #178 from staticman256/table-writes",
+          "author": "ReTerryDavis",
+          "at": "2026-12-06T00:38:32Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/c40330951c4071c0222d20a3c0a00acdbe8ce13a"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "sha": "7e83ebd",
+          "message": "Merge pull request #185 from pew404/first-run-pipelines",
+          "author": "ReTerryDavis",
+          "at": "2026-12-06T00:37:48Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/7e83ebde9d54461a69558c01335d5a557c914267"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "sha": "8255542",
+          "message": "Merge pull request #187 from pew404/last-run-summary",
+          "author": "ReTerryDavis",
+          "at": "2026-12-06T00:37:28Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/8255542a8163ffbfada0181a9cfb8d118d20c466"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "sha": "c56d0b9",
+          "message": "cheats/overlay: ground-streamed waypoint teleport and CJK font fallback",
+          "author": "Suxton",
+          "at": "2026-12-05T21:45:42Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/c56d0b98624e9122c75431838da0f8e6a844a309"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "sha": "5c93f6d",
+          "message": "launcher: show the last run's fps summary when the game ends",
+          "author": "pew404",
+          "at": "2026-12-05T21:45:07Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/5c93f6d4bf6f02fd07ea4d5ad2ce79d76a54d966"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "sha": "8b65db8",
+          "message": "launcher: say the first run records pipelines when none is recorded yet",
+          "author": "pew404",
+          "at": "2026-12-05T21:43:50Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/8b65db87faeaa1868ca73e4c2ce78fcfe2032af8"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "sha": "d772bee",
+          "message": "gpu/descriptor: make a buffer view at once when the title writes it into a table slot a draw of the frame has read (VICTORY_TABLE_WRITES)",
+          "author": "staticman256",
+          "at": "2026-12-05T21:09:56Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/d772beec8e114d0db80f77f0bf83037e9649fd09"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
           "sha": "ca49e25",
           "message": "kill me",
           "author": "zeex64",
@@ -26778,81 +26850,64 @@
           "author": "ReTerryDavis",
           "at": "2026-12-05T17:40:45Z",
           "url": "https://github.com/ReTerryDavis/ReVIctory/commit/26385fdeca339020dd703b705e90d88953879f82"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "sha": "f93eb71",
-          "message": "Merge pull request #98 from SovietBearz0r/psmodulepath-hygiene",
-          "author": "ReTerryDavis",
-          "at": "2026-12-05T17:40:41Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/f93eb714cca757081677fd3292a61de6cd509050"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "sha": "f29a282",
-          "message": "Merge pull request #96 from SovietBearz0r/console-insn-race",
-          "author": "ReTerryDavis",
-          "at": "2026-12-05T17:40:37Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/f29a28282a6466880b006d744b37a13605fd43d1"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "sha": "6f8332f",
-          "message": "Merge pull request #95 from SovietBearz0r/wave32-relax-guard",
-          "author": "ReTerryDavis",
-          "at": "2026-12-05T17:40:34Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/6f8332fb32b81db5feb8c45021c08438e61bb7e7"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "sha": "434fb81",
-          "message": "Merge pull request #133 from SovietBearz0r/rdna3-avx512-clear-slots",
-          "author": "ReTerryDavis",
-          "at": "2026-12-05T17:40:31Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/434fb81adfde02251ddd5068b8aa832ab750eece"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "sha": "f8c4610",
-          "message": "Merge pull request #129 from Saksukella/feat/rdna4-gpugen-drop-reasons",
-          "author": "ReTerryDavis",
-          "at": "2026-12-05T17:40:27Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/f8c46106fd249207eaf3ac5ea5192bd12b5cdb2f"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "sha": "05dd82e",
-          "message": "Merge pull request #131 from Saksukella/fix/neutral-array-standin",
-          "author": "ReTerryDavis",
-          "at": "2026-12-05T17:40:24Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/05dd82ece6032b6c4b1049969ee9246c5e876330"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "sha": "f3cad1a",
-          "message": "Merge pull request #52 from YamoriCou/rdna2-compare-own-call",
-          "author": "ReTerryDavis",
-          "at": "2026-12-05T17:40:21Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/f3cad1a266b6251235defac68cdffc311455b0ee"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "sha": "f4d71be",
-          "message": "Merge pull request #93 from SovietBearz0r/xor-swizzle",
-          "author": "ReTerryDavis",
-          "at": "2026-12-05T17:40:18Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/commit/f4d71bede806565d365d178a8f1cce44c874c4bd"
         }
       ],
       "pulls": [
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "number": 182,
+          "title": "cheats/overlay: ground-streamed waypoint teleport and CJK font fallback",
+          "state": "merged",
+          "draft": false,
+          "author": "Suxto",
+          "at": "2026-12-06T00:41:10Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/182"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "number": 178,
+          "title": "killflash v3: the one-frame tree blink fixed at its cause, with no waiting (replaces #42)",
+          "state": "merged",
+          "draft": false,
+          "author": "staticman256",
+          "at": "2026-12-06T00:38:32Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/178"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "number": 87,
+          "title": "framegen: FSR frame generation on async compute (live switch, on by default)",
+          "state": "open",
+          "draft": false,
+          "author": "JonasGMorsch",
+          "at": "2026-12-06T00:37:58Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/87"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "number": 185,
+          "title": "launcher: say the first run records pipelines when none is recorded yet",
+          "state": "merged",
+          "draft": false,
+          "author": "pew404",
+          "at": "2026-12-06T00:37:49Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/185"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
+          "number": 187,
+          "title": "launcher: show the last run's fps summary when the game ends",
+          "state": "merged",
+          "draft": false,
+          "author": "pew404",
+          "at": "2026-12-06T00:37:29Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/187"
+        },
         {
           "projectId": "revictory",
           "repo": "ReTerryDavis/ReVIctory",
@@ -27010,17 +27065,6 @@
         {
           "projectId": "revictory",
           "repo": "ReTerryDavis/ReVIctory",
-          "number": 87,
-          "title": "framegen: FSR frame generation on async compute (live switch, off by default)",
-          "state": "open",
-          "draft": false,
-          "author": "JonasGMorsch",
-          "at": "2026-12-05T22:52:42Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/87"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
           "number": 185,
           "title": "launcher: say the first run records pipelines when none is recorded yet",
           "state": "open",
@@ -27028,50 +27072,6 @@
           "author": "pew404",
           "at": "2026-12-05T22:29:25Z",
           "url": "https://github.com/ReTerryDavis/ReVIctory/pull/185"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 166,
-          "title": "bench: warm up with play.ps1 before measuring, and flag shader translation during spots",
-          "state": "open",
-          "draft": false,
-          "author": "SovietBearz0r",
-          "at": "2026-12-05T22:09:32Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/166"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 162,
-          "title": "dxil: opt-in loop-invariant code motion (VICTORY_SHADER_OPT=256, default off)",
-          "state": "open",
-          "draft": true,
-          "author": "SovietBearz0r",
-          "at": "2026-12-05T21:55:06Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/162"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 165,
-          "title": "shader: opt-in first-lane uniformity (VICTORY_FIRSTLANE_UNIFORM=1, default off)",
-          "state": "open",
-          "draft": true,
-          "author": "SovietBearz0r",
-          "at": "2026-12-05T21:55:05Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/165"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 171,
-          "title": "gpu/host: expose the send-stage split as VICTORY_SUBMIT_SPLIT",
-          "state": "closed",
-          "draft": false,
-          "author": "SovietBearz0r",
-          "at": "2026-12-05T21:48:22Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/171"
         }
       ]
     },
@@ -27443,6 +27443,24 @@
         {
           "projectId": "miranda",
           "repo": "OBERON-gg/miranda",
+          "sha": "1c34a09",
+          "message": "docs: the project's logo at the top of the README, for dark and light mode",
+          "author": "rrxlb",
+          "at": "2026-12-06T00:44:56Z",
+          "url": "https://github.com/OBERON-gg/miranda/commit/1c34a09fa8b3a4d1df705d9e4bfb015b015253ce"
+        },
+        {
+          "projectId": "miranda",
+          "repo": "OBERON-gg/miranda",
+          "sha": "5048db4",
+          "message": "docs: status for the seven frame-cost changes, on by default",
+          "author": "rrxlb",
+          "at": "2026-12-06T00:41:38Z",
+          "url": "https://github.com/OBERON-gg/miranda/commit/5048db4ff55612f4a07c46eb4d1325d3966caf19"
+        },
+        {
+          "projectId": "miranda",
+          "repo": "OBERON-gg/miranda",
           "sha": "5b8a773",
           "message": "Merge pull request #8 from OBERON-gg/rename-launcher",
           "author": "rrxlb",
@@ -27466,6 +27484,33 @@
           "author": "rrxlb",
           "at": "2026-12-05T22:28:21Z",
           "url": "https://github.com/OBERON-gg/miranda/commit/1a9f957dcce300cdf7eb6703ca39711d96b150b1"
+        },
+        {
+          "projectId": "miranda",
+          "repo": "OBERON-gg/miranda",
+          "sha": "6a89a57",
+          "message": "perf(memory): work out the helper thread count once, and let the small-PC budgets be forced",
+          "author": "rrxlb",
+          "at": "2026-12-02T00:32:30Z",
+          "url": "https://github.com/OBERON-gg/miranda/commit/6a89a57856af2fb95864511b48f8b02b9f7f90ed"
+        },
+        {
+          "projectId": "miranda",
+          "repo": "OBERON-gg/miranda",
+          "sha": "514ba92",
+          "message": "perf(present): keep the last frame while a first start makes its pipelines",
+          "author": "rrxlb",
+          "at": "2026-12-02T00:09:22Z",
+          "url": "https://github.com/OBERON-gg/miranda/commit/514ba9264e761a8f637c286490436e6cccd46457"
+        },
+        {
+          "projectId": "miranda",
+          "repo": "OBERON-gg/miranda",
+          "sha": "7f765f7",
+          "message": "perf(present): make the compositor on a thread of its own",
+          "author": "rrxlb",
+          "at": "2026-12-01T23:55:54Z",
+          "url": "https://github.com/OBERON-gg/miranda/commit/7f765f7838d747ff464267a01df15ca3a4a496ea"
         },
         {
           "projectId": "miranda",
@@ -27497,83 +27542,38 @@
         {
           "projectId": "miranda",
           "repo": "OBERON-gg/miranda",
-          "sha": "24378dd",
-          "message": "docs(readme): the download is now miranda.exe, with how to check it",
+          "sha": "8e28aa2",
+          "message": "perf(shader): write shorter float forms on NVIDIA cards",
           "author": "rrxlb",
-          "at": "2026-11-29T19:20:40Z",
-          "url": "https://github.com/OBERON-gg/miranda/commit/24378dd0fcbd3169abb5d9147eefbd44a01404c1"
+          "at": "2026-12-01T07:18:05Z",
+          "url": "https://github.com/OBERON-gg/miranda/commit/8e28aa29d30740bd8f7eb73cd37f00c086b14648"
         },
         {
           "projectId": "miranda",
           "repo": "OBERON-gg/miranda",
-          "sha": "9e0a1ed",
-          "message": "docs(readme): five of the black walls' textures are wrong on the card",
+          "sha": "fedac9d",
+          "message": "perf(gpu): copy a fresh table's descriptors together",
           "author": "rrxlb",
-          "at": "2026-11-29T11:03:42Z",
-          "url": "https://github.com/OBERON-gg/miranda/commit/9e0a1ed7ad7154b9635dde03b8f57822ce340523"
+          "at": "2026-12-01T06:29:31Z",
+          "url": "https://github.com/OBERON-gg/miranda/commit/fedac9da26da077486e2756258a9a99725e5218e"
         },
         {
           "projectId": "miranda",
           "repo": "OBERON-gg/miranda",
-          "sha": "838ed5c",
-          "message": "docs(readme): black walls in one run, a frame of them recorded",
+          "sha": "5d0b863",
+          "message": "perf(gpu): drop retired objects on a thread of their own",
           "author": "rrxlb",
-          "at": "2026-11-29T10:31:48Z",
-          "url": "https://github.com/OBERON-gg/miranda/commit/838ed5c83c8f089777c799b101ce41639282d075"
+          "at": "2026-12-01T02:53:23Z",
+          "url": "https://github.com/OBERON-gg/miranda/commit/5d0b863bb9eeae7efd74150b6e550fe3d9bae783"
         },
         {
           "projectId": "miranda",
           "repo": "OBERON-gg/miranda",
-          "sha": "e91ac7a",
-          "message": "docs(readme): the texture check now compares what slots show",
+          "sha": "4a1a0a9",
+          "message": "perf(gpu): leave out uploads of CPU-written planes that didn't change",
           "author": "rrxlb",
-          "at": "2026-11-29T10:20:50Z",
-          "url": "https://github.com/OBERON-gg/miranda/commit/e91ac7ae26ff1d9b69e662dcd746952be3f5ca09"
-        },
-        {
-          "projectId": "miranda",
-          "repo": "OBERON-gg/miranda",
-          "sha": "c232701",
-          "message": "docs(readme): correct what the texture check can see",
-          "author": "rrxlb",
-          "at": "2026-11-29T09:59:44Z",
-          "url": "https://github.com/OBERON-gg/miranda/commit/c23270152a72bb6243f47139bb634c6e2c7d2256"
-        },
-        {
-          "projectId": "miranda",
-          "repo": "OBERON-gg/miranda",
-          "sha": "e0deef4",
-          "message": "docs(readme): the texture check's first launch, speed not known",
-          "author": "rrxlb",
-          "at": "2026-11-29T09:57:38Z",
-          "url": "https://github.com/OBERON-gg/miranda/commit/e0deef42d4dcd476dcaabd7f208c2e406e98a669"
-        },
-        {
-          "projectId": "miranda",
-          "repo": "OBERON-gg/miranda",
-          "sha": "8fbf09d",
-          "message": "docs(readme): the texture check for play, and where the read fault needs mixed memory",
-          "author": "rrxlb",
-          "at": "2026-11-29T09:48:35Z",
-          "url": "https://github.com/OBERON-gg/miranda/commit/8fbf09d19f33d806ae8dab293a66c10242768848"
-        },
-        {
-          "projectId": "miranda",
-          "repo": "OBERON-gg/miranda",
-          "sha": "fff07e8",
-          "message": "docs(readme): the texture check, and a memory reading fault",
-          "author": "rrxlb",
-          "at": "2026-11-29T09:35:24Z",
-          "url": "https://github.com/OBERON-gg/miranda/commit/fff07e84e2a9bc359a7a524c9e1ff447515da2d7"
-        },
-        {
-          "projectId": "miranda",
-          "repo": "OBERON-gg/miranda",
-          "sha": "5892eb1",
-          "message": "docs(readme): green walls in one run, cause unknown",
-          "author": "rrxlb",
-          "at": "2026-11-29T08:46:17Z",
-          "url": "https://github.com/OBERON-gg/miranda/commit/5892eb174723e6999fff19f28ffe558a05cc4b68"
+          "at": "2026-12-01T00:08:41Z",
+          "url": "https://github.com/OBERON-gg/miranda/commit/4a1a0a9339f0cfc273edcc847ae339d545c22350"
         }
       ],
       "pulls": [
@@ -28441,35 +28441,220 @@
     {
       "projectId": "zortos",
       "repo": "zortos293/XSEmu",
-      "number": 604,
-      "title": "gpu: a pipeline the compiled-pipeline cache holds skips the compile memory gate",
-      "state": "open",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-06T00:30:54Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/604"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
       "number": 603,
       "title": "gpu: a large compile held for memory stays queued instead of parking a compile thread",
       "state": "open",
       "draft": false,
       "author": "zortos293",
-      "at": "2026-12-06T00:30:22Z",
+      "at": "2026-12-06T00:59:05Z",
       "url": "https://github.com/zortos293/XSEmu/pull/603"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 605,
+      "title": "gpu: compile jobs a draw was skipped for most recently go first",
+      "state": "open",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-06T00:58:25Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/605"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 604,
+      "title": "gpu: a pipeline the compiled-pipeline cache holds skips the compile memory gate",
+      "state": "merged",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-06T00:54:53Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/604"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "sha": "8454861",
+      "message": "gpu: a pipeline the compiled-pipeline cache holds skips the compile memory gate (#604)",
+      "author": "Zortos",
+      "at": "2026-12-06T00:54:53Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/84548613ddf63d380fa329bf79ebf8375eb1a41d"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 599,
+      "title": "gpu: placed raw buffer views hold directory pages, no resource per view",
+      "state": "open",
+      "draft": false,
+      "author": "zortos293",
+      "at": "2026-12-06T00:53:28Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/599"
+    },
+    {
+      "projectId": "miranda",
+      "repo": "OBERON-gg/miranda",
+      "sha": "1c34a09",
+      "message": "docs: the project's logo at the top of the README, for dark and light mode",
+      "author": "rrxlb",
+      "at": "2026-12-06T00:44:56Z",
+      "url": "https://github.com/OBERON-gg/miranda/commit/1c34a09fa8b3a4d1df705d9e4bfb015b015253ce"
+    },
+    {
+      "projectId": "miranda",
+      "repo": "OBERON-gg/miranda",
+      "sha": "5048db4",
+      "message": "docs: status for the seven frame-cost changes, on by default",
+      "author": "rrxlb",
+      "at": "2026-12-06T00:41:38Z",
+      "url": "https://github.com/OBERON-gg/miranda/commit/5048db4ff55612f4a07c46eb4d1325d3966caf19"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 182,
+      "title": "cheats/overlay: ground-streamed waypoint teleport and CJK font fallback",
+      "state": "merged",
+      "draft": false,
+      "author": "Suxto",
+      "at": "2026-12-06T00:41:10Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/182"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "sha": "cc122df",
+      "message": "Merge pull request #182 from Suxto/fix/safe-teleport-and-cjk-font",
+      "author": "ReTerryDavis",
+      "at": "2026-12-06T00:41:09Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/cc122dfe275a9f0b0d467cbe4b7bdd9c221f44be"
+    },
+    {
+      "projectId": "furrvi",
+      "repo": "furrVIco/furrVI-launcher",
+      "sha": "6cca50c",
+      "message": "larp releases with the Mod menu on: play through FurrVI's build of the same larp release with the menu patch (downloaded once into bin\\furrvi-menu)",
+      "author": "furrVIco",
+      "at": "2026-12-06T00:39:45Z",
+      "url": "https://github.com/furrVIco/furrVI-launcher/commit/6cca50c14c77a73ab2414e5dbac78f7848dc389a"
     },
     {
       "projectId": "zortos",
       "repo": "zortos293/XSEmu",
       "number": 602,
       "title": "gpu.frame_diag: one presented frame call by call, with the textures it writes and its planes read back (diagnostics, off by default)",
-      "state": "open",
+      "state": "merged",
       "draft": false,
       "author": "zortos293",
-      "at": "2026-12-06T00:26:59Z",
+      "at": "2026-12-06T00:39:33Z",
       "url": "https://github.com/zortos293/XSEmu/pull/602"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "sha": "172b65d",
+      "message": "gpu.frame_diag: one presented frame call by call, with the textures it writes and its planes read back (diagnostics, off by default) (#602)",
+      "author": "Zortos",
+      "at": "2026-12-06T00:39:33Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/172b65d16ea2833b17e7bcd9935695d9ff23665d"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 178,
+      "title": "killflash v3: the one-frame tree blink fixed at its cause, with no waiting (replaces #42)",
+      "state": "merged",
+      "draft": false,
+      "author": "staticman256",
+      "at": "2026-12-06T00:38:32Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/178"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "sha": "c403309",
+      "message": "Merge pull request #178 from staticman256/table-writes",
+      "author": "ReTerryDavis",
+      "at": "2026-12-06T00:38:32Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/c40330951c4071c0222d20a3c0a00acdbe8ce13a"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 87,
+      "title": "framegen: FSR frame generation on async compute (live switch, on by default)",
+      "state": "open",
+      "draft": false,
+      "author": "JonasGMorsch",
+      "at": "2026-12-06T00:37:58Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/87"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 185,
+      "title": "launcher: say the first run records pipelines when none is recorded yet",
+      "state": "merged",
+      "draft": false,
+      "author": "pew404",
+      "at": "2026-12-06T00:37:49Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/185"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "sha": "7e83ebd",
+      "message": "Merge pull request #185 from pew404/first-run-pipelines",
+      "author": "ReTerryDavis",
+      "at": "2026-12-06T00:37:48Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/7e83ebde9d54461a69558c01335d5a557c914267"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 187,
+      "title": "launcher: show the last run's fps summary when the game ends",
+      "state": "merged",
+      "draft": false,
+      "author": "pew404",
+      "at": "2026-12-06T00:37:29Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/187"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "sha": "8255542",
+      "message": "Merge pull request #187 from pew404/last-run-summary",
+      "author": "ReTerryDavis",
+      "at": "2026-12-06T00:37:28Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/8255542a8163ffbfada0181a9cfb8d118d20c466"
+    },
+    {
+      "projectId": "furrvi",
+      "repo": "furrVIco/furrVI-launcher",
+      "sha": "9d31a17",
+      "message": "ASTRA: FurrVI's untested-setting picks (lod_scale 0.75) put into larp's settings.ini once, only over the game's default; marked in the options",
+      "author": "furrVIco",
+      "at": "2026-12-06T00:36:22Z",
+      "url": "https://github.com/furrVIco/furrVI-launcher/commit/9d31a1788e6918f0964d9ec0dec51707a9097f05"
+    },
+    {
+      "projectId": "furrvi",
+      "repo": "furrVIco/furrVI-launcher",
+      "sha": "0fcf803",
+      "message": "1.0.47: larp releases on AMD cards (FSR), without FurrVI's menu loader, and their game folder",
+      "author": "furrVIco",
+      "at": "2026-12-06T00:19:16Z",
+      "url": "https://github.com/furrVIco/furrVI-launcher/commit/0fcf803a17887759b6908def657ab89af842aa8f"
+    },
+    {
+      "projectId": "furrvi",
+      "repo": "furrVIco/furrVI-launcher",
+      "sha": "186543a",
+      "message": "larp builds: FSR (not DLSS) and no NVIDIA steps on other cards, the release's game-dir.txt, no menu patch for a larp without the trainer loader, larp's own text and save folder on ",
+      "author": "furrVIco",
+      "at": "2026-12-06T00:19:16Z",
+      "url": "https://github.com/furrVIco/furrVI-launcher/commit/186543a03fc64eb50ee7e7a56a587c843a0b5f40"
     },
     {
       "projectId": "revictory",
@@ -28536,17 +28721,6 @@
       "author": "zortos293",
       "at": "2026-12-06T00:10:40Z",
       "url": "https://github.com/zortos293/XSEmu/pull/601"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 599,
-      "title": "gpu: placed raw buffer views hold directory pages, no resource per view",
-      "state": "open",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-06T00:10:00Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/599"
     },
     {
       "projectId": "victory-amd-4k",
@@ -28778,17 +28952,6 @@
       "url": "https://github.com/ReTerryDavis/ReVIctory/pull/80"
     },
     {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 187,
-      "title": "launcher: show the last run's fps summary when the game ends",
-      "state": "open",
-      "draft": false,
-      "author": "pew404",
-      "at": "2026-12-05T23:37:31Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/187"
-    },
-    {
       "projectId": "zortos",
       "repo": "zortos293/XSEmu",
       "number": 597,
@@ -28959,17 +29122,6 @@
       "url": "https://github.com/isaac-btw/AmericasLauncher/commit/5e7335766296c5f095807f69e86093ca3cc90514"
     },
     {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 178,
-      "title": "killflash v3: the one-frame tree blink fixed at its cause, with no waiting (replaces #42)",
-      "state": "open",
-      "draft": false,
-      "author": "staticman256",
-      "at": "2026-12-05T23:05:34Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/178"
-    },
-    {
       "projectId": "miranda",
       "repo": "OBERON-gg/miranda",
       "number": 8,
@@ -29012,17 +29164,6 @@
     {
       "projectId": "zortos",
       "repo": "zortos293/XSEmu",
-      "number": 589,
-      "title": "gpu.untile_verify: check one GPU untile in N against the CPU's (diagnostics)",
-      "state": "merged",
-      "draft": false,
-      "author": "zortos293",
-      "at": "2026-12-05T22:53:02Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/589"
-    },
-    {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
       "sha": "652c379",
       "message": "gpu.untile_verify: check one GPU untile in N against the CPU's (diagnostics) (#589)",
       "author": "Zortos",
@@ -29030,15 +29171,15 @@
       "url": "https://github.com/zortos293/XSEmu/commit/652c379cbc47b2ea41d9d382c018a54a008e9dd1"
     },
     {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 87,
-      "title": "framegen: FSR frame generation on async compute (live switch, off by default)",
-      "state": "open",
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 589,
+      "title": "gpu.untile_verify: check one GPU untile in N against the CPU's (diagnostics)",
+      "state": "merged",
       "draft": false,
-      "author": "JonasGMorsch",
-      "at": "2026-12-05T22:52:42Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/87"
+      "author": "zortos293",
+      "at": "2026-12-05T22:53:02Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/589"
     },
     {
       "projectId": "victory-amd-4k",
@@ -29126,17 +29267,6 @@
       "author": "furrVIco",
       "at": "2026-12-05T22:29:26Z",
       "url": "https://github.com/furrVIco/furrVI-launcher/commit/b8ea3f523c5963cfc03dfcc8886726f063548f32"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 185,
-      "title": "launcher: say the first run records pipelines when none is recorded yet",
-      "state": "open",
-      "draft": false,
-      "author": "pew404",
-      "at": "2026-12-05T22:29:25Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/185"
     },
     {
       "projectId": "zortos",
@@ -29376,17 +29506,6 @@
       "url": "https://github.com/ReTerryDavis/ReVIctory/pull/167"
     },
     {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 182,
-      "title": "cheats/overlay: ground-streamed waypoint teleport and CJK font fallback",
-      "state": "open",
-      "draft": false,
-      "author": "Suxto",
-      "at": "2026-12-05T21:46:05Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/182"
-    },
-    {
       "projectId": "zortos",
       "repo": "zortos293/XSEmu",
       "number": 578,
@@ -29405,6 +29524,33 @@
       "author": "Zortos",
       "at": "2026-12-05T21:45:54Z",
       "url": "https://github.com/zortos293/XSEmu/commit/67c9d57f63e40bc213cb9c159c37aca27ed0069e"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "sha": "c56d0b9",
+      "message": "cheats/overlay: ground-streamed waypoint teleport and CJK font fallback",
+      "author": "Suxton",
+      "at": "2026-12-05T21:45:42Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/c56d0b98624e9122c75431838da0f8e6a844a309"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "sha": "5c93f6d",
+      "message": "launcher: show the last run's fps summary when the game ends",
+      "author": "pew404",
+      "at": "2026-12-05T21:45:07Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/5c93f6d4bf6f02fd07ea4d5ad2ce79d76a54d966"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "sha": "8b65db8",
+      "message": "launcher: say the first run records pipelines when none is recorded yet",
+      "author": "pew404",
+      "at": "2026-12-05T21:43:50Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/8b65db87faeaa1868ca73e4c2ce78fcfe2032af8"
     },
     {
       "projectId": "victory-amd-4k",
@@ -29565,6 +29711,15 @@
       "author": "Zortos",
       "at": "2026-12-05T21:13:55Z",
       "url": "https://github.com/zortos293/XSEmu/commit/cae5e439a3848249c807946cc69e895605b57e03"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "sha": "d772bee",
+      "message": "gpu/descriptor: make a buffer view at once when the title writes it into a table slot a draw of the frame has read (VICTORY_TABLE_WRITES)",
+      "author": "staticman256",
+      "at": "2026-12-05T21:09:56Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/d772beec8e114d0db80f77f0bf83037e9649fd09"
     },
     {
       "projectId": "revictory",
@@ -30774,176 +30929,41 @@
       "author": "Turkitutu",
       "at": "2026-12-05T17:42:24Z",
       "url": "https://github.com/4lwayz/portwatch-vi/pull/440"
-    },
-    {
-      "projectId": "furrvi",
-      "repo": "furrVIco/furrVI-launcher",
-      "sha": "9798a6d",
-      "message": "Bump launcher to 1.0.31",
-      "author": "Rami Badr",
-      "at": "2026-12-05T17:41:54Z",
-      "url": "https://github.com/furrVIco/furrVI-launcher/commit/9798a6d5eef35c5b53f77bb76379e070ab5cac62"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 83,
-      "title": "ambient: bound indoor air and glass froxels over windows (VICTORY_AMBIENT_WINDOW_AIR)",
-      "state": "merged",
-      "draft": false,
-      "author": "TheoGegout",
-      "at": "2026-12-05T17:41:00Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/83"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "sha": "76d56bb",
-      "message": "Merge pull request #83 from TheoGegout/fix/window-haze-indoors",
-      "author": "ReTerryDavis",
-      "at": "2026-12-05T17:40:59Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/76d56bb6df4fd19e0dab0406ef5c16ecab771371"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 73,
-      "title": "app: show the run in Discord Rich Presence (VICTORY_DISCORD_APP_ID)",
-      "state": "merged",
-      "draft": false,
-      "author": "SovietBearz0r",
-      "at": "2026-12-05T17:40:56Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/73"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "sha": "458cf91",
-      "message": "Merge pull request #73 from SovietBearz0r/discord-presence",
-      "author": "ReTerryDavis",
-      "at": "2026-12-05T17:40:55Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/458cf91020849dbc0e4c0f17db41201f8139b56f"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 114,
-      "title": "fidelityfx: switches for the upscaler's own exposure and pre-exposure",
-      "state": "merged",
-      "draft": false,
-      "author": "SovietBearz0r",
-      "at": "2026-12-05T17:40:52Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/114"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "sha": "1370863",
-      "message": "Merge pull request #114 from SovietBearz0r/xmem-fsr-exposure",
-      "author": "ReTerryDavis",
-      "at": "2026-12-05T17:40:51Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/1370863c90f594f33ffafabfca67953c91f31628"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "sha": "67d67fd",
-      "message": "Merge pull request #90 from rgroenewoudt/qol-hide-cursor",
-      "author": "ReTerryDavis",
-      "at": "2026-12-05T17:40:48Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/67d67fd81be5013eacac60bb4879a5c167d1deb0"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 136,
-      "title": "warm: name the missing known-shaders.bin instead of exiting 0 silently",
-      "state": "merged",
-      "draft": false,
-      "author": "SovietBearz0r",
-      "at": "2026-12-05T17:40:46Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/136"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "sha": "26385fd",
-      "message": "Merge pull request #136 from SovietBearz0r/warm-missing-shaders-error",
-      "author": "ReTerryDavis",
-      "at": "2026-12-05T17:40:45Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/26385fdeca339020dd703b705e90d88953879f82"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 98,
-      "title": "launcher: start the Agility SDK's PowerShell with a clean PSModulePath",
-      "state": "merged",
-      "draft": false,
-      "author": "SovietBearz0r",
-      "at": "2026-12-05T17:40:42Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/98"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "sha": "f93eb71",
-      "message": "Merge pull request #98 from SovietBearz0r/psmodulepath-hygiene",
-      "author": "ReTerryDavis",
-      "at": "2026-12-05T17:40:41Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/f93eb714cca757081677fd3292a61de6cd509050"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 96,
-      "title": "loader: continue a fault at a console-only instruction another thread replaced meanwhile",
-      "state": "merged",
-      "draft": false,
-      "author": "SovietBearz0r",
-      "at": "2026-12-05T17:40:38Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/96"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "sha": "f29a282",
-      "message": "Merge pull request #96 from SovietBearz0r/console-insn-race",
-      "author": "ReTerryDavis",
-      "at": "2026-12-05T17:40:37Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/f29a28282a6466880b006d744b37a13605fd43d1"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 95,
-      "title": "shaders: keep native Wave64 when VICTORY_WAVE32_RELAX is on",
-      "state": "merged",
-      "draft": false,
-      "author": "SovietBearz0r",
-      "at": "2026-12-05T17:40:35Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/95"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "sha": "6f8332f",
-      "message": "Merge pull request #95 from SovietBearz0r/wave32-relax-guard",
-      "author": "ReTerryDavis",
-      "at": "2026-12-05T17:40:34Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/6f8332fb32b81db5feb8c45021c08438e61bb7e7"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "sha": "434fb81",
-      "message": "Merge pull request #133 from SovietBearz0r/rdna3-avx512-clear-slots",
-      "author": "ReTerryDavis",
-      "at": "2026-12-05T17:40:31Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/434fb81adfde02251ddd5068b8aa832ab750eece"
     }
   ],
   "discovered": [
+    {
+      "repo": "NotHGM/gta6-hash-database",
+      "description": "GTA 6 (GTA VI) hash database: 1.1M joaat hashes with names, the PS5 story save decoded (stats, items, vehicles, missions, save keys), radio songs. Searchable TSV + lookup tool.",
+      "stars": 10,
+      "pushedAt": "2026-12-06T00:58:20Z",
+      "language": "Python",
+      "url": "https://github.com/NotHGM/gta6-hash-database"
+    },
+    {
+      "repo": "luannzin/port-gellhorn",
+      "description": "GTA VI's Xbox Series build on a small Windows PC: Radeon RX 7600 8 GB, Xeon E5-2680 v4, 16 GB RAM. About 27 fps rendered (22 in release 0.1.1), 29 (up to 31.6) on ReVIctory 0.5.0 in the work, 40 shown",
+      "stars": 8,
+      "pushedAt": "2026-12-06T00:54:40Z",
+      "language": "Rust",
+      "url": "https://github.com/luannzin/port-gellhorn"
+    },
+    {
+      "repo": "ProtectorProvide71/gta-6-pc-port",
+      "description": "GTA 6 PC Port Cheat, GTA 6 PC Port Trainer, Cheat, Trainer, Cheat Menu, GTA 6 PC Port, gta 6 pc port, GTA 6 PC Port Windows, GTA 6 PC Port x64, GTA 6 PC Port 2026, GTA 6 PC Port Portable, GTA 6, GTA6,",
+      "stars": 62,
+      "pushedAt": "2026-12-06T00:39:22Z",
+      "language": "C++",
+      "url": "https://github.com/ProtectorProvide71/gta-6-pc-port"
+    },
+    {
+      "repo": "NotHGM/save-garage",
+      "description": "Free, open-source save editor for GTA VI story mode: PS5 saves through the console's own Data Transfer, no jailbreak, and experimental support for Xbox, VIctory and Whiplash saves. In your browser or ",
+      "stars": 124,
+      "pushedAt": "2026-12-06T00:33:25Z",
+      "language": "Python",
+      "url": "https://github.com/NotHGM/save-garage"
+    },
     {
       "repo": "mthblnnn/KovaGTA6",
       "description": "KovaGTA6 - Grand Theft Auto VI Native PC Port (D3D12) | Xbox Unified Memory, 1440p (2K) Series X Quality, Zero Black Textures, Zero-Flicker, PGO+LTO+AVX-512 | Made by Mth (Discord: mth.blnn) & Gemini ",
@@ -30967,22 +30987,6 @@
       "pushedAt": "2026-12-05T23:49:47Z",
       "language": null,
       "url": "https://github.com/Oceannodusk38/GTA-VI-Victory-Nvidia-AMD-Recompile"
-    },
-    {
-      "repo": "luannzin/port-gellhorn",
-      "description": "GTA VI's Xbox Series build on a small Windows PC: Radeon RX 7600 8 GB, Xeon E5-2680 v4, 16 GB RAM. About 27 fps rendered (22 in release 0.1.1), 29 (up to 31.6) on ReVIctory 0.5.0 in the work, 40 shown",
-      "stars": 8,
-      "pushedAt": "2026-12-05T23:39:44Z",
-      "language": "Rust",
-      "url": "https://github.com/luannzin/port-gellhorn"
-    },
-    {
-      "repo": "ProtectorProvide71/gta-6-pc-port",
-      "description": "GTA 6 PC Port Cheat, GTA 6 PC Port Trainer, Cheat, Trainer, Cheat Menu, GTA 6 PC Port, gta 6 pc port, GTA 6 PC Port Windows, GTA 6 PC Port x64, GTA 6 PC Port 2026, GTA 6 PC Port Portable, GTA 6, GTA6,",
-      "stars": 62,
-      "pushedAt": "2026-12-05T23:32:27Z",
-      "language": "C++",
-      "url": "https://github.com/ProtectorProvide71/gta-6-pc-port"
     },
     {
       "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
@@ -31011,7 +31015,7 @@
     {
       "repo": "RoninJournal/GTA6",
       "description": "GTA 6 Vice City PC Port explores Windows porting concepts, graphics, performance, input and runtime compatibility for GTA VI.",
-      "stars": 111,
+      "stars": 112,
       "pushedAt": "2026-12-05T22:23:24Z",
       "language": null,
       "url": "https://github.com/RoninJournal/GTA6"
@@ -31019,7 +31023,7 @@
     {
       "repo": "Spiritplucherish/GTA-6",
       "description": "GTA 6 Vice City PC Port investigates Windows desktop porting, including rendering, performance, input and runtime topics.",
-      "stars": 110,
+      "stars": 112,
       "pushedAt": "2026-12-05T22:23:24Z",
       "language": null,
       "url": "https://github.com/Spiritplucherish/GTA-6"
@@ -31107,7 +31111,7 @@
     {
       "repo": "Centiwithincrucible/GTA6-PC-Port-Research",
       "description": "GTA 6 Vice City PC Port investigates desktop porting, graphics, input, and compatibility for Windows.",
-      "stars": 111,
+      "stars": 112,
       "pushedAt": "2026-12-05T22:22:01Z",
       "language": null,
       "url": "https://github.com/Centiwithincrucible/GTA6-PC-Port-Research"
@@ -31153,14 +31157,6 @@
       "url": "https://github.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering"
     },
     {
-      "repo": "NotHGM/save-garage",
-      "description": "Free, open-source save editor for GTA VI story mode: PS5 saves through the console's own Data Transfer, no jailbreak, and experimental support for Xbox, VIctory and Whiplash saves. In your browser or ",
-      "stars": 124,
-      "pushedAt": "2026-12-05T06:30:58Z",
-      "language": "Python",
-      "url": "https://github.com/NotHGM/save-garage"
-    },
-    {
       "repo": "naziraseraezra/Gta6-port",
       "description": "Fork of KytyPS5 focused on running GTA 6 on PC. Persistent shader cache, async compilation, lean Vulkan 1.3 renderer and frame pacing deliver sustained 147+ FPS on high-end hardware. Windows 10/11, SS",
       "stars": 320,
@@ -31203,7 +31199,7 @@
     {
       "repo": "RadianAnbuCompact79/GTA-6-KytyPS5-GTA6",
       "description": "GTA 6 GTA 6 GTA6 GTA6 GTA6 GTAVI GTAVI GTAVI GTAVI GTA VI GTA VI GTA VI GTA VI GTA 6 GTA6 GTA VI GTA 6 GTA6 GTA VI PC PORT KYTY PS5",
-      "stars": 84,
+      "stars": 85,
       "pushedAt": "2026-12-04T11:54:53Z",
       "language": null,
       "url": "https://github.com/RadianAnbuCompact79/GTA-6-KytyPS5-GTA6"
@@ -31223,14 +31219,6 @@
       "pushedAt": "2026-12-04T08:58:29Z",
       "language": "Rust",
       "url": "https://github.com/re-obscura/wine-city"
-    },
-    {
-      "repo": "NotHGM/gta6-hash-database",
-      "description": "GTA 6 (GTA VI) hash database: 1.1M joaat hashes with names, the PS5 story save decoded (stats, items, vehicles, missions, save keys), radio songs. Searchable TSV + lookup tool.",
-      "stars": 10,
-      "pushedAt": "2026-12-04T02:53:03Z",
-      "language": "Python",
-      "url": "https://github.com/NotHGM/gta6-hash-database"
     },
     {
       "repo": "SailmakerSave/portwatch-vi-toolkit",
