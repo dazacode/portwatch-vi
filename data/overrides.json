@@ -7139,7 +7139,7 @@
       "effort": {
         "tier": "tracked",
         "verification": "self-reported",
-        "repo": "git.gtahub.st/recklessfish/CNF-Larp",
+        "repo": "larpcity/larp",
         "related": [],
         "basedOn": [
           "marvis"
@@ -7150,7 +7150,7 @@
           "Ranked first on BuildWatch's board on 5 Dec"
         ],
         "blockers": [
-          "Its base isn't named, so it is listed under VIctory, where nearly every Windows build starts",
+          "Neither copy is CNF's own: GitHub's is a community fork, GTA HUB's an admin's upload",
           "Only BuildWatch has measured it; nobody else has reproduced the run",
           "The benchmark log doesn't identify the PC it ran on"
         ],
@@ -7175,14 +7175,14 @@
           "missing": false,
           "commits7d": 3
         },
-        "assessedAt": "2026-12-05",
+        "assessedAt": "2026-12-07",
         "assessedBy": "claude",
         "claims": [],
         "name": "CNF",
         "evidence": "Benchmark log published by BuildWatch",
-        "byline": "CNF · code on GTA HUB",
+        "byline": "CNF · code on GitHub (larpcity/larp), copy on GTA HUB",
         "target": "GTA VI only",
-        "summary": "CNF is the build BuildWatch ranks first on its own board, and its code is now public on GTA HUB as recklessfish/CNF-Larp. BuildWatch's benchmark log has it holding about 16 fps for nine minutes in the world with ray tracing on and DLSS Quality, frame generation off, on an RTX 5060 Ti. No mission has been shown.",
+        "summary": "CNF is the build BuildWatch ranks first on its own board. Its code, larp, is public on GitHub as larpcity/larp, a community fork that keeps the original source and names Marvisak's VIctory as its base, with a copy on GTA HUB. BuildWatch's benchmark log has it holding about 16 fps for nine minutes in the world with ray tracing on and DLSS Quality, frame generation off, on an RTX 5060 Ti. No mission has been shown.",
         "id": "cnf",
         "findings": [
           {
@@ -7196,15 +7196,29 @@
           {
             "text": "BuildWatch marks CNF verified and ranks it first on its board at 92, with graphics 92% and stability 90%; it gives no story score. It lists no code repository for the build.",
             "url": "https://buildwatch.online/"
+          },
+          {
+            "text": "larp's README on GitHub names its base: a modified version of Marvisak's VIctory, under GPL-3.0-or-later with no game files. The untouched original source (commit 1c2a608) is kept on the stock-original branch; main is the community fork.",
+            "url": "https://github.com/larpcity/larp"
+          },
+          {
+            "text": "On GitHub, larpcity/larp had 6,340 stars, 1,159 forks and 76 contributors by 7 Dec. Community pull requests merged on 6 and 7 Dec touch NVIDIA sampler order, wave32 reflection and shadow passes, and audio and DirectStorage speed.",
+            "url": "https://github.com/larpcity/larp/commits/main"
           }
         ],
-        "findingsSource": "From BuildWatch's data for CNF, 5 Dec."
+        "findingsSource": "From BuildWatch's data for CNF (5 Dec) and the larpcity/larp repo on GitHub (7 Dec).",
+        "mirror": "git.gtahub.st/recklessfish/CNF-Larp"
       },
       "changes": [
         {
           "date": "2026-12-05",
           "kind": "new",
           "text": "CNF's code is public on GTA HUB (recklessfish/CNF-Larp), owner's call; it joins the race."
+        },
+        {
+          "date": "2026-12-07",
+          "kind": "new",
+          "text": "CNF's code (larp) is on GitHub as larpcity/larp; GTA HUB's copy stays as its mirror."
         }
       ]
     }
