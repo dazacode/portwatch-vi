@@ -1,39 +1,39 @@
 {
-  "updated": "2026-12-07T00:50:38.508Z",
+  "updated": "2026-12-07T01:05:37.560Z",
   "baselineAt": "2026-11-26T04:38:24.588Z",
   "coverage": {
     "activity": {
-      "lastCursor": "2026-12-07T00:26:13.000Z",
-      "lastOkAt": "2026-12-07T00:50:38.508Z",
-      "seen": 258500,
-      "events": 5458,
+      "lastCursor": "2026-12-07T01:00:42.000Z",
+      "lastOkAt": "2026-12-07T01:05:37.560Z",
+      "seen": 258750,
+      "events": 5461,
       "errors": 0
     },
     "evidence": {
-      "lastCursor": "2026-12-06T12:50:38.508Z",
-      "lastOkAt": "2026-12-07T00:50:38.508Z",
+      "lastCursor": "2026-12-06T13:05:37.560Z",
+      "lastOkAt": "2026-12-07T01:05:37.560Z",
       "seen": 97,
       "events": 88,
       "errors": 0
     },
     "milestones": {
-      "lastCursor": "2026-12-06T12:50:38.508Z",
-      "lastOkAt": "2026-12-07T00:50:38.508Z",
-      "seen": 95606,
+      "lastCursor": "2026-12-06T13:05:37.560Z",
+      "lastOkAt": "2026-12-07T01:05:37.560Z",
+      "seen": 95714,
       "events": 71,
       "errors": 0
     },
     "news": {
       "lastCursor": "2026-12-07T00:22:01.840Z",
-      "lastOkAt": "2026-12-07T00:50:38.508Z",
-      "seen": 413600,
+      "lastOkAt": "2026-12-07T01:05:37.560Z",
+      "seen": 414000,
       "events": 163,
       "errors": 0
     },
     "tracker": {
-      "lastCursor": "2026-12-06T12:50:38.508Z",
-      "lastOkAt": "2026-12-07T00:50:38.508Z",
-      "seen": 164861,
+      "lastCursor": "2026-12-06T13:05:37.560Z",
+      "lastOkAt": "2026-12-07T01:05:37.560Z",
+      "seen": 165041,
       "events": 39,
       "errors": 0
     }
@@ -55132,16 +55132,17 @@
         "score": 1,
         "reasons": [
           "the project’s own repository",
-          "a record the pipeline already read"
+          "a record the pipeline already read",
+          "published by the desk after review"
         ],
         "conflict": false
       },
-      "status": "held",
+      "status": "published",
       "sensitive": false,
       "audit": null,
       "chain": "sha256:e9d3d3643877da5999ad32e8101d716545d0268537ef323b59e77cf739894489",
-      "reportId": null,
-      "discordAt": null,
+      "reportId": "20261205t175531z-victory-bygone-1d643018-report",
+      "discordAt": "2026-12-07T01:06:15.298Z",
       "revisions": [
         {
           "at": "2026-12-05T18:07:37.891Z",
@@ -55167,12 +55168,16 @@
           "at": "2026-12-06T18:50:40.170Z",
           "by": "desk",
           "note": "The only stored source is the project’s own GitHub commit, which is primary but not independent and provides no excerpt beyond the commit title, so the update is thinly supported."
+        },
+        {
+          "at": "2026-12-07T01:05:37.560Z",
+          "by": "desk",
+          "note": "The project’s own GitHub commit directly and exactly supports the one-line update, with no conflicting source present."
         }
       ],
-      "heldReasons": [
-        "a rate cap"
-      ],
-      "deskAt": "2026-12-06T18:50:40.170Z"
+      "heldReasons": [],
+      "deskAt": "2026-12-07T01:05:37.560Z",
+      "publishedAt": "2026-12-07T01:05:37.560Z"
     },
     {
       "id": "20261205t174258z-foxhound-d949e304",
@@ -57137,12 +57142,17 @@
           "at": "2026-12-06T18:50:40.170Z",
           "by": "desk",
           "note": "The only source is the project's own repository entry with an empty excerpt, so the item rests on a bare PR title that is primary but not independent and too thin to confirm the change landed."
+        },
+        {
+          "at": "2026-12-07T01:05:37.560Z",
+          "by": "desk",
+          "note": "The only support is the project's own repository, which is primary but not independent, and the empty excerpt leaves the PR title as the sole evidence for the claim."
         }
       ],
       "heldReasons": [
         "a rate cap"
       ],
-      "deskAt": "2026-12-06T18:50:40.170Z"
+      "deskAt": "2026-12-07T01:05:37.560Z"
     },
     {
       "id": "20261206t121803z-scene-05cf65b4",
@@ -59889,6 +59899,27 @@
           "outlet": "GitHub",
           "title": "fix(launcher): prevent DLL loss when backups fail",
           "at": "2026-12-07T00:17:04Z",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "20261205t175531z-victory-bygone-1d643018-report",
+      "itemId": "20261205t175531z-victory-bygone-1d643018",
+      "publishedAt": "2026-12-07T01:05:37.560Z",
+      "by": "desk",
+      "confidence": "moderate",
+      "overview": "victory-bygone has a change to its build record on VIPortLive. The entry is logged from public material and carries its confidence and sources below.",
+      "changed": "The project’s record moved. feat(ui,perf,shader): port 1080p legacy UI layout & 82MB pool, skip debug draw counters, and water mosaic fix.",
+      "evidence": "The entry rests on one stored source, GitHub. feat(ui,perf,shader): port 1080p legacy UI layout & 82MB pool, skip debug draw counters, and water mosaic fix.",
+      "unknown": "The build’s authenticity is not established by this entry, and neither is what it means for a release. Any figure above is what a source said, not a measurement we took.",
+      "sources": [
+        {
+          "url": "https://github.com/Xbygone/victory-bygone/commit/e88a31b21e05d0cb18b4fb4837f73bc4be968af6",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "feat(ui,perf,shader): port 1080p legacy UI layout & 82MB pool, skip debug draw counters, and water mosaic fix",
+          "at": "2026-12-05T17:55:31Z",
           "kind": "primary"
         }
       ]
