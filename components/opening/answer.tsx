@@ -6,14 +6,14 @@ import { cn } from "@/lib/utils"
 const SIGN: Record<Verdict, string> = {
   yes: "Yes",
   unofficial: "Yes",
-  maybe: "Maybe",
+  maybe: "Possibility",
   no: "Not yet",
 }
 
-/** Under the sign when the answer isn't Rockstar's. Maybe: a fan build is fast on a high-end PC, not yet on most. */
+/** Under the sign when the answer isn't Rockstar's. Possibility: a fan build is fast enough on a 16 GB RAM PC. */
 const NOTE: Partial<Record<Verdict, string>> = {
   unofficial: "Unofficially",
-  maybe: "On high-end PCs, unofficially",
+  maybe: "On all 16GB RAM PCs",
 }
 
 /** The question everyone comes with, answered by a sign that writes itself and catches. */
@@ -29,6 +29,8 @@ export function Answer({
 }) {
   const text = SIGN[verdict]
   const note = NOTE[verdict]
+  /** A long word ("Possibility") at the short words' size runs off a phone. */
+  const long = text.length > 7
   return (
     <div
       className={cn(
@@ -52,8 +54,12 @@ export function Answer({
         className={cn(
           "sign font-script",
           compact
-            ? "text-[clamp(2.75rem,min(13vw,11svh),6rem)] short:text-5xl"
-            : "text-[clamp(4rem,min(25vw,27svh),14rem)] short:text-[4.5rem]"
+            ? long
+              ? "text-[clamp(1.75rem,min(7vw,7svh),3.5rem)] short:text-3xl"
+              : "text-[clamp(2.75rem,min(13vw,11svh),6rem)] short:text-5xl"
+            : long
+              ? "text-[clamp(2.5rem,min(12vw,16svh),8.5rem)] short:text-[3rem]"
+              : "text-[clamp(4rem,min(25vw,27svh),14rem)] short:text-[4.5rem]"
         )}
       >
         <span className="sign-tube">{text}</span>

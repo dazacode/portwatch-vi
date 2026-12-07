@@ -51,7 +51,7 @@ export default async function Page() {
   const verdict = {
     yes: "Yes.",
     unofficial: "Yes, unofficially.",
-    maybe: "Maybe: a fan build plays at 20 fps or more on a high-end PC, not yet on most.",
+    maybe: "Possibility: a fan build plays at 20 fps or more, on all 16 GB RAM PCs.",
     no: "Not yet.",
   }[answer.verdict]
   const projects = Object.fromEntries(standings.map((s) => [s.id, s.name]))
