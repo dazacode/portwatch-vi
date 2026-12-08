@@ -1,39 +1,39 @@
 {
-  "updated": "2026-12-08T12:20:48.238Z",
+  "updated": "2026-12-08T12:35:45.488Z",
   "baselineAt": "2026-11-26T04:38:24.588Z",
   "coverage": {
     "activity": {
-      "lastCursor": "2026-12-08T12:02:09.000Z",
-      "lastOkAt": "2026-12-08T12:20:48.238Z",
-      "seen": 293500,
-      "events": 5794,
+      "lastCursor": "2026-12-08T12:31:38.000Z",
+      "lastOkAt": "2026-12-08T12:35:45.488Z",
+      "seen": 293750,
+      "events": 5797,
       "errors": 0
     },
     "evidence": {
       "lastCursor": "2026-12-08T05:02:13.000Z",
-      "lastOkAt": "2026-12-08T12:20:48.238Z",
+      "lastOkAt": "2026-12-08T12:35:45.488Z",
       "seen": 113,
       "events": 102,
       "errors": 0
     },
     "milestones": {
-      "lastCursor": "2026-12-08T00:20:48.238Z",
-      "lastOkAt": "2026-12-08T12:20:48.238Z",
-      "seen": 110726,
+      "lastCursor": "2026-12-08T00:35:45.488Z",
+      "lastOkAt": "2026-12-08T12:35:45.488Z",
+      "seen": 110834,
       "events": 71,
       "errors": 0
     },
     "news": {
       "lastCursor": "2026-12-08T11:51:19.000Z",
-      "lastOkAt": "2026-12-08T12:20:48.238Z",
-      "seen": 469600,
+      "lastOkAt": "2026-12-08T12:35:45.488Z",
+      "seen": 470000,
       "events": 170,
       "errors": 0
     },
     "tracker": {
-      "lastCursor": "2026-12-08T00:20:48.238Z",
-      "lastOkAt": "2026-12-08T12:20:48.238Z",
-      "seen": 190188,
+      "lastCursor": "2026-12-08T00:35:45.488Z",
+      "lastOkAt": "2026-12-08T12:35:45.488Z",
+      "seen": 190369,
       "events": 45,
       "errors": 0
     }
@@ -61438,6 +61438,117 @@
         "a rate cap"
       ],
       "deskAt": "2026-12-08T12:20:48.238Z"
+    },
+    {
+      "id": "20261208t122458z-scene-eec90504",
+      "key": "reference|-|activity|41591",
+      "kind": "duplicate",
+      "projectId": null,
+      "projectName": null,
+      "at": "2026-12-08T12:24:58Z",
+      "detectedAt": "2026-12-08T12:35:45.488Z",
+      "title": "A new repository may duplicate unknown",
+      "oneLine": "An archive of information about the Greater Toronto Area",
+      "sources": [
+        {
+          "url": "https://github.com/Guernica4u/GTA6-PC-Port-Archive",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "Guernica4u/GTA6-PC-Port-Archive",
+          "at": "2026-12-08T12:24:58Z",
+          "kind": "official"
+        }
+      ],
+      "fingerprint": {
+        "repo": null,
+        "name": "",
+        "words": [],
+        "hash": "04036efff140c67b",
+        "projectId": null
+      },
+      "similar": [
+        {
+          "effortId": "unknown",
+          "score": 1
+        },
+        {
+          "effortId": "unknown",
+          "score": 1
+        },
+        {
+          "effortId": "unknown",
+          "score": 1
+        }
+      ],
+      "confidence": {
+        "bucket": "low",
+        "score": 1,
+        "reasons": [
+          "1 outside source"
+        ],
+        "conflict": false
+      },
+      "status": "held",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:6a973bd352d7634757e7883e48e971600350440337d0b96ba5dffb8dfc86427d",
+      "reportId": null,
+      "discordAt": null,
+      "revisions": [],
+      "heldReasons": [
+        "duplicate build reference",
+        "low confidence"
+      ]
+    },
+    {
+      "id": "20261208t122219z-revictory-e8bf5b57",
+      "key": "update|revictory|activity|41591",
+      "kind": "update",
+      "projectId": "revictory",
+      "projectName": "ReVIctory",
+      "at": "2026-12-08T12:22:19Z",
+      "detectedAt": "2026-12-08T12:35:45.488Z",
+      "title": "ReVIctory opened pull request #317",
+      "oneLine": "shader/dxil: hoist const-coord SRV textureLoads and fold bounded FpToUi/FMax/Saturate",
+      "sources": [
+        {
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/317",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "shader/dxil: hoist const-coord SRV textureLoads and fold bounded FpToUi/FMax/Saturate",
+          "at": "2026-12-08T12:22:19Z",
+          "kind": "primary"
+        }
+      ],
+      "fingerprint": {
+        "repo": "reterrydavis/revictory",
+        "name": "revictory",
+        "words": [
+          "revictory"
+        ],
+        "hash": "d0049f0344b1c800",
+        "projectId": "revictory"
+      },
+      "similar": [],
+      "confidence": {
+        "bucket": "moderate",
+        "score": 1,
+        "reasons": [
+          "the project’s own repository",
+          "a record the pipeline already read"
+        ],
+        "conflict": false
+      },
+      "status": "held",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:afe8f6f59314f7ddc08cdc9ccf2a5b901df6622a36ad0abca4f18595619be420",
+      "reportId": null,
+      "discordAt": null,
+      "revisions": [],
+      "heldReasons": [
+        "a rate cap"
+      ]
     }
   ],
   "reports": [
