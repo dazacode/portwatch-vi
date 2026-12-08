@@ -7,6 +7,7 @@ import { Board } from "@/components/standings/board"
 import { Explorer, ExplorerFallback } from "@/components/standings/explorer"
 import { ProjectRow } from "@/components/standings/project-row"
 import { getBoardEvents } from "@/lib/board"
+import { LAB_URL } from "@/lib/lab"
 import { getRace, type RateAt } from "@/lib/race"
 import { scoreAt } from "@/lib/score-at"
 import { pageMeta, standingsLd, standingsMeta } from "@/lib/seo"
@@ -32,7 +33,7 @@ export async function generateMetadata(): Promise<Metadata> {
       url: "/race/wide/image",
       width: 1600,
       height: 900,
-      alt: "GTA VI on PC, the race: the leader and the chasing pack by our score",
+      alt: "GTA VI on PC, the race: the leader and the chasing pack by score",
     },
   })
 }
@@ -82,9 +83,17 @@ export default async function Page() {
       <JsonLd data={standingsLd(projects)} />
       <h1 className="text-2xl font-semibold">Standings</h1>
       <p className="mt-1 max-w-2xl text-sm text-muted-foreground sm:text-base">
-        Fan projects trying to run the console game on PC, ranked by what we can check: their code,
-        their posts and streams, and outside reports. We aren’t the official verifier. Behind a
-        project?{" "}
+        Fan projects trying to run the console game on PC. Builds that{" "}
+        <a
+          href={LAB_URL}
+          rel="noreferrer"
+          className="underline underline-offset-4 hover:text-stripe-1"
+        >
+          PortWatch Lab
+        </a>
+        ’s testers have run are ranked by what they measured. The rest are ranked by our review of
+        what we can check: their code, their posts and streams, and outside reports. Each score says
+        which it is. We aren’t the official verifier. Behind a project?{" "}
         <Link href="/verify" className="underline underline-offset-4 hover:text-stripe-1">
           Prove it live
         </Link>{" "}

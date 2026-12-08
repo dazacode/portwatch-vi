@@ -9,6 +9,15 @@ import { loadData } from "@/lib/data"
 import { plainTitle } from "@/lib/format"
 import { type Gpu, gpusOf } from "@/lib/gpu"
 import { hideInActivity, hideInNews, hideInTracker, isHidden } from "@/lib/hide"
+import {
+  getLab,
+  isTested,
+  isWorthListing,
+  type LabFile,
+  type LabResult,
+  labEffort,
+  matchLab,
+} from "@/lib/lab"
 import { LADDER } from "@/lib/ladder"
 import type { Channel } from "@/lib/live/types"
 import type { Milestone } from "@/lib/milestones"
@@ -44,6 +53,10 @@ export type Effort = {
   /** A link for each thing a goal needs shown. Ours; upstream's `proof` is something else. */
   goalProof?: Partial<Record<"fps" | "render" | "story", string | null>>
   gta: Record<"loads" | "boots" | "menu" | "world" | "playable" | "fps", number>
+  /** What PortWatch Lab's testers found, when the Lab tests it. */
+  lab?: LabResult | null
+  /** Listed only because the Lab tests it: nobody here has reviewed it. */
+  labOnly?: boolean
   stats: {
     stars?: number
     commits7d?: number | null
@@ -186,14 +199,39 @@ type Overrides = {
   pick?: object | null
 }
 
+/**
+ * Each project with what the Lab found for it, and every Lab build testers got into the game that we
+ * don't list, as a project of its own. Repos we ignored by hand or flagged stay out.
+ */
+export function withLab(tracker: Tracker, lab: LabFile): Tracker {
+  const { taken, rest } = matchLab(tracker.efforts, lab)
+  // The scout's own guesses (`auto`) don't outweigh hundreds of testers; a person's call or a flag does.
+  const { ignored = [], ...others } = tracker as Tracker & { ignored?: { auto?: boolean }[] }
+  const rejected = rejectedRepos({ ...others, ignored: ignored.filter((i) => !i.auto) })
+  const ids = new Set(tracker.efforts.map((e) => e.id))
+  const extra = rest
+    .filter(isWorthListing)
+    .filter((b) => !(b.repo && rejected.has(b.repo.toLowerCase())))
+    .map((b) => {
+      const effort = { ...labEffort(b, ids), lab: b } as Effort
+      ids.add(effort.id)
+      return effort
+    })
+  return {
+    ...tracker,
+    efforts: [...tracker.efforts.map((e) => ({ ...e, lab: taken.get(e.id) ?? null })), ...extra],
+  }
+}
+
 /** Unfiltered, with our findings on top. For dates and counts, never for text that is shown. */
 export async function getRecords(): Promise<Tracker> {
-  const [live, overrides] = await Promise.all([
+  const [live, overrides, lab] = await Promise.all([
     getUpstream(),
     loadData<Overrides>("overrides.json", localOverrides),
+    getLab(),
   ])
   const tracker = live ?? (await loadData("tracker.json", localTracker as unknown as Tracker))
-  return applyOverrides(tracker, overrides).tracker as Tracker
+  return withLab(applyOverrides(tracker, overrides).tracker as Tracker, lab)
 }
 export const getTracker = async () => hideInTracker(await getRecords())
 /** Upstream's own record of a project, with the fields of it the site otherwise leaves out. */
@@ -286,8 +324,18 @@ export type Standing = {
   /** The repo is gone, but this fork or mirror keeps the code public. */
   mirror: string | null
   tier: Effort["tier"]
-  /** Our score: the claim, discounted by how little of it others have seen. The ranking is by this. */
+  /**
+   * What the ranking goes by: the Lab's score once enough testers have reported, else ours. `tested`
+   * says which.
+   */
   rating: number
+  /** Our score: the claim, discounted by how little of it others have seen. */
+  ours: number
+  /** The rating is the Lab's. */
+  tested: boolean
+  lab: LabResult | null
+  /** Listed only because the Lab tests it. */
+  labOnly: boolean
   parts: ScorePart[]
   /** What upstream scores it. Null when upstream doesn't list it. */
   sourceScore: number | null
@@ -322,7 +370,7 @@ export function codeUrl(e: Pick<Effort, "repo" | "nuked" | "stats" | "mirror">) 
   return e.mirror ? repoUrl(e.mirror) : null
 }
 
-/** By our score. Equal scores go by evidence, then the claim, then stars. */
+/** By rating. Equal ratings go to the Lab-tested one, then by testers, evidence, the claim and stars. */
 export function getStandings(tracker: Tracker, evidence: Evidence[]): Standing[] {
   return tracker.efforts
     .map((e): Standing => {
@@ -331,6 +379,8 @@ export function getStandings(tracker: Tracker, evidence: Evidence[]): Standing[]
       const ours = rate(e, v.stages)
       const goals: Goal[] = goalsOf(e)
       const stage = stageOf(e)
+      const lab = e.lab ?? null
+      const tested = isTested(lab)
       return {
         id: e.id,
         name: e.name,
@@ -341,7 +391,11 @@ export function getStandings(tracker: Tracker, evidence: Evidence[]): Standing[]
         missing: (e.stats.missing ?? false) && !e.mirror,
         mirror: e.stats.missing && e.mirror ? e.mirror : null,
         tier: e.tier,
-        rating: ours.score,
+        rating: tested && lab ? Math.round(lab.lab.score * 10) / 10 : ours.score,
+        ours: ours.score,
+        tested,
+        lab,
+        labOnly: e.labOnly ?? false,
         parts: ours.parts,
         sourceScore: e.sourceScore ?? null,
         score: s.score,
@@ -351,7 +405,7 @@ export function getStandings(tracker: Tracker, evidence: Evidence[]): Standing[]
           ...goals.map((g) => Number(g.met)),
         ],
         goals,
-        fps: e.gta.fps ?? 0,
+        fps: (tested ? lab?.gta.fps : undefined) ?? e.gta.fps ?? 0,
         stars: e.stats.stars ?? null,
         commits7d: e.stats.commits7d ?? null,
         verified: v.score,
@@ -368,6 +422,8 @@ export function getStandings(tracker: Tracker, evidence: Evidence[]): Standing[]
       (a, b) =>
         Number(Boolean(a.nuked)) - Number(Boolean(b.nuked)) ||
         b.rating - a.rating ||
+        Number(b.tested) - Number(a.tested) ||
+        (b.lab?.testers ?? 0) - (a.lab?.testers ?? 0) ||
         evidenceSum(b) - evidenceSum(a) ||
         b.score - a.score ||
         (b.stars ?? 0) - (a.stars ?? 0)

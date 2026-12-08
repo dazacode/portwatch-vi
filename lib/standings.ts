@@ -125,6 +125,9 @@ export function getStatus(
     return { status: "offline", reason }
   }
   if (isPrivate) return { status: "private", reason: "Private build" }
+  // Testers keep it current; nobody here has read its repo yet.
+  if (effort.labOnly)
+    return { status: "active", reason: "From PortWatch Lab; not reviewed here yet" }
   // The scout that set the flag is also the clock, so a stalled scout makes nobody inactive.
   const checked = sources.tracker.scout.lastRun
   if (stats.missing && effort.mirror) {

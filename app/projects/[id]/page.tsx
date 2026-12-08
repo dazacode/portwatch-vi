@@ -6,11 +6,13 @@ import { Confidence } from "@/components/confidence"
 import { Container } from "@/components/container"
 import { Goals } from "@/components/goals"
 import { GpuTags } from "@/components/gpu-tags"
+import { LabResults } from "@/components/lab-results"
 import { OtherTrackers } from "@/components/other-trackers"
 import { ScoreBreakdown } from "@/components/score-breakdown"
 import { TrackerScores } from "@/components/tracker-scores"
 import { BUILDWATCH, buildFor, getBuildWatch } from "@/lib/buildwatch"
 import { ago, utcDay } from "@/lib/format"
+import { getLab, scoreBasis } from "@/lib/lab"
 import { forgeNameOfUrl } from "@/lib/repo.mjs"
 import { pageMeta, projectMeta } from "@/lib/seo"
 import { SOURCE } from "@/lib/site"
@@ -30,12 +32,13 @@ export const revalidate = 300
 type Props = { params: Promise<{ id: string }> }
 
 async function getProject(id: string) {
-  const [tracker, evidence, activity, buildwatch, vice] = await Promise.all([
+  const [tracker, evidence, activity, buildwatch, vice, lab] = await Promise.all([
     getTracker(),
     getEvidence(),
     getActivity(),
     getBuildWatch(),
     getViceBoard(),
+    getLab(),
   ])
   const source = await getSourceRecord(id)
   const standing = getStandings(tracker, evidence).find((s) => s.id === id)
@@ -48,6 +51,7 @@ async function getProject(id: string) {
       build: effort && buildwatch ? buildFor(buildwatch.builds, effort) : undefined,
       port: vice ? portFor(vice.ports, id) : undefined,
       source,
+      labFile: { updated: lab.updated, reference: lab.reference },
     }
   )
 }
@@ -74,7 +78,7 @@ const stageName = (key: string) => LADDER.find((m) => m.key === key)?.label ?? k
 export default async function Page({ params }: Props) {
   const project = await getProject((await params).id)
   if (!project) notFound()
-  const { standing: s, evidence, activity, build, port, source } = project
+  const { standing: s, evidence, activity, build, port, source, labFile } = project
   return (
     <Container className="pt-8 wrap-anywhere">
       <Breadcrumb
@@ -91,21 +95,34 @@ export default async function Page({ params }: Props) {
           <dt className="text-sm text-muted-foreground">Score</dt>
           <dd className="text-4xl font-extrabold">{s.rating}%</dd>
           <dd className="text-sm">
+            {scoreBasis(s)}.{" "}
             <Link href="/method" className="underline underline-offset-4">
               How it is worked out
             </Link>
           </dd>
         </div>
-        <div>
-          <dt className="text-sm text-muted-foreground">Claimed</dt>
-          <dd className="text-4xl font-extrabold">{s.score}%</dd>
-          <dd className="text-sm">{s.stage}</dd>
-        </div>
-        <div>
-          <dt className="text-sm text-muted-foreground">Verified</dt>
-          <dd className="text-4xl font-extrabold">{s.verified}%</dd>
-          <dd className="text-sm">{s.verifiedStage ?? "Nothing yet"}</dd>
-        </div>
+        {s.tested && !s.labOnly && (
+          <div>
+            <dt className="text-sm text-muted-foreground">Our review</dt>
+            <dd className="text-4xl font-extrabold">{s.ours}%</dd>
+            <dd className="text-sm">Its claims, discounted for what nobody checked</dd>
+          </div>
+        )}
+        {/* A build listed from the Lab claims nothing itself, and nobody here has reviewed it. */}
+        {!s.labOnly && (
+          <>
+            <div>
+              <dt className="text-sm text-muted-foreground">Claimed</dt>
+              <dd className="text-4xl font-extrabold">{s.score}%</dd>
+              <dd className="text-sm">{s.stage}</dd>
+            </div>
+            <div>
+              <dt className="text-sm text-muted-foreground">Verified</dt>
+              <dd className="text-4xl font-extrabold">{s.verified}%</dd>
+              <dd className="text-sm">{s.verifiedStage ?? "Nothing yet"}</dd>
+            </div>
+          </>
+        )}
         <TrackerScores
           scores={[
             {
@@ -151,6 +168,7 @@ export default async function Page({ params }: Props) {
           </Link>
         )}
       </p>
+      {s.lab && <LabResults lab={s.lab} updated={labFile.updated} reference={labFile.reference} />}
       {s.findings.length > 0 && (
         <section className="mt-10">
           <h2 className="mb-2 text-lg font-semibold">Findings</h2>
@@ -181,9 +199,11 @@ export default async function Page({ params }: Props) {
       )}
       <OtherTrackers source={source} sourceScore={s.sourceScore} build={build} port={port} />
       <div className="mt-10 grid gap-x-12 gap-y-10 lg:grid-cols-2">
-        {s.parts.length > 0 && (
+        {s.parts.length > 0 && !s.labOnly && (
           <section>
-            <h2 className="mb-4 text-lg font-semibold">How the score adds up</h2>
+            <h2 className="mb-4 text-lg font-semibold">
+              {s.tested ? "How our review adds up" : "How the score adds up"}
+            </h2>
             <ScoreBreakdown parts={s.parts} />
           </section>
         )}

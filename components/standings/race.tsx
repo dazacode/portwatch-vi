@@ -120,14 +120,14 @@ export function Race({
       <div className="mt-2 grid grid-cols-3 gap-1.5 sm:gap-2">
         <Stat
           strong
-          label="Backed up"
+          label="Leads"
           who={
             best ? (
               <span translate="no" className="font-medium text-foreground">
                 {best.name}
               </span>
             ) : (
-              "Our score"
+              "Lab-tested or reviewed"
             )
           }
         >
@@ -166,7 +166,7 @@ export function Race({
         </Stat>
       </div>
 
-      {/* Who has got furthest, by our score. */}
+      {/* Who has got furthest, by score: the Lab's where testers reported, else ours. */}
       <div className="relative mt-3">
         <div aria-hidden="true" className={cn("absolute inset-0", COLUMNS)}>
           <div className="relative col-start-2 h-full">
@@ -186,7 +186,7 @@ export function Race({
             COLUMNS
           )}
         >
-          <span>By our score</span>
+          <span>By score</span>
           <span className="relative h-3.5">
             {stages.map((s) => (
               <span
@@ -202,7 +202,7 @@ export function Race({
               </span>
             ))}
           </span>
-          <span className="text-right font-medium text-foreground">Ours</span>
+          <span className="text-right font-medium text-foreground">Score</span>
           <span className="text-right">Claimed</span>
         </div>
 
@@ -229,7 +229,7 @@ export function Race({
               >
                 <Link
                   href={`/projects/${r.id}`}
-                  aria-label={`${out ? "" : `${lane + 1}. `}${r.name}${r.isPrivate ? ", private build" : ""}: our score ${ours}%, claims ${shown.score}%, ${stageOf(stages, shown.score)}`}
+                  aria-label={`${out ? "" : `${lane + 1}. `}${r.name}${r.isPrivate ? ", private build" : ""}: score ${ours}%, claims ${shown.score}%, ${stageOf(stages, shown.score)}`}
                   className={cn(
                     "group -mx-1 h-full items-center rounded px-1 text-xs hover:bg-foreground/5 focus-visible:outline-2 focus-visible:outline-ring sm:text-sm",
                     COLUMNS
@@ -338,7 +338,7 @@ export function Race({
       <div className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-[0.6875rem] text-muted-foreground">
         <span className="flex items-center gap-1">
           <span aria-hidden="true" className="h-2 w-4 rounded-full bg-primary" />
-          Ours: claims count half until others confirm them
+          Score: the Lab's where testers reported, else ours (claims at half)
         </span>
         <span className="flex items-center gap-1">
           <span aria-hidden="true" className="h-2 w-4 rounded-full bg-foreground/18" />

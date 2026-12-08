@@ -381,7 +381,7 @@ export async function GET() {
               <span style={{ color: ORANGE, fontFamily: "Anton", fontSize: 26 }}>
                 #{leader.rank}
               </span>
-              <span>{leader.rating}% our score</span>
+              <span>{leader.rating}% score</span>
             </div>
           </div>
         )}
@@ -412,7 +412,7 @@ export async function GET() {
             THE TOP {field.length}
           </div>
           <div style={{ display: "flex", fontSize: 15, color: DIM }}>
-            our score, out of 100% · finish = the whole game at 30 fps
+            score, out of 100% · finish = the whole game at 30 fps
           </div>
         </div>
         <div style={{ display: "flex", flexDirection: "column", position: "relative" }}>
@@ -422,7 +422,7 @@ export async function GET() {
           ))}
         </div>
         <div style={{ display: "flex", fontSize: 16, color: DIM, marginTop: 14 }}>
-          Our score counts a claim half until people outside the project confirm it.
+          PortWatch Lab's score where testers reported; else ours, with claims at half.
         </div>
       </div>
 

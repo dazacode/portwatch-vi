@@ -9,6 +9,7 @@ import {
   TableRow,
 } from "@/components/ui/table"
 import { compact } from "@/lib/format"
+import { scoreBasis } from "@/lib/lab"
 import type { Standing } from "@/lib/tracker"
 import { cn } from "@/lib/utils"
 
@@ -69,7 +70,12 @@ export function StandingsTable({
               {s.stars === null ? "–" : compact(s.stars)}
             </TableCell>
             <TableCell className="text-right text-muted-foreground">{s.score}%</TableCell>
-            <TableCell className="pr-0 text-right font-semibold">{s.rating}%</TableCell>
+            <TableCell className="pr-0 text-right font-semibold">
+              {s.rating}%
+              <span className="block text-xs font-normal whitespace-nowrap text-muted-foreground">
+                {scoreBasis(s, true)}
+              </span>
+            </TableCell>
           </TableRow>
         ))}
       </TableBody>

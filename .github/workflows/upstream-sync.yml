@@ -1,8 +1,9 @@
 name: Upstream sync
 
-# Keeps a copy of upstream's tracker, byte for byte. The site reads upstream itself, so this copy is the
-# fallback, and what the scripts and milestones work from. Only that one file is taken: their code and
-# the rest of the repo have gone another way. What we found ourselves is in data/overrides.json.
+# Keeps a copy of upstream's tracker, byte for byte, and of PortWatch Lab's results (community.json) and
+# mod catalogue (mods.json). The site reads upstream itself, so these copies are the fallback, and what the
+# scripts and milestones work from. Only those files are taken: their code and the rest of the repo have
+# gone another way. What we found ourselves is in data/overrides.json.
 on:
   schedule:
     # Off the quarter hours, when GitHub is busiest and drops scheduled runs.
@@ -39,6 +40,15 @@ jobs:
           git show FETCH_HEAD:data/tracker.json > "$RUNNER_TEMP/tracker.json"
           git show FETCH_HEAD:assets/js/scoring.js > "$RUNNER_TEMP/scoring.js"
           node scripts/upstream.mjs "$RUNNER_TEMP/tracker.json" "$RUNNER_TEMP/scoring.js"
+          # The Lab's files, only when they still parse and have what the pages read.
+          for f in community mods; do
+            if git show "FETCH_HEAD:data/$f.json" > "$RUNNER_TEMP/$f.json" &&
+              node -e 'const j=JSON.parse(require("fs").readFileSync(process.argv[1]));if(typeof j.updated!=="string")process.exit(1)' "$RUNNER_TEMP/$f.json"; then
+              cp "$RUNNER_TEMP/$f.json" "data/$f.json"
+            else
+              echo "::warning::upstream's data/$f.json is missing or unreadable; keeping ours."
+            fi
+          done
 
       - name: Record milestones
         run: node scripts/milestones.mjs
@@ -47,7 +57,7 @@ jobs:
         run: |
           git config user.name "viportlive-sync[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/tracker.json data/milestones.json data/scores.json
+          git add data/tracker.json data/milestones.json data/scores.json data/community.json data/mods.json
           if git diff --cached --quiet; then echo "Already up to date."; exit 0; fi
           git commit -m "sync: $(date -u '+%F %H:%M') UTC"
           git pull --rebase origin main

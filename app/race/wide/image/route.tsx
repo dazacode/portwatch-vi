@@ -363,7 +363,7 @@ export async function GET() {
           <div style={{ display: "flex", gap: 10, marginTop: 34 }}>
             <Stat label="STAGE" value={leader.stage} color={playable(leader) ? TEAL : INK} />
             <Stat label="SPEED" value={leader.fps > 0 ? `${leader.fps} fps` : "Unmeasured"} />
-            <Stat label="OUR SCORE" value={`${leader.rating}%`} color={ORANGE} />
+            <Stat label="SCORE" value={`${leader.rating}%`} color={ORANGE} />
             <Stat label="CLAIMED" value={`${leader.score}%`} />
             <Stat label="CODE" value={code} color={leader.isPrivate ? DIM : TEAL} />
           </div>
@@ -418,7 +418,9 @@ export async function GET() {
             <span style={{ fontFamily: "Anton", fontSize: 32, letterSpacing: 1 }}>
               THE CHASING PACK
             </span>
-            <span style={{ fontSize: 15, color: DIM }}>our score, out of 100%</span>
+            <span style={{ fontSize: 15, color: DIM }}>
+              Lab score where tested, else ours, out of 100%
+            </span>
           </div>
           {pack.map((p) => (
             <Chaser key={p.id} p={p} lead={leader} />

@@ -110,8 +110,20 @@ export const PAGES = {
   top20: {
     title: "GTA VI on PC: the top 20 builds",
     description:
-      "How far GTA VI runs on PC, all fan builds combined, and the top 20 by our score. Updated with the board.",
+      "How far GTA VI runs on PC, all fan builds combined, and the top 20 by score. Updated with the board.",
     path: "/top-20",
+  },
+  mods: {
+    title: "GTA VI PC mods: launchers, menus and fixes",
+    description:
+      "Open-source mods for the GTA VI PC builds: what each does, its licence and latest release, and which builds testers say it works on.",
+    path: "/mods",
+  },
+  fps: {
+    title: "GTA VI PC builds: an fps estimate for your graphics card",
+    description:
+      "Pick your graphics card and ray tracing on or off to see roughly how each fan build of GTA VI would run on it, worked out from testers' averages. An estimate, not a measurement.",
+    path: "/fps",
   },
 }
 

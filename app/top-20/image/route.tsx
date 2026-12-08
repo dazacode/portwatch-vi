@@ -373,7 +373,7 @@ export async function GET() {
           <div style={{ display: "flex", fontFamily: "Anton", fontSize: 30, letterSpacing: 1 }}>
             THE TOP 20 BUILDS
           </div>
-          <div style={{ display: "flex", fontSize: 14, color: DIM }}>our score · claimed</div>
+          <div style={{ display: "flex", fontSize: 14, color: DIM }}>score · claimed</div>
         </div>
         <div style={{ display: "flex", gap: 40, marginTop: 6 }}>
           <div style={{ display: "flex", flexDirection: "column", flex: 1 }}>
@@ -403,7 +403,7 @@ export async function GET() {
         }}
       >
         <span>Fan projects running the console game. No official PC version exists.</span>
-        <span>Our score: claims count half until others confirm them</span>
+        <span>Score: PortWatch Lab's where testers reported; else ours, claims at half</span>
       </div>
     </div>,
     { width: W, height: H, fonts: fonts.length ? fonts : undefined }

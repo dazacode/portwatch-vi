@@ -3,6 +3,7 @@ import { GpuTags } from "@/components/gpu-tags"
 import { Ladder } from "@/components/ladder"
 import { ProjectDates } from "@/components/standings/project-dates"
 import { compact } from "@/lib/format"
+import { scoreBasis } from "@/lib/lab"
 import { reportsText } from "@/lib/reports"
 import { type Project, reporters } from "@/lib/standings"
 import { cn } from "@/lib/utils"
@@ -48,12 +49,15 @@ export function ProjectCard({
         <Ladder steps={p.steps} />
         <span className="font-semibold">{p.rating}%</span>
         <span className="text-muted-foreground">
-          {p.score}% claimed.{" "}
-          {p.isPrivate
-            ? "Private build"
-            : p.verified > 0
-              ? `${p.verified}% verified`
-              : reportsText(reporters(p.checks))}
+          {p.tested
+            ? `${scoreBasis(p)}.${p.labOnly ? "" : ` Our review: ${p.ours}%.`}`
+            : `${p.score}% claimed. ${
+                p.isPrivate
+                  ? "Private build"
+                  : p.verified > 0
+                    ? `${p.verified}% verified`
+                    : reportsText(reporters(p.checks))
+              }. Not tested in the Lab yet.`}
         </span>
       </div>
       {p.pick && <p className="mt-2 text-sm">{p.pick}</p>}

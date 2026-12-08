@@ -1,5 +1,6 @@
 import { Container } from "@/components/container"
 import { BUILDWATCH } from "@/lib/buildwatch"
+import { LAB_URL, MIN_REPORTS } from "@/lib/lab"
 import { SIZES } from "@/lib/milestones"
 import { CLAIM_SHARE } from "@/lib/rating.mjs"
 import { TRACKS } from "@/lib/scoring.mjs"
@@ -197,11 +198,20 @@ export default async function Page() {
         <section>
           <h2 className="text-lg font-semibold">How the standings are ordered</h2>
           <p className="mt-2 text-muted-foreground">
-            By score, so a lower claim that others have tested can rank above a higher one that
-            nobody has. Equal scores go by evidence, then the claim, then stars. The official
-            ranking has public code only. “With private” ranks everyone by the same rules, except
-            that we may place one project first ourselves. It is marked, with the reason, and its
-            score doesn’t change. The replay at the top of the standings shows claims over time.
+            By score. Once a build has {MIN_REPORTS} or more reports in{" "}
+            <a href={LAB_URL} rel="noreferrer" className="underline underline-offset-4">
+              PortWatch Lab
+            </a>
+            , its score is the Lab’s: thousands of testers run the builds on their own PCs at one
+            standard (1440p upscaled to 4K, no frame generation) and report how far they got, the
+            frame rate, what is drawn right and how often it crashed. Until then it is our own
+            review below, which counts a claim half until people outside the project confirm it. A
+            build the Lab tests that we don’t list yet joins the standings from the Lab’s results,
+            marked as not reviewed here. Equal scores go to the Lab-tested build, then by testers,
+            evidence, the claim and stars. The official ranking has public code only. “With private”
+            ranks everyone by the same rules, except that we may place one project first ourselves.
+            It is marked, with the reason, and its score doesn’t change. The replay at the top of
+            the standings shows claims over time.
           </p>
           <p className="mt-2 text-muted-foreground">
             “On GitHub since” is the day the repo was created. Without one on record, “First

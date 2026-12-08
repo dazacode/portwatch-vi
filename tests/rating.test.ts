@@ -60,8 +60,10 @@ describe("our score", () => {
     for (const s of getStandings(await getTracker(), await getEvidence())) {
       const claimed = s.parts.reduce((sum, p) => sum + p.claimed, 0)
       expect(claimed).toBeCloseTo(s.score, 0)
-      expect(s.rating).toBeLessThanOrEqual(s.score)
-      expect(s.rating).toBeGreaterThanOrEqual(Math.floor(s.score * 5) / 10 - 0.1)
+      // Our own score. The ranking's `rating` is the Lab's where testers reported, and can pass a claim.
+      expect(s.ours).toBeLessThanOrEqual(s.score)
+      expect(s.ours).toBeGreaterThanOrEqual(Math.floor(s.score * 5) / 10 - 0.1)
+      if (!s.tested) expect(s.rating).toBe(s.ours)
       for (const p of s.parts) {
         expect(p.counted).toBeLessThanOrEqual(p.claimed)
         expect(p.claimed).toBeLessThanOrEqual(p.max)

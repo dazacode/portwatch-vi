@@ -176,6 +176,25 @@ The score and the ranking are ours. Three pieces keep the two apart:
   holds projects upstream doesn't list, and gives way when it does; `scripts/added.mjs` refreshes their stars and notices a takedown every 3 h. `pick` places one project first under
   "With private", marked with its reason and without touching its score. Delete it to go by score again.
 
+### PortWatch Lab and mods
+
+Upstream's Lab is where testers run the builds on their own PCs and report what they got. Upstream
+publishes the totals in `data/community.json` (rewritten about every 15 minutes) and its mod catalogue in
+`data/mods.json`. `lib/lab.ts` reads both live, as with the tracker, and falls back to the copies
+`upstream-sync.yml` keeps. Reports, likes and "did it work?" answers are sent on upstream's own site; we
+only show them.
+
+- **Ranking.** `withLab` in `lib/tracker.ts` gives each project its Lab build (`matchLab`: upstream's
+  `effortId`, then the repo or mirror, then `LAB_ALIASES`, then the same id). With `MIN_REPORTS` or more
+  reports the Lab's score is the project's `rating`, which the standings go by; until then it is ours
+  (`ours` keeps ours either way). Every score says which it is.
+- **Builds we don't list.** A Lab build with enough reports that testers got into the game world, and that
+  no project matches, joins the standings as a project marked `labOnly`, with the Lab's numbers and no review. Repos we ignored by hand or flagged stay
+  out; the scout's automatic ignores don't count against hundreds of testers. To review one, add it with
+  `./pw added new` on the same repo: ours then takes the Lab's results.
+- **Pages.** `/mods` lists the catalogue, `/fps` estimates each build's frame rate on the visitor's card
+  from the Lab's averages, and each project page shows its Lab results.
+
 Milestones compare with `data/scores.json`, the scores of the last run. Comparing with the last commit
 missed every change that a sync had already committed.
 

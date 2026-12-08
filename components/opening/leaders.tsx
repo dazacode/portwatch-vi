@@ -7,7 +7,7 @@ import type { Leader } from "@/lib/broadcast"
 import { reportsText } from "@/lib/reports"
 import { cn } from "@/lib/utils"
 
-/** The top of the race, by our score. */
+/** The top of the race: by the Lab's score where testers have reported, else by ours. */
 export function Leaders({ ranked, everyone }: { ranked: Leader[]; everyone: Leader[] }) {
   const ranks = useRanks()
   const withPrivate = ranks === "everyone"
@@ -32,7 +32,9 @@ export function Leaders({ ranked, everyone }: { ranked: Leader[]; everyone: Lead
                 </span>
                 <span className="block truncate text-xs text-white/75">
                   {l.picked && "Placed by us. "}
-                  {l.isPrivate ? "Private build" : reportsText(l.reporters)}, {l.score}% claimed
+                  {l.testers !== null
+                    ? `Lab, ${l.testers.toLocaleString("en")} testers`
+                    : `${l.isPrivate ? "Private build" : reportsText(l.reporters)}, ${l.score}% claimed`}
                 </span>
               </span>
               <span className="shrink-0 text-lg font-bold">{l.rating}%</span>

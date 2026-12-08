@@ -81,6 +81,8 @@ export type Leader = {
   picked: boolean
   /** People outside the project who have reported on it. */
   reporters: number
+  /** Lab testers, when the rating is the Lab's. */
+  testers: number | null
 }
 
 const toLeader = ({
@@ -93,6 +95,8 @@ const toLeader = ({
   isPrivate,
   pick,
   checks,
+  tested,
+  lab,
 }: Project): Leader => ({
   id,
   name,
@@ -103,6 +107,7 @@ const toLeader = ({
   isPrivate,
   picked: pick !== null,
   reporters: reporters(checks),
+  testers: tested && lab ? lab.testers : null,
 })
 
 export type Broadcast = {

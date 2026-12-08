@@ -4,6 +4,7 @@ import { Ladder } from "@/components/ladder"
 import { ProjectDates } from "@/components/standings/project-dates"
 import { TableCell, TableRow } from "@/components/ui/table"
 import { compact } from "@/lib/format"
+import { scoreBasis } from "@/lib/lab"
 import { isGone, type Project } from "@/lib/standings"
 import { cn } from "@/lib/utils"
 
@@ -61,7 +62,12 @@ export function ProjectRow({ project: p, strong = false }: { project: Project; s
       </TableCell>
       <TableCell className="hidden text-right lg:table-cell">{number(p.stars)}</TableCell>
       <TableCell className="text-right text-muted-foreground">{p.score}%</TableCell>
-      <TableCell className="pr-0 text-right font-semibold">{p.rating}%</TableCell>
+      <TableCell className="pr-0 text-right font-semibold">
+        {p.rating}%
+        <span className="block text-xs font-normal whitespace-nowrap text-muted-foreground">
+          {scoreBasis(p, true)}
+        </span>
+      </TableCell>
     </TableRow>
   )
 }

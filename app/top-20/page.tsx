@@ -6,7 +6,7 @@ export const revalidate = 300
 export const metadata: Metadata = {
   title: "GTA VI on PC: the top 20 builds",
   description:
-    "How far GTA VI runs on PC, all fan builds combined, and the top 20 by our score. Updated with the board.",
+    "How far GTA VI runs on PC, all fan builds combined, and the top 20 by score. Updated with the board.",
   openGraph: { images: [{ url: "/top-20/image", width: 1080, height: 1350 }] },
   twitter: { card: "summary_large_image", images: ["/top-20/image"] },
 }
@@ -30,7 +30,7 @@ export default function Page() {
       {/* biome-ignore lint/performance/noImgElement: a generated PNG, shown at its own size */}
       <img
         src="/top-20/image"
-        alt="GTA VI on PC: how far it runs, all builds combined, and the top 20 builds by our score"
+        alt="GTA VI on PC: how far it runs, all builds combined, and the top 20 builds by score"
         width={1080}
         height={1350}
         className="mt-6 h-auto w-full max-w-[540px] rounded-2xl shadow-xl"
