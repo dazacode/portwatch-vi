@@ -1,39 +1,39 @@
 {
-  "updated": "2026-12-08T23:06:07.627Z",
+  "updated": "2026-12-08T23:20:37.976Z",
   "baselineAt": "2026-11-26T04:38:24.588Z",
   "coverage": {
     "activity": {
       "lastCursor": "2026-12-08T23:01:54.000Z",
-      "lastOkAt": "2026-12-08T23:06:07.627Z",
-      "seen": 304500,
+      "lastOkAt": "2026-12-08T23:20:37.976Z",
+      "seen": 304750,
       "events": 5934,
       "errors": 0
     },
     "evidence": {
-      "lastCursor": "2026-12-08T11:06:07.627Z",
-      "lastOkAt": "2026-12-08T23:06:07.627Z",
+      "lastCursor": "2026-12-08T11:20:37.976Z",
+      "lastOkAt": "2026-12-08T23:20:37.976Z",
       "seen": 113,
       "events": 102,
       "errors": 0
     },
     "milestones": {
-      "lastCursor": "2026-12-08T11:06:07.627Z",
-      "lastOkAt": "2026-12-08T23:06:07.627Z",
-      "seen": 115478,
-      "events": 71,
+      "lastCursor": "2026-12-08T23:10:23.436Z",
+      "lastOkAt": "2026-12-08T23:20:37.976Z",
+      "seen": 115587,
+      "events": 72,
       "errors": 0
     },
     "news": {
       "lastCursor": "2026-12-08T22:54:30.000Z",
-      "lastOkAt": "2026-12-08T23:06:07.627Z",
-      "seen": 487200,
+      "lastOkAt": "2026-12-08T23:20:37.976Z",
+      "seen": 487600,
       "events": 172,
       "errors": 0
     },
     "tracker": {
-      "lastCursor": "2026-12-08T11:06:07.627Z",
-      "lastOkAt": "2026-12-08T23:06:07.627Z",
-      "seen": 198152,
+      "lastCursor": "2026-12-08T11:20:37.976Z",
+      "lastOkAt": "2026-12-08T23:20:37.976Z",
+      "seen": 198333,
       "events": 45,
       "errors": 0
     }
@@ -60480,12 +60480,17 @@
           "at": "2026-12-08T14:50:52.272Z",
           "by": "desk",
           "note": "The only stored source is the project’s own GitHub entry with no excerpt, so it is primary but not independent and too thin to plainly support the one-line update."
+        },
+        {
+          "at": "2026-12-08T23:20:37.976Z",
+          "by": "desk",
+          "note": "The only stored source is the project’s own repository with an empty excerpt, so the PR title alone is too thin to verify the one-line claim."
         }
       ],
       "heldReasons": [
         "a rate cap"
       ],
-      "deskAt": "2026-12-08T14:50:52.272Z"
+      "deskAt": "2026-12-08T23:20:37.976Z"
     },
     {
       "id": "20261208t000148z-cnf-0cdfaea4",
@@ -62243,6 +62248,63 @@
         "a rate cap"
       ],
       "deskAt": "2026-12-08T23:06:07.627Z"
+    },
+    {
+      "id": "20261208t231023z-larpcity-79821a24",
+      "key": "update|larpcity|playable|41591",
+      "kind": "update",
+      "projectId": "larpcity",
+      "projectName": "LarpCity",
+      "at": "2026-12-08T23:10:23.436Z",
+      "detectedAt": "2026-12-08T23:20:37.976Z",
+      "title": "LarpCity moved to playable",
+      "oneLine": "The project’s record moved from 0% to 73.9%.",
+      "sources": [
+        {
+          "url": "https://github.com/larpcity/larp",
+          "host": "github.com",
+          "outlet": "Project repository",
+          "title": "LarpCity record",
+          "at": "2026-12-08T23:10:23.436Z",
+          "kind": "primary"
+        }
+      ],
+      "fingerprint": {
+        "repo": "larpcity/larp",
+        "name": "larpcity",
+        "words": [
+          "larpcity"
+        ],
+        "hash": "fd08ad2185881054",
+        "projectId": "larpcity"
+      },
+      "similar": [],
+      "confidence": {
+        "bucket": "moderate",
+        "score": 1,
+        "reasons": [
+          "the project’s own repository",
+          "a record the pipeline already read"
+        ],
+        "conflict": false
+      },
+      "status": "held",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:a73ab708f4fd9a0658f835c29936d3b35de4d52ec51ed6c3bf53a19fc04c3f8f",
+      "reportId": null,
+      "discordAt": null,
+      "revisions": [
+        {
+          "at": "2026-12-08T23:20:37.976Z",
+          "by": "desk",
+          "note": "The only stored source is the project’s own repository with an empty excerpt, so it does not plainly support the specific 0% to 73.9% move."
+        }
+      ],
+      "heldReasons": [
+        "a rate cap"
+      ],
+      "deskAt": "2026-12-08T23:20:37.976Z"
     }
   ],
   "reports": [
