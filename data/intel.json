@@ -1,39 +1,39 @@
 {
-  "updated": "2026-12-07T23:50:40.787Z",
+  "updated": "2026-12-08T00:06:57.139Z",
   "baselineAt": "2026-11-26T04:38:24.588Z",
   "coverage": {
     "activity": {
-      "lastCursor": "2026-12-07T23:31:05.000Z",
-      "lastOkAt": "2026-12-07T23:50:40.787Z",
-      "seen": 281000,
-      "events": 5685,
+      "lastCursor": "2026-12-08T00:01:48.000Z",
+      "lastOkAt": "2026-12-08T00:06:57.139Z",
+      "seen": 281250,
+      "events": 5692,
       "errors": 0
     },
     "evidence": {
       "lastCursor": "2026-12-07T18:08:42.000Z",
-      "lastOkAt": "2026-12-07T23:50:40.787Z",
+      "lastOkAt": "2026-12-08T00:06:57.139Z",
       "seen": 104,
       "events": 94,
       "errors": 0
     },
     "milestones": {
-      "lastCursor": "2026-12-07T11:50:40.787Z",
-      "lastOkAt": "2026-12-07T23:50:40.787Z",
-      "seen": 105326,
+      "lastCursor": "2026-12-07T12:06:57.139Z",
+      "lastOkAt": "2026-12-08T00:06:57.139Z",
+      "seen": 105434,
       "events": 71,
       "errors": 0
     },
     "news": {
       "lastCursor": "2026-12-07T23:10:46.450Z",
-      "lastOkAt": "2026-12-07T23:50:40.787Z",
-      "seen": 449600,
+      "lastOkAt": "2026-12-08T00:06:57.139Z",
+      "seen": 450000,
       "events": 170,
       "errors": 0
     },
     "tracker": {
-      "lastCursor": "2026-12-07T11:50:40.787Z",
-      "lastOkAt": "2026-12-07T23:50:40.787Z",
-      "seen": 181138,
+      "lastCursor": "2026-12-07T12:06:57.139Z",
+      "lastOkAt": "2026-12-08T00:06:57.139Z",
+      "seen": 181319,
       "events": 42,
       "errors": 0
     }
@@ -60401,6 +60401,56 @@
         "a rate cap"
       ],
       "deskAt": "2026-12-07T21:37:25.052Z"
+    },
+    {
+      "id": "20261208t000148z-cnf-0cdfaea4",
+      "key": "update|cnf|activity|41590",
+      "kind": "update",
+      "projectId": "cnf",
+      "projectName": "CNF",
+      "at": "2026-12-08T00:01:48Z",
+      "detectedAt": "2026-12-08T00:06:57.139Z",
+      "title": "CNF opened pull request #3236",
+      "oneLine": "perf(gpu): reuse waiting queue snapshots",
+      "sources": [
+        {
+          "url": "https://github.com/larpcity/larp/pull/3236",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "perf(gpu): reuse waiting queue snapshots",
+          "at": "2026-12-08T00:01:48Z",
+          "kind": "primary"
+        }
+      ],
+      "fingerprint": {
+        "repo": "larpcity/larp",
+        "name": "cnf",
+        "words": [
+          "cnf"
+        ],
+        "hash": "9319f7c0214a0cd4",
+        "projectId": "cnf"
+      },
+      "similar": [],
+      "confidence": {
+        "bucket": "moderate",
+        "score": 1,
+        "reasons": [
+          "the project’s own repository",
+          "a record the pipeline already read"
+        ],
+        "conflict": false
+      },
+      "status": "published",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:dcb6c9c1851e96e143bd30ca6b36f0af17dabdfbd88d94b1f95468cf4474a32b",
+      "reportId": "20261208t000148z-cnf-0cdfaea4-report",
+      "discordAt": "2026-12-08T00:09:08.389Z",
+      "revisions": [],
+      "note": "model: no provider answered",
+      "publishedAt": "2026-12-08T00:06:57.139Z",
+      "heldReasons": []
     }
   ],
   "reports": [
@@ -62431,6 +62481,27 @@
           "outlet": "GitHub",
           "title": "feat(dlss): add DLSS Ray Reconstruction (NGX Preset F, G-buffer guide pass, denoiser patches)",
           "at": "2026-12-07T04:31:36Z",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "20261208t000148z-cnf-0cdfaea4-report",
+      "itemId": "20261208t000148z-cnf-0cdfaea4",
+      "publishedAt": "2026-12-08T00:06:57.139Z",
+      "by": "rules",
+      "confidence": "moderate",
+      "overview": "CNF has a change to its build record on VIPortLive. The entry is logged from public material and carries its confidence and sources below.",
+      "changed": "The project’s record moved. perf(gpu): reuse waiting queue snapshots.",
+      "evidence": "The entry rests on one stored source, GitHub. perf(gpu): reuse waiting queue snapshots.",
+      "unknown": "The build’s authenticity is not established by this entry, and neither is what it means for a release. Any figure above is what a source said, not a measurement we took.",
+      "sources": [
+        {
+          "url": "https://github.com/larpcity/larp/pull/3236",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "perf(gpu): reuse waiting queue snapshots",
+          "at": "2026-12-08T00:01:48Z",
           "kind": "primary"
         }
       ]
