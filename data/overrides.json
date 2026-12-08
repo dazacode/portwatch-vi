@@ -7140,7 +7140,7 @@
       "effort": {
         "tier": "tracked",
         "verification": "self-reported",
-        "repo": "larpcity/larp",
+        "repo": "git.gtahub.st/recklessfish/CNF-Larp",
         "related": [],
         "basedOn": [
           "marvis"
@@ -7167,23 +7167,23 @@
           "stability": "unknown"
         },
         "stats": {
-          "stars": 11767,
-          "forks": 1972,
-          "openIssues": 1101,
-          "createdAt": "2026-12-05T11:09:19Z",
-          "pushedAt": "2026-12-08T21:23:58Z",
+          "stars": 49,
+          "forks": 14,
+          "openIssues": 4,
+          "createdAt": "2026-12-05T11:08:29Z",
+          "pushedAt": "2026-12-07T05:02:31Z",
           "archived": false,
           "missing": false,
-          "commits7d": 100
+          "commits7d": null
         },
         "assessedAt": "2026-12-07",
         "assessedBy": "claude",
         "claims": [],
         "name": "CNF",
         "evidence": "Benchmark log published by BuildWatch",
-        "byline": "CNF · code on GitHub (larpcity/larp), copy on GTA HUB",
+        "byline": "CNF · original source on GTA HUB; continued as LarpCity",
         "target": "GTA VI only",
-        "summary": "CNF is the build BuildWatch ranks first on its own board. Its code, larp, is public on GitHub as larpcity/larp, a community fork that keeps the original source and names Marvisak's VIctory as its base, with a copy on GTA HUB. BuildWatch's benchmark log has it holding about 16 fps for nine minutes in the world with ray tracing on and DLSS Quality, frame generation off, on an RTX 5060 Ti. No mission has been shown.",
+        "summary": "CNF is the build BuildWatch ranks first on its own board. Its original source, larp (commit 1c2a608), was uploaded to GTA HUB by that site's admin and is also kept on larpcity/larp's stock-original branch; that repo's main branch goes on as LarpCity. BuildWatch's benchmark log has CNF holding about 16 fps for nine minutes in the world with ray tracing on and DLSS Quality, frame generation off, on an RTX 5060 Ti. No mission has been shown.",
         "id": "cnf",
         "findings": [
           {
@@ -7208,7 +7208,7 @@
           }
         ],
         "findingsSource": "From BuildWatch's data for CNF (5 Dec) and the larpcity/larp repo on GitHub (7 Dec).",
-        "mirror": "git.gtahub.st/recklessfish/CNF-Larp"
+        "mirror": null
       },
       "changes": [
         {
@@ -7222,6 +7222,73 @@
           "text": "CNF's code (larp) is on GitHub as larpcity/larp; GTA HUB's copy stays as its mirror."
         }
       ]
+    },
+    {
+      "effort": {
+        "tier": "tracked",
+        "verification": "self-reported",
+        "repo": "larpcity/larp",
+        "related": [],
+        "basedOn": [
+          "cnf"
+        ],
+        "highlights": [
+          "README's own A/B test on an RTX 3070 Ti: 23.4 fps median, up 12% in v1.1.9",
+          "Testers file bugs from missions past the prologue: Feng Shui, Discharge Time, pool with Mattia",
+          "Ray tracing on by default; DLSS, FSR, frame generation, mouse and keyboard, native DualSense"
+        ],
+        "blockers": [
+          "A tester on an RTX 5080 reports device-removed crashes 20 to 35 minutes in",
+          "8 GB cards need shader-heap and stream-budget tuning to avoid crashes",
+          "No outside test of LarpCity yet; BuildWatch has rated CNF's base build, not this fork"
+        ],
+        "gta": {
+          "loads": 1,
+          "boots": 1,
+          "menu": 1,
+          "world": 1,
+          "playable": 1,
+          "story": 0.25,
+          "render": 0.5,
+          "fps": 23.4,
+          "stability": "sometimes"
+        },
+        "stats": {
+          "archived": false,
+          "createdAt": "2026-12-05T11:09:19Z",
+          "forks": 1991,
+          "openIssues": 1125,
+          "pushedAt": "2026-12-08T22:42:39Z",
+          "stars": 11872,
+          "missing": false,
+          "commits7d": 100
+        },
+        "assessedAt": "2026-12-08",
+        "assessedBy": "claude",
+        "claims": [],
+        "name": "LarpCity",
+        "branch": "main",
+        "approach": "Compatibility layer",
+        "target": "GTA VI only",
+        "summary": "The community fork of CNF's larp build, at larpcity/larp: a Rust Direct3D 12 layer from the VIctory line that adds Darner's DualSense and HDR work, DLSS and FSR frame generation, and a fast fix stream. Self-reported; no outside test yet.",
+        "findings": [
+          {
+            "text": "The README reports its own A/B measurement for v1.1.9 on an RTX 3070 Ti: median frame rate up from 20.9 to 23.4 fps, with the longest spike cut by about 41%. Not checked by anyone outside the project.",
+            "url": "https://github.com/larpcity/larp#whats-added-in-larpcity-up-to-v1111--v1111-amd"
+          },
+          {
+            "text": "A tester on an RTX 5080 (v1.1.8, Series X profile) reports a locked 30 fps with flat memory, then a device-removed crash 20 to 35 minutes in, near the end of a main-story mission.",
+            "url": "https://github.com/larpcity/larp/issues/1020"
+          },
+          {
+            "text": "Bug reports name missions past the opening prison segment: a crash at the Feng Shui mission's first minigame, a mission fail in Discharge Time, and a freeze playing pool with Mattia.",
+            "url": "https://github.com/larpcity/larp/issues/2898"
+          }
+        ],
+        "findingsSource": "LarpCity's README and GitHub issues, read 8 Dec 2026",
+        "id": "larpcity"
+      },
+      "changes": []
     }
   ],
   "pick": null,
