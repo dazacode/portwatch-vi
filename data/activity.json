@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T09:00:22.554Z",
+  "updated": "2026-12-09T10:00:27.981Z",
   "projects": {
     "victory-gta6": {
       "openPrs": 20,
@@ -27156,6 +27156,17 @@
         {
           "projectId": "revictory",
           "repo": "ReTerryDavis/ReVIctory",
+          "number": 385,
+          "title": "launcher: clear the standard handles before FreeConsole (ConPTY hang)",
+          "state": "open",
+          "draft": false,
+          "author": "SovietBearz0r",
+          "at": "2026-12-09T09:35:27Z",
+          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/385"
+        },
+        {
+          "projectId": "revictory",
+          "repo": "ReTerryDavis/ReVIctory",
           "number": 384,
           "title": "bench: add the bookmarked heavy street route as opt-in -Street",
           "state": "open",
@@ -27361,17 +27372,6 @@
           "author": "Zalthor",
           "at": "2026-12-09T01:39:06Z",
           "url": "https://github.com/ReTerryDavis/ReVIctory/pull/302"
-        },
-        {
-          "projectId": "revictory",
-          "repo": "ReTerryDavis/ReVIctory",
-          "number": 282,
-          "title": "resolution: keep the 4K interface on a split plane at 1080p/720p (reopens #256, map fixed and verified at 1080p)",
-          "state": "merged",
-          "draft": false,
-          "author": "SovietBearz0r",
-          "at": "2026-12-09T01:39:06Z",
-          "url": "https://github.com/ReTerryDavis/ReVIctory/pull/282"
         }
       ]
     },
@@ -28556,6 +28556,15 @@
         {
           "projectId": "vividia",
           "repo": "RedLightDOWN/VIvidia",
+          "sha": "7d448fb",
+          "message": "perf(gpu): eliminate CPU preparing spikes and restore non-RT ambient LightMixer",
+          "author": "RedLightDOWN",
+          "at": "2026-12-09T09:29:57Z",
+          "url": "https://github.com/RedLightDOWN/VIvidia/commit/7d448fbe2815eaf5ff249b6127ce4d505f7daebe"
+        },
+        {
+          "projectId": "vividia",
+          "repo": "RedLightDOWN/VIvidia",
           "sha": "480d8b5",
           "message": "feat: sync upstream larp-main and add bilingual PCL2-style VIvidia launcher",
           "author": "RedLightDOWN",
@@ -28678,15 +28687,6 @@
           "author": "RedLightDOWN",
           "at": "2026-12-06T05:59:21Z",
           "url": "https://github.com/RedLightDOWN/VIvidia/commit/84176821d3ceae0b0aad366cc3c20b76a3bff4c9"
-        },
-        {
-          "projectId": "vividia",
-          "repo": "RedLightDOWN/VIvidia",
-          "sha": "ccc43e6",
-          "message": "play,hle: enable GPU_RESIDENT/FRONT_FAST/ASK_SPREAD and default DSP gain 1.0",
-          "author": "RedLightDOWN",
-          "at": "2026-12-06T05:57:38Z",
-          "url": "https://github.com/RedLightDOWN/VIvidia/commit/ccc43e6eefa37a87a3eb4e01706669bff1f9570d"
         }
       ],
       "pulls": [
@@ -29241,101 +29241,90 @@
         {
           "projectId": "larpcity",
           "repo": "larpcity/larp",
-          "number": 4185,
-          "title": "docs(troubleshooting): add Intel Arc B580 DRED guidance",
+          "number": 4550,
+          "title": "fix(shader): keep inline ray extents ordered at subnormal endpoints",
+          "state": "open",
+          "draft": false,
+          "author": "cjt42554-crypto",
+          "at": "2026-12-09T09:59:25Z",
+          "url": "https://github.com/larpcity/larp/pull/4550"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 3274,
+          "title": "Add Arabic UI translation with classic-menu shaping support",
+          "state": "open",
+          "draft": false,
+          "author": "Raesdf",
+          "at": "2026-12-09T09:58:19Z",
+          "url": "https://github.com/larpcity/larp/pull/3274"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 3497,
+          "title": "perf(gpu/rt): zero-copy CoW BLAS position sharing with OwnedRange exclusivity guard",
+          "state": "open",
+          "draft": false,
+          "author": "Chummy26",
+          "at": "2026-12-09T09:57:09Z",
+          "url": "https://github.com/larpcity/larp/pull/3497"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 4539,
+          "title": "fix(shader/lower): resolve SLOT_STRIDES slot_word through composite descriptors",
+          "state": "open",
+          "draft": false,
+          "author": "ExzoTikStyle",
+          "at": "2026-12-09T09:56:51Z",
+          "url": "https://github.com/larpcity/larp/pull/4539"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 4501,
+          "title": "Fold constant bounds and extrema in integer median shaders",
+          "state": "open",
+          "draft": false,
+          "author": "hol0slic3r",
+          "at": "2026-12-09T09:56:36Z",
+          "url": "https://github.com/larpcity/larp/pull/4501"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 3827,
+          "title": "fix(audio): log successful spatial endpoint initialization",
           "state": "open",
           "draft": false,
           "author": "vanya890",
-          "at": "2026-12-09T09:02:16Z",
-          "url": "https://github.com/larpcity/larp/pull/4185"
+          "at": "2026-12-09T09:54:28Z",
+          "url": "https://github.com/larpcity/larp/pull/3827"
         },
         {
           "projectId": "larpcity",
           "repo": "larpcity/larp",
-          "number": 4095,
-          "title": "Feat/windowless exe launcher",
+          "number": 3146,
+          "title": "i18n(settings): localize F10 Storage tab across all 11 locale catalogs",
+          "state": "merged",
+          "draft": false,
+          "author": "ZerefDragnee1l",
+          "at": "2026-12-09T09:52:14Z",
+          "url": "https://github.com/larpcity/larp/pull/3146"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 3139,
+          "title": "feat(saves): configurable saves_dir in settings.ini with overlap and encoding guards",
           "state": "open",
           "draft": false,
-          "author": "marmar12244",
-          "at": "2026-12-09T09:02:16Z",
-          "url": "https://github.com/larpcity/larp/pull/4095"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 3310,
-          "title": "perf(shader-cache): decouple build key from version and tests, canonicalize switches, and unify manifest settings",
-          "state": "open",
-          "draft": false,
-          "author": "ExzoTikStyle",
-          "at": "2026-12-09T09:02:13Z",
-          "url": "https://github.com/larpcity/larp/pull/3310"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 4517,
-          "title": "fix(dlss): map Ultra Quality render scale to NGX mode",
-          "state": "open",
-          "draft": true,
-          "author": "vanya890",
-          "at": "2026-12-09T09:02:06Z",
-          "url": "https://github.com/larpcity/larp/pull/4517"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 3699,
-          "title": "perf(pipeline): key warm manifest by shader/pipeline sources and settings",
-          "state": "open",
-          "draft": false,
-          "author": "ExzoTikStyle",
-          "at": "2026-12-09T09:00:53Z",
-          "url": "https://github.com/larpcity/larp/pull/3699"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 3625,
-          "title": "larp-shader/opt: canonicalize flipped comparisons in reuse and facts",
-          "state": "open",
-          "draft": false,
-          "author": "ExzoTikStyle",
-          "at": "2026-12-09T08:59:28Z",
-          "url": "https://github.com/larpcity/larp/pull/3625"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 3883,
-          "title": "perf(shader/opt): retype bitcast-only float phis and fold float bitcast selects",
-          "state": "open",
-          "draft": false,
-          "author": "ExzoTikStyle",
-          "at": "2026-12-09T08:59:22Z",
-          "url": "https://github.com/larpcity/larp/pull/3883"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 2818,
-          "title": "perf(formats/xma): add runtime AVX2 kernels for window overlap and PCM output",
-          "state": "open",
-          "draft": false,
-          "author": "arismoko",
-          "at": "2026-12-09T08:58:50Z",
-          "url": "https://github.com/larpcity/larp/pull/2818"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 3887,
-          "title": "perf(shader/opt): simplify guarded uses via dominating branch facts",
-          "state": "open",
-          "draft": false,
-          "author": "ExzoTikStyle",
-          "at": "2026-12-09T08:58:35Z",
-          "url": "https://github.com/larpcity/larp/pull/3887"
+          "author": "ZerefDragnee1l",
+          "at": "2026-12-09T09:52:14Z",
+          "url": "https://github.com/larpcity/larp/pull/3139"
         },
         {
           "projectId": "larpcity",
@@ -29345,41 +29334,85 @@
           "state": "open",
           "draft": false,
           "author": "ExzoTikStyle",
-          "at": "2026-12-09T08:54:47Z",
+          "at": "2026-12-09T09:50:02Z",
           "url": "https://github.com/larpcity/larp/pull/759"
         },
         {
           "projectId": "larpcity",
           "repo": "larpcity/larp",
-          "number": 4512,
-          "title": "Merge release/v1.3.0 into main (v1.3.0 fixes missing from main, incl. #3844)",
-          "state": "open",
+          "number": 757,
+          "title": "fix(shader): apply VOP3 v_fmac/v_mac acc abs/neg modifiers and composite slot_word",
+          "state": "closed",
           "draft": false,
-          "author": "gamingwithhomie",
-          "at": "2026-12-09T08:52:52Z",
-          "url": "https://github.com/larpcity/larp/pull/4512"
+          "author": "ExzoTikStyle",
+          "at": "2026-12-09T09:47:47Z",
+          "url": "https://github.com/larpcity/larp/pull/757"
         },
         {
           "projectId": "larpcity",
           "repo": "larpcity/larp",
-          "number": 2242,
-          "title": "linux: read options.ini's frame_rate and stream_budget, as the Windows launchers do",
-          "state": "open",
+          "number": 782,
+          "title": "perf(shader): add DXIL LICM, redundant barrier elimination, and handle hoisting",
+          "state": "closed",
           "draft": false,
-          "author": "switchboy",
-          "at": "2026-12-09T08:52:26Z",
-          "url": "https://github.com/larpcity/larp/pull/2242"
+          "author": "ExzoTikStyle",
+          "at": "2026-12-09T09:46:52Z",
+          "url": "https://github.com/larpcity/larp/pull/782"
         },
         {
           "projectId": "larpcity",
           "repo": "larpcity/larp",
-          "number": 4323,
-          "title": "fix(gpu): DLSS frame generation no longer breaks up chain-link fences",
+          "number": 4533,
+          "title": "fix(shader): add Intel Arc Xe2 lowering guards",
           "state": "open",
           "draft": false,
-          "author": "mjnhbg3",
-          "at": "2026-12-09T08:50:11Z",
-          "url": "https://github.com/larpcity/larp/pull/4323"
+          "author": "vanya890",
+          "at": "2026-12-09T09:46:36Z",
+          "url": "https://github.com/larpcity/larp/pull/4533"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 2529,
+          "title": "feat(nvprofile): report global shader disk-cache cap",
+          "state": "open",
+          "draft": false,
+          "author": "vanya890",
+          "at": "2026-12-09T09:46:17Z",
+          "url": "https://github.com/larpcity/larp/pull/2529"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 4507,
+          "title": "feat(locale): add thai localization",
+          "state": "open",
+          "draft": false,
+          "author": "junngbei",
+          "at": "2026-12-09T09:45:59Z",
+          "url": "https://github.com/larpcity/larp/pull/4507"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 4525,
+          "title": "fix(shader/lower): apply VOP3 accumulator abs/neg modifiers on v_fmac/v_mac",
+          "state": "open",
+          "draft": false,
+          "author": "ExzoTikStyle",
+          "at": "2026-12-09T09:45:56Z",
+          "url": "https://github.com/larpcity/larp/pull/4525"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 2422,
+          "title": "feat(gpu): add opt-in Intel XeSS 2x frame generation",
+          "state": "open",
+          "draft": false,
+          "author": "CJWLai-poem",
+          "at": "2026-12-09T09:44:53Z",
+          "url": "https://github.com/larpcity/larp/pull/2422"
         },
         {
           "projectId": "larpcity",
@@ -29389,79 +29422,286 @@
           "state": "open",
           "draft": false,
           "author": "cjt42554-crypto",
-          "at": "2026-12-09T08:48:46Z",
+          "at": "2026-12-09T09:44:02Z",
           "url": "https://github.com/larpcity/larp/pull/4516"
         },
         {
           "projectId": "larpcity",
           "repo": "larpcity/larp",
-          "number": 1690,
-          "title": "fix(rt): skip post-build compacted-size query on Wine AS updates (Xid 109)",
+          "number": 4536,
+          "title": "perf(shader/opt): add DXIL loop-invariant code motion (LICM)",
           "state": "open",
           "draft": false,
-          "author": "barisuraz",
-          "at": "2026-12-09T08:47:35Z",
-          "url": "https://github.com/larpcity/larp/pull/1690"
+          "author": "ExzoTikStyle",
+          "at": "2026-12-09T09:43:37Z",
+          "url": "https://github.com/larpcity/larp/pull/4536"
         },
         {
           "projectId": "larpcity",
           "repo": "larpcity/larp",
-          "number": 2546,
-          "title": "perf(dlss): default to preset E on Turing and Ampere NVIDIA GPUs",
+          "number": 2767,
+          "title": "feat(firstperson): use native view_state transitions, unlock 1P prompt, fix 1P blink",
           "state": "open",
           "draft": false,
-          "author": "barisuraz",
-          "at": "2026-12-09T08:47:34Z",
-          "url": "https://github.com/larpcity/larp/pull/2546"
+          "author": "reqlay",
+          "at": "2026-12-09T09:43:14Z",
+          "url": "https://github.com/larpcity/larp/pull/2767"
         },
         {
           "projectId": "larpcity",
           "repo": "larpcity/larp",
-          "number": 772,
-          "title": "perf(shader): eliminate redundant Wave32 barriers and LDS syncs (LARP_W32_BARRIER_OPT)",
-          "state": "open",
-          "draft": false,
-          "author": "Bud-Open",
-          "at": "2026-12-09T08:41:14Z",
-          "url": "https://github.com/larpcity/larp/pull/772"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 3828,
-          "title": "perf(xma): track within-packet frame index with PacketCursor for O(1) sequential reads",
+          "number": 2885,
+          "title": "perf(gpu/pipeline): remove global warm locks, add resident/capped-LPT lanes, and decouple shader translation",
           "state": "open",
           "draft": false,
           "author": "ZerefDragnee1l",
-          "at": "2026-12-09T08:40:41Z",
-          "url": "https://github.com/larpcity/larp/pull/3828"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 1381,
-          "title": "feat(gpu): opt-in shader progress line in the game's own font (LARP_LOADER=line)",
-          "state": "open",
-          "draft": false,
-          "author": "niiniiniintje",
-          "at": "2026-12-09T08:36:54Z",
-          "url": "https://github.com/larpcity/larp/pull/1381"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 1983,
-          "title": "perf(hle,gpu): Intel hybrid dual-cluster E-core placement & Win11 Thread Director QoS",
-          "state": "open",
-          "draft": false,
-          "author": "DriifterSelf",
-          "at": "2026-12-09T08:34:30Z",
-          "url": "https://github.com/larpcity/larp/pull/1983"
+          "at": "2026-12-09T09:42:52Z",
+          "url": "https://github.com/larpcity/larp/pull/2885"
         }
       ]
     }
   },
   "feed": [
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 4550,
+      "title": "fix(shader): keep inline ray extents ordered at subnormal endpoints",
+      "state": "open",
+      "draft": false,
+      "author": "cjt42554-crypto",
+      "at": "2026-12-09T09:59:25Z",
+      "url": "https://github.com/larpcity/larp/pull/4550"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 3274,
+      "title": "Add Arabic UI translation with classic-menu shaping support",
+      "state": "open",
+      "draft": false,
+      "author": "Raesdf",
+      "at": "2026-12-09T09:58:19Z",
+      "url": "https://github.com/larpcity/larp/pull/3274"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 3497,
+      "title": "perf(gpu/rt): zero-copy CoW BLAS position sharing with OwnedRange exclusivity guard",
+      "state": "open",
+      "draft": false,
+      "author": "Chummy26",
+      "at": "2026-12-09T09:57:09Z",
+      "url": "https://github.com/larpcity/larp/pull/3497"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 4539,
+      "title": "fix(shader/lower): resolve SLOT_STRIDES slot_word through composite descriptors",
+      "state": "open",
+      "draft": false,
+      "author": "ExzoTikStyle",
+      "at": "2026-12-09T09:56:51Z",
+      "url": "https://github.com/larpcity/larp/pull/4539"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 4501,
+      "title": "Fold constant bounds and extrema in integer median shaders",
+      "state": "open",
+      "draft": false,
+      "author": "hol0slic3r",
+      "at": "2026-12-09T09:56:36Z",
+      "url": "https://github.com/larpcity/larp/pull/4501"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 3827,
+      "title": "fix(audio): log successful spatial endpoint initialization",
+      "state": "open",
+      "draft": false,
+      "author": "vanya890",
+      "at": "2026-12-09T09:54:28Z",
+      "url": "https://github.com/larpcity/larp/pull/3827"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 3146,
+      "title": "i18n(settings): localize F10 Storage tab across all 11 locale catalogs",
+      "state": "merged",
+      "draft": false,
+      "author": "ZerefDragnee1l",
+      "at": "2026-12-09T09:52:14Z",
+      "url": "https://github.com/larpcity/larp/pull/3146"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 3139,
+      "title": "feat(saves): configurable saves_dir in settings.ini with overlap and encoding guards",
+      "state": "open",
+      "draft": false,
+      "author": "ZerefDragnee1l",
+      "at": "2026-12-09T09:52:14Z",
+      "url": "https://github.com/larpcity/larp/pull/3139"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 759,
+      "title": "perf(shader): add native SM 6.2 FP16 lowering gated on hardware support",
+      "state": "open",
+      "draft": false,
+      "author": "ExzoTikStyle",
+      "at": "2026-12-09T09:50:02Z",
+      "url": "https://github.com/larpcity/larp/pull/759"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 757,
+      "title": "fix(shader): apply VOP3 v_fmac/v_mac acc abs/neg modifiers and composite slot_word",
+      "state": "closed",
+      "draft": false,
+      "author": "ExzoTikStyle",
+      "at": "2026-12-09T09:47:47Z",
+      "url": "https://github.com/larpcity/larp/pull/757"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 782,
+      "title": "perf(shader): add DXIL LICM, redundant barrier elimination, and handle hoisting",
+      "state": "closed",
+      "draft": false,
+      "author": "ExzoTikStyle",
+      "at": "2026-12-09T09:46:52Z",
+      "url": "https://github.com/larpcity/larp/pull/782"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 4533,
+      "title": "fix(shader): add Intel Arc Xe2 lowering guards",
+      "state": "open",
+      "draft": false,
+      "author": "vanya890",
+      "at": "2026-12-09T09:46:36Z",
+      "url": "https://github.com/larpcity/larp/pull/4533"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 2529,
+      "title": "feat(nvprofile): report global shader disk-cache cap",
+      "state": "open",
+      "draft": false,
+      "author": "vanya890",
+      "at": "2026-12-09T09:46:17Z",
+      "url": "https://github.com/larpcity/larp/pull/2529"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 4507,
+      "title": "feat(locale): add thai localization",
+      "state": "open",
+      "draft": false,
+      "author": "junngbei",
+      "at": "2026-12-09T09:45:59Z",
+      "url": "https://github.com/larpcity/larp/pull/4507"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 4525,
+      "title": "fix(shader/lower): apply VOP3 accumulator abs/neg modifiers on v_fmac/v_mac",
+      "state": "open",
+      "draft": false,
+      "author": "ExzoTikStyle",
+      "at": "2026-12-09T09:45:56Z",
+      "url": "https://github.com/larpcity/larp/pull/4525"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 2422,
+      "title": "feat(gpu): add opt-in Intel XeSS 2x frame generation",
+      "state": "open",
+      "draft": false,
+      "author": "CJWLai-poem",
+      "at": "2026-12-09T09:44:53Z",
+      "url": "https://github.com/larpcity/larp/pull/2422"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 4516,
+      "title": "test(xma): encode the stereo fixture's two-bit trailer",
+      "state": "open",
+      "draft": false,
+      "author": "cjt42554-crypto",
+      "at": "2026-12-09T09:44:02Z",
+      "url": "https://github.com/larpcity/larp/pull/4516"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 4536,
+      "title": "perf(shader/opt): add DXIL loop-invariant code motion (LICM)",
+      "state": "open",
+      "draft": false,
+      "author": "ExzoTikStyle",
+      "at": "2026-12-09T09:43:37Z",
+      "url": "https://github.com/larpcity/larp/pull/4536"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 2767,
+      "title": "feat(firstperson): use native view_state transitions, unlock 1P prompt, fix 1P blink",
+      "state": "open",
+      "draft": false,
+      "author": "reqlay",
+      "at": "2026-12-09T09:43:14Z",
+      "url": "https://github.com/larpcity/larp/pull/2767"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 2885,
+      "title": "perf(gpu/pipeline): remove global warm locks, add resident/capped-LPT lanes, and decouple shader translation",
+      "state": "open",
+      "draft": false,
+      "author": "ZerefDragnee1l",
+      "at": "2026-12-09T09:42:52Z",
+      "url": "https://github.com/larpcity/larp/pull/2885"
+    },
+    {
+      "projectId": "revictory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "number": 385,
+      "title": "launcher: clear the standard handles before FreeConsole (ConPTY hang)",
+      "state": "open",
+      "draft": false,
+      "author": "SovietBearz0r",
+      "at": "2026-12-09T09:35:27Z",
+      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/385"
+    },
+    {
+      "projectId": "vividia",
+      "repo": "RedLightDOWN/VIvidia",
+      "sha": "7d448fb",
+      "message": "perf(gpu): eliminate CPU preparing spikes and restore non-RT ambient LightMixer",
+      "author": "RedLightDOWN",
+      "at": "2026-12-09T09:29:57Z",
+      "url": "https://github.com/RedLightDOWN/VIvidia/commit/7d448fbe2815eaf5ff249b6127ce4d505f7daebe"
+    },
     {
       "projectId": "larpcity",
       "repo": "larpcity/larp",
@@ -29562,17 +29802,6 @@
       "url": "https://github.com/larpcity/larp/pull/3887"
     },
     {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 759,
-      "title": "perf(shader): add native SM 6.2 FP16 lowering gated on hardware support",
-      "state": "open",
-      "draft": false,
-      "author": "ExzoTikStyle",
-      "at": "2026-12-09T08:54:47Z",
-      "url": "https://github.com/larpcity/larp/pull/759"
-    },
-    {
       "projectId": "upstream",
       "repo": "4lwayz/portwatch-vi",
       "sha": "f00e121",
@@ -29624,17 +29853,6 @@
       "author": "SovietBearz0r",
       "at": "2026-12-09T08:48:53Z",
       "url": "https://github.com/ReTerryDavis/ReVIctory/pull/381"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 4516,
-      "title": "test(xma): encode the stereo fixture's two-bit trailer",
-      "state": "open",
-      "draft": false,
-      "author": "cjt42554-crypto",
-      "at": "2026-12-09T08:48:46Z",
-      "url": "https://github.com/larpcity/larp/pull/4516"
     },
     {
       "projectId": "larpcity",
@@ -29756,17 +29974,6 @@
       "author": "aptenstudio",
       "at": "2026-12-09T08:28:20Z",
       "url": "https://github.com/larpcity/larp/pull/4434"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 4507,
-      "title": "feat(locale): add thai localization",
-      "state": "open",
-      "draft": false,
-      "author": "junngbei",
-      "at": "2026-12-09T08:28:01Z",
-      "url": "https://github.com/larpcity/larp/pull/4507"
     },
     {
       "projectId": "larpcity",
@@ -30130,17 +30337,6 @@
       "author": "mihalij",
       "at": "2026-12-09T07:44:04Z",
       "url": "https://github.com/larpcity/larp/pull/3149"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 782,
-      "title": "perf(shader): add DXIL LICM, redundant barrier elimination, and handle hoisting",
-      "state": "open",
-      "draft": false,
-      "author": "ExzoTikStyle",
-      "at": "2026-12-09T07:41:05Z",
-      "url": "https://github.com/larpcity/larp/pull/782"
     },
     {
       "projectId": "larpcity",
@@ -31949,187 +32145,49 @@
       "author": "jfm1894",
       "at": "2026-12-09T02:01:33Z",
       "url": "https://github.com/larpcity/larp/pull/4283"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 4222,
-      "title": "fix(hle): parse a 0x-prefixed or spaced manifest TitleId",
-      "state": "open",
-      "draft": false,
-      "author": "amazedturnip",
-      "at": "2026-12-09T02:01:32Z",
-      "url": "https://github.com/larpcity/larp/pull/4222"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 4215,
-      "title": "settings: the Default hint under F10 Controls names the active profile's key",
-      "state": "open",
-      "draft": false,
-      "author": "cloph-dsp",
-      "at": "2026-12-09T02:01:31Z",
-      "url": "https://github.com/larpcity/larp/pull/4215"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 4189,
-      "title": "input: with both puzzle drags held, the mouse moves only the stick pressed last (two-stick hotwiring)",
-      "state": "open",
-      "draft": false,
-      "author": "Ember-ReD",
-      "at": "2026-12-09T02:01:29Z",
-      "url": "https://github.com/larpcity/larp/pull/4189"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 4173,
-      "title": "perf(gpu,hle): 6C/6T worker caps, core reservation, and pooled xasync timer",
-      "state": "open",
-      "draft": false,
-      "author": "Mrppkk",
-      "at": "2026-12-09T02:01:28Z",
-      "url": "https://github.com/larpcity/larp/pull/4173"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 4207,
-      "title": "fix(settings): F10's \"Default:\" hint names the active profile's keys",
-      "state": "open",
-      "draft": false,
-      "author": "bangforyourbuck-sudo",
-      "at": "2026-12-09T02:01:26Z",
-      "url": "https://github.com/larpcity/larp/pull/4207"
-    },
-    {
-      "projectId": "americaslauncher",
-      "repo": "isaac-btw/AmericasLauncher",
-      "sha": "3b72f1e",
-      "message": "Larpcity Controls: Bindings header text is white",
-      "author": "Claude",
-      "at": "2026-12-09T01:59:17Z",
-      "url": "https://github.com/isaac-btw/AmericasLauncher/commit/3b72f1ef305fe866fdc64f35ffa3914c16494933"
-    },
-    {
-      "projectId": "upstream",
-      "repo": "4lwayz/portwatch-vi",
-      "sha": "63f6232",
-      "message": "lab: scores 2026-12-09 01:57 UTC",
-      "author": "portwatch-lab[bot]",
-      "at": "2026-12-09T01:57:36Z",
-      "url": "https://github.com/4lwayz/portwatch-vi/commit/63f62323b6af5f71ed41d490344012308dcfe0f9"
-    },
-    {
-      "projectId": "americaslauncher",
-      "repo": "isaac-btw/AmericasLauncher",
-      "number": 470,
-      "title": "Discord RPC: show the active CNF build name and infer custom runner names",
-      "state": "merged",
-      "draft": false,
-      "author": "alan7383",
-      "at": "2026-12-09T01:55:05Z",
-      "url": "https://github.com/isaac-btw/AmericasLauncher/pull/470"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "sha": "8106390",
-      "message": "fix(gpu/refresh): run soft pre-guard re-cull on work vector after #243/#297 merge",
-      "author": "zeex64",
-      "at": "2026-12-09T01:54:44Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/8106390ff244eb7d1a7c5c012fc72c0482576918"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "sha": "13f114f",
-      "message": "Merge PR #368: input: mouse wheel notches and Mouse 4/5 as bindable keys",
-      "author": "zeex64",
-      "at": "2026-12-09T01:53:20Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/13f114f9cdc13429253b3e8a59ad06bb035e9aca"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 83,
-      "title": "ambient: bound indoor air and glass froxels over windows (VICTORY_AMBIENT_WINDOW_AIR)",
-      "state": "merged",
-      "draft": false,
-      "author": "TheoGegout",
-      "at": "2026-12-09T01:53:01Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/83"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "sha": "cf9db25",
-      "message": "Merge PR #356: overlay: show session and total playtime in the F1 menu",
-      "author": "zeex64",
-      "at": "2026-12-09T01:52:22Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/cf9db25d61f6b8cdf47a5471c1ea0b4d4e690169"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "sha": "c63ffe5",
-      "message": "Merge PR #348: overlay: reset every setting of a page in one click (F1 > Reset page)",
-      "author": "zeex64",
-      "at": "2026-12-09T01:51:50Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/c63ffe5b138dcd09c09ef951afd49b9e3886fa93"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "sha": "81134f2",
-      "message": "Merge PR #347: input: yield keyboard-driving overrides in radial wheel and shop/pause menus",
-      "author": "zeex64",
-      "at": "2026-12-09T01:50:57Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/81134f229dac1535d9f6438fd435801535a87e4f"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "sha": "fa82be4",
-      "message": "Merge PR #362: input: keep DualSense USB audio-haptics unmuted, fuse rumble into actuator stream",
-      "author": "zeex64",
-      "at": "2026-12-09T01:50:12Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/fa82be4161bd8d58f2b7aed46133c9cbf14e29f4"
-    },
-    {
-      "projectId": "americaslauncher",
-      "repo": "isaac-btw/AmericasLauncher",
-      "number": 433,
-      "title": "feat: add asynchronous port status loading on startup",
-      "state": "open",
-      "draft": false,
-      "author": "krushna06",
-      "at": "2026-12-09T01:49:19Z",
-      "url": "https://github.com/isaac-btw/AmericasLauncher/pull/433"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "sha": "2a45459",
-      "message": "Merge PR #326: framegen: fix black FSR frame generation in larger back buffer",
-      "author": "zeex64",
-      "at": "2026-12-09T01:47:38Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/commit/2a45459fb075dc42c1d109fd76676475c373d7e6"
-    },
-    {
-      "projectId": "upstream",
-      "repo": "4lwayz/portwatch-vi",
-      "sha": "b148f08",
-      "message": "mods: catalogue 2026-12-09 01:46 UTC",
-      "author": "portwatch-mods[bot]",
-      "at": "2026-12-09T01:46:50Z",
-      "url": "https://github.com/4lwayz/portwatch-vi/commit/b148f08a3a65d330f3bb1f6af2b08ae159ba6159"
     }
   ],
   "discovered": [
+    {
+      "repo": "luannzin/port-gellhorn",
+      "description": "GTA VI's Xbox Series build on a small Windows PC: RX 7600 8 GB, Xeon E5-2680 v4, 16 GB RAM. Release 0.8.1 on larp (AMD, 1.2.3) with our patch: 29.8 fps rendered in the city, ray-traced interiors, F11 ",
+      "stars": 17,
+      "pushedAt": "2026-12-09T09:55:55Z",
+      "language": "Rust",
+      "url": "https://github.com/luannzin/port-gellhorn"
+    },
+    {
+      "repo": "neutronattorneygraph/gta6-pc-gta-6-updated",
+      "description": "GTA VI PC Port standalone layout for GTA 6 and GTA6 — input presets and performance profiles. GTA 6, GTA6, GTA VI. Updated package.",
+      "stars": 61,
+      "pushedAt": "2026-12-09T09:53:19Z",
+      "language": "C++",
+      "url": "https://github.com/neutronattorneygraph/gta6-pc-gta-6-updated"
+    },
+    {
+      "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
+      "description": "Project Leonida GTA VI Port: Static Recompilation Brings Vice City to PC",
+      "stars": 168,
+      "pushedAt": "2026-12-09T09:42:46Z",
+      "language": "HTML",
+      "url": "https://github.com/aashiqkhan9568-ctrl/project-leonida-gta-vi-port"
+    },
+    {
+      "repo": "Guernica4u/GTA6-PC-Port-Archive",
+      "description": "An archive of information about the Greater Toronto Area ",
+      "stars": 102,
+      "pushedAt": "2026-12-09T09:27:17Z",
+      "language": "Rust",
+      "url": "https://github.com/Guernica4u/GTA6-PC-Port-Archive"
+    },
+    {
+      "repo": "KillianG/gta6-mod-sdk",
+      "description": "Native mod SDK for the Xbox Series GTA 6 build on PC via VIctory: C ABI, hooks, overlay, cheat menu (god mode, teleport, money, time)",
+      "stars": 11,
+      "pushedAt": "2026-12-09T09:02:01Z",
+      "language": "C++",
+      "url": "https://github.com/KillianG/gta6-mod-sdk"
+    },
     {
       "repo": "ZettaAttorneyBay/GTA-VI-Victory-Nvidia-AMD-Recompile",
       "description": "VIctory is an experimental, open-source compatibility layer written in Rust that enables the Xbox Series X|S version of Grand Theft Auto VI to run on Windows PCs.",
@@ -32147,14 +32205,6 @@
       "url": "https://github.com/Uploadtreclip/gta6-gta-6-pc-updated"
     },
     {
-      "repo": "KillianG/gta6-mod-sdk",
-      "description": "Native mod SDK for the Xbox Series GTA 6 build on PC via VIctory: C ABI, hooks, overlay, cheat menu (god mode, teleport, money, time)",
-      "stars": 11,
-      "pushedAt": "2026-12-09T08:59:17Z",
-      "language": "C++",
-      "url": "https://github.com/KillianG/gta6-mod-sdk"
-    },
-    {
       "repo": "ProtectorProvide71/gta-6-pc-port",
       "description": "GTA 6 PC Port Cheat, GTA 6 PC Port Trainer, Cheat, Trainer, Cheat Menu, GTA 6 PC Port, gta 6 pc port, GTA 6 PC Port Windows, GTA 6 PC Port x64, GTA 6 PC Port 2026, GTA 6 PC Port Portable, GTA 6, GTA6,",
       "stars": 48,
@@ -32163,36 +32213,12 @@
       "url": "https://github.com/ProtectorProvide71/gta-6-pc-port"
     },
     {
-      "repo": "Guernica4u/GTA6-PC-Port-Archive",
-      "description": "An archive of information about the Greater Toronto Area ",
-      "stars": 102,
-      "pushedAt": "2026-12-09T08:29:25Z",
-      "language": "Rust",
-      "url": "https://github.com/Guernica4u/GTA6-PC-Port-Archive"
-    },
-    {
-      "repo": "luannzin/port-gellhorn",
-      "description": "GTA VI's Xbox Series build on a small Windows PC: RX 7600 8 GB, Xeon E5-2680 v4, 16 GB RAM. Release 0.8.1 on larp (AMD, 1.2.3) with our patch: 29.8 fps rendered in the city, ray-traced interiors, F11 ",
-      "stars": 17,
-      "pushedAt": "2026-12-09T08:23:10Z",
-      "language": "Rust",
-      "url": "https://github.com/luannzin/port-gellhorn"
-    },
-    {
       "repo": "IAmNotSiob/leonida-ce",
       "description": "Leonida CE: community edition of Leonida, GTA VI (Xbox Series) static recompilation, built on your PC from your own copy. GPLv3.",
       "stars": 33,
       "pushedAt": "2026-12-09T07:45:02Z",
       "language": "Python",
       "url": "https://github.com/IAmNotSiob/leonida-ce"
-    },
-    {
-      "repo": "neutronattorneygraph/gta6-pc-gta-6-updated",
-      "description": "GTA VI PC Port standalone layout for GTA 6 and GTA6 — input presets and performance profiles. GTA 6, GTA6, GTA VI. Updated package.",
-      "stars": 61,
-      "pushedAt": "2026-12-09T07:43:14Z",
-      "language": "C++",
-      "url": "https://github.com/neutronattorneygraph/gta6-pc-gta-6-updated"
     },
     {
       "repo": "NotHGM/gta6-hash-database",
@@ -32237,7 +32263,7 @@
     {
       "repo": "NeutronDustPillage/GTA6-Leonida-PC-Research",
       "description": "GTA 6 Vice City PC Port explores Windows porting concepts, including graphics, performance, controllers, and runtime compatibility.",
-      "stars": 37,
+      "stars": 42,
       "pushedAt": "2026-12-09T05:04:46Z",
       "language": null,
       "url": "https://github.com/NeutronDustPillage/GTA6-Leonida-PC-Research"
@@ -32245,7 +32271,7 @@
     {
       "repo": "GreenMaharajaCount/GTA6-Vice-City-Port-Research",
       "description": "GTA 6 Vice City PC Port explores Windows desktop porting concepts and research into graphics, input, performance, and runtime compatibility.",
-      "stars": 24,
+      "stars": 36,
       "pushedAt": "2026-12-09T05:04:24Z",
       "language": null,
       "url": "https://github.com/GreenMaharajaCount/GTA6-Vice-City-Port-Research"
@@ -32277,18 +32303,10 @@
     {
       "repo": "NotHGM/save-garage",
       "description": "Free, open-source save editor for GTA VI story mode: PS5 saves through the console's own Data Transfer, no jailbreak, and experimental support for Xbox, VIctory and Whiplash saves. In your browser or ",
-      "stars": 328,
+      "stars": 335,
       "pushedAt": "2026-12-09T02:57:30Z",
       "language": "Python",
       "url": "https://github.com/NotHGM/save-garage"
-    },
-    {
-      "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
-      "description": "Project Leonida GTA VI Port: Static Recompilation Brings Vice City to PC",
-      "stars": 168,
-      "pushedAt": "2026-12-09T02:23:38Z",
-      "language": "HTML",
-      "url": "https://github.com/aashiqkhan9568-ctrl/project-leonida-gta-vi-port"
     },
     {
       "repo": "JoseArranzSanchez/GTA6_PCPORT_INFO",
