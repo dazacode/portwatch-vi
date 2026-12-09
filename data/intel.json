@@ -1,39 +1,39 @@
 {
-  "updated": "2026-12-09T09:20:45.733Z",
+  "updated": "2026-12-09T09:36:59.515Z",
   "baselineAt": "2026-11-26T04:38:24.588Z",
   "coverage": {
     "activity": {
       "lastCursor": "2026-12-09T09:02:16.000Z",
-      "lastOkAt": "2026-12-09T09:20:45.733Z",
-      "seen": 314500,
+      "lastOkAt": "2026-12-09T09:36:59.515Z",
+      "seen": 314750,
       "events": 6030,
       "errors": 0
     },
     "evidence": {
-      "lastCursor": "2026-12-09T04:21:14.000Z",
-      "lastOkAt": "2026-12-09T09:20:45.733Z",
-      "seen": 123,
-      "events": 110,
+      "lastCursor": "2026-12-09T07:04:34.000Z",
+      "lastOkAt": "2026-12-09T09:36:59.515Z",
+      "seen": 125,
+      "events": 112,
       "errors": 0
     },
     "milestones": {
       "lastCursor": "2026-12-08T23:10:23.436Z",
-      "lastOkAt": "2026-12-09T09:20:45.733Z",
-      "seen": 119838,
+      "lastOkAt": "2026-12-09T09:36:59.515Z",
+      "seen": 119947,
       "events": 72,
       "errors": 0
     },
     "news": {
       "lastCursor": "2026-12-09T08:52:45.000Z",
-      "lastOkAt": "2026-12-09T09:20:45.733Z",
-      "seen": 503200,
+      "lastOkAt": "2026-12-09T09:36:59.515Z",
+      "seen": 503600,
       "events": 173,
       "errors": 0
     },
     "tracker": {
       "lastCursor": "2026-12-09T00:00:00.000Z",
-      "lastOkAt": "2026-12-09T09:20:45.733Z",
-      "seen": 205392,
+      "lastOkAt": "2026-12-09T09:36:59.515Z",
+      "seen": 205573,
       "events": 47,
       "errors": 0
     }
@@ -63151,6 +63151,58 @@
       "revisions": [],
       "heldReasons": [
         "low confidence"
+      ]
+    },
+    {
+      "id": "20261209t064350z-larpcity-55d08026",
+      "key": "evidence|larpcity|menu|41592",
+      "kind": "evidence",
+      "projectId": "larpcity",
+      "projectName": "LarpCity",
+      "at": "2026-12-09T06:43:50Z",
+      "detectedAt": "2026-12-09T09:36:59.515Z",
+      "title": "New test evidence on LarpCity — menu",
+      "oneLine": "Menu runs stable: 60.0 fps, 5–6 draws/frame, card about 5–7% busy",
+      "sources": [
+        {
+          "url": "https://github.com/larpcity/larp/issues/4471",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "Menu runs stable: 60.0 fps, 5–6 draws/frame, card about 5–7% busy",
+          "at": "2026-12-09T06:43:50Z",
+          "kind": "primary",
+          "authorHash": "029623bd07a3",
+          "excerpt": "Menu runs stable: 60.0 fps, 5–6 draws/frame, card about 5–7% busy"
+        }
+      ],
+      "fingerprint": {
+        "repo": "larpcity/larp",
+        "name": "larpcity",
+        "words": [
+          "larpcity"
+        ],
+        "hash": "9328cd440bc81053",
+        "projectId": "larpcity"
+      },
+      "similar": [],
+      "confidence": {
+        "bucket": "moderate",
+        "score": 1,
+        "reasons": [
+          "the project’s own repository",
+          "a record the pipeline already read"
+        ],
+        "conflict": false
+      },
+      "status": "held",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:b872bbb5c264e0b4dec5dadb2a9b9576348e335f80d6494f0607f91528760933",
+      "reportId": null,
+      "discordAt": null,
+      "revisions": [],
+      "heldReasons": [
+        "a rate cap"
       ]
     }
   ],
