@@ -1,39 +1,39 @@
 {
-  "updated": "2026-12-09T03:20:36.958Z",
+  "updated": "2026-12-09T03:36:23.434Z",
   "baselineAt": "2026-11-26T04:38:24.588Z",
   "coverage": {
     "activity": {
       "lastCursor": "2026-12-09T03:01:32.000Z",
-      "lastOkAt": "2026-12-09T03:20:36.958Z",
-      "seen": 308750,
+      "lastOkAt": "2026-12-09T03:36:23.434Z",
+      "seen": 309000,
       "events": 5976,
       "errors": 0
     },
     "evidence": {
-      "lastCursor": "2026-12-08T22:31:59.000Z",
-      "lastOkAt": "2026-12-09T03:20:36.958Z",
-      "seen": 116,
-      "events": 105,
+      "lastCursor": "2026-12-09T02:20:37.000Z",
+      "lastOkAt": "2026-12-09T03:36:23.434Z",
+      "seen": 121,
+      "events": 108,
       "errors": 0
     },
     "milestones": {
       "lastCursor": "2026-12-08T23:10:23.436Z",
-      "lastOkAt": "2026-12-09T03:20:36.958Z",
-      "seen": 117331,
+      "lastOkAt": "2026-12-09T03:36:23.434Z",
+      "seen": 117440,
       "events": 72,
       "errors": 0
     },
     "news": {
       "lastCursor": "2026-12-09T02:52:45.000Z",
-      "lastOkAt": "2026-12-09T03:20:36.958Z",
-      "seen": 494000,
+      "lastOkAt": "2026-12-09T03:36:23.434Z",
+      "seen": 494400,
       "events": 172,
       "errors": 0
     },
     "tracker": {
       "lastCursor": "2026-12-09T00:00:00.000Z",
-      "lastOkAt": "2026-12-09T03:20:36.958Z",
-      "seen": 201229,
+      "lastOkAt": "2026-12-09T03:36:23.434Z",
+      "seen": 201410,
       "events": 47,
       "errors": 0
     }
@@ -62873,6 +62873,120 @@
       "note": "model: request cap",
       "publishedAt": "2026-12-09T03:05:37.246Z",
       "heldReasons": []
+    },
+    {
+      "id": "20261209t022037z-larpcity-0f90c4d3",
+      "key": "evidence|larpcity|world|41592",
+      "kind": "evidence",
+      "projectId": "larpcity",
+      "projectName": "LarpCity",
+      "at": "2026-12-09T02:20:37Z",
+      "detectedAt": "2026-12-09T03:36:23.434Z",
+      "title": "New test evidence on LarpCity (2 reports) — world",
+      "oneLine": "Session in the attached zip: 2026-12-09 01:23-01:31 UTC, Series S, driving in the city, about 6 minutes in the world.",
+      "sources": [
+        {
+          "url": "https://github.com/larpcity/larp/issues/4305",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "Session in the attached zip: 2026-12-09 01:23-01:31 UTC, Series S, driving in the city, about 6 minutes in the world.",
+          "at": "2026-12-09T02:20:37Z",
+          "kind": "primary",
+          "authorHash": "2f4607b2da69",
+          "excerpt": "Session in the attached zip: 2026-12-09 01:23-01:31 UTC, Series S, driving in the city, about 6 minutes in the world."
+        },
+        {
+          "url": "https://github.com/larpcity/larp/issues/4301",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "Gameplay runs at about 13 fps and feels smooth at that rate",
+          "at": "2026-12-09T02:14:06Z",
+          "kind": "primary",
+          "authorHash": "77e30d15dc48",
+          "excerpt": "Gameplay runs at about 13 fps and feels smooth at that rate"
+        }
+      ],
+      "fingerprint": {
+        "repo": "larpcity/larp",
+        "name": "larpcity",
+        "words": [
+          "larpcity"
+        ],
+        "hash": "7d40bcec1a8ee1f0",
+        "projectId": "larpcity"
+      },
+      "similar": [],
+      "confidence": {
+        "bucket": "moderate",
+        "score": 1,
+        "reasons": [
+          "the project’s own repository",
+          "a record the pipeline already read"
+        ],
+        "conflict": false
+      },
+      "status": "held",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:456b2a6473e6cf12d76c4e872891104f4c73f45ca2b8201668592102eb391b30",
+      "reportId": null,
+      "discordAt": null,
+      "revisions": [],
+      "heldReasons": [
+        "a rate cap"
+      ]
+    },
+    {
+      "id": "20261209t021247z-larpcity-ea526452",
+      "key": "evidence|larpcity|boots|41592",
+      "kind": "evidence",
+      "projectId": "larpcity",
+      "projectName": "LarpCity",
+      "at": "2026-12-09T02:12:47Z",
+      "detectedAt": "2026-12-09T03:36:23.434Z",
+      "title": "New test evidence on LarpCity — boots",
+      "oneLine": "It boots up normally, shaders complied properly, sees the loading screen",
+      "sources": [
+        {
+          "url": "https://github.com/larpcity/larp/issues/4300",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "It boots up normally, shaders complied properly, sees the loading screen",
+          "at": "2026-12-09T02:12:47Z",
+          "kind": "primary",
+          "authorHash": "b85f670f610c",
+          "excerpt": "It boots up normally, shaders complied properly, sees the loading screen"
+        }
+      ],
+      "fingerprint": {
+        "repo": "larpcity/larp",
+        "name": "larpcity",
+        "words": [
+          "larpcity"
+        ],
+        "hash": "3943e800492238a6",
+        "projectId": "larpcity"
+      },
+      "similar": [],
+      "confidence": {
+        "bucket": "moderate",
+        "score": 1,
+        "reasons": [
+          "the project’s own repository",
+          "a record the pipeline already read"
+        ],
+        "conflict": false
+      },
+      "status": "held",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:dd5f29710ad493c93bf04a269a33475a465339b3398bc2394d2e78360d3ef783",
+      "reportId": null,
+      "discordAt": null,
+      "revisions": [],
+      "heldReasons": [
+        "a rate cap"
+      ]
     }
   ],
   "reports": [
