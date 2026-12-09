@@ -1,39 +1,39 @@
 {
-  "updated": "2026-12-09T00:20:38.544Z",
+  "updated": "2026-12-09T00:36:25.748Z",
   "baselineAt": "2026-11-26T04:38:24.588Z",
   "coverage": {
     "activity": {
       "lastCursor": "2026-12-09T00:02:31.000Z",
-      "lastOkAt": "2026-12-09T00:20:38.544Z",
-      "seen": 305750,
+      "lastOkAt": "2026-12-09T00:36:25.748Z",
+      "seen": 306000,
       "events": 5946,
       "errors": 0
     },
     "evidence": {
-      "lastCursor": "2026-12-08T12:20:38.544Z",
-      "lastOkAt": "2026-12-09T00:20:38.544Z",
-      "seen": 113,
-      "events": 102,
+      "lastCursor": "2026-12-08T22:31:59.000Z",
+      "lastOkAt": "2026-12-09T00:36:25.748Z",
+      "seen": 116,
+      "events": 105,
       "errors": 0
     },
     "milestones": {
       "lastCursor": "2026-12-08T23:10:23.436Z",
-      "lastOkAt": "2026-12-09T00:20:38.544Z",
-      "seen": 116023,
+      "lastOkAt": "2026-12-09T00:36:25.748Z",
+      "seen": 116132,
       "events": 72,
       "errors": 0
     },
     "news": {
       "lastCursor": "2026-12-08T23:43:11.145Z",
-      "lastOkAt": "2026-12-09T00:20:38.544Z",
-      "seen": 489200,
+      "lastOkAt": "2026-12-09T00:36:25.748Z",
+      "seen": 489600,
       "events": 172,
       "errors": 0
     },
     "tracker": {
-      "lastCursor": "2026-12-08T12:20:38.544Z",
-      "lastOkAt": "2026-12-09T00:20:38.544Z",
-      "seen": 199057,
+      "lastCursor": "2026-12-08T12:36:25.748Z",
+      "lastOkAt": "2026-12-09T00:36:25.748Z",
+      "seen": 199238,
       "events": 45,
       "errors": 0
     }
@@ -62411,6 +62411,110 @@
       "revisions": [],
       "heldReasons": [
         "low confidence"
+      ]
+    },
+    {
+      "id": "20261208t223159z-larpcity-0d0a112e",
+      "key": "evidence|larpcity|loads|41591",
+      "kind": "evidence",
+      "projectId": "larpcity",
+      "projectName": "LarpCity",
+      "at": "2026-12-08T22:31:59Z",
+      "detectedAt": "2026-12-09T00:36:25.748Z",
+      "title": "New test evidence on LarpCity — loads",
+      "oneLine": "Framerate drops from 14 to 3 fps after the game window is focused following launch.",
+      "sources": [
+        {
+          "url": "https://github.com/larpcity/larp/issues/4155",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "Framerate drops from 14 to 3 fps after the game window is focused following launch.",
+          "at": "2026-12-08T22:31:59Z",
+          "kind": "primary",
+          "authorHash": "965cb4bd775b",
+          "excerpt": "Framerate drops from 14 to 3 fps after the game window is focused following launch."
+        }
+      ],
+      "fingerprint": {
+        "repo": "larpcity/larp",
+        "name": "larpcity",
+        "words": [
+          "larpcity"
+        ],
+        "hash": "c10aea3a6642b152",
+        "projectId": "larpcity"
+      },
+      "similar": [],
+      "confidence": {
+        "bucket": "moderate",
+        "score": 1,
+        "reasons": [
+          "the project’s own repository",
+          "a record the pipeline already read"
+        ],
+        "conflict": false
+      },
+      "status": "held",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:4033aad884f3e52adb644d1ab173c1ce67f1dc26890caa2966f75a6c2515e182",
+      "reportId": null,
+      "discordAt": null,
+      "revisions": [],
+      "heldReasons": [
+        "a rate cap"
+      ]
+    },
+    {
+      "id": "20261208t203645z-larpcity-4039400e",
+      "key": "evidence|larpcity|world|41591",
+      "kind": "evidence",
+      "projectId": "larpcity",
+      "projectName": "LarpCity",
+      "at": "2026-12-08T20:36:45Z",
+      "detectedAt": "2026-12-09T00:36:25.748Z",
+      "title": "New test evidence on LarpCity — world",
+      "oneLine": "then in the open world the game runs at 25-40 fps with the card at 90-99% busy",
+      "sources": [
+        {
+          "url": "https://github.com/larpcity/larp/issues/4073",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "then in the open world the game runs at 25-40 fps with the card at 90-99% busy",
+          "at": "2026-12-08T20:36:45Z",
+          "kind": "primary",
+          "authorHash": "570779084a0c",
+          "excerpt": "then in the open world the game runs at 25-40 fps with the card at 90-99% busy"
+        }
+      ],
+      "fingerprint": {
+        "repo": "larpcity/larp",
+        "name": "larpcity",
+        "words": [
+          "larpcity"
+        ],
+        "hash": "df24ec67b7481a56",
+        "projectId": "larpcity"
+      },
+      "similar": [],
+      "confidence": {
+        "bucket": "moderate",
+        "score": 1,
+        "reasons": [
+          "the project’s own repository",
+          "a record the pipeline already read"
+        ],
+        "conflict": false
+      },
+      "status": "held",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:85de31798bd39574d04e4d2fba42142051c9b2ad197cdb37aed67909cbff4bd3",
+      "reportId": null,
+      "discordAt": null,
+      "revisions": [],
+      "heldReasons": [
+        "a rate cap"
       ]
     }
   ],
