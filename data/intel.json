@@ -1,39 +1,39 @@
 {
-  "updated": "2026-12-10T00:20:41.619Z",
+  "updated": "2026-12-10T00:36:30.835Z",
   "baselineAt": "2026-11-26T04:38:24.588Z",
   "coverage": {
     "activity": {
       "lastCursor": "2026-12-10T00:02:22.000Z",
-      "lastOkAt": "2026-12-10T00:20:41.619Z",
-      "seen": 329750,
+      "lastOkAt": "2026-12-10T00:36:30.835Z",
+      "seen": 330000,
       "events": 6189,
       "errors": 0
     },
     "evidence": {
-      "lastCursor": "2026-12-09T15:18:56.000Z",
-      "lastOkAt": "2026-12-10T00:20:41.619Z",
-      "seen": 126,
-      "events": 113,
+      "lastCursor": "2026-12-09T23:36:14.000Z",
+      "lastOkAt": "2026-12-10T00:36:30.835Z",
+      "seen": 128,
+      "events": 115,
       "errors": 0
     },
     "milestones": {
-      "lastCursor": "2026-12-09T12:20:41.619Z",
-      "lastOkAt": "2026-12-10T00:20:41.619Z",
-      "seen": 126487,
+      "lastCursor": "2026-12-09T12:36:30.835Z",
+      "lastOkAt": "2026-12-10T00:36:30.835Z",
+      "seen": 126596,
       "events": 72,
       "errors": 0
     },
     "news": {
       "lastCursor": "2026-12-09T23:19:12.000Z",
-      "lastOkAt": "2026-12-10T00:20:41.619Z",
-      "seen": 527600,
+      "lastOkAt": "2026-12-10T00:36:30.835Z",
+      "seen": 528000,
       "events": 173,
       "errors": 0
     },
     "tracker": {
-      "lastCursor": "2026-12-09T12:20:41.619Z",
-      "lastOkAt": "2026-12-10T00:20:41.619Z",
-      "seen": 216433,
+      "lastCursor": "2026-12-09T12:36:30.835Z",
+      "lastOkAt": "2026-12-10T00:36:30.835Z",
+      "seen": 216614,
       "events": 47,
       "errors": 0
     }
@@ -64319,6 +64319,65 @@
       "note": "model: request cap",
       "publishedAt": "2026-12-10T00:05:44.409Z",
       "heldReasons": []
+    },
+    {
+      "id": "20261209t215204z-larpcity-ab855d0f",
+      "key": "evidence|larpcity|menu|41593",
+      "kind": "evidence",
+      "projectId": "larpcity",
+      "projectName": "LarpCity",
+      "at": "2026-12-09T21:52:04Z",
+      "detectedAt": "2026-12-10T00:36:30.835Z",
+      "title": "New test evidence on LarpCity — menu",
+      "oneLine": "at the title screen. Open F10 and hold Down; it repeats every 90 ms.",
+      "sources": [
+        {
+          "url": "https://github.com/larpcity/larp/issues/5116",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "at the title screen. Open F10 and hold Down; it repeats every 90 ms.",
+          "at": "2026-12-09T21:52:04Z",
+          "kind": "primary",
+          "authorHash": "fb505556e12a",
+          "excerpt": "at the title screen. Open F10 and hold Down; it repeats every 90 ms."
+        }
+      ],
+      "fingerprint": {
+        "repo": "larpcity/larp",
+        "name": "larpcity",
+        "words": [
+          "larpcity"
+        ],
+        "hash": "b20a28022142985a",
+        "projectId": "larpcity"
+      },
+      "similar": [],
+      "confidence": {
+        "bucket": "moderate",
+        "score": 1,
+        "reasons": [
+          "the project’s own repository",
+          "a record the pipeline already read"
+        ],
+        "conflict": false
+      },
+      "status": "held",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:463dbcdf2cc32a4f551392143ce912f9f0ae60375d7837565b58e3781b71ceac",
+      "reportId": null,
+      "discordAt": null,
+      "revisions": [
+        {
+          "at": "2026-12-10T00:36:30.835Z",
+          "by": "desk",
+          "note": "The only stored source is the project’s own repository repeating the same menu-key line, so it is primary but not independent and too thin to publish as verified evidence."
+        }
+      ],
+      "heldReasons": [
+        "a rate cap"
+      ],
+      "deskAt": "2026-12-10T00:36:30.835Z"
     }
   ],
   "reports": [
