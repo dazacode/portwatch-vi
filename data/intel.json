@@ -1,39 +1,39 @@
 {
-  "updated": "2026-12-11T12:20:39.522Z",
+  "updated": "2026-12-11T12:35:38.700Z",
   "baselineAt": "2026-11-26T04:38:24.588Z",
   "coverage": {
     "activity": {
-      "lastCursor": "2026-12-11T12:02:10.000Z",
-      "lastOkAt": "2026-12-11T12:20:39.522Z",
-      "seen": 365750,
-      "events": 6499,
+      "lastCursor": "2026-12-11T12:31:33.000Z",
+      "lastOkAt": "2026-12-11T12:35:38.700Z",
+      "seen": 366000,
+      "events": 6502,
       "errors": 0
     },
     "evidence": {
       "lastCursor": "2026-12-11T06:49:23.000Z",
-      "lastOkAt": "2026-12-11T12:20:39.522Z",
+      "lastOkAt": "2026-12-11T12:35:38.700Z",
       "seen": 153,
       "events": 133,
       "errors": 0
     },
     "milestones": {
-      "lastCursor": "2026-12-11T00:20:39.522Z",
-      "lastOkAt": "2026-12-11T12:20:39.522Z",
-      "seen": 142183,
+      "lastCursor": "2026-12-11T00:35:38.700Z",
+      "lastOkAt": "2026-12-11T12:35:38.700Z",
+      "seen": 142292,
       "events": 72,
       "errors": 0
     },
     "news": {
       "lastCursor": "2026-12-11T11:49:44.000Z",
-      "lastOkAt": "2026-12-11T12:20:39.522Z",
-      "seen": 585200,
+      "lastOkAt": "2026-12-11T12:35:38.700Z",
+      "seen": 585600,
       "events": 175,
       "errors": 0
     },
     "tracker": {
-      "lastCursor": "2026-12-11T00:20:39.522Z",
-      "lastOkAt": "2026-12-11T12:20:39.522Z",
-      "seen": 242497,
+      "lastCursor": "2026-12-11T00:35:38.700Z",
+      "lastOkAt": "2026-12-11T12:35:38.700Z",
+      "seen": 242678,
       "events": 49,
       "errors": 0
     }
@@ -66571,6 +66571,118 @@
       "sensitive": false,
       "audit": null,
       "chain": "sha256:3a6122aa503150bb54d475667d160f613b4501b49e17868a60f550e82e48fe60",
+      "reportId": null,
+      "discordAt": null,
+      "revisions": [],
+      "heldReasons": [
+        "a rate cap"
+      ]
+    },
+    {
+      "id": "20261211t123006z-scene-a883f81f",
+      "key": "reference|-|activity|41597",
+      "kind": "duplicate",
+      "projectId": null,
+      "projectName": null,
+      "at": "2026-12-11T12:30:06Z",
+      "detectedAt": "2026-12-11T12:35:38.700Z",
+      "title": "A new repository may duplicate unknown",
+      "oneLine": "An archive of information about the Greater Toronto Area",
+      "sources": [
+        {
+          "url": "https://github.com/Guernica4u/GTA6-PC-Port-Archive",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "Guernica4u/GTA6-PC-Port-Archive",
+          "at": "2026-12-11T12:30:06Z",
+          "kind": "official"
+        }
+      ],
+      "fingerprint": {
+        "repo": null,
+        "name": "",
+        "words": [],
+        "hash": "04036efff140c67b",
+        "projectId": null
+      },
+      "similar": [
+        {
+          "effortId": "unknown",
+          "score": 1
+        },
+        {
+          "effortId": "unknown",
+          "score": 1
+        },
+        {
+          "effortId": "unknown",
+          "score": 1
+        }
+      ],
+      "confidence": {
+        "bucket": "low",
+        "score": 1,
+        "reasons": [
+          "1 outside source"
+        ],
+        "conflict": false
+      },
+      "status": "held",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:007d770bf990f6d3dad9fe0768f3b240caa492abeb6b1955eeb340f1b1d3ea19",
+      "reportId": null,
+      "discordAt": null,
+      "revisions": [],
+      "heldReasons": [
+        "duplicate build reference",
+        "low confidence"
+      ]
+    },
+    {
+      "id": "20261211t121606z-marvis-4bbfddec",
+      "key": "reference|marvis|activity|41597",
+      "kind": "reference",
+      "projectId": "marvis",
+      "projectName": "VIctory",
+      "at": "2026-12-11T12:16:06Z",
+      "detectedAt": "2026-12-11T12:35:38.700Z",
+      "title": "New reference to VIctory",
+      "oneLine": "VIctory is an experimental, open-source compatibility layer written in Rust that enables the Xbox Series X|S version of Grand Theft Auto VI to run on Windows PCs.",
+      "sources": [
+        {
+          "url": "https://github.com/ZettaAttorneyBay/GTA-VI-Victory-Nvidia-AMD-Recompile",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "ZettaAttorneyBay/GTA-VI-Victory-Nvidia-AMD-Recompile",
+          "at": "2026-12-11T12:16:06Z",
+          "kind": "primary"
+        }
+      ],
+      "fingerprint": {
+        "repo": "marvisak/victory",
+        "name": "victory",
+        "words": [
+          "victory",
+          "marvis"
+        ],
+        "hash": "5400f44b2eacaa5b",
+        "projectId": "marvis"
+      },
+      "similar": [],
+      "confidence": {
+        "bucket": "moderate",
+        "score": 1,
+        "reasons": [
+          "the project’s own repository",
+          "a record the pipeline already read"
+        ],
+        "conflict": false
+      },
+      "status": "held",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:fbe7b78b8851b3ac1c0b621c1b14047af21bee8339d893d404e60144068ce884",
       "reportId": null,
       "discordAt": null,
       "revisions": [],
