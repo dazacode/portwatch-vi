@@ -1,39 +1,39 @@
 {
-  "updated": "2026-12-11T00:50:32.124Z",
+  "updated": "2026-12-11T01:05:35.289Z",
   "baselineAt": "2026-11-26T04:38:24.588Z",
   "coverage": {
     "activity": {
-      "lastCursor": "2026-12-11T00:01:28.000Z",
-      "lastOkAt": "2026-12-11T00:50:32.124Z",
-      "seen": 354250,
-      "events": 6423,
+      "lastCursor": "2026-12-11T00:51:48.000Z",
+      "lastOkAt": "2026-12-11T01:05:35.289Z",
+      "seen": 354500,
+      "events": 6426,
       "errors": 0
     },
     "evidence": {
       "lastCursor": "2026-12-10T19:26:49.000Z",
-      "lastOkAt": "2026-12-11T00:50:32.124Z",
+      "lastOkAt": "2026-12-11T01:05:35.289Z",
       "seen": 149,
       "events": 129,
       "errors": 0
     },
     "milestones": {
-      "lastCursor": "2026-12-10T12:50:32.124Z",
-      "lastOkAt": "2026-12-11T00:50:32.124Z",
-      "seen": 137169,
+      "lastCursor": "2026-12-10T13:05:35.289Z",
+      "lastOkAt": "2026-12-11T01:05:35.289Z",
+      "seen": 137278,
       "events": 72,
       "errors": 0
     },
     "news": {
-      "lastCursor": "2026-12-10T22:19:06.000Z",
-      "lastOkAt": "2026-12-11T00:50:32.124Z",
-      "seen": 566800,
+      "lastCursor": "2026-12-11T00:38:08.647Z",
+      "lastOkAt": "2026-12-11T01:05:35.289Z",
+      "seen": 567200,
       "events": 175,
       "errors": 0
     },
     "tracker": {
-      "lastCursor": "2026-12-10T12:50:32.124Z",
-      "lastOkAt": "2026-12-11T00:50:32.124Z",
-      "seen": 234171,
+      "lastCursor": "2026-12-10T13:05:35.289Z",
+      "lastOkAt": "2026-12-11T01:05:35.289Z",
+      "seen": 234352,
       "events": 49,
       "errors": 0
     }
@@ -66061,6 +66061,117 @@
       "note": "model: no provider answered",
       "publishedAt": "2026-12-11T00:36:05.107Z",
       "heldReasons": []
+    },
+    {
+      "id": "20261211t005148z-larpcity-3a56db15",
+      "key": "update|larpcity|activity|41596",
+      "kind": "update",
+      "projectId": "larpcity",
+      "projectName": "LarpCity",
+      "at": "2026-12-11T00:51:48Z",
+      "detectedAt": "2026-12-11T01:05:35.289Z",
+      "title": "LarpCity opened pull request #5010",
+      "oneLine": "ci: pin external actions to commit SHAs",
+      "sources": [
+        {
+          "url": "https://github.com/larpcity/larp/pull/5010",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "ci: pin external actions to commit SHAs",
+          "at": "2026-12-11T00:51:48Z",
+          "kind": "primary"
+        }
+      ],
+      "fingerprint": {
+        "repo": "larpcity/larp",
+        "name": "larpcity",
+        "words": [
+          "larpcity"
+        ],
+        "hash": "b718e84fe7080a52",
+        "projectId": "larpcity"
+      },
+      "similar": [],
+      "confidence": {
+        "bucket": "moderate",
+        "score": 1,
+        "reasons": [
+          "the project’s own repository",
+          "a record the pipeline already read"
+        ],
+        "conflict": false
+      },
+      "status": "held",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:da0fe346aad3c9f83221b6843fd088cfd34d6e5698e6334788c5cc837b9eaa01",
+      "reportId": null,
+      "discordAt": null,
+      "revisions": [],
+      "heldReasons": [
+        "a rate cap"
+      ]
+    },
+    {
+      "id": "20261211t003505z-scene-acb5dac3",
+      "key": "reference|-|activity|41596",
+      "kind": "duplicate",
+      "projectId": null,
+      "projectName": null,
+      "at": "2026-12-11T00:35:05Z",
+      "detectedAt": "2026-12-11T01:05:35.289Z",
+      "title": "A new repository may duplicate unknown",
+      "oneLine": "An archive of information about the Greater Toronto Area",
+      "sources": [
+        {
+          "url": "https://github.com/Guernica4u/GTA6-PC-Port-Archive",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "Guernica4u/GTA6-PC-Port-Archive",
+          "at": "2026-12-11T00:35:05Z",
+          "kind": "official"
+        }
+      ],
+      "fingerprint": {
+        "repo": null,
+        "name": "",
+        "words": [],
+        "hash": "04036efff140c67b",
+        "projectId": null
+      },
+      "similar": [
+        {
+          "effortId": "unknown",
+          "score": 1
+        },
+        {
+          "effortId": "unknown",
+          "score": 1
+        },
+        {
+          "effortId": "unknown",
+          "score": 1
+        }
+      ],
+      "confidence": {
+        "bucket": "low",
+        "score": 1,
+        "reasons": [
+          "1 outside source"
+        ],
+        "conflict": false
+      },
+      "status": "held",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:8525de191f5772e04d955cf90cd7310787a15bd38ce9a95f4f3bec6569abb4e4",
+      "reportId": null,
+      "discordAt": null,
+      "revisions": [],
+      "heldReasons": [
+        "duplicate build reference",
+        "low confidence"
+      ]
     }
   ],
   "reports": [
