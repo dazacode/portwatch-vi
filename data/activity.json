@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T11:00:22.684Z",
+  "updated": "2026-12-12T11:31:33.189Z",
   "projects": {
     "victory-gta6": {
       "openPrs": 20,
@@ -14871,6 +14871,24 @@
         {
           "projectId": "viper",
           "repo": "viper-community/viper",
+          "sha": "229473c",
+          "message": "release 0.2.26-beta.9: the mod settings editor no longer re-quotes values with a # comment",
+          "author": "viper-community",
+          "at": "2026-12-12T11:17:23Z",
+          "url": "https://github.com/viper-community/viper/commit/229473cd10eac7a293807208351b131e04cdfd15"
+        },
+        {
+          "projectId": "viper",
+          "repo": "viper-community/viper",
+          "sha": "de2e850",
+          "message": "Mod settings: the launcher's editor no longer re-quotes values with a trailing # comment",
+          "author": "viper-community",
+          "at": "2026-12-12T11:14:20Z",
+          "url": "https://github.com/viper-community/viper/commit/de2e8506c2e8b886a8d1357fafbf762ad172828f"
+        },
+        {
+          "projectId": "viper",
+          "repo": "viper-community/viper",
           "sha": "3a97778",
           "message": "packaging/zip r2: a stalled download fails in 30 s and falls back to viper-mods.com; the launcher starts before the shortcuts",
           "author": "viper-community",
@@ -14984,24 +15002,6 @@
           "author": "viper-community",
           "at": "2026-12-11T17:10:36Z",
           "url": "https://github.com/viper-community/viper/commit/1dd6b980e68214b2f3ff814114630aae64c3bf88"
-        },
-        {
-          "projectId": "viper",
-          "repo": "viper-community/viper",
-          "sha": "fc22627",
-          "message": "Merge branch i18n (VIper's own text in 21 languages, wider menu font; Default Mod + Waypoint translated): passed the real-GPU menu check on AMD and NVIDIA",
-          "author": "viper-community",
-          "at": "2026-12-11T17:06:44Z",
-          "url": "https://github.com/viper-community/viper/commit/fc22627062576d0d5efd2ab5049f503db78f516b"
-        },
-        {
-          "projectId": "viper",
-          "repo": "viper-community/viper",
-          "sha": "b5a54f6",
-          "message": "scripts: publish-mod writes mods.json only while unchanged (put-if), publish-store-index reads mods.json from KV by default (a stale or unguarded write reverted weather-fix 0.1.7 a",
-          "author": "viper-community",
-          "at": "2026-12-11T16:55:37Z",
-          "url": "https://github.com/viper-community/viper/commit/b5a54f60a4071d6dd41ea4f4c0294fa18c21902a"
         }
       ],
       "pulls": [
@@ -16051,6 +16051,69 @@
         {
           "projectId": "americaslauncher",
           "repo": "isaac-btw/AmericasLauncher",
+          "sha": "e1da1f4",
+          "message": "Runtime page: other runners list the 8 runtimes with the requested names (DLSS INT8 added from Vodka's list)",
+          "author": "Claude",
+          "at": "2026-12-12T11:31:07Z",
+          "url": "https://github.com/isaac-btw/AmericasLauncher/commit/e1da1f40227876f8dca14077316879952631a889"
+        },
+        {
+          "projectId": "americaslauncher",
+          "repo": "isaac-btw/AmericasLauncher",
+          "sha": "c939aff",
+          "message": "Runtime page: MFG Unlocker is checked for the other runners (at mfg\\ or anywhere under bin)",
+          "author": "Claude",
+          "at": "2026-12-12T11:28:21Z",
+          "url": "https://github.com/isaac-btw/AmericasLauncher/commit/c939affc7f8d63762959f381f8197ae425f5de55"
+        },
+        {
+          "projectId": "americaslauncher",
+          "repo": "isaac-btw/AmericasLauncher",
+          "sha": "dc0482f",
+          "message": "Runtime page: SHA-256 only for Vodka; other runners check the files Vodka's runtime script downloads (presence), Gimzzy/Original/Larp-AMD use the bin layout",
+          "author": "Claude",
+          "at": "2026-12-12T11:17:52Z",
+          "url": "https://github.com/isaac-btw/AmericasLauncher/commit/dc0482f0ccb0a6ed06d466a463d8f17c2a3e05c3"
+        },
+        {
+          "projectId": "americaslauncher",
+          "repo": "isaac-btw/AmericasLauncher",
+          "sha": "15575ff",
+          "message": "Merge branch 'main' of https://github.com/isaac-btw/AmericasLauncher into feat/cover-backdrop",
+          "author": "crypticcfrost",
+          "at": "2026-12-12T11:12:04Z",
+          "url": "https://github.com/isaac-btw/AmericasLauncher/commit/15575ff7d34639d4aa75a85310599d529b663163"
+        },
+        {
+          "projectId": "americaslauncher",
+          "repo": "isaac-btw/AmericasLauncher",
+          "sha": "5e7371d",
+          "message": "feat(ui): redesign runner pages around the cover art",
+          "author": "crypticcfrost",
+          "at": "2026-12-12T11:11:52Z",
+          "url": "https://github.com/isaac-btw/AmericasLauncher/commit/5e7371d2536bc884ea10709ef02a4f327b291cb8"
+        },
+        {
+          "projectId": "americaslauncher",
+          "repo": "isaac-btw/AmericasLauncher",
+          "sha": "bf47549",
+          "message": "Runtime page: update install status on the UI thread (script output arrives on a background thread and crashed the launcher)",
+          "author": "Claude",
+          "at": "2026-12-12T11:07:23Z",
+          "url": "https://github.com/isaac-btw/AmericasLauncher/commit/bf4754978f242e7370ae9c90a1ec1bcb5be7c464"
+        },
+        {
+          "projectId": "americaslauncher",
+          "repo": "isaac-btw/AmericasLauncher",
+          "sha": "26f92e5",
+          "message": "Runtime page: catch install errors, show them and write runtime.log instead of closing the launcher",
+          "author": "Claude",
+          "at": "2026-12-12T11:01:58Z",
+          "url": "https://github.com/isaac-btw/AmericasLauncher/commit/26f92e530c5043f3ffcba03f5360f017635d8753"
+        },
+        {
+          "projectId": "americaslauncher",
+          "repo": "isaac-btw/AmericasLauncher",
           "sha": "e542840",
           "message": "Runtime page: install missing runtimes for Larpcity, Original CNF, Larp-AMD and Gimzzy from the Vodka runtime script into bin, matched by SHA-256",
           "author": "Claude",
@@ -16119,72 +16182,20 @@
           "author": "Claude",
           "at": "2026-12-12T10:16:27Z",
           "url": "https://github.com/isaac-btw/AmericasLauncher/commit/16cda5a42c05eccd21a37758cffed1c9113451eb"
-        },
-        {
-          "projectId": "americaslauncher",
-          "repo": "isaac-btw/AmericasLauncher",
-          "sha": "b9fe0e9",
-          "message": "Merge pull request #770 from isaac-btw/overhaul-and-fixes",
-          "author": "crypticcfrost",
-          "at": "2026-12-12T09:29:57Z",
-          "url": "https://github.com/isaac-btw/AmericasLauncher/commit/b9fe0e930771b574edd0149e0d86a367558dc291"
-        },
-        {
-          "projectId": "americaslauncher",
-          "repo": "isaac-btw/AmericasLauncher",
-          "sha": "948eee9",
-          "message": "feat(ui): overhaul / fixes / improvements",
-          "author": "crypticcfrost",
-          "at": "2026-12-12T09:21:04Z",
-          "url": "https://github.com/isaac-btw/AmericasLauncher/commit/948eee973ca2cb406baed9015fc3e34c36ad5ada"
-        },
-        {
-          "projectId": "americaslauncher",
-          "repo": "isaac-btw/AmericasLauncher",
-          "sha": "262ece8",
-          "message": "fix(runner): keep hand edits to Data\\runners.json",
-          "author": "crypticcfrost",
-          "at": "2026-12-12T08:59:39Z",
-          "url": "https://github.com/isaac-btw/AmericasLauncher/commit/262ece899d7c3ce2f640b2d19ceb4eec1915a8ec"
-        },
-        {
-          "projectId": "americaslauncher",
-          "repo": "isaac-btw/AmericasLauncher",
-          "sha": "033e39a",
-          "message": "Release notes: v3.0.6, all pull requests since v3.0.5",
-          "author": "Claude",
-          "at": "2026-12-12T07:48:46Z",
-          "url": "https://github.com/isaac-btw/AmericasLauncher/commit/033e39a78c91268ae00b13ad96afe279b51bc1ad"
-        },
-        {
-          "projectId": "americaslauncher",
-          "repo": "isaac-btw/AmericasLauncher",
-          "sha": "2bb9d21",
-          "message": "Release notes: v3.0.6",
-          "author": "Claude",
-          "at": "2026-12-12T07:46:55Z",
-          "url": "https://github.com/isaac-btw/AmericasLauncher/commit/2bb9d21395a55c3e4f64b54b5a557bb3427a6429"
-        },
-        {
-          "projectId": "americaslauncher",
-          "repo": "isaac-btw/AmericasLauncher",
-          "sha": "b49fa00",
-          "message": "Runner list: an out-of-date Data\\runners.json is replaced by the copy built into the exe",
-          "author": "Claude",
-          "at": "2026-12-12T07:43:06Z",
-          "url": "https://github.com/isaac-btw/AmericasLauncher/commit/b49fa00a01150ea96ccd8bd9e09320c35175bb9e"
-        },
-        {
-          "projectId": "americaslauncher",
-          "repo": "isaac-btw/AmericasLauncher",
-          "sha": "2360f98",
-          "message": "Vodka: card subtitle 'Vodka - Nvidia Only'; the source/Build/Runtime text moves to the Vodka panel",
-          "author": "Claude",
-          "at": "2026-12-12T07:34:43Z",
-          "url": "https://github.com/isaac-btw/AmericasLauncher/commit/2360f98068f10d0e861f74511961dd8c3a7e21a2"
         }
       ],
       "pulls": [
+        {
+          "projectId": "americaslauncher",
+          "repo": "isaac-btw/AmericasLauncher",
+          "number": 776,
+          "title": "Save Backup page: automatic backup of the best save into 10 slots",
+          "state": "open",
+          "draft": false,
+          "author": "thomasvt1",
+          "at": "2026-12-12T11:02:14Z",
+          "url": "https://github.com/isaac-btw/AmericasLauncher/pull/776"
+        },
         {
           "projectId": "americaslauncher",
           "repo": "isaac-btw/AmericasLauncher",
@@ -16393,17 +16404,6 @@
           "author": "Booozie-Z",
           "at": "2026-12-12T06:14:03Z",
           "url": "https://github.com/isaac-btw/AmericasLauncher/pull/757"
-        },
-        {
-          "projectId": "americaslauncher",
-          "repo": "isaac-btw/AmericasLauncher",
-          "number": 748,
-          "title": "Enhancement: SSH Authentication",
-          "state": "open",
-          "draft": false,
-          "author": "ColdbloodDK",
-          "at": "2026-12-12T05:08:16Z",
-          "url": "https://github.com/isaac-btw/AmericasLauncher/pull/748"
         }
       ]
     },
@@ -21339,6 +21339,15 @@
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
+          "sha": "6da2d50",
+          "message": "Runner pins: move runners to their latest releases (#720)",
+          "author": "github-actions[bot]",
+          "at": "2026-12-12T11:21:42Z",
+          "url": "https://github.com/zortos293/XSEmu/commit/6da2d5044d1e9a72e87513bb217d427317beb453"
+        },
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
           "sha": "267e14f",
           "message": "Runner pins: move runners to their latest releases (#719)",
           "author": "github-actions[bot]",
@@ -21461,18 +21470,20 @@
           "author": "Zortos",
           "at": "2026-12-10T08:40:55Z",
           "url": "https://github.com/zortos293/XSEmu/commit/576daf7495cd248e6e52ca5c8950ec521bc5b9a0"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "sha": "62facf3",
-          "message": "Runners: recommend larp (Community, AMD) before larp (AMD) on AMD cards (#703)",
-          "author": "Zortos",
-          "at": "2026-12-09T18:44:20Z",
-          "url": "https://github.com/zortos293/XSEmu/commit/62facf3b9125e610f4cfd43fc371c3c3c300256f"
         }
       ],
       "pulls": [
+        {
+          "projectId": "zortos",
+          "repo": "zortos293/XSEmu",
+          "number": 720,
+          "title": "Pin vodka to v0.6.3",
+          "state": "merged",
+          "draft": false,
+          "author": "github-actions[bot]",
+          "at": "2026-12-12T11:21:45Z",
+          "url": "https://github.com/zortos293/XSEmu/pull/720"
+        },
         {
           "projectId": "zortos",
           "repo": "zortos293/XSEmu",
@@ -21680,17 +21691,6 @@
           "draft": false,
           "author": "zortos293",
           "at": "2026-12-10T11:05:42Z",
-          "url": "https://github.com/zortos293/XSEmu/pull/706"
-        },
-        {
-          "projectId": "zortos",
-          "repo": "zortos293/XSEmu",
-          "number": 706,
-          "title": "Runners: add VODKA (skuza-oss/vodka) v0.4.15, all files included",
-          "state": "open",
-          "draft": false,
-          "author": "zortos293",
-          "at": "2026-12-10T11:00:36Z",
           "url": "https://github.com/zortos293/XSEmu/pull/706"
         }
       ]
@@ -29214,6 +29214,51 @@
         {
           "projectId": "larpcity",
           "repo": "larpcity/larp",
+          "sha": "8a86de9",
+          "message": "fix(input): gate wheel phone back on inferred phone state (rebuild of #3247) (#6034)",
+          "author": "mihalij",
+          "at": "2026-12-12T11:15:15Z",
+          "url": "https://github.com/larpcity/larp/commit/8a86de912177b9271b9cd854f6706515b9d57d87"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "sha": "51ad22e",
+          "message": "Inline GFX10 instruction words and operands and deduplicate register reads during IR construction (#6196)",
+          "author": "ExzoTikStyle",
+          "at": "2026-12-12T11:14:17Z",
+          "url": "https://github.com/larpcity/larp/commit/51ad22eaddbe897953f95523ba9ed7052b0bf22c"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "sha": "1598d6c",
+          "message": "ci: drop the dead Codeberg mirror workflow (#4987)",
+          "author": "Saurabh Bhoir",
+          "at": "2026-12-12T11:12:52Z",
+          "url": "https://github.com/larpcity/larp/commit/1598d6cd90e659fe5b4ceccee1791e93993a7c25"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "sha": "b0cef1a",
+          "message": "fix(cli): clear the Safe Mode marker on orderly preload exit (#6214)",
+          "author": "ExzoTikStyle",
+          "at": "2026-12-12T11:09:36Z",
+          "url": "https://github.com/larpcity/larp/commit/b0cef1a4ae7044af7ddee5930e637b1a1209e860"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "sha": "1b467e9",
+          "message": "docs(review): retire resolved change requests without premature approval (#4028)",
+          "author": "Roget Benjamin",
+          "at": "2026-12-12T11:08:03Z",
+          "url": "https://github.com/larpcity/larp/commit/1b467e9839435e039da79d4a4871421ca5913128"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
           "sha": "88394f6",
           "message": "fix(gpu/host): avoid initializing D3D12 device during early CPU fence waits (#6123)",
           "author": "Logan",
@@ -29300,54 +29345,31 @@
           "author": "Yahia Kemari",
           "at": "2026-12-12T08:31:06Z",
           "url": "https://github.com/larpcity/larp/commit/55535a56445de4f8b58ccce4bc5b8a3153a0034d"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "sha": "35746f0",
-          "message": "fix(shader/replace): clamp negative TMin in seven hand-written ray-query replacements (#4871)",
-          "author": "montesbelosent-cloud",
-          "at": "2026-12-12T08:28:34Z",
-          "url": "https://github.com/larpcity/larp/commit/35746f06691f80007b0e9f7753aaadeacc196983"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "sha": "c04fc84",
-          "message": "diag(sessionwatch): report scene-break event windows (#6184)",
-          "author": "vanya890",
-          "at": "2026-12-12T08:24:56Z",
-          "url": "https://github.com/larpcity/larp/commit/c04fc84d47e6b57e00a65b0fa3c8cc874aef0cbf"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "sha": "bd6d34c",
-          "message": "fix(gpu): share the alias pool below 16 GiB under Wine (supersedes #4196) (#6148)",
-          "author": "lysergia25",
-          "at": "2026-12-12T08:21:48Z",
-          "url": "https://github.com/larpcity/larp/commit/bd6d34c243c81869b46fbbdf43658272c0000d34"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "sha": "5dab971",
-          "message": "test(gpu): isolate exact meter counter tests (#6182)",
-          "author": "mihalij",
-          "at": "2026-12-12T08:20:16Z",
-          "url": "https://github.com/larpcity/larp/commit/5dab9710839af6ab9b1c491ea4d30b3192d16cdd"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "sha": "869d6b8",
-          "message": "docs(agents): ask for an in-game check only for what nothing else can show (#6180)",
-          "author": "lysergia25",
-          "at": "2026-12-12T08:13:40Z",
-          "url": "https://github.com/larpcity/larp/commit/869d6b8a650484d2bc2bade5e3d1caccc0dfcc19"
         }
       ],
       "pulls": [
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 5531,
+          "title": "larp-shader: keep all wave64 cross-half meetings under LARP_LDS_MEET_ALL (fixes RT dark-area glow on NVIDIA)",
+          "state": "open",
+          "draft": false,
+          "author": "baron-of-binary",
+          "at": "2026-12-12T11:32:29Z",
+          "url": "https://github.com/larpcity/larp/pull/5531"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 6044,
+          "title": "Implement complete Streamline HUD-less and UI recomposition path",
+          "state": "open",
+          "draft": true,
+          "author": "vanya890",
+          "at": "2026-12-12T11:32:25Z",
+          "url": "https://github.com/larpcity/larp/pull/6044"
+        },
         {
           "projectId": "larpcity",
           "repo": "larpcity/larp",
@@ -29356,162 +29378,8 @@
           "state": "open",
           "draft": false,
           "author": "vanya890",
-          "at": "2026-12-12T11:02:11Z",
+          "at": "2026-12-12T11:32:16Z",
           "url": "https://github.com/larpcity/larp/pull/6012"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 4987,
-          "title": "ci: drop the dead Codeberg mirror workflow",
-          "state": "open",
-          "draft": false,
-          "author": "saurabhbhoir456",
-          "at": "2026-12-12T11:01:22Z",
-          "url": "https://github.com/larpcity/larp/pull/4987"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 6010,
-          "title": "fix(gpu/pager): use WDDM budget for UMA adapters",
-          "state": "open",
-          "draft": false,
-          "author": "vanya890",
-          "at": "2026-12-12T11:01:00Z",
-          "url": "https://github.com/larpcity/larp/pull/6010"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 6194,
-          "title": "perf(gpu): keep given-back arena pages committed with LARP_ARENA_KEEP",
-          "state": "open",
-          "draft": false,
-          "author": "Yahiake",
-          "at": "2026-12-12T11:00:42Z",
-          "url": "https://github.com/larpcity/larp/pull/6194"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 6052,
-          "title": "security: rebase immutable workflow action pins",
-          "state": "open",
-          "draft": false,
-          "author": "vanya890",
-          "at": "2026-12-12T11:00:18Z",
-          "url": "https://github.com/larpcity/larp/pull/6052"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 6108,
-          "title": "ci: run CI on release/** and arc/** branches",
-          "state": "open",
-          "draft": false,
-          "author": "vanya890",
-          "at": "2026-12-12T10:59:23Z",
-          "url": "https://github.com/larpcity/larp/pull/6108"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 6214,
-          "title": "fix(cli): clear the Safe Mode marker on orderly preload exit",
-          "state": "open",
-          "draft": false,
-          "author": "ExzoTikStyle",
-          "at": "2026-12-12T10:58:34Z",
-          "url": "https://github.com/larpcity/larp/pull/6214"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 6041,
-          "title": "fix(rt): use StructuredBuffer for Wine helper shader compilation",
-          "state": "open",
-          "draft": false,
-          "author": "vanya890",
-          "at": "2026-12-12T10:57:15Z",
-          "url": "https://github.com/larpcity/larp/pull/6041"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 6027,
-          "title": "fix(frame-report): handle Windows logs and versioned captures",
-          "state": "open",
-          "draft": false,
-          "author": "vanya890",
-          "at": "2026-12-12T10:56:08Z",
-          "url": "https://github.com/larpcity/larp/pull/6027"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 6195,
-          "title": "fix(gpu): bound reaper admission and retire unsized resources inline (supersedes #2886)",
-          "state": "open",
-          "draft": false,
-          "author": "ExzoTikStyle",
-          "at": "2026-12-12T10:55:53Z",
-          "url": "https://github.com/larpcity/larp/pull/6195"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 6118,
-          "title": "fix(ci): match only the generated issue-form logs heading",
-          "state": "open",
-          "draft": false,
-          "author": "vanya890",
-          "at": "2026-12-12T10:55:26Z",
-          "url": "https://github.com/larpcity/larp/pull/6118"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 6042,
-          "title": "docs: add Windows settings reset FAQ",
-          "state": "open",
-          "draft": false,
-          "author": "vanya890",
-          "at": "2026-12-12T10:55:25Z",
-          "url": "https://github.com/larpcity/larp/pull/6042"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 6097,
-          "title": "fix(gpu/slfg): recover Streamline FG after stalls and resize",
-          "state": "open",
-          "draft": false,
-          "author": "vanya890",
-          "at": "2026-12-12T10:54:53Z",
-          "url": "https://github.com/larpcity/larp/pull/6097"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 4740,
-          "title": "1/5: feat(gpu): barycentric fallback for GPUs without SV_Barycentrics (#417)",
-          "state": "open",
-          "draft": false,
-          "author": "Carl-Llewellyn",
-          "at": "2026-12-12T10:53:43Z",
-          "url": "https://github.com/larpcity/larp/pull/4740"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 3167,
-          "title": "feat(hud): ultrawide HUD on by default: pause menu, pause map, loading screens and world markers",
-          "state": "open",
-          "draft": false,
-          "author": "invismann",
-          "at": "2026-12-12T10:53:12Z",
-          "url": "https://github.com/larpcity/larp/pull/3167"
         },
         {
           "projectId": "larpcity",
@@ -29521,52 +29389,184 @@
           "state": "open",
           "draft": false,
           "author": "vanya890",
-          "at": "2026-12-12T10:51:48Z",
+          "at": "2026-12-12T11:32:07Z",
           "url": "https://github.com/larpcity/larp/pull/6069"
         },
         {
           "projectId": "larpcity",
           "repo": "larpcity/larp",
-          "number": 6006,
-          "title": "tools: harden exact PR patch duplicate detection",
+          "number": 6097,
+          "title": "fix(gpu/slfg): recover Streamline FG after stalls and resize",
           "state": "open",
           "draft": false,
           "author": "vanya890",
-          "at": "2026-12-12T10:51:31Z",
-          "url": "https://github.com/larpcity/larp/pull/6006"
+          "at": "2026-12-12T11:31:59Z",
+          "url": "https://github.com/larpcity/larp/pull/6097"
         },
         {
           "projectId": "larpcity",
           "repo": "larpcity/larp",
-          "number": 5707,
-          "title": "perf(gpu): add opt-in LARP_HEAP_DIRECT and LARP_OBJECT_DIRECT in-place GPU_UPLOAD writes",
+          "number": 6200,
+          "title": "perf(gpu): send fed heap copies early after prior readers retire (supersedes #5695)",
           "state": "open",
           "draft": false,
-          "author": "subbon",
-          "at": "2026-12-12T10:50:43Z",
-          "url": "https://github.com/larpcity/larp/pull/5707"
+          "author": "ExzoTikStyle",
+          "at": "2026-12-12T11:31:49Z",
+          "url": "https://github.com/larpcity/larp/pull/6200"
         },
         {
           "projectId": "larpcity",
           "repo": "larpcity/larp",
-          "number": 6133,
-          "title": "fix(xgamesave): retry committing rename, log save dir on submit failure",
+          "number": 6203,
+          "title": "fix(hooks): limit 16-bit record-set trimming to eligible entries (supersedes #3367)",
           "state": "open",
           "draft": false,
-          "author": "RedactedMule",
-          "at": "2026-12-12T10:50:07Z",
-          "url": "https://github.com/larpcity/larp/pull/6133"
+          "author": "ExzoTikStyle",
+          "at": "2026-12-12T11:31:48Z",
+          "url": "https://github.com/larpcity/larp/pull/6203"
         },
         {
           "projectId": "larpcity",
           "repo": "larpcity/larp",
-          "number": 6198,
-          "title": "fix(settings): summarize rejected environment overrides at startup",
+          "number": 6052,
+          "title": "security: rebase immutable workflow action pins",
           "state": "open",
+          "draft": false,
+          "author": "vanya890",
+          "at": "2026-12-12T11:31:22Z",
+          "url": "https://github.com/larpcity/larp/pull/6052"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 6031,
+          "title": "fix(gpu/queue): keep non-presenting waits blocked at PresentX",
+          "state": "open",
+          "draft": false,
+          "author": "vanya890",
+          "at": "2026-12-12T11:30:31Z",
+          "url": "https://github.com/larpcity/larp/pull/6031"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 6034,
+          "title": "fix(input): gate wheel phone back on inferred phone state (rebuild of #3247)",
+          "state": "merged",
           "draft": false,
           "author": "mihalij",
-          "at": "2026-12-12T10:49:10Z",
-          "url": "https://github.com/larpcity/larp/pull/6198"
+          "at": "2026-12-12T11:30:28Z",
+          "url": "https://github.com/larpcity/larp/pull/6034"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 6194,
+          "title": "fix(gpu): a deferred rectangle read revalidates its piece and leases its arena page",
+          "state": "open",
+          "draft": false,
+          "author": "Yahiake",
+          "at": "2026-12-12T11:29:21Z",
+          "url": "https://github.com/larpcity/larp/pull/6194"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 6189,
+          "title": "fix(gpu): defer retirement during frame generation and order late compute completion (supersedes #1421)",
+          "state": "open",
+          "draft": false,
+          "author": "ExzoTikStyle",
+          "at": "2026-12-12T11:29:10Z",
+          "url": "https://github.com/larpcity/larp/pull/6189"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 2671,
+          "title": "tools: decode indirect GPU arguments from captures",
+          "state": "open",
+          "draft": false,
+          "author": "vanya890",
+          "at": "2026-12-12T11:28:59Z",
+          "url": "https://github.com/larpcity/larp/pull/2671"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 4383,
+          "title": "fix(loader/relocate): bound layout() reads by SizeOfImage",
+          "state": "open",
+          "draft": false,
+          "author": "s3lverd",
+          "at": "2026-12-12T11:28:51Z",
+          "url": "https://github.com/larpcity/larp/pull/4383"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 3109,
+          "title": "tools(measure): compare memory pressure captures",
+          "state": "open",
+          "draft": false,
+          "author": "vanya890",
+          "at": "2026-12-12T11:28:45Z",
+          "url": "https://github.com/larpcity/larp/pull/3109"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 6131,
+          "title": "Shaders: a one-wave group with barriers in a loop each lane leaves on its own runs as lane pairs (supersedes #4326)",
+          "state": "open",
+          "draft": false,
+          "author": "lysergia25",
+          "at": "2026-12-12T11:28:40Z",
+          "url": "https://github.com/larpcity/larp/pull/6131"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 6108,
+          "title": "ci: run CI on release/** and arc/** branches",
+          "state": "open",
+          "draft": false,
+          "author": "vanya890",
+          "at": "2026-12-12T11:27:57Z",
+          "url": "https://github.com/larpcity/larp/pull/6108"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 6196,
+          "title": "perf(shader): inline GFX10 operands and deduplicate register reads (supersedes #3913)",
+          "state": "merged",
+          "draft": false,
+          "author": "ExzoTikStyle",
+          "at": "2026-12-12T11:27:13Z",
+          "url": "https://github.com/larpcity/larp/pull/6196"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 6118,
+          "title": "fix(ci): match only the generated issue-form logs heading",
+          "state": "open",
+          "draft": false,
+          "author": "vanya890",
+          "at": "2026-12-12T11:26:44Z",
+          "url": "https://github.com/larpcity/larp/pull/6118"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 6195,
+          "title": "fix(gpu): bound reaper admission and retire unsized resources inline (supersedes #2886)",
+          "state": "open",
+          "draft": false,
+          "author": "ExzoTikStyle",
+          "at": "2026-12-12T11:26:12Z",
+          "url": "https://github.com/larpcity/larp/pull/6195"
         }
       ]
     }
@@ -29575,13 +29575,379 @@
     {
       "projectId": "larpcity",
       "repo": "larpcity/larp",
+      "number": 5531,
+      "title": "larp-shader: keep all wave64 cross-half meetings under LARP_LDS_MEET_ALL (fixes RT dark-area glow on NVIDIA)",
+      "state": "open",
+      "draft": false,
+      "author": "baron-of-binary",
+      "at": "2026-12-12T11:32:29Z",
+      "url": "https://github.com/larpcity/larp/pull/5531"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 6044,
+      "title": "Implement complete Streamline HUD-less and UI recomposition path",
+      "state": "open",
+      "draft": true,
+      "author": "vanya890",
+      "at": "2026-12-12T11:32:25Z",
+      "url": "https://github.com/larpcity/larp/pull/6044"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
       "number": 6012,
       "title": "test(shader): make v_mbcnt_lo hardware check deterministic",
       "state": "open",
       "draft": false,
       "author": "vanya890",
-      "at": "2026-12-12T11:02:11Z",
+      "at": "2026-12-12T11:32:16Z",
       "url": "https://github.com/larpcity/larp/pull/6012"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 6069,
+      "title": "ci: dismiss stale approvals on conflicted pull requests",
+      "state": "open",
+      "draft": false,
+      "author": "vanya890",
+      "at": "2026-12-12T11:32:07Z",
+      "url": "https://github.com/larpcity/larp/pull/6069"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 6097,
+      "title": "fix(gpu/slfg): recover Streamline FG after stalls and resize",
+      "state": "open",
+      "draft": false,
+      "author": "vanya890",
+      "at": "2026-12-12T11:31:59Z",
+      "url": "https://github.com/larpcity/larp/pull/6097"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 6200,
+      "title": "perf(gpu): send fed heap copies early after prior readers retire (supersedes #5695)",
+      "state": "open",
+      "draft": false,
+      "author": "ExzoTikStyle",
+      "at": "2026-12-12T11:31:49Z",
+      "url": "https://github.com/larpcity/larp/pull/6200"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 6203,
+      "title": "fix(hooks): limit 16-bit record-set trimming to eligible entries (supersedes #3367)",
+      "state": "open",
+      "draft": false,
+      "author": "ExzoTikStyle",
+      "at": "2026-12-12T11:31:48Z",
+      "url": "https://github.com/larpcity/larp/pull/6203"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 6052,
+      "title": "security: rebase immutable workflow action pins",
+      "state": "open",
+      "draft": false,
+      "author": "vanya890",
+      "at": "2026-12-12T11:31:22Z",
+      "url": "https://github.com/larpcity/larp/pull/6052"
+    },
+    {
+      "projectId": "americaslauncher",
+      "repo": "isaac-btw/AmericasLauncher",
+      "sha": "e1da1f4",
+      "message": "Runtime page: other runners list the 8 runtimes with the requested names (DLSS INT8 added from Vodka's list)",
+      "author": "Claude",
+      "at": "2026-12-12T11:31:07Z",
+      "url": "https://github.com/isaac-btw/AmericasLauncher/commit/e1da1f40227876f8dca14077316879952631a889"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 6031,
+      "title": "fix(gpu/queue): keep non-presenting waits blocked at PresentX",
+      "state": "open",
+      "draft": false,
+      "author": "vanya890",
+      "at": "2026-12-12T11:30:31Z",
+      "url": "https://github.com/larpcity/larp/pull/6031"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 6034,
+      "title": "fix(input): gate wheel phone back on inferred phone state (rebuild of #3247)",
+      "state": "merged",
+      "draft": false,
+      "author": "mihalij",
+      "at": "2026-12-12T11:30:28Z",
+      "url": "https://github.com/larpcity/larp/pull/6034"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 6194,
+      "title": "fix(gpu): a deferred rectangle read revalidates its piece and leases its arena page",
+      "state": "open",
+      "draft": false,
+      "author": "Yahiake",
+      "at": "2026-12-12T11:29:21Z",
+      "url": "https://github.com/larpcity/larp/pull/6194"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 6189,
+      "title": "fix(gpu): defer retirement during frame generation and order late compute completion (supersedes #1421)",
+      "state": "open",
+      "draft": false,
+      "author": "ExzoTikStyle",
+      "at": "2026-12-12T11:29:10Z",
+      "url": "https://github.com/larpcity/larp/pull/6189"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 2671,
+      "title": "tools: decode indirect GPU arguments from captures",
+      "state": "open",
+      "draft": false,
+      "author": "vanya890",
+      "at": "2026-12-12T11:28:59Z",
+      "url": "https://github.com/larpcity/larp/pull/2671"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 4383,
+      "title": "fix(loader/relocate): bound layout() reads by SizeOfImage",
+      "state": "open",
+      "draft": false,
+      "author": "s3lverd",
+      "at": "2026-12-12T11:28:51Z",
+      "url": "https://github.com/larpcity/larp/pull/4383"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 3109,
+      "title": "tools(measure): compare memory pressure captures",
+      "state": "open",
+      "draft": false,
+      "author": "vanya890",
+      "at": "2026-12-12T11:28:45Z",
+      "url": "https://github.com/larpcity/larp/pull/3109"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 6131,
+      "title": "Shaders: a one-wave group with barriers in a loop each lane leaves on its own runs as lane pairs (supersedes #4326)",
+      "state": "open",
+      "draft": false,
+      "author": "lysergia25",
+      "at": "2026-12-12T11:28:40Z",
+      "url": "https://github.com/larpcity/larp/pull/6131"
+    },
+    {
+      "projectId": "americaslauncher",
+      "repo": "isaac-btw/AmericasLauncher",
+      "sha": "c939aff",
+      "message": "Runtime page: MFG Unlocker is checked for the other runners (at mfg\\ or anywhere under bin)",
+      "author": "Claude",
+      "at": "2026-12-12T11:28:21Z",
+      "url": "https://github.com/isaac-btw/AmericasLauncher/commit/c939affc7f8d63762959f381f8197ae425f5de55"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 6108,
+      "title": "ci: run CI on release/** and arc/** branches",
+      "state": "open",
+      "draft": false,
+      "author": "vanya890",
+      "at": "2026-12-12T11:27:57Z",
+      "url": "https://github.com/larpcity/larp/pull/6108"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 6196,
+      "title": "perf(shader): inline GFX10 operands and deduplicate register reads (supersedes #3913)",
+      "state": "merged",
+      "draft": false,
+      "author": "ExzoTikStyle",
+      "at": "2026-12-12T11:27:13Z",
+      "url": "https://github.com/larpcity/larp/pull/6196"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 6118,
+      "title": "fix(ci): match only the generated issue-form logs heading",
+      "state": "open",
+      "draft": false,
+      "author": "vanya890",
+      "at": "2026-12-12T11:26:44Z",
+      "url": "https://github.com/larpcity/larp/pull/6118"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 6195,
+      "title": "fix(gpu): bound reaper admission and retire unsized resources inline (supersedes #2886)",
+      "state": "open",
+      "draft": false,
+      "author": "ExzoTikStyle",
+      "at": "2026-12-12T11:26:12Z",
+      "url": "https://github.com/larpcity/larp/pull/6195"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 720,
+      "title": "Pin vodka to v0.6.3",
+      "state": "merged",
+      "draft": false,
+      "author": "github-actions[bot]",
+      "at": "2026-12-12T11:21:45Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/720"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "sha": "6da2d50",
+      "message": "Runner pins: move runners to their latest releases (#720)",
+      "author": "github-actions[bot]",
+      "at": "2026-12-12T11:21:42Z",
+      "url": "https://github.com/zortos293/XSEmu/commit/6da2d5044d1e9a72e87513bb217d427317beb453"
+    },
+    {
+      "projectId": "americaslauncher",
+      "repo": "isaac-btw/AmericasLauncher",
+      "sha": "dc0482f",
+      "message": "Runtime page: SHA-256 only for Vodka; other runners check the files Vodka's runtime script downloads (presence), Gimzzy/Original/Larp-AMD use the bin layout",
+      "author": "Claude",
+      "at": "2026-12-12T11:17:52Z",
+      "url": "https://github.com/isaac-btw/AmericasLauncher/commit/dc0482f0ccb0a6ed06d466a463d8f17c2a3e05c3"
+    },
+    {
+      "projectId": "viper",
+      "repo": "viper-community/viper",
+      "sha": "229473c",
+      "message": "release 0.2.26-beta.9: the mod settings editor no longer re-quotes values with a # comment",
+      "author": "viper-community",
+      "at": "2026-12-12T11:17:23Z",
+      "url": "https://github.com/viper-community/viper/commit/229473cd10eac7a293807208351b131e04cdfd15"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "sha": "8a86de9",
+      "message": "fix(input): gate wheel phone back on inferred phone state (rebuild of #3247) (#6034)",
+      "author": "mihalij",
+      "at": "2026-12-12T11:15:15Z",
+      "url": "https://github.com/larpcity/larp/commit/8a86de912177b9271b9cd854f6706515b9d57d87"
+    },
+    {
+      "projectId": "viper",
+      "repo": "viper-community/viper",
+      "sha": "de2e850",
+      "message": "Mod settings: the launcher's editor no longer re-quotes values with a trailing # comment",
+      "author": "viper-community",
+      "at": "2026-12-12T11:14:20Z",
+      "url": "https://github.com/viper-community/viper/commit/de2e8506c2e8b886a8d1357fafbf762ad172828f"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "sha": "51ad22e",
+      "message": "Inline GFX10 instruction words and operands and deduplicate register reads during IR construction (#6196)",
+      "author": "ExzoTikStyle",
+      "at": "2026-12-12T11:14:17Z",
+      "url": "https://github.com/larpcity/larp/commit/51ad22eaddbe897953f95523ba9ed7052b0bf22c"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "sha": "1598d6c",
+      "message": "ci: drop the dead Codeberg mirror workflow (#4987)",
+      "author": "Saurabh Bhoir",
+      "at": "2026-12-12T11:12:52Z",
+      "url": "https://github.com/larpcity/larp/commit/1598d6cd90e659fe5b4ceccee1791e93993a7c25"
+    },
+    {
+      "projectId": "americaslauncher",
+      "repo": "isaac-btw/AmericasLauncher",
+      "sha": "15575ff",
+      "message": "Merge branch 'main' of https://github.com/isaac-btw/AmericasLauncher into feat/cover-backdrop",
+      "author": "crypticcfrost",
+      "at": "2026-12-12T11:12:04Z",
+      "url": "https://github.com/isaac-btw/AmericasLauncher/commit/15575ff7d34639d4aa75a85310599d529b663163"
+    },
+    {
+      "projectId": "americaslauncher",
+      "repo": "isaac-btw/AmericasLauncher",
+      "sha": "5e7371d",
+      "message": "feat(ui): redesign runner pages around the cover art",
+      "author": "crypticcfrost",
+      "at": "2026-12-12T11:11:52Z",
+      "url": "https://github.com/isaac-btw/AmericasLauncher/commit/5e7371d2536bc884ea10709ef02a4f327b291cb8"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "sha": "b0cef1a",
+      "message": "fix(cli): clear the Safe Mode marker on orderly preload exit (#6214)",
+      "author": "ExzoTikStyle",
+      "at": "2026-12-12T11:09:36Z",
+      "url": "https://github.com/larpcity/larp/commit/b0cef1a4ae7044af7ddee5930e637b1a1209e860"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "sha": "1b467e9",
+      "message": "docs(review): retire resolved change requests without premature approval (#4028)",
+      "author": "Roget Benjamin",
+      "at": "2026-12-12T11:08:03Z",
+      "url": "https://github.com/larpcity/larp/commit/1b467e9839435e039da79d4a4871421ca5913128"
+    },
+    {
+      "projectId": "americaslauncher",
+      "repo": "isaac-btw/AmericasLauncher",
+      "sha": "bf47549",
+      "message": "Runtime page: update install status on the UI thread (script output arrives on a background thread and crashed the launcher)",
+      "author": "Claude",
+      "at": "2026-12-12T11:07:23Z",
+      "url": "https://github.com/isaac-btw/AmericasLauncher/commit/bf4754978f242e7370ae9c90a1ec1bcb5be7c464"
+    },
+    {
+      "projectId": "americaslauncher",
+      "repo": "isaac-btw/AmericasLauncher",
+      "number": 776,
+      "title": "Save Backup page: automatic backup of the best save into 10 slots",
+      "state": "open",
+      "draft": false,
+      "author": "thomasvt1",
+      "at": "2026-12-12T11:02:14Z",
+      "url": "https://github.com/isaac-btw/AmericasLauncher/pull/776"
+    },
+    {
+      "projectId": "americaslauncher",
+      "repo": "isaac-btw/AmericasLauncher",
+      "sha": "26f92e5",
+      "message": "Runtime page: catch install errors, show them and write runtime.log instead of closing the launcher",
+      "author": "Claude",
+      "at": "2026-12-12T11:01:58Z",
+      "url": "https://github.com/isaac-btw/AmericasLauncher/commit/26f92e530c5043f3ffcba03f5360f017635d8753"
     },
     {
       "projectId": "larpcity",
@@ -29604,39 +29970,6 @@
       "author": "vanya890",
       "at": "2026-12-12T11:01:00Z",
       "url": "https://github.com/larpcity/larp/pull/6010"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 6194,
-      "title": "perf(gpu): keep given-back arena pages committed with LARP_ARENA_KEEP",
-      "state": "open",
-      "draft": false,
-      "author": "Yahiake",
-      "at": "2026-12-12T11:00:42Z",
-      "url": "https://github.com/larpcity/larp/pull/6194"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 6052,
-      "title": "security: rebase immutable workflow action pins",
-      "state": "open",
-      "draft": false,
-      "author": "vanya890",
-      "at": "2026-12-12T11:00:18Z",
-      "url": "https://github.com/larpcity/larp/pull/6052"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 6108,
-      "title": "ci: run CI on release/** and arc/** branches",
-      "state": "open",
-      "draft": false,
-      "author": "vanya890",
-      "at": "2026-12-12T10:59:23Z",
-      "url": "https://github.com/larpcity/larp/pull/6108"
     },
     {
       "projectId": "larpcity",
@@ -29705,28 +30038,6 @@
     {
       "projectId": "larpcity",
       "repo": "larpcity/larp",
-      "number": 6195,
-      "title": "fix(gpu): bound reaper admission and retire unsized resources inline (supersedes #2886)",
-      "state": "open",
-      "draft": false,
-      "author": "ExzoTikStyle",
-      "at": "2026-12-12T10:55:53Z",
-      "url": "https://github.com/larpcity/larp/pull/6195"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 6118,
-      "title": "fix(ci): match only the generated issue-form logs heading",
-      "state": "open",
-      "draft": false,
-      "author": "vanya890",
-      "at": "2026-12-12T10:55:26Z",
-      "url": "https://github.com/larpcity/larp/pull/6118"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
       "number": 6042,
       "title": "docs: add Windows settings reset FAQ",
       "state": "open",
@@ -29734,17 +30045,6 @@
       "author": "vanya890",
       "at": "2026-12-12T10:55:25Z",
       "url": "https://github.com/larpcity/larp/pull/6042"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 6097,
-      "title": "fix(gpu/slfg): recover Streamline FG after stalls and resize",
-      "state": "open",
-      "draft": false,
-      "author": "vanya890",
-      "at": "2026-12-12T10:54:53Z",
-      "url": "https://github.com/larpcity/larp/pull/6097"
     },
     {
       "projectId": "larpcity",
@@ -29767,17 +30067,6 @@
       "author": "invismann",
       "at": "2026-12-12T10:53:12Z",
       "url": "https://github.com/larpcity/larp/pull/3167"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 6069,
-      "title": "ci: dismiss stale approvals on conflicted pull requests",
-      "state": "open",
-      "draft": false,
-      "author": "vanya890",
-      "at": "2026-12-12T10:51:48Z",
-      "url": "https://github.com/larpcity/larp/pull/6069"
     },
     {
       "projectId": "larpcity",
@@ -29882,17 +30171,6 @@
     {
       "projectId": "larpcity",
       "repo": "larpcity/larp",
-      "number": 6203,
-      "title": "fix(hooks): limit 16-bit record-set trimming to eligible entries (supersedes #3367)",
-      "state": "open",
-      "draft": false,
-      "author": "ExzoTikStyle",
-      "at": "2026-12-12T10:27:57Z",
-      "url": "https://github.com/larpcity/larp/pull/6203"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
       "number": 4028,
       "title": "docs(review): retire resolved change requests without premature approval",
       "state": "open",
@@ -29953,17 +30231,6 @@
       "author": "Xyzstk",
       "at": "2026-12-12T10:22:38Z",
       "url": "https://github.com/larpcity/larp/pull/3394"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 6200,
-      "title": "perf(gpu): send fed heap copies early after prior readers retire (supersedes #5695)",
-      "state": "open",
-      "draft": false,
-      "author": "ExzoTikStyle",
-      "at": "2026-12-12T10:22:21Z",
-      "url": "https://github.com/larpcity/larp/pull/6200"
     },
     {
       "projectId": "larpcity",
@@ -30160,17 +30427,6 @@
     {
       "projectId": "larpcity",
       "repo": "larpcity/larp",
-      "number": 6189,
-      "title": "fix(gpu): defer retirement during frame generation and order late compute completion (supersedes #1421)",
-      "state": "open",
-      "draft": false,
-      "author": "ExzoTikStyle",
-      "at": "2026-12-12T09:58:40Z",
-      "url": "https://github.com/larpcity/larp/pull/6189"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
       "number": 4114,
       "title": "fix(shader): preserve compute EXECZ scalar joins and group barrier participation",
       "state": "open",
@@ -30266,17 +30522,6 @@
     {
       "projectId": "larpcity",
       "repo": "larpcity/larp",
-      "number": 5531,
-      "title": "larp-shader: keep all wave64 cross-half meetings under LARP_LDS_MEET_ALL (fixes RT dark-area glow on NVIDIA)",
-      "state": "open",
-      "draft": false,
-      "author": "baron-of-binary",
-      "at": "2026-12-12T09:30:55Z",
-      "url": "https://github.com/larpcity/larp/pull/5531"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
       "number": 4942,
       "title": "fix(gpu/descriptor): retry a failed host heap make instead of caching it",
       "state": "open",
@@ -30304,17 +30549,6 @@
       "author": "crypticcfrost",
       "at": "2026-12-12T09:29:57Z",
       "url": "https://github.com/isaac-btw/AmericasLauncher/commit/b9fe0e930771b574edd0149e0d86a367558dc291"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 6196,
-      "title": "perf(shader): inline GFX10 operands and deduplicate register reads (supersedes #3913)",
-      "state": "open",
-      "draft": false,
-      "author": "ExzoTikStyle",
-      "at": "2026-12-12T09:29:56Z",
-      "url": "https://github.com/larpcity/larp/pull/6196"
     },
     {
       "projectId": "larpcity",
@@ -30650,17 +30884,6 @@
       "author": "saurabhbhoir456",
       "at": "2026-12-12T08:29:52Z",
       "url": "https://github.com/larpcity/larp/pull/4962"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 6034,
-      "title": "fix(input): gate wheel phone back on inferred phone state (rebuild of #3247)",
-      "state": "open",
-      "draft": false,
-      "author": "mihalij",
-      "at": "2026-12-12T08:29:44Z",
-      "url": "https://github.com/larpcity/larp/pull/6034"
     },
     {
       "projectId": "gta6-compat-layer",
@@ -31522,17 +31745,6 @@
       "url": "https://github.com/larpcity/larp/pull/2581"
     },
     {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 6131,
-      "title": "Shaders: a one-wave group with barriers in a loop each lane leaves on its own runs as lane pairs (supersedes #4326)",
-      "state": "open",
-      "draft": false,
-      "author": "lysergia25",
-      "at": "2026-12-12T06:53:57Z",
-      "url": "https://github.com/larpcity/larp/pull/6131"
-    },
-    {
       "projectId": "americaslauncher",
       "repo": "isaac-btw/AmericasLauncher",
       "number": 526,
@@ -31943,249 +32155,17 @@
       "author": "KelboLive",
       "at": "2026-12-12T05:59:14Z",
       "url": "https://github.com/larpcity/larp/pull/3348"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 3224,
-      "title": "tools: correlate memory samples with play.log diagnostics",
-      "state": "merged",
-      "draft": false,
-      "author": "vanya890",
-      "at": "2026-12-12T05:58:56Z",
-      "url": "https://github.com/larpcity/larp/pull/3224"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 492,
-      "title": "Measure UMA and discrete GPU streaming traffic",
-      "state": "open",
-      "draft": false,
-      "author": "SovietBearz0r",
-      "at": "2026-12-12T05:48:04Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/492"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 491,
-      "title": "Launcher: preview the exact launch configuration",
-      "state": "open",
-      "draft": false,
-      "author": "SovietBearz0r",
-      "at": "2026-12-12T05:36:35Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/491"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 490,
-      "title": "Reuse the decoded program and analysis across shader fallbacks",
-      "state": "open",
-      "draft": false,
-      "author": "SovietBearz0r",
-      "at": "2026-12-12T05:27:25Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/490"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 5571,
-      "title": "i18n(pt-BR): translate 19 Recommend advice and reason messages",
-      "state": "closed",
-      "draft": false,
-      "author": "zyypj",
-      "at": "2026-12-12T05:26:52Z",
-      "url": "https://github.com/larpcity/larp/pull/5571"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 5850,
-      "title": "fix(env): trim cmd trailing space in ad-hoc LARP_* env readers",
-      "state": "merged",
-      "draft": false,
-      "author": "RedactedMule",
-      "at": "2026-12-12T05:25:49Z",
-      "url": "https://github.com/larpcity/larp/pull/5850"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 5606,
-      "title": "docs(launchers): explain per-install data folders",
-      "state": "merged",
-      "draft": false,
-      "author": "Assaf112",
-      "at": "2026-12-12T05:25:49Z",
-      "url": "https://github.com/larpcity/larp/pull/5606"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 5459,
-      "title": "fix(shader): four compute programs no longer refused on 64-lane hosts (lane-pair webs on every host, partial-wave f16 sum)",
-      "state": "merged",
-      "draft": false,
-      "author": "lanjak",
-      "at": "2026-12-12T05:25:49Z",
-      "url": "https://github.com/larpcity/larp/pull/5459"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 3326,
-      "title": "perf(gpu): split large late submissions into closed groups to overlap CPU prep and GPU execution",
-      "state": "open",
-      "draft": false,
-      "author": "larping-clanker",
-      "at": "2026-12-12T05:24:03Z",
-      "url": "https://github.com/larpcity/larp/pull/3326"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 5996,
-      "title": "fix(gpu): add RTAS copy-stage barriers on Wine",
-      "state": "merged",
-      "draft": false,
-      "author": "vanya890",
-      "at": "2026-12-12T05:17:29Z",
-      "url": "https://github.com/larpcity/larp/pull/5996"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 4633,
-      "title": "Fix RADV facial workspace and partial-wave FP16 sums",
-      "state": "open",
-      "draft": false,
-      "author": "Assaf112",
-      "at": "2026-12-12T05:15:55Z",
-      "url": "https://github.com/larpcity/larp/pull/4633"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 6077,
-      "title": "feat(frame-report): report GPU wait and busy distribution",
-      "state": "merged",
-      "draft": false,
-      "author": "vanya890",
-      "at": "2026-12-12T05:15:26Z",
-      "url": "https://github.com/larpcity/larp/pull/6077"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 6107,
-      "title": "fix(frame): report unavailable statistics with one test module",
-      "state": "merged",
-      "draft": false,
-      "author": "vanya890",
-      "at": "2026-12-12T05:14:04Z",
-      "url": "https://github.com/larpcity/larp/pull/6107"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 4383,
-      "title": "fix(loader/relocate): bound layout() reads by SizeOfImage",
-      "state": "open",
-      "draft": false,
-      "author": "s3lverd",
-      "at": "2026-12-12T05:09:11Z",
-      "url": "https://github.com/larpcity/larp/pull/4383"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 4630,
-      "title": "feat(hle): intercept SetThreadPriority and SetProcessPriorityBoost, flush denormals on title threads",
-      "state": "open",
-      "draft": false,
-      "author": "Arutemu2099",
-      "at": "2026-12-12T05:09:09Z",
-      "url": "https://github.com/larpcity/larp/pull/4630"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 4119,
-      "title": "GPU: append-sort retirement queues",
-      "state": "open",
-      "draft": false,
-      "author": "Assaf112",
-      "at": "2026-12-12T05:09:05Z",
-      "url": "https://github.com/larpcity/larp/pull/4119"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 489,
-      "title": "Make cold shader translation ~1.5x faster (supersedes #485)",
-      "state": "open",
-      "draft": false,
-      "author": "SovietBearz0r",
-      "at": "2026-12-12T05:08:47Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/489"
-    },
-    {
-      "projectId": "americaslauncher",
-      "repo": "isaac-btw/AmericasLauncher",
-      "number": 748,
-      "title": "Enhancement: SSH Authentication",
-      "state": "open",
-      "draft": false,
-      "author": "ColdbloodDK",
-      "at": "2026-12-12T05:08:16Z",
-      "url": "https://github.com/isaac-btw/AmericasLauncher/pull/748"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 6121,
-      "title": "fix(shader): preserve heap index kinds across FOLD",
-      "state": "merged",
-      "draft": false,
-      "author": "vanya890",
-      "at": "2026-12-12T05:07:00Z",
-      "url": "https://github.com/larpcity/larp/pull/6121"
-    },
-    {
-      "projectId": "revictory",
-      "repo": "ReTerryDavis/ReVIctory",
-      "number": 485,
-      "title": "Reduce cold shader translation work",
-      "state": "closed",
-      "draft": false,
-      "author": "SovietBearz0r",
-      "at": "2026-12-12T05:05:51Z",
-      "url": "https://github.com/ReTerryDavis/ReVIctory/pull/485"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 5970,
-      "title": "fix(shader/lower): resolve SLOT_STRIDES slot_word through composite descriptors",
-      "state": "merged",
-      "draft": false,
-      "author": "ExzoTikStyle",
-      "at": "2026-12-12T05:03:47Z",
-      "url": "https://github.com/larpcity/larp/pull/5970"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "sha": "6bf24d1",
-      "message": "test(core): the two runinfo tests no longer race for the facts lock (#6130)",
-      "author": "Jeff Mitchell",
-      "at": "2026-12-12T05:01:37Z",
-      "url": "https://github.com/larpcity/larp/commit/6bf24d1fb2da9621ddd9af4710727e5f2d2781ae"
     }
   ],
   "discovered": [
+    {
+      "repo": "Guernica4u/GTA6-PC-Port-Archive",
+      "description": "An archive of information about the Greater Toronto Area ",
+      "stars": 103,
+      "pushedAt": "2026-12-12T11:28:02Z",
+      "language": "Rust",
+      "url": "https://github.com/Guernica4u/GTA6-PC-Port-Archive"
+    },
     {
       "repo": "ProtectorProvide71/gta-6-pc-port",
       "description": "GTA 6 PC Port Cheat, GTA 6 PC Port Trainer, Cheat, Trainer, Cheat Menu, GTA 6 PC Port, gta 6 pc port, GTA 6 PC Port Windows, GTA 6 PC Port x64, GTA 6 PC Port 2026, GTA 6 PC Port Portable, GTA 6, GTA6,",
@@ -32195,17 +32175,9 @@
       "url": "https://github.com/ProtectorProvide71/gta-6-pc-port"
     },
     {
-      "repo": "Guernica4u/GTA6-PC-Port-Archive",
-      "description": "An archive of information about the Greater Toronto Area ",
-      "stars": 103,
-      "pushedAt": "2026-12-12T10:29:49Z",
-      "language": "Rust",
-      "url": "https://github.com/Guernica4u/GTA6-PC-Port-Archive"
-    },
-    {
       "repo": "Zockernext/leonida-patrol",
       "description": "Police mod for GTA VI: duty, dispatch radio, traffic stops, pursuits, arrests, weapon store and patrol car shop. Luau script for VISE.",
-      "stars": 5,
+      "stars": 6,
       "pushedAt": "2026-12-12T09:34:16Z",
       "language": "Luau",
       "url": "https://github.com/Zockernext/leonida-patrol"
