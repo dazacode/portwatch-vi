@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T04:00:22.827Z",
+  "updated": "2026-12-13T04:30:21.586Z",
   "projects": {
     "victory-gta6": {
       "openPrs": 20,
@@ -21481,7 +21481,7 @@
           "state": "open",
           "draft": false,
           "author": "Mastadon85",
-          "at": "2026-12-13T03:34:41Z",
+          "at": "2026-12-13T04:26:36Z",
           "url": "https://github.com/zortos293/XSEmu/pull/728"
         },
         {
@@ -27853,6 +27853,24 @@
         {
           "projectId": "miranda",
           "repo": "OBERON-gg/miranda",
+          "sha": "ddc4c07",
+          "message": "feat(gpu): cache static-sampler pipelines whose samplers are primed, by default",
+          "author": "rrxlb",
+          "at": "2026-12-13T04:02:36Z",
+          "url": "https://github.com/OBERON-gg/miranda/commit/ddc4c070e4375b287a1a1ea3ce7e9a80b3c1d3f2"
+        },
+        {
+          "projectId": "miranda",
+          "repo": "OBERON-gg/miranda",
+          "sha": "ae5092b",
+          "message": "feat(gpu): per-frame stall log and stack dump on long gaps behind switches",
+          "author": "rrxlb",
+          "at": "2026-12-13T04:02:19Z",
+          "url": "https://github.com/OBERON-gg/miranda/commit/ae5092bacaa41c76375d65233a7f886680ccfdef"
+        },
+        {
+          "projectId": "miranda",
+          "repo": "OBERON-gg/miranda",
           "sha": "4e91634",
           "message": "fix(gpu): zero textures the title discards into a layout passes write in part",
           "author": "rrxlb",
@@ -27966,24 +27984,6 @@
           "author": "rrxlb",
           "at": "2026-12-09T02:55:35Z",
           "url": "https://github.com/OBERON-gg/miranda/commit/bfae507306f278a0db5da4f50bfcf793156b970d"
-        },
-        {
-          "projectId": "miranda",
-          "repo": "OBERON-gg/miranda",
-          "sha": "053eb78",
-          "message": "perf(gpu): MIRANDA_TURN_SPREAD=1 spreads guarded textures' hash turns by a mix of the address",
-          "author": "rrxlb",
-          "at": "2026-12-08T05:22:07Z",
-          "url": "https://github.com/OBERON-gg/miranda/commit/053eb78f2d2ffb082983f5b3911b75d9dcf93f5a"
-        },
-        {
-          "projectId": "miranda",
-          "repo": "OBERON-gg/miranda",
-          "sha": "0f84e58",
-          "message": "perf(gpu): the slow-frame line counts texture bytes read by way and reason (count only)",
-          "author": "rrxlb",
-          "at": "2026-12-08T05:14:29Z",
-          "url": "https://github.com/OBERON-gg/miranda/commit/0f84e58200dc3b219b0b8239fa1681906be5143a"
         }
       ],
       "pulls": [
@@ -29214,6 +29214,15 @@
         {
           "projectId": "larpcity",
           "repo": "larpcity/larp",
+          "sha": "1543b9a",
+          "message": "fix(gpu): lend the stream budget while the title waits on its streaming pause (#2203)",
+          "author": "Gauss999",
+          "at": "2026-12-13T04:09:27Z",
+          "url": "https://github.com/larpcity/larp/commit/1543b9a650b677271908989c0639ca1138f5a687"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
           "sha": "c35dbc4",
           "message": "Shaders: a one-wave group with barriers in a loop each lane leaves on its own runs as lane pairs (supersedes #4326) (#6131)",
           "author": "lysergia25",
@@ -29336,18 +29345,119 @@
           "author": "lysergia25",
           "at": "2026-12-12T21:46:23Z",
           "url": "https://github.com/larpcity/larp/commit/b4197ee09db88675f6275140c404223d11967ef3"
+        }
+      ],
+      "pulls": [
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 6435,
+          "title": "test(larp-shader): one list for the aux sources, no count to bump (#6418)",
+          "state": "open",
+          "draft": false,
+          "author": "Yahiake",
+          "at": "2026-12-13T04:29:15Z",
+          "url": "https://github.com/larpcity/larp/pull/6435"
         },
         {
           "projectId": "larpcity",
           "repo": "larpcity/larp",
-          "sha": "5ca2da0",
-          "message": "tools: tighten shader audit output and sidecar docs (#2933)",
-          "author": "vanya890",
-          "at": "2026-12-12T21:21:56Z",
-          "url": "https://github.com/larpcity/larp/commit/5ca2da0c5770423756b1027879e55bf526b92e8e"
-        }
-      ],
-      "pulls": [
+          "number": 5294,
+          "title": "perf(shader): shared raw-base bound, and AMD-under-Wine load forms (rebased on main)",
+          "state": "open",
+          "draft": false,
+          "author": "xstraok",
+          "at": "2026-12-13T04:29:14Z",
+          "url": "https://github.com/larpcity/larp/pull/5294"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 6421,
+          "title": "fix(gpu/host): warn when the wave-lane override is invalid (#5960)",
+          "state": "open",
+          "draft": false,
+          "author": "Yahiake",
+          "at": "2026-12-13T04:25:42Z",
+          "url": "https://github.com/larpcity/larp/pull/6421"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 6358,
+          "title": "fix(shader): fence flat global UAV writes at s_barrier",
+          "state": "open",
+          "draft": false,
+          "author": "Yahiake",
+          "at": "2026-12-13T04:24:52Z",
+          "url": "https://github.com/larpcity/larp/pull/6358"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 2203,
+          "title": "fix(gpu): lend the stream budget while the title waits on its streaming pause",
+          "state": "merged",
+          "draft": false,
+          "author": "Gauss999",
+          "at": "2026-12-13T04:20:46Z",
+          "url": "https://github.com/larpcity/larp/pull/2203"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 1724,
+          "title": "diag(gpu): record why a frame was a hitch",
+          "state": "open",
+          "draft": false,
+          "author": "RedactedMule",
+          "at": "2026-12-13T04:17:16Z",
+          "url": "https://github.com/larpcity/larp/pull/1724"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 6433,
+          "title": "perf(gpu): create owned-copy slab heaps outside the slab mutex (Supersedes #5476)",
+          "state": "open",
+          "draft": false,
+          "author": "Yahiake",
+          "at": "2026-12-13T04:16:55Z",
+          "url": "https://github.com/larpcity/larp/pull/6433"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 6423,
+          "title": "fix(settings): LARP_ANTILAG2 takes the shared switch words (#5960)",
+          "state": "open",
+          "draft": false,
+          "author": "Yahiake",
+          "at": "2026-12-13T04:07:39Z",
+          "url": "https://github.com/larpcity/larp/pull/6423"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 3366,
+          "title": "fix(dlssg): give NGX DLSS-G the jitter in render pixels",
+          "state": "open",
+          "draft": false,
+          "author": "moistman7",
+          "at": "2026-12-13T04:06:25Z",
+          "url": "https://github.com/larpcity/larp/pull/3366"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 5476,
+          "title": "perf(gpu): create owned-copy heaps outside the slab mutex",
+          "state": "closed",
+          "draft": false,
+          "author": "Koscheiles",
+          "at": "2026-12-13T04:04:15Z",
+          "url": "https://github.com/larpcity/larp/pull/5476"
+        },
         {
           "projectId": "larpcity",
           "repo": "larpcity/larp",
@@ -29457,116 +29567,6 @@
           "author": "lysergia25",
           "at": "2026-12-13T03:33:36Z",
           "url": "https://github.com/larpcity/larp/pull/6391"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 2883,
-          "title": "perf(gpu,settings): add hardened opt-in fed-heap compute scatter (+heap_scatter)",
-          "state": "open",
-          "draft": false,
-          "author": "ZerefDragnee1l",
-          "at": "2026-12-13T03:27:30Z",
-          "url": "https://github.com/larpcity/larp/pull/2883"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 2750,
-          "title": "shader: skip masks that preserve the input to f16tof32",
-          "state": "open",
-          "draft": false,
-          "author": "Anon0ne",
-          "at": "2026-12-13T03:25:02Z",
-          "url": "https://github.com/larpcity/larp/pull/2750"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 4489,
-          "title": "fix(shader): round fused half multiply-adds once",
-          "state": "open",
-          "draft": false,
-          "author": "hol0slic3r",
-          "at": "2026-12-13T03:24:59Z",
-          "url": "https://github.com/larpcity/larp/pull/4489"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 6423,
-          "title": "fix(settings): LARP_ANTILAG2 takes the shared switch words (#5960)",
-          "state": "open",
-          "draft": false,
-          "author": "Yahiake",
-          "at": "2026-12-13T03:21:47Z",
-          "url": "https://github.com/larpcity/larp/pull/6423"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 1049,
-          "title": "perf(gpu): opt-in background replay of graphics PSOs ranked by first-use wait",
-          "state": "open",
-          "draft": false,
-          "author": "today080221",
-          "at": "2026-12-13T03:18:51Z",
-          "url": "https://github.com/larpcity/larp/pull/1049"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 2648,
-          "title": "dstorage: add opt-in rotational HDD elevator, coalesced reads, and overlapped NCQ",
-          "state": "closed",
-          "draft": false,
-          "author": "arshiatxd",
-          "at": "2026-12-13T03:11:02Z",
-          "url": "https://github.com/larpcity/larp/pull/2648"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 6421,
-          "title": "fix(gpu/host): warn when the wave-lane override is invalid (#5960)",
-          "state": "open",
-          "draft": false,
-          "author": "Yahiake",
-          "at": "2026-12-13T03:10:04Z",
-          "url": "https://github.com/larpcity/larp/pull/6421"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 6424,
-          "title": "docs(gpu/host): LARP_SWEEP_SETTLE spaces sweeps, it drains nothing (#5960)",
-          "state": "open",
-          "draft": false,
-          "author": "Yahiake",
-          "at": "2026-12-13T03:08:59Z",
-          "url": "https://github.com/larpcity/larp/pull/6424"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 6358,
-          "title": "fix(shader): fence flat global UAV writes at s_barrier",
-          "state": "open",
-          "draft": false,
-          "author": "Yahiake",
-          "at": "2026-12-13T03:07:59Z",
-          "url": "https://github.com/larpcity/larp/pull/6358"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 6412,
-          "title": "linux: avoid and name Protons whose vkd3d-proton mistranslates shaders (exit code 3)",
-          "state": "open",
-          "draft": false,
-          "author": "jfm1894",
-          "at": "2026-12-13T03:04:01Z",
-          "url": "https://github.com/larpcity/larp/pull/6412"
         }
       ]
     }
@@ -29575,13 +29575,150 @@
     {
       "projectId": "larpcity",
       "repo": "larpcity/larp",
-      "number": 2203,
-      "title": "fix(gpu): lend the stream budget while the title waits on its streaming pause",
+      "number": 6435,
+      "title": "test(larp-shader): one list for the aux sources, no count to bump (#6418)",
       "state": "open",
       "draft": false,
+      "author": "Yahiake",
+      "at": "2026-12-13T04:29:15Z",
+      "url": "https://github.com/larpcity/larp/pull/6435"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 5294,
+      "title": "perf(shader): shared raw-base bound, and AMD-under-Wine load forms (rebased on main)",
+      "state": "open",
+      "draft": false,
+      "author": "xstraok",
+      "at": "2026-12-13T04:29:14Z",
+      "url": "https://github.com/larpcity/larp/pull/5294"
+    },
+    {
+      "projectId": "zortos",
+      "repo": "zortos293/XSEmu",
+      "number": 728,
+      "title": "Runners: add the paidAddons switch to VODKA (LARP_OWNED)",
+      "state": "open",
+      "draft": false,
+      "author": "Mastadon85",
+      "at": "2026-12-13T04:26:36Z",
+      "url": "https://github.com/zortos293/XSEmu/pull/728"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 6421,
+      "title": "fix(gpu/host): warn when the wave-lane override is invalid (#5960)",
+      "state": "open",
+      "draft": false,
+      "author": "Yahiake",
+      "at": "2026-12-13T04:25:42Z",
+      "url": "https://github.com/larpcity/larp/pull/6421"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 6358,
+      "title": "fix(shader): fence flat global UAV writes at s_barrier",
+      "state": "open",
+      "draft": false,
+      "author": "Yahiake",
+      "at": "2026-12-13T04:24:52Z",
+      "url": "https://github.com/larpcity/larp/pull/6358"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 2203,
+      "title": "fix(gpu): lend the stream budget while the title waits on its streaming pause",
+      "state": "merged",
+      "draft": false,
       "author": "Gauss999",
-      "at": "2026-12-13T04:00:46Z",
+      "at": "2026-12-13T04:20:46Z",
       "url": "https://github.com/larpcity/larp/pull/2203"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 1724,
+      "title": "diag(gpu): record why a frame was a hitch",
+      "state": "open",
+      "draft": false,
+      "author": "RedactedMule",
+      "at": "2026-12-13T04:17:16Z",
+      "url": "https://github.com/larpcity/larp/pull/1724"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 6433,
+      "title": "perf(gpu): create owned-copy slab heaps outside the slab mutex (Supersedes #5476)",
+      "state": "open",
+      "draft": false,
+      "author": "Yahiake",
+      "at": "2026-12-13T04:16:55Z",
+      "url": "https://github.com/larpcity/larp/pull/6433"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "sha": "1543b9a",
+      "message": "fix(gpu): lend the stream budget while the title waits on its streaming pause (#2203)",
+      "author": "Gauss999",
+      "at": "2026-12-13T04:09:27Z",
+      "url": "https://github.com/larpcity/larp/commit/1543b9a650b677271908989c0639ca1138f5a687"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 6423,
+      "title": "fix(settings): LARP_ANTILAG2 takes the shared switch words (#5960)",
+      "state": "open",
+      "draft": false,
+      "author": "Yahiake",
+      "at": "2026-12-13T04:07:39Z",
+      "url": "https://github.com/larpcity/larp/pull/6423"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 3366,
+      "title": "fix(dlssg): give NGX DLSS-G the jitter in render pixels",
+      "state": "open",
+      "draft": false,
+      "author": "moistman7",
+      "at": "2026-12-13T04:06:25Z",
+      "url": "https://github.com/larpcity/larp/pull/3366"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 5476,
+      "title": "perf(gpu): create owned-copy heaps outside the slab mutex",
+      "state": "closed",
+      "draft": false,
+      "author": "Koscheiles",
+      "at": "2026-12-13T04:04:15Z",
+      "url": "https://github.com/larpcity/larp/pull/5476"
+    },
+    {
+      "projectId": "miranda",
+      "repo": "OBERON-gg/miranda",
+      "sha": "ddc4c07",
+      "message": "feat(gpu): cache static-sampler pipelines whose samplers are primed, by default",
+      "author": "rrxlb",
+      "at": "2026-12-13T04:02:36Z",
+      "url": "https://github.com/OBERON-gg/miranda/commit/ddc4c070e4375b287a1a1ea3ce7e9a80b3c1d3f2"
+    },
+    {
+      "projectId": "miranda",
+      "repo": "OBERON-gg/miranda",
+      "sha": "ae5092b",
+      "message": "feat(gpu): per-frame stall log and stack dump on long gaps behind switches",
+      "author": "rrxlb",
+      "at": "2026-12-13T04:02:19Z",
+      "url": "https://github.com/OBERON-gg/miranda/commit/ae5092bacaa41c76375d65233a7f886680ccfdef"
     },
     {
       "projectId": "larpcity",
@@ -29705,17 +29842,6 @@
       "url": "https://github.com/larpcity/larp/pull/5565"
     },
     {
-      "projectId": "zortos",
-      "repo": "zortos293/XSEmu",
-      "number": 728,
-      "title": "Runners: add the paidAddons switch to VODKA (LARP_OWNED)",
-      "state": "open",
-      "draft": false,
-      "author": "Mastadon85",
-      "at": "2026-12-13T03:34:41Z",
-      "url": "https://github.com/zortos293/XSEmu/pull/728"
-    },
-    {
       "projectId": "larpcity",
       "repo": "larpcity/larp",
       "number": 6391,
@@ -29762,17 +29888,6 @@
     {
       "projectId": "larpcity",
       "repo": "larpcity/larp",
-      "number": 6423,
-      "title": "fix(settings): LARP_ANTILAG2 takes the shared switch words (#5960)",
-      "state": "open",
-      "draft": false,
-      "author": "Yahiake",
-      "at": "2026-12-13T03:21:47Z",
-      "url": "https://github.com/larpcity/larp/pull/6423"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
       "number": 1049,
       "title": "perf(gpu): opt-in background replay of graphics PSOs ranked by first-use wait",
       "state": "open",
@@ -29806,17 +29921,6 @@
     {
       "projectId": "larpcity",
       "repo": "larpcity/larp",
-      "number": 6421,
-      "title": "fix(gpu/host): warn when the wave-lane override is invalid (#5960)",
-      "state": "open",
-      "draft": false,
-      "author": "Yahiake",
-      "at": "2026-12-13T03:10:04Z",
-      "url": "https://github.com/larpcity/larp/pull/6421"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
       "number": 6424,
       "title": "docs(gpu/host): LARP_SWEEP_SETTLE spaces sweeps, it drains nothing (#5960)",
       "state": "open",
@@ -29824,17 +29928,6 @@
       "author": "Yahiake",
       "at": "2026-12-13T03:08:59Z",
       "url": "https://github.com/larpcity/larp/pull/6424"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 6358,
-      "title": "fix(shader): fence flat global UAV writes at s_barrier",
-      "state": "open",
-      "draft": false,
-      "author": "Yahiake",
-      "at": "2026-12-13T03:07:59Z",
-      "url": "https://github.com/larpcity/larp/pull/6358"
     },
     {
       "projectId": "larpcity",
@@ -31315,17 +31408,6 @@
       "url": "https://github.com/isaac-btw/AmericasLauncher/commit/69a848385d6d3d09a80f670a461cde0da74aacb2"
     },
     {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 5294,
-      "title": "perf(shader): shared raw-base bound, and AMD-under-Wine load forms (rebased on main)",
-      "state": "open",
-      "draft": false,
-      "author": "xstraok",
-      "at": "2026-12-12T22:48:06Z",
-      "url": "https://github.com/larpcity/larp/pull/5294"
-    },
-    {
       "projectId": "americaslauncher",
       "repo": "isaac-btw/AmericasLauncher",
       "sha": "70ac7f6",
@@ -32125,91 +32207,17 @@
       "author": "ProvidedTimmy",
       "at": "2026-12-12T21:06:06Z",
       "url": "https://github.com/isaac-btw/AmericasLauncher/pull/819"
-    },
-    {
-      "projectId": "americaslauncher",
-      "repo": "isaac-btw/AmericasLauncher",
-      "number": 818,
-      "title": "Show active play time and keep session totals consistent",
-      "state": "closed",
-      "draft": false,
-      "author": "ProvidedTimmy",
-      "at": "2026-12-12T21:06:04Z",
-      "url": "https://github.com/isaac-btw/AmericasLauncher/pull/818"
-    },
-    {
-      "projectId": "americaslauncher",
-      "repo": "isaac-btw/AmericasLauncher",
-      "number": 817,
-      "title": "Keep the display awake during tracked game sessions",
-      "state": "closed",
-      "draft": false,
-      "author": "ProvidedTimmy",
-      "at": "2026-12-12T21:06:02Z",
-      "url": "https://github.com/isaac-btw/AmericasLauncher/pull/817"
-    },
-    {
-      "projectId": "hyper30x",
-      "repo": "andresgonzalezvaldivia-ui/Hyper30X",
-      "sha": "9eb62ac",
-      "message": "feat(launcher): a Progreso page, how far the PC ports have come",
-      "author": "Hyper30X",
-      "at": "2026-12-12T21:05:23Z",
-      "url": "https://github.com/andresgonzalezvaldivia-ui/Hyper30X/commit/9eb62ac0b2c48e6453f075abf4f02c87305e8237"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "sha": "336c190",
-      "message": "Coalesce repeated GPU checksum and fetch dispatches for disjoint buffer writes (#3392)",
-      "author": "Xyzstk",
-      "at": "2026-12-12T21:03:38Z",
-      "url": "https://github.com/larpcity/larp/commit/336c190699435b5560ccac9eeec5c5f8d5b7209f"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "sha": "45ed524",
-      "message": "fix(shader): include v_permlane in console_lanes detection (#6294)",
-      "author": "Yahia Kemari",
-      "at": "2026-12-12T21:03:23Z",
-      "url": "https://github.com/larpcity/larp/commit/45ed524c6937f6bb9058a4a0a9a0ffab01e2be68"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 3813,
-      "title": "fix(shader/rt): force opaque rays in 11 replacement programs whose non-opaque walks hang NVIDIA (#486)",
-      "state": "open",
-      "draft": false,
-      "author": "alexander-zolkin",
-      "at": "2026-12-12T21:00:26Z",
-      "url": "https://github.com/larpcity/larp/pull/3813"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 1432,
-      "title": "perf(gpu): chunk-steal shadow wide worker batches without per-job allocations",
-      "state": "open",
-      "draft": false,
-      "author": "ZerefDragnee1l",
-      "at": "2026-12-12T20:58:08Z",
-      "url": "https://github.com/larpcity/larp/pull/1432"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 6097,
-      "title": "fix(gpu/slfg): recover Streamline FG after stalls and resize",
-      "state": "open",
-      "draft": false,
-      "author": "vanya890",
-      "at": "2026-12-12T20:56:28Z",
-      "url": "https://github.com/larpcity/larp/pull/6097"
     }
   ],
   "discovered": [
+    {
+      "repo": "Guernica4u/GTA6-PC-Port-Archive",
+      "description": "An archive of information about the Greater Toronto Area ",
+      "stars": 104,
+      "pushedAt": "2026-12-13T04:29:05Z",
+      "language": "Rust",
+      "url": "https://github.com/Guernica4u/GTA6-PC-Port-Archive"
+    },
     {
       "repo": "bcortezf/VI-MP",
       "description": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any port: larp, Vodka, VIctory and more.",
@@ -32227,17 +32235,9 @@
       "url": "https://github.com/ProtectorProvide71/gta-6-pc-port"
     },
     {
-      "repo": "Guernica4u/GTA6-PC-Port-Archive",
-      "description": "An archive of information about the Greater Toronto Area ",
-      "stars": 104,
-      "pushedAt": "2026-12-13T03:33:34Z",
-      "language": "Rust",
-      "url": "https://github.com/Guernica4u/GTA6-PC-Port-Archive"
-    },
-    {
       "repo": "NotHGM/save-garage",
       "description": "Free, open-source save editor for GTA VI story mode: PS5 saves through the console's own Data Transfer, no jailbreak, and experimental support for Xbox, VIctory and Whiplash saves. In your browser or ",
-      "stars": 533,
+      "stars": 535,
       "pushedAt": "2026-12-13T02:26:53Z",
       "language": "Python",
       "url": "https://github.com/NotHGM/save-garage"
