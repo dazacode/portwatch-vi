@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T20:30:20.772Z",
+  "updated": "2026-12-13T21:00:21.766Z",
   "projects": {
     "victory-gta6": {
       "openPrs": 20,
@@ -14871,6 +14871,24 @@
         {
           "projectId": "viper",
           "repo": "viper-community/viper",
+          "sha": "b7c4b7f",
+          "message": "viper::phone: suppress INPUT_VEH_EXIT/INPUT_ENTER while 3D phone is open so Triangle toggle never jumps out of vehicles",
+          "author": "viper-community",
+          "at": "2026-12-13T20:42:29Z",
+          "url": "https://github.com/viper-community/viper/commit/b7c4b7f04880c268864e08029ad63afac0dc409c"
+        },
+        {
+          "projectId": "viper",
+          "repo": "viper-community/viper",
+          "sha": "d274891",
+          "message": "viper::phone: remove disable_all_for(0) on Circle/B close and deduplicate L1/R1 tab nav",
+          "author": "viper-community",
+          "at": "2026-12-13T20:36:22Z",
+          "url": "https://github.com/viper-community/viper/commit/d2748916a87442ced6c90a12f06af8c7f0e9a1c1"
+        },
+        {
+          "projectId": "viper",
+          "repo": "viper-community/viper",
           "sha": "1d5001d",
           "message": "viper::phone: block stock phone nav individually instead of disable_all_for so Circle/B cancel stays native",
           "author": "viper-community",
@@ -14984,24 +15002,6 @@
           "author": "viper-community",
           "at": "2026-12-12T17:39:16Z",
           "url": "https://github.com/viper-community/viper/commit/c59ed98413e380f09dbf0941ea72c60c63afd9c7"
-        },
-        {
-          "projectId": "viper",
-          "repo": "viper-community/viper",
-          "sha": "e123120",
-          "message": "Avatars with extra bones build into the character: JointMap, capacity-aware native split, mesh simplification",
-          "author": "viper-community",
-          "at": "2026-12-12T17:27:33Z",
-          "url": "https://github.com/viper-community/viper/commit/e12312075106f6bb8dbf36dd696673fd3934c4ff"
-        },
-        {
-          "projectId": "viper",
-          "repo": "viper-community/viper",
-          "sha": "23bec44",
-          "message": "Big .glb/.vrm models load: MAX_GLB_BYTES 32 -> 256 MiB; read_file never truncates",
-          "author": "viper-community",
-          "at": "2026-12-12T16:25:20Z",
-          "url": "https://github.com/viper-community/viper/commit/23bec44ba0691bd39460873ad98d73aa5a391d97"
         }
       ],
       "pulls": [
@@ -16051,6 +16051,42 @@
         {
           "projectId": "americaslauncher",
           "repo": "isaac-btw/AmericasLauncher",
+          "sha": "4791780",
+          "message": "Remove the Jaxe runner (#751), keep everything else",
+          "author": "Claude",
+          "at": "2026-12-13T20:54:16Z",
+          "url": "https://github.com/isaac-btw/AmericasLauncher/commit/47917808bb2cdd3a39f1904bff4dc6851611e468"
+        },
+        {
+          "projectId": "americaslauncher",
+          "repo": "isaac-btw/AmericasLauncher",
+          "sha": "492c9e7",
+          "message": "i18n: translate the new interface strings into every language",
+          "author": "Claude",
+          "at": "2026-12-13T20:48:03Z",
+          "url": "https://github.com/isaac-btw/AmericasLauncher/commit/492c9e713c5fd755f1bbc3d7f67b24466445f9d8"
+        },
+        {
+          "projectId": "americaslauncher",
+          "repo": "isaac-btw/AmericasLauncher",
+          "sha": "3588622",
+          "message": "fix(radio): add the System.Net.Http using for VISE's download",
+          "author": "Claude",
+          "at": "2026-12-13T20:35:45Z",
+          "url": "https://github.com/isaac-btw/AmericasLauncher/commit/35886226c9c0dc1cbccc2c264b925d3895f84b09"
+        },
+        {
+          "projectId": "americaslauncher",
+          "repo": "isaac-btw/AmericasLauncher",
+          "sha": "6f9a825",
+          "message": "feat(radio): remove VISE with the radio when no other mod uses it",
+          "author": "Claude",
+          "at": "2026-12-13T20:33:42Z",
+          "url": "https://github.com/isaac-btw/AmericasLauncher/commit/6f9a8257f93bfe4030481ea7a8e99e49ed9b63af"
+        },
+        {
+          "projectId": "americaslauncher",
+          "repo": "isaac-btw/AmericasLauncher",
           "sha": "30bc994",
           "message": "feat(mods): rename the Auto Mod Installer heading to Mods Installer",
           "author": "Claude",
@@ -16146,45 +16182,42 @@
           "author": "crypticcfrost",
           "at": "2026-12-13T18:44:46Z",
           "url": "https://github.com/isaac-btw/AmericasLauncher/commit/115104d81ab84ddf528aa79f7c80327ead751d20"
-        },
-        {
-          "projectId": "americaslauncher",
-          "repo": "isaac-btw/AmericasLauncher",
-          "sha": "d04a2ee",
-          "message": "Arabic, Ukrainian, Persian: translate Save Backup, Steam and the new mods",
-          "author": "Ahmed Hussain",
-          "at": "2026-12-13T18:43:08Z",
-          "url": "https://github.com/isaac-btw/AmericasLauncher/commit/d04a2eec42115e9c723a25270eece4c323afebac"
-        },
-        {
-          "projectId": "americaslauncher",
-          "repo": "isaac-btw/AmericasLauncher",
-          "sha": "eaf5243",
-          "message": "Add Jaxe (AMD Radeon) as a runner on the Launch page",
-          "author": "Ahmed Hussain",
-          "at": "2026-12-13T18:25:55Z",
-          "url": "https://github.com/isaac-btw/AmericasLauncher/commit/eaf524362dd7194e85c7b87fd464ec328f4d56df"
-        },
-        {
-          "projectId": "americaslauncher",
-          "repo": "isaac-btw/AmericasLauncher",
-          "sha": "53c7caa",
-          "message": "Merge pull request #879 from isaac-btw/fix/release-credits-links",
-          "author": "crypticcfrost",
-          "at": "2026-12-13T17:58:46Z",
-          "url": "https://github.com/isaac-btw/AmericasLauncher/commit/53c7caae29a01292e77b03946ab7e1c9bb067f3f"
-        },
-        {
-          "projectId": "americaslauncher",
-          "repo": "isaac-btw/AmericasLauncher",
-          "sha": "b8b6391",
-          "message": "fix(ci): link and mention contributors in release posts",
-          "author": "crypticcfrost",
-          "at": "2026-12-13T17:56:12Z",
-          "url": "https://github.com/isaac-btw/AmericasLauncher/commit/b8b6391529ce0e2c89ad4bf7c4a41c632a41c0d6"
         }
       ],
       "pulls": [
+        {
+          "projectId": "americaslauncher",
+          "repo": "isaac-btw/AmericasLauncher",
+          "number": 751,
+          "title": "Add Jaxe (AMD Radeon) as a runner on the Launch page",
+          "state": "merged",
+          "draft": false,
+          "author": "hmodymac8-droid",
+          "at": "2026-12-13T21:00:34Z",
+          "url": "https://github.com/isaac-btw/AmericasLauncher/pull/751"
+        },
+        {
+          "projectId": "americaslauncher",
+          "repo": "isaac-btw/AmericasLauncher",
+          "number": 764,
+          "title": "Add Uninstall button for installed recomps",
+          "state": "open",
+          "draft": false,
+          "author": "Lui35",
+          "at": "2026-12-13T20:54:50Z",
+          "url": "https://github.com/isaac-btw/AmericasLauncher/pull/764"
+        },
+        {
+          "projectId": "americaslauncher",
+          "repo": "isaac-btw/AmericasLauncher",
+          "number": 882,
+          "title": "fix(saves): harden Save Backup and Auto Save concurrency, rotation, and Gimzzy path",
+          "state": "open",
+          "draft": false,
+          "author": "Dddokter",
+          "at": "2026-12-13T20:54:32Z",
+          "url": "https://github.com/isaac-btw/AmericasLauncher/pull/882"
+        },
         {
           "projectId": "americaslauncher",
           "repo": "isaac-btw/AmericasLauncher",
@@ -16228,39 +16261,6 @@
           "author": "hmodymac8-droid",
           "at": "2026-12-13T20:10:49Z",
           "url": "https://github.com/isaac-btw/AmericasLauncher/pull/886"
-        },
-        {
-          "projectId": "americaslauncher",
-          "repo": "isaac-btw/AmericasLauncher",
-          "number": 764,
-          "title": "Add Uninstall button for installed recomps",
-          "state": "open",
-          "draft": false,
-          "author": "Lui35",
-          "at": "2026-12-13T20:10:40Z",
-          "url": "https://github.com/isaac-btw/AmericasLauncher/pull/764"
-        },
-        {
-          "projectId": "americaslauncher",
-          "repo": "isaac-btw/AmericasLauncher",
-          "number": 882,
-          "title": "fix(saves): harden Save Backup and Auto Save concurrency, rotation, and Gimzzy path",
-          "state": "open",
-          "draft": false,
-          "author": "Dddokter",
-          "at": "2026-12-13T20:10:25Z",
-          "url": "https://github.com/isaac-btw/AmericasLauncher/pull/882"
-        },
-        {
-          "projectId": "americaslauncher",
-          "repo": "isaac-btw/AmericasLauncher",
-          "number": 751,
-          "title": "Add Jaxe (AMD Radeon) as a runner on the Launch page",
-          "state": "merged",
-          "draft": false,
-          "author": "hmodymac8-droid",
-          "at": "2026-12-13T20:09:53Z",
-          "url": "https://github.com/isaac-btw/AmericasLauncher/pull/751"
         },
         {
           "projectId": "americaslauncher",
@@ -29351,167 +29351,35 @@
         {
           "projectId": "larpcity",
           "repo": "larpcity/larp",
-          "number": 6391,
-          "title": "fix(shader): point samples as texel loads on NVIDIA under Wine, with a clamped-view count on the report (supersedes #3249)",
-          "state": "open",
-          "draft": false,
-          "author": "lysergia25",
-          "at": "2026-12-13T20:31:54Z",
-          "url": "https://github.com/larpcity/larp/pull/6391"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 2634,
-          "title": "fix(gpu): keep alias-pool placement and ranges consistent across resets",
-          "state": "open",
-          "draft": false,
-          "author": "larping-clanker",
-          "at": "2026-12-13T20:31:49Z",
-          "url": "https://github.com/larpcity/larp/pull/2634"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 3023,
-          "title": "feat(ultrawide): add <=4K native ultrawide presets and generalize activation gate",
-          "state": "open",
-          "draft": false,
-          "author": "ZerefDragnee1l",
-          "at": "2026-12-13T20:31:03Z",
-          "url": "https://github.com/larpcity/larp/pull/3023"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 6507,
-          "title": "feat(capture): support full-size captures via LARP_CAPTURE_FULL with checked sizing and budget caps (supersedes #2448)",
+          "number": 6536,
+          "title": "Improve Russian text and fonts in the F10 menu (supersedes #2945)",
           "state": "open",
           "draft": false,
           "author": "ExzoTikStyle",
-          "at": "2026-12-13T20:30:59Z",
-          "url": "https://github.com/larpcity/larp/pull/6507"
+          "at": "2026-12-13T21:01:32Z",
+          "url": "https://github.com/larpcity/larp/pull/6536"
         },
         {
           "projectId": "larpcity",
           "repo": "larpcity/larp",
-          "number": 3596,
-          "title": "fix(gameinput): preserve queued mouse wheel presses across direction changes",
+          "number": 5862,
+          "title": "fix(shader): trim cmd trailing space in LARP_MESH_EDGE_FLAGS",
           "state": "open",
           "draft": false,
-          "author": "mihalij",
-          "at": "2026-12-13T20:30:52Z",
-          "url": "https://github.com/larpcity/larp/pull/3596"
+          "author": "RedactedMule",
+          "at": "2026-12-13T21:01:16Z",
+          "url": "https://github.com/larpcity/larp/pull/5862"
         },
         {
           "projectId": "larpcity",
           "repo": "larpcity/larp",
-          "number": 5400,
-          "title": "perf(gpu): place mirrored shadow copies <= 1 MiB in shared ownedslab heaps",
+          "number": 6570,
+          "title": "fix(linux): expose LARP_LINUX_FSR_DIR and FSR DLL symlinks to Pressure Vessel",
           "state": "open",
           "draft": false,
-          "author": "qwe4559999",
-          "at": "2026-12-13T20:30:42Z",
-          "url": "https://github.com/larpcity/larp/pull/5400"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 5479,
-          "title": "gpu: add opt-in compute detile for streamed BC mips",
-          "state": "open",
-          "draft": false,
-          "author": "merller",
-          "at": "2026-12-13T20:30:36Z",
-          "url": "https://github.com/larpcity/larp/pull/5479"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 3900,
-          "title": "perf(gpu): upload only dirty spans for updated buffer objects",
-          "state": "open",
-          "draft": false,
-          "author": "molodayamama",
-          "at": "2026-12-13T20:30:30Z",
-          "url": "https://github.com/larpcity/larp/pull/3900"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 6540,
-          "title": "diag(gpu): the stall report names the fence each wait is on (supersedes #4093)",
-          "state": "open",
-          "draft": false,
-          "author": "ExzoTikStyle",
-          "at": "2026-12-13T20:30:24Z",
-          "url": "https://github.com/larpcity/larp/pull/6540"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 5243,
-          "title": "Order GPU writes from the distant-window emissive cull",
-          "state": "open",
-          "draft": false,
-          "author": "FixItFoundry",
-          "at": "2026-12-13T20:30:23Z",
-          "url": "https://github.com/larpcity/larp/pull/5243"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 6532,
-          "title": "feat(card-times): split copy-queue wait by unfinished copy classes (supersedes #2003)",
-          "state": "open",
-          "draft": false,
-          "author": "ExzoTikStyle",
-          "at": "2026-12-13T20:29:44Z",
-          "url": "https://github.com/larpcity/larp/pull/6532"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 4241,
-          "title": "perf(gpu): deduplicate and batch read-only texture SHADER_READ transitions per list",
-          "state": "open",
-          "draft": false,
-          "author": "sagita88123",
-          "at": "2026-12-13T20:29:28Z",
-          "url": "https://github.com/larpcity/larp/pull/4241"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 4167,
-          "title": "fix(input): hide Windows cursor on startup and focus return",
-          "state": "open",
-          "draft": false,
-          "author": "alexl83",
-          "at": "2026-12-13T20:28:55Z",
-          "url": "https://github.com/larpcity/larp/pull/4167"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 3078,
-          "title": "perf(loader): reuse owned PE buffers while mapping DLLs",
-          "state": "open",
-          "draft": false,
-          "author": "vanya890",
-          "at": "2026-12-13T20:28:49Z",
-          "url": "https://github.com/larpcity/larp/pull/3078"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 6596,
-          "title": "perf(shader): place position-free values in repeated compute branches",
-          "state": "open",
-          "draft": true,
-          "author": "vanya890",
-          "at": "2026-12-13T20:28:43Z",
-          "url": "https://github.com/larpcity/larp/pull/6596"
+          "author": "Yahiake",
+          "at": "2026-12-13T21:01:13Z",
+          "url": "https://github.com/larpcity/larp/pull/6570"
         },
         {
           "projectId": "larpcity",
@@ -29521,57 +29389,496 @@
           "state": "open",
           "draft": false,
           "author": "amazedturnip",
-          "at": "2026-12-13T20:28:43Z",
+          "at": "2026-12-13T21:00:18Z",
           "url": "https://github.com/larpcity/larp/pull/3601"
         },
         {
           "projectId": "larpcity",
           "repo": "larpcity/larp",
-          "number": 6133,
-          "title": "fix(xgamesave): retry committing rename, log save dir on submit failure",
+          "number": 6532,
+          "title": "feat(card-times): split copy-queue wait by unfinished copy classes (supersedes #2003)",
           "state": "open",
           "draft": false,
-          "author": "RedactedMule",
-          "at": "2026-12-13T20:28:37Z",
-          "url": "https://github.com/larpcity/larp/pull/6133"
+          "author": "ExzoTikStyle",
+          "at": "2026-12-13T20:59:40Z",
+          "url": "https://github.com/larpcity/larp/pull/6532"
         },
         {
           "projectId": "larpcity",
           "repo": "larpcity/larp",
-          "number": 6458,
-          "title": "perf(gpu/pipeline): keep the world's load pipelines by default, as many as commit headroom allows",
+          "number": 6009,
+          "title": "diag(gpu): include host submission context in stall reports",
           "state": "open",
           "draft": false,
-          "author": "aptenstudio",
-          "at": "2026-12-13T20:28:27Z",
-          "url": "https://github.com/larpcity/larp/pull/6458"
+          "author": "mihalij",
+          "at": "2026-12-13T20:59:31Z",
+          "url": "https://github.com/larpcity/larp/pull/6009"
         },
         {
           "projectId": "larpcity",
           "repo": "larpcity/larp",
-          "number": 2581,
-          "title": "perf(gpu): coalesce pre-submission GRAPHICS helper lists into ExecuteCommandLists batch",
+          "number": 2456,
+          "title": "perf(gpu): let a compute shader handle fed-heap buffer scatter on the GPU",
           "state": "open",
           "draft": false,
-          "author": "razinhs",
-          "at": "2026-12-13T20:27:51Z",
-          "url": "https://github.com/larpcity/larp/pull/2581"
+          "author": "larping-clanker",
+          "at": "2026-12-13T20:59:30Z",
+          "url": "https://github.com/larpcity/larp/pull/2456"
         },
         {
           "projectId": "larpcity",
           "repo": "larpcity/larp",
-          "number": 6526,
-          "title": "fix(gpu): guard mismatched image atomic UAV bindings with typed null UAVs",
+          "number": 5706,
+          "title": "perf(gpu): add opt-in LARP_SUBMIT_AHEAD FIFO submission worker",
           "state": "open",
           "draft": false,
+          "author": "subbon",
+          "at": "2026-12-13T20:59:29Z",
+          "url": "https://github.com/larpcity/larp/pull/5706"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 6069,
+          "title": "ci: dismiss stale approvals on conflicted pull requests",
+          "state": "open",
+          "draft": false,
+          "author": "vanya890",
+          "at": "2026-12-13T20:58:40Z",
+          "url": "https://github.com/larpcity/larp/pull/6069"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 6591,
+          "title": "Intel Arc for 1.4: Safe Mode marker budgets, barycentric fallback and the Arc test fixes, on Intel hosts only",
+          "state": "open",
+          "draft": false,
+          "author": "RussianSanta12",
+          "at": "2026-12-13T20:58:25Z",
+          "url": "https://github.com/larpcity/larp/pull/6591"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 3007,
+          "title": "fix(shader): cap total loop passes per invocation",
+          "state": "open",
+          "draft": false,
+          "author": "mihalij",
+          "at": "2026-12-13T20:58:24Z",
+          "url": "https://github.com/larpcity/larp/pull/3007"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 6576,
+          "title": "[Fix] Protect dependent culling pipelines from skips",
+          "state": "open",
+          "draft": false,
+          "author": "vanya890",
+          "at": "2026-12-13T20:58:16Z",
+          "url": "https://github.com/larpcity/larp/pull/6576"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 6603,
+          "title": "fix(switch): read LARP_LOOP_REPORT and larp-shader's LARP_D3D12_DEBUG through switch::on (supersedes #1443)",
+          "state": "open",
+          "draft": false,
+          "author": "lysergia25",
+          "at": "2026-12-13T20:58:14Z",
+          "url": "https://github.com/larpcity/larp/pull/6603"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 6020,
+          "title": "feat(gpu): select host D3D12 adapter by LUID",
+          "state": "open",
+          "draft": true,
+          "author": "mihalij",
+          "at": "2026-12-13T20:58:14Z",
+          "url": "https://github.com/larpcity/larp/pull/6020"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 6560,
+          "title": "perf(gpu/barriers): scope buffer-only copy waits away from RT/DS stages (LARP_SCOPED_COPY_BARRIER)",
+          "state": "open",
+          "draft": true,
           "author": "Yahiake",
-          "at": "2026-12-13T20:27:44Z",
-          "url": "https://github.com/larpcity/larp/pull/6526"
+          "at": "2026-12-13T20:58:06Z",
+          "url": "https://github.com/larpcity/larp/pull/6560"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 1588,
+          "title": "diagnostics(gpu): include submission line state in stall reports",
+          "state": "open",
+          "draft": false,
+          "author": "mihalij",
+          "at": "2026-12-13T20:58:06Z",
+          "url": "https://github.com/larpcity/larp/pull/1588"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 2253,
+          "title": "perf(gpu): start copy-queue uploads ahead of texture_send in Host::submit",
+          "state": "open",
+          "draft": false,
+          "author": "Kisanae",
+          "at": "2026-12-13T20:57:59Z",
+          "url": "https://github.com/larpcity/larp/pull/2253"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 6540,
+          "title": "diag(gpu): the stall report names the fence each wait is on (supersedes #4093)",
+          "state": "open",
+          "draft": false,
+          "author": "ExzoTikStyle",
+          "at": "2026-12-13T20:57:06Z",
+          "url": "https://github.com/larpcity/larp/pull/6540"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 1443,
+          "title": "shader: read LARP_D3D12_DEBUG and LARP_LOOP_REPORT as on/off switches",
+          "state": "closed",
+          "draft": false,
+          "author": "prikhi",
+          "at": "2026-12-13T20:56:50Z",
+          "url": "https://github.com/larpcity/larp/pull/1443"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 6097,
+          "title": "fix(gpu/slfg): recover Streamline FG after stalls and resize",
+          "state": "open",
+          "draft": false,
+          "author": "vanya890",
+          "at": "2026-12-13T20:56:31Z",
+          "url": "https://github.com/larpcity/larp/pull/6097"
         }
       ]
     }
   },
   "feed": [
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 6536,
+      "title": "Improve Russian text and fonts in the F10 menu (supersedes #2945)",
+      "state": "open",
+      "draft": false,
+      "author": "ExzoTikStyle",
+      "at": "2026-12-13T21:01:32Z",
+      "url": "https://github.com/larpcity/larp/pull/6536"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 5862,
+      "title": "fix(shader): trim cmd trailing space in LARP_MESH_EDGE_FLAGS",
+      "state": "open",
+      "draft": false,
+      "author": "RedactedMule",
+      "at": "2026-12-13T21:01:16Z",
+      "url": "https://github.com/larpcity/larp/pull/5862"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 6570,
+      "title": "fix(linux): expose LARP_LINUX_FSR_DIR and FSR DLL symlinks to Pressure Vessel",
+      "state": "open",
+      "draft": false,
+      "author": "Yahiake",
+      "at": "2026-12-13T21:01:13Z",
+      "url": "https://github.com/larpcity/larp/pull/6570"
+    },
+    {
+      "projectId": "americaslauncher",
+      "repo": "isaac-btw/AmericasLauncher",
+      "number": 751,
+      "title": "Add Jaxe (AMD Radeon) as a runner on the Launch page",
+      "state": "merged",
+      "draft": false,
+      "author": "hmodymac8-droid",
+      "at": "2026-12-13T21:00:34Z",
+      "url": "https://github.com/isaac-btw/AmericasLauncher/pull/751"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 3601,
+      "title": "fix(core): a combining mark takes no column in char_width",
+      "state": "open",
+      "draft": false,
+      "author": "amazedturnip",
+      "at": "2026-12-13T21:00:18Z",
+      "url": "https://github.com/larpcity/larp/pull/3601"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 6532,
+      "title": "feat(card-times): split copy-queue wait by unfinished copy classes (supersedes #2003)",
+      "state": "open",
+      "draft": false,
+      "author": "ExzoTikStyle",
+      "at": "2026-12-13T20:59:40Z",
+      "url": "https://github.com/larpcity/larp/pull/6532"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 6009,
+      "title": "diag(gpu): include host submission context in stall reports",
+      "state": "open",
+      "draft": false,
+      "author": "mihalij",
+      "at": "2026-12-13T20:59:31Z",
+      "url": "https://github.com/larpcity/larp/pull/6009"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 2456,
+      "title": "perf(gpu): let a compute shader handle fed-heap buffer scatter on the GPU",
+      "state": "open",
+      "draft": false,
+      "author": "larping-clanker",
+      "at": "2026-12-13T20:59:30Z",
+      "url": "https://github.com/larpcity/larp/pull/2456"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 5706,
+      "title": "perf(gpu): add opt-in LARP_SUBMIT_AHEAD FIFO submission worker",
+      "state": "open",
+      "draft": false,
+      "author": "subbon",
+      "at": "2026-12-13T20:59:29Z",
+      "url": "https://github.com/larpcity/larp/pull/5706"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 6069,
+      "title": "ci: dismiss stale approvals on conflicted pull requests",
+      "state": "open",
+      "draft": false,
+      "author": "vanya890",
+      "at": "2026-12-13T20:58:40Z",
+      "url": "https://github.com/larpcity/larp/pull/6069"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 6591,
+      "title": "Intel Arc for 1.4: Safe Mode marker budgets, barycentric fallback and the Arc test fixes, on Intel hosts only",
+      "state": "open",
+      "draft": false,
+      "author": "RussianSanta12",
+      "at": "2026-12-13T20:58:25Z",
+      "url": "https://github.com/larpcity/larp/pull/6591"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 3007,
+      "title": "fix(shader): cap total loop passes per invocation",
+      "state": "open",
+      "draft": false,
+      "author": "mihalij",
+      "at": "2026-12-13T20:58:24Z",
+      "url": "https://github.com/larpcity/larp/pull/3007"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 6576,
+      "title": "[Fix] Protect dependent culling pipelines from skips",
+      "state": "open",
+      "draft": false,
+      "author": "vanya890",
+      "at": "2026-12-13T20:58:16Z",
+      "url": "https://github.com/larpcity/larp/pull/6576"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 6603,
+      "title": "fix(switch): read LARP_LOOP_REPORT and larp-shader's LARP_D3D12_DEBUG through switch::on (supersedes #1443)",
+      "state": "open",
+      "draft": false,
+      "author": "lysergia25",
+      "at": "2026-12-13T20:58:14Z",
+      "url": "https://github.com/larpcity/larp/pull/6603"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 6020,
+      "title": "feat(gpu): select host D3D12 adapter by LUID",
+      "state": "open",
+      "draft": true,
+      "author": "mihalij",
+      "at": "2026-12-13T20:58:14Z",
+      "url": "https://github.com/larpcity/larp/pull/6020"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 6560,
+      "title": "perf(gpu/barriers): scope buffer-only copy waits away from RT/DS stages (LARP_SCOPED_COPY_BARRIER)",
+      "state": "open",
+      "draft": true,
+      "author": "Yahiake",
+      "at": "2026-12-13T20:58:06Z",
+      "url": "https://github.com/larpcity/larp/pull/6560"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 1588,
+      "title": "diagnostics(gpu): include submission line state in stall reports",
+      "state": "open",
+      "draft": false,
+      "author": "mihalij",
+      "at": "2026-12-13T20:58:06Z",
+      "url": "https://github.com/larpcity/larp/pull/1588"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 2253,
+      "title": "perf(gpu): start copy-queue uploads ahead of texture_send in Host::submit",
+      "state": "open",
+      "draft": false,
+      "author": "Kisanae",
+      "at": "2026-12-13T20:57:59Z",
+      "url": "https://github.com/larpcity/larp/pull/2253"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 6540,
+      "title": "diag(gpu): the stall report names the fence each wait is on (supersedes #4093)",
+      "state": "open",
+      "draft": false,
+      "author": "ExzoTikStyle",
+      "at": "2026-12-13T20:57:06Z",
+      "url": "https://github.com/larpcity/larp/pull/6540"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 1443,
+      "title": "shader: read LARP_D3D12_DEBUG and LARP_LOOP_REPORT as on/off switches",
+      "state": "closed",
+      "draft": false,
+      "author": "prikhi",
+      "at": "2026-12-13T20:56:50Z",
+      "url": "https://github.com/larpcity/larp/pull/1443"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 6097,
+      "title": "fix(gpu/slfg): recover Streamline FG after stalls and resize",
+      "state": "open",
+      "draft": false,
+      "author": "vanya890",
+      "at": "2026-12-13T20:56:31Z",
+      "url": "https://github.com/larpcity/larp/pull/6097"
+    },
+    {
+      "projectId": "americaslauncher",
+      "repo": "isaac-btw/AmericasLauncher",
+      "number": 764,
+      "title": "Add Uninstall button for installed recomps",
+      "state": "open",
+      "draft": false,
+      "author": "Lui35",
+      "at": "2026-12-13T20:54:50Z",
+      "url": "https://github.com/isaac-btw/AmericasLauncher/pull/764"
+    },
+    {
+      "projectId": "americaslauncher",
+      "repo": "isaac-btw/AmericasLauncher",
+      "number": 882,
+      "title": "fix(saves): harden Save Backup and Auto Save concurrency, rotation, and Gimzzy path",
+      "state": "open",
+      "draft": false,
+      "author": "Dddokter",
+      "at": "2026-12-13T20:54:32Z",
+      "url": "https://github.com/isaac-btw/AmericasLauncher/pull/882"
+    },
+    {
+      "projectId": "americaslauncher",
+      "repo": "isaac-btw/AmericasLauncher",
+      "sha": "4791780",
+      "message": "Remove the Jaxe runner (#751), keep everything else",
+      "author": "Claude",
+      "at": "2026-12-13T20:54:16Z",
+      "url": "https://github.com/isaac-btw/AmericasLauncher/commit/47917808bb2cdd3a39f1904bff4dc6851611e468"
+    },
+    {
+      "projectId": "americaslauncher",
+      "repo": "isaac-btw/AmericasLauncher",
+      "sha": "492c9e7",
+      "message": "i18n: translate the new interface strings into every language",
+      "author": "Claude",
+      "at": "2026-12-13T20:48:03Z",
+      "url": "https://github.com/isaac-btw/AmericasLauncher/commit/492c9e713c5fd755f1bbc3d7f67b24466445f9d8"
+    },
+    {
+      "projectId": "viper",
+      "repo": "viper-community/viper",
+      "sha": "b7c4b7f",
+      "message": "viper::phone: suppress INPUT_VEH_EXIT/INPUT_ENTER while 3D phone is open so Triangle toggle never jumps out of vehicles",
+      "author": "viper-community",
+      "at": "2026-12-13T20:42:29Z",
+      "url": "https://github.com/viper-community/viper/commit/b7c4b7f04880c268864e08029ad63afac0dc409c"
+    },
+    {
+      "projectId": "viper",
+      "repo": "viper-community/viper",
+      "sha": "d274891",
+      "message": "viper::phone: remove disable_all_for(0) on Circle/B close and deduplicate L1/R1 tab nav",
+      "author": "viper-community",
+      "at": "2026-12-13T20:36:22Z",
+      "url": "https://github.com/viper-community/viper/commit/d2748916a87442ced6c90a12f06af8c7f0e9a1c1"
+    },
+    {
+      "projectId": "americaslauncher",
+      "repo": "isaac-btw/AmericasLauncher",
+      "sha": "3588622",
+      "message": "fix(radio): add the System.Net.Http using for VISE's download",
+      "author": "Claude",
+      "at": "2026-12-13T20:35:45Z",
+      "url": "https://github.com/isaac-btw/AmericasLauncher/commit/35886226c9c0dc1cbccc2c264b925d3895f84b09"
+    },
+    {
+      "projectId": "americaslauncher",
+      "repo": "isaac-btw/AmericasLauncher",
+      "sha": "6f9a825",
+      "message": "feat(radio): remove VISE with the radio when no other mod uses it",
+      "author": "Claude",
+      "at": "2026-12-13T20:33:42Z",
+      "url": "https://github.com/isaac-btw/AmericasLauncher/commit/6f9a8257f93bfe4030481ea7a8e99e49ed9b63af"
+    },
     {
       "projectId": "larpcity",
       "repo": "larpcity/larp",
@@ -29663,17 +29970,6 @@
     {
       "projectId": "larpcity",
       "repo": "larpcity/larp",
-      "number": 6540,
-      "title": "diag(gpu): the stall report names the fence each wait is on (supersedes #4093)",
-      "state": "open",
-      "draft": false,
-      "author": "ExzoTikStyle",
-      "at": "2026-12-13T20:30:24Z",
-      "url": "https://github.com/larpcity/larp/pull/6540"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
       "number": 5243,
       "title": "Order GPU writes from the distant-window emissive cull",
       "state": "open",
@@ -29681,17 +29977,6 @@
       "author": "FixItFoundry",
       "at": "2026-12-13T20:30:23Z",
       "url": "https://github.com/larpcity/larp/pull/5243"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 6532,
-      "title": "feat(card-times): split copy-queue wait by unfinished copy classes (supersedes #2003)",
-      "state": "open",
-      "draft": false,
-      "author": "ExzoTikStyle",
-      "at": "2026-12-13T20:29:44Z",
-      "url": "https://github.com/larpcity/larp/pull/6532"
     },
     {
       "projectId": "larpcity",
@@ -29736,17 +30021,6 @@
       "author": "vanya890",
       "at": "2026-12-13T20:28:43Z",
       "url": "https://github.com/larpcity/larp/pull/6596"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 3601,
-      "title": "fix(core): a combining mark takes no column in char_width",
-      "state": "open",
-      "draft": false,
-      "author": "amazedturnip",
-      "at": "2026-12-13T20:28:43Z",
-      "url": "https://github.com/larpcity/larp/pull/3601"
     },
     {
       "projectId": "larpcity",
@@ -29873,39 +30147,6 @@
       "author": "isaac-btw",
       "at": "2026-12-13T20:10:48Z",
       "url": "https://github.com/isaac-btw/AmericasLauncher/commit/57bfafaf7d892a84177afbe45b19a1be7c2f6c4f"
-    },
-    {
-      "projectId": "americaslauncher",
-      "repo": "isaac-btw/AmericasLauncher",
-      "number": 764,
-      "title": "Add Uninstall button for installed recomps",
-      "state": "open",
-      "draft": false,
-      "author": "Lui35",
-      "at": "2026-12-13T20:10:40Z",
-      "url": "https://github.com/isaac-btw/AmericasLauncher/pull/764"
-    },
-    {
-      "projectId": "americaslauncher",
-      "repo": "isaac-btw/AmericasLauncher",
-      "number": 882,
-      "title": "fix(saves): harden Save Backup and Auto Save concurrency, rotation, and Gimzzy path",
-      "state": "open",
-      "draft": false,
-      "author": "Dddokter",
-      "at": "2026-12-13T20:10:25Z",
-      "url": "https://github.com/isaac-btw/AmericasLauncher/pull/882"
-    },
-    {
-      "projectId": "americaslauncher",
-      "repo": "isaac-btw/AmericasLauncher",
-      "number": 751,
-      "title": "Add Jaxe (AMD Radeon) as a runner on the Launch page",
-      "state": "merged",
-      "draft": false,
-      "author": "hmodymac8-droid",
-      "at": "2026-12-13T20:09:53Z",
-      "url": "https://github.com/isaac-btw/AmericasLauncher/pull/751"
     },
     {
       "projectId": "americaslauncher",
@@ -30069,17 +30310,6 @@
     {
       "projectId": "larpcity",
       "repo": "larpcity/larp",
-      "number": 3007,
-      "title": "fix(shader): cap total loop passes per invocation",
-      "state": "open",
-      "draft": false,
-      "author": "mihalij",
-      "at": "2026-12-13T19:59:23Z",
-      "url": "https://github.com/larpcity/larp/pull/3007"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
       "number": 6584,
       "title": "fix(gpu/pager): account for pending blocks in small-page budget",
       "state": "open",
@@ -30155,17 +30385,6 @@
     {
       "projectId": "larpcity",
       "repo": "larpcity/larp",
-      "number": 6570,
-      "title": "fix(linux): expose LARP_LINUX_FSR_DIR and FSR DLL symlinks to Pressure Vessel",
-      "state": "open",
-      "draft": false,
-      "author": "Yahiake",
-      "at": "2026-12-13T19:29:12Z",
-      "url": "https://github.com/larpcity/larp/pull/6570"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
       "number": 6498,
       "title": "fix(gameinput): strengthen SDL DualSense motor rumble",
       "state": "open",
@@ -30173,17 +30392,6 @@
       "author": "mihalij",
       "at": "2026-12-13T19:29:06Z",
       "url": "https://github.com/larpcity/larp/pull/6498"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 6009,
-      "title": "diag(gpu): include host submission context in stall reports",
-      "state": "open",
-      "draft": false,
-      "author": "mihalij",
-      "at": "2026-12-13T19:28:31Z",
-      "url": "https://github.com/larpcity/larp/pull/6009"
     },
     {
       "projectId": "larpcity",
@@ -30402,17 +30610,6 @@
     {
       "projectId": "larpcity",
       "repo": "larpcity/larp",
-      "number": 1588,
-      "title": "diagnostics(gpu): include submission line state in stall reports",
-      "state": "open",
-      "draft": true,
-      "author": "mihalij",
-      "at": "2026-12-13T19:01:06Z",
-      "url": "https://github.com/larpcity/larp/pull/1588"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
       "number": 6564,
       "title": "fix(gpu/host): recover from ID3D12GraphicsCommandList::Close() failures via LARP_CLOSE_RECOVER (supersedes #2032)",
       "state": "open",
@@ -30477,17 +30674,6 @@
     {
       "projectId": "larpcity",
       "repo": "larpcity/larp",
-      "number": 6069,
-      "title": "ci: dismiss stale approvals on conflicted pull requests",
-      "state": "open",
-      "draft": false,
-      "author": "vanya890",
-      "at": "2026-12-13T18:57:14Z",
-      "url": "https://github.com/larpcity/larp/pull/6069"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
       "number": 6583,
       "title": "fix(input): an open weapon wheel gives the lean and handbrake keys their bindings (supersedes #610)",
       "state": "open",
@@ -30519,17 +30705,6 @@
     {
       "projectId": "larpcity",
       "repo": "larpcity/larp",
-      "number": 2253,
-      "title": "perf(gpu): start copy-queue uploads ahead of texture_send in Host::submit",
-      "state": "open",
-      "draft": false,
-      "author": "Kisanae",
-      "at": "2026-12-13T18:54:58Z",
-      "url": "https://github.com/larpcity/larp/pull/2253"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
       "number": 3496,
       "title": "feat(input): in-game player picker, each player with saves of their own",
       "state": "open",
@@ -30537,17 +30712,6 @@
       "author": "Stenvro",
       "at": "2026-12-13T18:53:33Z",
       "url": "https://github.com/larpcity/larp/pull/3496"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 6020,
-      "title": "feat(gpu): select host D3D12 adapter by LUID",
-      "state": "open",
-      "draft": true,
-      "author": "mihalij",
-      "at": "2026-12-13T18:53:25Z",
-      "url": "https://github.com/larpcity/larp/pull/6020"
     },
     {
       "projectId": "larpcity",
@@ -30632,17 +30796,6 @@
     {
       "projectId": "larpcity",
       "repo": "larpcity/larp",
-      "number": 6560,
-      "title": "perf(gpu/barriers): scope buffer-only copy waits away from RT/DS stages (LARP_SCOPED_COPY_BARRIER)",
-      "state": "open",
-      "draft": false,
-      "author": "Yahiake",
-      "at": "2026-12-13T18:30:55Z",
-      "url": "https://github.com/larpcity/larp/pull/6560"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
       "number": 2593,
       "title": "fix(gpu): skip COPY-queue GLOBAL enhanced barriers on AMD by default (LARP_COPY_ENHANCED_BARRIER)",
       "state": "open",
@@ -30694,17 +30847,6 @@
       "author": "ExzoTikStyle",
       "at": "2026-12-13T18:29:22Z",
       "url": "https://github.com/larpcity/larp/pull/6534"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 6576,
-      "title": "[Fix] Protect dependent culling pipelines from skips",
-      "state": "open",
-      "draft": true,
-      "author": "vanya890",
-      "at": "2026-12-13T18:28:38Z",
-      "url": "https://github.com/larpcity/larp/pull/6576"
     },
     {
       "projectId": "americaslauncher",
@@ -31351,17 +31493,6 @@
     {
       "projectId": "larpcity",
       "repo": "larpcity/larp",
-      "number": 6536,
-      "title": "Improve Russian text and fonts in the F10 menu (supersedes #2945)",
-      "state": "open",
-      "draft": false,
-      "author": "ExzoTikStyle",
-      "at": "2026-12-13T15:57:30Z",
-      "url": "https://github.com/larpcity/larp/pull/6536"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
       "number": 6535,
       "title": "fix(hle/gameinput): retry PlayStation pad output reports with backoff (supersedes #2708)",
       "state": "open",
@@ -31891,17 +32022,6 @@
     {
       "projectId": "larpcity",
       "repo": "larpcity/larp",
-      "number": 2456,
-      "title": "perf(gpu): let a compute shader handle fed-heap buffer scatter on the GPU",
-      "state": "open",
-      "draft": false,
-      "author": "larping-clanker",
-      "at": "2026-12-13T13:56:59Z",
-      "url": "https://github.com/larpcity/larp/pull/2456"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
       "number": 1955,
       "title": "audio: reuse APU streams and XMA buffers across activations",
       "state": "open",
@@ -32037,134 +32157,6 @@
       "author": "Claude",
       "at": "2026-12-13T13:29:23Z",
       "url": "https://github.com/isaac-btw/AmericasLauncher/commit/29358111d56342b44f85495cc5a2fc740d7fae53"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 6453,
-      "title": "perf(gpu/draw): count draws per list instead of on one cache line every recording thread shares",
-      "state": "open",
-      "draft": true,
-      "author": "aptenstudio",
-      "at": "2026-12-13T13:29:12Z",
-      "url": "https://github.com/larpcity/larp/pull/6453"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 2458,
-      "title": "perf(audio): split XMA decoding across 2 parallel workers for busy scenes",
-      "state": "open",
-      "draft": false,
-      "author": "larping-clanker",
-      "at": "2026-12-13T13:29:12Z",
-      "url": "https://github.com/larpcity/larp/pull/2458"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 6485,
-      "title": "test(shaders): rename the noinline replacement guard test",
-      "state": "merged",
-      "draft": false,
-      "author": "Yahiake",
-      "at": "2026-12-13T13:28:03Z",
-      "url": "https://github.com/larpcity/larp/pull/6485"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 6494,
-      "title": "fix(gpu/resource): fix GetCopyableFootprints depth/stencil planes, 512B pitch, alignment, and overflow checks (supersedes #2025)",
-      "state": "open",
-      "draft": false,
-      "author": "ExzoTikStyle",
-      "at": "2026-12-13T13:27:47Z",
-      "url": "https://github.com/larpcity/larp/pull/6494"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 6495,
-      "title": "fix(input): emit layout-aware vehicle headlights button (supersedes #4567)",
-      "state": "open",
-      "draft": false,
-      "author": "ExzoTikStyle",
-      "at": "2026-12-13T13:26:08Z",
-      "url": "https://github.com/larpcity/larp/pull/6495"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 6493,
-      "title": "fix(hle/xasync): allow zeroed AsyncBlock reuse at left-behind completed call address (supersedes #3040)",
-      "state": "open",
-      "draft": false,
-      "author": "ExzoTikStyle",
-      "at": "2026-12-13T13:26:06Z",
-      "url": "https://github.com/larpcity/larp/pull/6493"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 6492,
-      "title": "fix(input): retake mouse capture after map, F10, or focus loss without mouse move (supersedes #4872)",
-      "state": "open",
-      "draft": false,
-      "author": "ExzoTikStyle",
-      "at": "2026-12-13T13:26:03Z",
-      "url": "https://github.com/larpcity/larp/pull/6492"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 6367,
-      "title": "fix(gpu): retry Host::zeros allocation after pressure",
-      "state": "merged",
-      "draft": false,
-      "author": "mihalij",
-      "at": "2026-12-13T13:26:03Z",
-      "url": "https://github.com/larpcity/larp/pull/6367"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 6469,
-      "title": "fix(cache): avoid rehashing resolved host settings",
-      "state": "merged",
-      "draft": false,
-      "author": "mihalij",
-      "at": "2026-12-13T13:26:01Z",
-      "url": "https://github.com/larpcity/larp/pull/6469"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 6480,
-      "title": "docs(linux): document Wine wait/wake crash workaround",
-      "state": "merged",
-      "draft": false,
-      "author": "mihalij",
-      "at": "2026-12-13T13:26:00Z",
-      "url": "https://github.com/larpcity/larp/pull/6480"
-    },
-    {
-      "projectId": "lnx-victory",
-      "repo": "Linox-IDK/LNX-victory",
-      "sha": "77cd423",
-      "message": "Docs 1.0.4: GPU requirement (no GTX), new fixes in the table, F9 rows, release package in the tutorial",
-      "author": "Linox IDK",
-      "at": "2026-12-13T13:23:14Z",
-      "url": "https://github.com/Linox-IDK/LNX-xsp/commit/77cd423ae24c38f4f9b1f4f32bf143bae7dff655"
-    },
-    {
-      "projectId": "furrvi",
-      "repo": "furrVIco/furrVI-launcher",
-      "sha": "bbc8286",
-      "message": "Launcher 1.0.77",
-      "author": "furrVIco",
-      "at": "2026-12-13T13:22:44Z",
-      "url": "https://github.com/furrVIco/furrVI-launcher/commit/bbc8286b03c3c6ed20e318c8654acafe4db77ee1"
     }
   ],
   "discovered": [
@@ -32172,15 +32164,23 @@
       "repo": "bcortezf/VI-MP",
       "description": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any port: larp, Vodka, VIctory and more.",
       "stars": 19,
-      "pushedAt": "2026-12-13T20:26:13Z",
+      "pushedAt": "2026-12-13T20:56:23Z",
       "language": "C++",
       "url": "https://github.com/bcortezf/VI-MP"
+    },
+    {
+      "repo": "AntiDajjal/m0-mod-menu",
+      "description": "M0 Mod Menu — Universal GTA VI PC Port Trainer & Mod Menu (Victory, Foxhunter, Darner, Vodka, Larp, Clancy & all PC ports) + DX12 Performance Booster, DLSS 5 & AMDNR 0.3.5.8",
+      "stars": 40,
+      "pushedAt": "2026-12-13T20:34:53Z",
+      "language": "Rust",
+      "url": "https://github.com/AntiDajjal/m0-mod-menu"
     },
     {
       "repo": "Guernica4u/GTA6-PC-Port-Archive",
       "description": "An archive of information about the Greater Toronto Area ",
       "stars": 106,
-      "pushedAt": "2026-12-13T20:25:59Z",
+      "pushedAt": "2026-12-13T20:34:01Z",
       "language": "Rust",
       "url": "https://github.com/Guernica4u/GTA6-PC-Port-Archive"
     },
@@ -32231,14 +32231,6 @@
       "pushedAt": "2026-12-13T17:22:27Z",
       "language": "C++",
       "url": "https://github.com/dliedke/gta6master-vodka"
-    },
-    {
-      "repo": "AntiDajjal/m0-mod-menu",
-      "description": "M0 Mod Menu — Universal GTA VI PC Port Trainer & Mod Menu (Victory, Foxhunter, Darner, Vodka, Larp, Clancy & all PC ports) + DX12 Performance Booster, DLSS 5 & AMDNR 0.3.5.8",
-      "stars": 40,
-      "pushedAt": "2026-12-13T16:13:30Z",
-      "language": "Rust",
-      "url": "https://github.com/AntiDajjal/m0-mod-menu"
     },
     {
       "repo": "Noamb15/gta6-ps5-to-victory",
@@ -32323,7 +32315,7 @@
     {
       "repo": "NotHGM/save-garage",
       "description": "Free, open-source save editor for GTA VI story mode: PS5 saves through the console's own Data Transfer, no jailbreak, and experimental support for Xbox, VIctory and Whiplash saves. In your browser or ",
-      "stars": 568,
+      "stars": 570,
       "pushedAt": "2026-12-13T02:26:53Z",
       "language": "Python",
       "url": "https://github.com/NotHGM/save-garage"
