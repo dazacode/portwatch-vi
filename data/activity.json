@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T02:15:20.745Z",
+  "updated": "2026-12-14T03:00:23.357Z",
   "projects": {
     "victory-gta6": {
       "openPrs": 20,
@@ -29214,6 +29214,51 @@
         {
           "projectId": "larpcity",
           "repo": "larpcity/larp",
+          "sha": "7ad8040",
+          "message": "fix(gpu/slotfree): hold freed buffer-view host slots until return to title pool (#6652)",
+          "author": "Dr.Jumbled",
+          "at": "2026-12-14T02:38:57Z",
+          "url": "https://github.com/larpcity/larp/commit/7ad8040bdd2c3600a4dba05fc373f8f0a0c04119"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "sha": "2902808",
+          "message": "fix(pipeline): keep the warm manifest across descriptor stripes, copy memo, and untouched-list switches (#6640)",
+          "author": "Yahia Kemari",
+          "at": "2026-12-14T02:32:27Z",
+          "url": "https://github.com/larpcity/larp/commit/29028088f38f491146b1159264c94d4501feb722"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "sha": "8e7b150",
+          "message": "fix(gpu/watch): forward write_told ranges into heapfeed::layer_wrote (#6653)",
+          "author": "Dr.Jumbled",
+          "at": "2026-12-14T02:32:18Z",
+          "url": "https://github.com/larpcity/larp/commit/8e7b15017a053cac1d86cf0a60c2774fa9ca3ab5"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "sha": "668486f",
+          "message": "fix(rt): bound every RT build by the range the title gave it (NVIDIA Xid 13/109) (#6369)",
+          "author": "gamingwithhomie",
+          "at": "2026-12-14T02:27:40Z",
+          "url": "https://github.com/larpcity/larp/commit/668486fa643cba887de5ab0b66c9804c29730210"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "sha": "22da5a0",
+          "message": "docs,test(shader): document NVIDIA LARP_HOST_FLOAT default and test signed-zero rcp (#6645)",
+          "author": "Dr.Jumbled",
+          "at": "2026-12-14T02:10:21Z",
+          "url": "https://github.com/larpcity/larp/commit/22da5a0f7d569fa343cd2d2221173ffb1be05721"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
           "sha": "3e8f1ec",
           "message": "feat(capture): support full-size captures via LARP_CAPTURE_FULL with checked sizing and budget caps (supersedes #2448) (#6507)",
           "author": "ExzoTikStyle",
@@ -29300,54 +29345,20 @@
           "author": "Andrew Leonenko",
           "at": "2026-12-13T22:55:51Z",
           "url": "https://github.com/larpcity/larp/commit/6133172371f1d2ff187732eb0d6ea13817b3c486"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "sha": "f9b22d5",
-          "message": "fix(gpu/list): guard D3D12 self-copies, zero-flag ClearDepthStencilView, ExecuteIndirect bounds, and ResolveQueryData overflow (supersedes #2010) (#6533)",
-          "author": "ExzoTikStyle",
-          "at": "2026-12-13T22:52:03Z",
-          "url": "https://github.com/larpcity/larp/commit/f9b22d54ec40a8879b9ce410767c81f087229102"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "sha": "ccecf9d",
-          "message": "fix(xmem): under Wine, keep a view closed until its section is mapped (#6090) (#6330)",
-          "author": "Jeff Mitchell",
-          "at": "2026-12-13T22:49:45Z",
-          "url": "https://github.com/larpcity/larp/commit/ccecf9deb3369f97264a6015739393552e649d4b"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "sha": "3bc997b",
-          "message": "shader: take a table word's raw-view shift from t253, not its packed bits (#6328) (#6436)",
-          "author": "Yahia Kemari",
-          "at": "2026-12-13T22:25:10Z",
-          "url": "https://github.com/larpcity/larp/commit/3bc997b1a6df4851625924890e8d82644ca6e461"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "sha": "eeac341",
-          "message": "perf(dlss): default to preset K on Turing/Ampere GPUs without FP8 (#6611)",
-          "author": "Dr.Jumbled",
-          "at": "2026-12-13T22:14:22Z",
-          "url": "https://github.com/larpcity/larp/commit/eeac34170223e571e4149378dafbac3426e663d0"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "sha": "6ab3d31",
-          "message": "fix(settings): the upscaler mode size is the upscaler's, not past the output (#6606)",
-          "author": "mihalij",
-          "at": "2026-12-13T21:33:57Z",
-          "url": "https://github.com/larpcity/larp/commit/6ab3d31c5b26bc58b781edfc8eb33d169201b2ab"
         }
       ],
       "pulls": [
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 6570,
+          "title": "fix(linux): expose LARP_LINUX_FSR_DIR and FSR DLL symlinks to Pressure Vessel",
+          "state": "open",
+          "draft": false,
+          "author": "Yahiake",
+          "at": "2026-12-14T02:59:48Z",
+          "url": "https://github.com/larpcity/larp/pull/6570"
+        },
         {
           "projectId": "larpcity",
           "repo": "larpcity/larp",
@@ -29356,8 +29367,96 @@
           "state": "open",
           "draft": false,
           "author": "Bud-Open",
-          "at": "2026-12-14T02:14:19Z",
+          "at": "2026-12-14T02:55:04Z",
           "url": "https://github.com/larpcity/larp/pull/772"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 6652,
+          "title": "fix(gpu/slotfree): keep freed buffer-view host descriptors and strides alive until slot return",
+          "state": "merged",
+          "draft": false,
+          "author": "aptenstudio",
+          "at": "2026-12-14T02:52:57Z",
+          "url": "https://github.com/larpcity/larp/pull/6652"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 5618,
+          "title": "feat(hle/weather): opt-in rain for the weather calendar's rain types (#5574)",
+          "state": "open",
+          "draft": true,
+          "author": "zorde23",
+          "at": "2026-12-14T02:52:10Z",
+          "url": "https://github.com/larpcity/larp/pull/5618"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 6653,
+          "title": "fix(gpu/watch): forward write_told ranges into heapfeed so file and in-memory writes reach the fed heap",
+          "state": "merged",
+          "draft": false,
+          "author": "aptenstudio",
+          "at": "2026-12-14T02:51:59Z",
+          "url": "https://github.com/larpcity/larp/pull/6653"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 6640,
+          "title": "fix(pipeline): keep the warm manifest across descriptor stripes, copy memo, and untouched-list switches",
+          "state": "merged",
+          "draft": false,
+          "author": "Yahiake",
+          "at": "2026-12-14T02:51:58Z",
+          "url": "https://github.com/larpcity/larp/pull/6640"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 3969,
+          "title": "feat(fsr): FSR 3.1 frame generation fixes for the screen edges, the car and its shadow",
+          "state": "open",
+          "draft": false,
+          "author": "c0ldpiston",
+          "at": "2026-12-14T02:47:00Z",
+          "url": "https://github.com/larpcity/larp/pull/3969"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 2253,
+          "title": "perf(gpu): start copy-queue uploads ahead of texture_send in Host::submit",
+          "state": "open",
+          "draft": false,
+          "author": "Kisanae",
+          "at": "2026-12-14T02:45:37Z",
+          "url": "https://github.com/larpcity/larp/pull/2253"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 4703,
+          "title": "fix(loader): a frame batch take that finds the pool empty waits for a context instead of breaking (#2989)",
+          "state": "open",
+          "draft": false,
+          "author": "switchboy",
+          "at": "2026-12-14T02:34:09Z",
+          "url": "https://github.com/larpcity/larp/pull/4703"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 6369,
+          "title": "fix(rt): bound every RT build by the range the title gave it (NVIDIA Xid 13/109)",
+          "state": "merged",
+          "draft": false,
+          "author": "gamingwithhomie",
+          "at": "2026-12-14T02:27:43Z",
+          "url": "https://github.com/larpcity/larp/pull/6369"
         },
         {
           "projectId": "larpcity",
@@ -29367,8 +29466,19 @@
           "state": "open",
           "draft": false,
           "author": "larping-clanker",
-          "at": "2026-12-14T02:11:55Z",
+          "at": "2026-12-14T02:22:44Z",
           "url": "https://github.com/larpcity/larp/pull/4097"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 6645,
+          "title": "docs,test(shader): document NVIDIA LARP_HOST_FLOAT default and test signed-zero rcp",
+          "state": "merged",
+          "draft": false,
+          "author": "aptenstudio",
+          "at": "2026-12-14T02:22:30Z",
+          "url": "https://github.com/larpcity/larp/pull/6645"
         },
         {
           "projectId": "larpcity",
@@ -29457,116 +29567,6 @@
           "author": "Yahiake",
           "at": "2026-12-14T01:51:29Z",
           "url": "https://github.com/larpcity/larp/pull/6004"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 3131,
-          "title": "launcher: offer shader heap setup for the selected runner",
-          "state": "open",
-          "draft": false,
-          "author": "Anon0ne",
-          "at": "2026-12-14T01:48:03Z",
-          "url": "https://github.com/larpcity/larp/pull/3131"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 2640,
-          "title": "perf(vram): sweep shader-visible descriptor slots for ended views",
-          "state": "open",
-          "draft": false,
-          "author": "larping-clanker",
-          "at": "2026-12-14T01:47:13Z",
-          "url": "https://github.com/larpcity/larp/pull/2640"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 2673,
-          "title": "perf(pipeline): prefetch graphics pipelines on first bind without skipping draws",
-          "state": "open",
-          "draft": false,
-          "author": "larping-clanker",
-          "at": "2026-12-14T01:47:11Z",
-          "url": "https://github.com/larpcity/larp/pull/2673"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 6506,
-          "title": "perf(hle/dstorage): reuse worker thread-local scratch buffers with unified 64 MiB budget (supersedes #1544)",
-          "state": "open",
-          "draft": false,
-          "author": "ExzoTikStyle",
-          "at": "2026-12-14T01:46:51Z",
-          "url": "https://github.com/larpcity/larp/pull/6506"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 5449,
-          "title": "perf(shader): run mesh shaders whose lanes never meet as one wave of 32",
-          "state": "open",
-          "draft": false,
-          "author": "BeegSchmooze",
-          "at": "2026-12-14T01:45:24Z",
-          "url": "https://github.com/larpcity/larp/pull/5449"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 6640,
-          "title": "fix(pipeline): keep the warm manifest across descriptor stripes, copy memo, and untouched-list switches",
-          "state": "open",
-          "draft": false,
-          "author": "Yahiake",
-          "at": "2026-12-14T01:40:41Z",
-          "url": "https://github.com/larpcity/larp/pull/6640"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 4212,
-          "title": "perf(gpu): inline 4-byte TableSlab bump allocator in draw::State",
-          "state": "open",
-          "draft": false,
-          "author": "sagita88123",
-          "at": "2026-12-14T01:26:29Z",
-          "url": "https://github.com/larpcity/larp/pull/4212"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 6570,
-          "title": "fix(linux): expose LARP_LINUX_FSR_DIR and FSR DLL symlinks to Pressure Vessel",
-          "state": "open",
-          "draft": false,
-          "author": "Yahiake",
-          "at": "2026-12-14T01:25:49Z",
-          "url": "https://github.com/larpcity/larp/pull/6570"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 6537,
-          "title": "dlssfg: automatic frame-generation count within the display refresh (supersedes #3241)",
-          "state": "open",
-          "draft": false,
-          "author": "ExzoTikStyle",
-          "at": "2026-12-14T01:25:38Z",
-          "url": "https://github.com/larpcity/larp/pull/6537"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 5294,
-          "title": "perf(shader): shared raw-base bound, and AMD-under-Wine load forms (rebased on main)",
-          "state": "open",
-          "draft": false,
-          "author": "xstraok",
-          "at": "2026-12-14T01:21:39Z",
-          "url": "https://github.com/larpcity/larp/pull/5294"
         }
       ]
     }
@@ -29575,13 +29575,148 @@
     {
       "projectId": "larpcity",
       "repo": "larpcity/larp",
+      "number": 6570,
+      "title": "fix(linux): expose LARP_LINUX_FSR_DIR and FSR DLL symlinks to Pressure Vessel",
+      "state": "open",
+      "draft": false,
+      "author": "Yahiake",
+      "at": "2026-12-14T02:59:48Z",
+      "url": "https://github.com/larpcity/larp/pull/6570"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
       "number": 772,
       "title": "perf(shader): eliminate redundant Wave32 barriers and LDS syncs (LARP_W32_BARRIER_OPT)",
       "state": "open",
       "draft": false,
       "author": "Bud-Open",
-      "at": "2026-12-14T02:14:19Z",
+      "at": "2026-12-14T02:55:04Z",
       "url": "https://github.com/larpcity/larp/pull/772"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 6652,
+      "title": "fix(gpu/slotfree): keep freed buffer-view host descriptors and strides alive until slot return",
+      "state": "merged",
+      "draft": false,
+      "author": "aptenstudio",
+      "at": "2026-12-14T02:52:57Z",
+      "url": "https://github.com/larpcity/larp/pull/6652"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 5618,
+      "title": "feat(hle/weather): opt-in rain for the weather calendar's rain types (#5574)",
+      "state": "open",
+      "draft": true,
+      "author": "zorde23",
+      "at": "2026-12-14T02:52:10Z",
+      "url": "https://github.com/larpcity/larp/pull/5618"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 6653,
+      "title": "fix(gpu/watch): forward write_told ranges into heapfeed so file and in-memory writes reach the fed heap",
+      "state": "merged",
+      "draft": false,
+      "author": "aptenstudio",
+      "at": "2026-12-14T02:51:59Z",
+      "url": "https://github.com/larpcity/larp/pull/6653"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 6640,
+      "title": "fix(pipeline): keep the warm manifest across descriptor stripes, copy memo, and untouched-list switches",
+      "state": "merged",
+      "draft": false,
+      "author": "Yahiake",
+      "at": "2026-12-14T02:51:58Z",
+      "url": "https://github.com/larpcity/larp/pull/6640"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 3969,
+      "title": "feat(fsr): FSR 3.1 frame generation fixes for the screen edges, the car and its shadow",
+      "state": "open",
+      "draft": false,
+      "author": "c0ldpiston",
+      "at": "2026-12-14T02:47:00Z",
+      "url": "https://github.com/larpcity/larp/pull/3969"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 2253,
+      "title": "perf(gpu): start copy-queue uploads ahead of texture_send in Host::submit",
+      "state": "open",
+      "draft": false,
+      "author": "Kisanae",
+      "at": "2026-12-14T02:45:37Z",
+      "url": "https://github.com/larpcity/larp/pull/2253"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "sha": "7ad8040",
+      "message": "fix(gpu/slotfree): hold freed buffer-view host slots until return to title pool (#6652)",
+      "author": "Dr.Jumbled",
+      "at": "2026-12-14T02:38:57Z",
+      "url": "https://github.com/larpcity/larp/commit/7ad8040bdd2c3600a4dba05fc373f8f0a0c04119"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 4703,
+      "title": "fix(loader): a frame batch take that finds the pool empty waits for a context instead of breaking (#2989)",
+      "state": "open",
+      "draft": false,
+      "author": "switchboy",
+      "at": "2026-12-14T02:34:09Z",
+      "url": "https://github.com/larpcity/larp/pull/4703"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "sha": "2902808",
+      "message": "fix(pipeline): keep the warm manifest across descriptor stripes, copy memo, and untouched-list switches (#6640)",
+      "author": "Yahia Kemari",
+      "at": "2026-12-14T02:32:27Z",
+      "url": "https://github.com/larpcity/larp/commit/29028088f38f491146b1159264c94d4501feb722"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "sha": "8e7b150",
+      "message": "fix(gpu/watch): forward write_told ranges into heapfeed::layer_wrote (#6653)",
+      "author": "Dr.Jumbled",
+      "at": "2026-12-14T02:32:18Z",
+      "url": "https://github.com/larpcity/larp/commit/8e7b15017a053cac1d86cf0a60c2774fa9ca3ab5"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 6369,
+      "title": "fix(rt): bound every RT build by the range the title gave it (NVIDIA Xid 13/109)",
+      "state": "merged",
+      "draft": false,
+      "author": "gamingwithhomie",
+      "at": "2026-12-14T02:27:43Z",
+      "url": "https://github.com/larpcity/larp/pull/6369"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "sha": "668486f",
+      "message": "fix(rt): bound every RT build by the range the title gave it (NVIDIA Xid 13/109) (#6369)",
+      "author": "gamingwithhomie",
+      "at": "2026-12-14T02:27:40Z",
+      "url": "https://github.com/larpcity/larp/commit/668486fa643cba887de5ab0b66c9804c29730210"
     },
     {
       "projectId": "larpcity",
@@ -29591,7 +29726,7 @@
       "state": "open",
       "draft": false,
       "author": "larping-clanker",
-      "at": "2026-12-14T02:11:55Z",
+      "at": "2026-12-14T02:22:44Z",
       "url": "https://github.com/larpcity/larp/pull/4097"
     },
     {
@@ -29599,11 +29734,20 @@
       "repo": "larpcity/larp",
       "number": 6645,
       "title": "docs,test(shader): document NVIDIA LARP_HOST_FLOAT default and test signed-zero rcp",
-      "state": "open",
+      "state": "merged",
       "draft": false,
       "author": "aptenstudio",
-      "at": "2026-12-14T02:10:44Z",
+      "at": "2026-12-14T02:22:30Z",
       "url": "https://github.com/larpcity/larp/pull/6645"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "sha": "22da5a0",
+      "message": "docs,test(shader): document NVIDIA LARP_HOST_FLOAT default and test signed-zero rcp (#6645)",
+      "author": "Dr.Jumbled",
+      "at": "2026-12-14T02:10:21Z",
+      "url": "https://github.com/larpcity/larp/commit/22da5a0f7d569fa343cd2d2221173ffb1be05721"
     },
     {
       "projectId": "larpcity",
@@ -29648,17 +29792,6 @@
       "author": "vanya890",
       "at": "2026-12-14T02:05:15Z",
       "url": "https://github.com/larpcity/larp/pull/6596"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 6369,
-      "title": "fix(rt): bound every RT build by the range the title gave it (NVIDIA Xid 13/109)",
-      "state": "open",
-      "draft": false,
-      "author": "gamingwithhomie",
-      "at": "2026-12-14T02:02:42Z",
-      "url": "https://github.com/larpcity/larp/pull/6369"
     },
     {
       "projectId": "larpcity",
@@ -29749,17 +29882,6 @@
       "url": "https://github.com/4lwayz/portwatch-vi/pull/141"
     },
     {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 6640,
-      "title": "fix(pipeline): keep the warm manifest across descriptor stripes, copy memo, and untouched-list switches",
-      "state": "open",
-      "draft": false,
-      "author": "Yahiake",
-      "at": "2026-12-14T01:40:41Z",
-      "url": "https://github.com/larpcity/larp/pull/6640"
-    },
-    {
       "projectId": "revictory",
       "repo": "ReTerryDavis/ReVIctory",
       "number": 498,
@@ -29824,17 +29946,6 @@
       "author": "sagita88123",
       "at": "2026-12-14T01:26:29Z",
       "url": "https://github.com/larpcity/larp/pull/4212"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 6570,
-      "title": "fix(linux): expose LARP_LINUX_FSR_DIR and FSR DLL symlinks to Pressure Vessel",
-      "state": "open",
-      "draft": false,
-      "author": "Yahiake",
-      "at": "2026-12-14T01:25:49Z",
-      "url": "https://github.com/larpcity/larp/pull/6570"
     },
     {
       "projectId": "larpcity",
@@ -30009,17 +30120,6 @@
       "author": "ExzoTikStyle",
       "at": "2026-12-14T00:53:01Z",
       "url": "https://github.com/larpcity/larp/pull/6507"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 2253,
-      "title": "perf(gpu): start copy-queue uploads ahead of texture_send in Host::submit",
-      "state": "open",
-      "draft": false,
-      "author": "Kisanae",
-      "at": "2026-12-14T00:48:38Z",
-      "url": "https://github.com/larpcity/larp/pull/2253"
     },
     {
       "projectId": "larpcity",
@@ -32081,125 +32181,29 @@
       "author": "crypticcfrost",
       "at": "2026-12-13T17:56:12Z",
       "url": "https://github.com/isaac-btw/AmericasLauncher/commit/b8b6391529ce0e2c89ad4bf7c4a41c632a41c0d6"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 6567,
-      "title": "fix(hle): align clustered XMem reservation ranges",
-      "state": "open",
-      "draft": false,
-      "author": "vanya890",
-      "at": "2026-12-13T17:55:54Z",
-      "url": "https://github.com/larpcity/larp/pull/6567"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 6479,
-      "title": "display: add native 16:10 SDR resolutions",
-      "state": "open",
-      "draft": true,
-      "author": "vanya890",
-      "at": "2026-12-13T17:53:45Z",
-      "url": "https://github.com/larpcity/larp/pull/6479"
-    },
-    {
-      "projectId": "americaslauncher",
-      "repo": "isaac-btw/AmericasLauncher",
-      "sha": "d6b4021",
-      "message": "feat(radio): show the mod as Vice Mod + Custom Radio in its dialogs",
-      "author": "Claude",
-      "at": "2026-12-13T17:51:32Z",
-      "url": "https://github.com/isaac-btw/AmericasLauncher/commit/d6b402114dfc3851805f4fb98230d5c5f00406ec"
-    },
-    {
-      "projectId": "americaslauncher",
-      "repo": "isaac-btw/AmericasLauncher",
-      "sha": "b776bd4",
-      "message": "feat(mods): reorder the Mods page and rename the radio mod",
-      "author": "Claude",
-      "at": "2026-12-13T17:47:43Z",
-      "url": "https://github.com/isaac-btw/AmericasLauncher/commit/b776bd435c10842e4e136c994029f78aed454105"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "sha": "25a689c",
-      "message": "fix(input): pad-opened map no longer pops the OS cursor (#6508)",
-      "author": "ExzoTikStyle",
-      "at": "2026-12-13T17:47:13Z",
-      "url": "https://github.com/larpcity/larp/commit/25a689c6426b3609329c7ea6d013733258a8e22c"
-    },
-    {
-      "projectId": "americaslauncher",
-      "repo": "isaac-btw/AmericasLauncher",
-      "sha": "1a6bf4a",
-      "message": "feat(truekeys): show the update check result in the card instead of a pop-up",
-      "author": "Claude",
-      "at": "2026-12-13T17:42:42Z",
-      "url": "https://github.com/isaac-btw/AmericasLauncher/commit/1a6bf4a1be44687c467e951fee35761cb6b804b5"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "sha": "3384f9f",
-      "message": "fix(gpu): retire staged views on resource release outside table locks (supersedes #4831) (#6491)",
-      "author": "ExzoTikStyle",
-      "at": "2026-12-13T17:38:47Z",
-      "url": "https://github.com/larpcity/larp/commit/3384f9f0cbdabd2e4284725c3bb0059df113e875"
-    },
-    {
-      "projectId": "americaslauncher",
-      "repo": "isaac-btw/AmericasLauncher",
-      "sha": "aa9e1b4",
-      "message": "fix(truekeys): make SetVodkaBindingsEnabled an instance method so it can Log",
-      "author": "Claude",
-      "at": "2026-12-13T17:31:36Z",
-      "url": "https://github.com/isaac-btw/AmericasLauncher/commit/aa9e1b41c8d5d065490c655e136bceb92fc6a0b0"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 6562,
-      "title": "Add native 5120x2880 output and resolution-aware dispatch",
-      "state": "open",
-      "draft": true,
-      "author": "vanya890",
-      "at": "2026-12-13T17:30:01Z",
-      "url": "https://github.com/larpcity/larp/pull/6562"
-    },
-    {
-      "projectId": "americaslauncher",
-      "repo": "isaac-btw/AmericasLauncher",
-      "sha": "e0a64f2",
-      "message": "feat(truekeys): switch VODKA's keyboard mode off in its bindings.ini",
-      "author": "Claude",
-      "at": "2026-12-13T17:29:45Z",
-      "url": "https://github.com/isaac-btw/AmericasLauncher/commit/e0a64f2b8dd0b926f05dc1773e2bc2eca0063703"
     }
   ],
   "discovered": [
     {
-      "repo": "bcortezf/VI-MP",
-      "description": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any port: larp, Vodka, VIctory and more.",
-      "stars": 22,
-      "pushedAt": "2026-12-14T02:15:36Z",
-      "language": "C++",
-      "url": "https://github.com/bcortezf/VI-MP"
-    },
-    {
       "repo": "Guernica4u/GTA6-PC-Port-Archive",
       "description": "An archive of information about the Greater Toronto Area ",
       "stars": 106,
-      "pushedAt": "2026-12-14T02:13:46Z",
+      "pushedAt": "2026-12-14T02:32:06Z",
       "language": "Rust",
       "url": "https://github.com/Guernica4u/GTA6-PC-Port-Archive"
     },
     {
+      "repo": "bcortezf/VI-MP",
+      "description": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any port: larp, Vodka, VIctory and more.",
+      "stars": 22,
+      "pushedAt": "2026-12-14T02:22:58Z",
+      "language": "C++",
+      "url": "https://github.com/bcortezf/VI-MP"
+    },
+    {
       "repo": "NotHGM/save-garage",
       "description": "Free, open-source save editor for GTA VI story mode: PS5 saves through the console's own Data Transfer, no jailbreak, and experimental support for Xbox, VIctory and Whiplash saves. In your browser or ",
-      "stars": 585,
+      "stars": 588,
       "pushedAt": "2026-12-14T01:48:30Z",
       "language": "Python",
       "url": "https://github.com/NotHGM/save-garage"
@@ -32279,7 +32283,7 @@
     {
       "repo": "Noamb15/gta6-save-to-anything",
       "description": "GTA 6 Save to Anything: move your GTA VI saves between PS5, Xbox (beta) and 16 PC emulators (Victory, Mandy, VODKA, LarpCity, Leila, ReVIctory, kestrel-next and more), or from one emulator to another.",
-      "stars": 65,
+      "stars": 66,
       "pushedAt": "2026-12-13T18:26:15Z",
       "language": "Rust",
       "url": "https://github.com/Noamb15/gta6-save-to-anything"
@@ -32311,7 +32315,7 @@
     {
       "repo": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
       "description": "Curated list of open-source GTA VI (GTA 6) reverse engineering tools, RAGE 9 / RPF9 archive explorers, TTPF texture & ADAT/AWC audio decoders, format docs, and Xbox Series / PS5 translation layers.",
-      "stars": 1199,
+      "stars": 1201,
       "pushedAt": "2026-12-13T14:56:46Z",
       "language": "HTML",
       "url": "https://github.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering"
