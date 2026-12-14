@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T04:00:22.467Z",
+  "updated": "2026-12-14T04:30:20.225Z",
   "projects": {
     "victory-gta6": {
       "openPrs": 20,
@@ -29351,6 +29351,83 @@
         {
           "projectId": "larpcity",
           "repo": "larpcity/larp",
+          "number": 4910,
+          "title": "perf(gpu): keep a streaming burst's changes so the heap pass does not fall back to every slot",
+          "state": "open",
+          "draft": false,
+          "author": "s3lverd",
+          "at": "2026-12-14T04:25:40Z",
+          "url": "https://github.com/larpcity/larp/pull/4910"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 3858,
+          "title": "perf(hle): run the title's Opus decode and DSP convolution off its audio thread",
+          "state": "open",
+          "draft": false,
+          "author": "JonasGMorsch",
+          "at": "2026-12-14T04:21:23Z",
+          "url": "https://github.com/larpcity/larp/pull/3858"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 772,
+          "title": "perf(shader): eliminate redundant Wave32 barriers and LDS syncs (LARP_W32_BARRIER_OPT)",
+          "state": "open",
+          "draft": false,
+          "author": "Bud-Open",
+          "at": "2026-12-14T04:19:00Z",
+          "url": "https://github.com/larpcity/larp/pull/772"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 6610,
+          "title": "fix(env): ten LARP_* switches take the shared switch words (supersedes #2540)",
+          "state": "open",
+          "draft": false,
+          "author": "tasoby",
+          "at": "2026-12-14T04:09:59Z",
+          "url": "https://github.com/larpcity/larp/pull/6610"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 6069,
+          "title": "ci: dismiss stale approvals on conflicted pull requests",
+          "state": "open",
+          "draft": false,
+          "author": "vanya890",
+          "at": "2026-12-14T04:07:47Z",
+          "url": "https://github.com/larpcity/larp/pull/6069"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 2253,
+          "title": "perf(gpu): start copy-queue uploads ahead of texture_send in Host::submit",
+          "state": "open",
+          "draft": false,
+          "author": "Kisanae",
+          "at": "2026-12-14T04:06:38Z",
+          "url": "https://github.com/larpcity/larp/pull/2253"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 5971,
+          "title": "perf(shader): add native SM 6.2 FP16 lowering gated on hardware support (supersedes #759)",
+          "state": "open",
+          "draft": false,
+          "author": "ExzoTikStyle",
+          "at": "2026-12-14T04:04:37Z",
+          "url": "https://github.com/larpcity/larp/pull/5971"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
           "number": 2634,
           "title": "fix(gpu): keep alias-pool placement and ranges consistent across resets",
           "state": "open",
@@ -29380,17 +29457,6 @@
           "author": "Luis-Muller-Larp",
           "at": "2026-12-14T03:53:18Z",
           "url": "https://github.com/larpcity/larp/pull/3349"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 772,
-          "title": "perf(shader): eliminate redundant Wave32 barriers and LDS syncs (LARP_W32_BARRIER_OPT)",
-          "state": "open",
-          "draft": false,
-          "author": "Bud-Open",
-          "at": "2026-12-14T03:50:53Z",
-          "url": "https://github.com/larpcity/larp/pull/772"
         },
         {
           "projectId": "larpcity",
@@ -29483,17 +29549,6 @@
         {
           "projectId": "larpcity",
           "repo": "larpcity/larp",
-          "number": 2253,
-          "title": "perf(gpu): start copy-queue uploads ahead of texture_send in Host::submit",
-          "state": "open",
-          "draft": false,
-          "author": "Kisanae",
-          "at": "2026-12-14T02:45:37Z",
-          "url": "https://github.com/larpcity/larp/pull/2253"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
           "number": 4703,
           "title": "fix(loader): a frame batch take that finds the pool empty waits for a context instead of breaking (#2989)",
           "state": "open",
@@ -29512,66 +29567,88 @@
           "author": "gamingwithhomie",
           "at": "2026-12-14T02:27:43Z",
           "url": "https://github.com/larpcity/larp/pull/6369"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 4097,
-          "title": "fix(gpu/pager): reserve 128 MiB above lowered stream budget for small (<=256 KiB) allocations",
-          "state": "open",
-          "draft": false,
-          "author": "larping-clanker",
-          "at": "2026-12-14T02:22:44Z",
-          "url": "https://github.com/larpcity/larp/pull/4097"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 6645,
-          "title": "docs,test(shader): document NVIDIA LARP_HOST_FLOAT default and test signed-zero rcp",
-          "state": "merged",
-          "draft": false,
-          "author": "aptenstudio",
-          "at": "2026-12-14T02:22:30Z",
-          "url": "https://github.com/larpcity/larp/pull/6645"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 6645,
-          "title": "docs,test(shader): document NVIDIA LARP_HOST_FLOAT default and test signed-zero rcp",
-          "state": "open",
-          "draft": false,
-          "author": "aptenstudio",
-          "at": "2026-12-14T02:10:44Z",
-          "url": "https://github.com/larpcity/larp/pull/6645"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 6604,
-          "title": "perf(gpu): avoid per-frame zero-fill for clearable alias-pool textures",
-          "state": "open",
-          "draft": true,
-          "author": "vanya890",
-          "at": "2026-12-14T02:08:37Z",
-          "url": "https://github.com/larpcity/larp/pull/6604"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 5506,
-          "title": "AMD host-float fast paths: med3 default, FMax/FMin opt-in",
-          "state": "open",
-          "draft": false,
-          "author": "vezlin1",
-          "at": "2026-12-14T02:07:29Z",
-          "url": "https://github.com/larpcity/larp/pull/5506"
         }
       ]
     }
   },
   "feed": [
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 4910,
+      "title": "perf(gpu): keep a streaming burst's changes so the heap pass does not fall back to every slot",
+      "state": "open",
+      "draft": false,
+      "author": "s3lverd",
+      "at": "2026-12-14T04:25:40Z",
+      "url": "https://github.com/larpcity/larp/pull/4910"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 3858,
+      "title": "perf(hle): run the title's Opus decode and DSP convolution off its audio thread",
+      "state": "open",
+      "draft": false,
+      "author": "JonasGMorsch",
+      "at": "2026-12-14T04:21:23Z",
+      "url": "https://github.com/larpcity/larp/pull/3858"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 772,
+      "title": "perf(shader): eliminate redundant Wave32 barriers and LDS syncs (LARP_W32_BARRIER_OPT)",
+      "state": "open",
+      "draft": false,
+      "author": "Bud-Open",
+      "at": "2026-12-14T04:19:00Z",
+      "url": "https://github.com/larpcity/larp/pull/772"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 6610,
+      "title": "fix(env): ten LARP_* switches take the shared switch words (supersedes #2540)",
+      "state": "open",
+      "draft": false,
+      "author": "tasoby",
+      "at": "2026-12-14T04:09:59Z",
+      "url": "https://github.com/larpcity/larp/pull/6610"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 6069,
+      "title": "ci: dismiss stale approvals on conflicted pull requests",
+      "state": "open",
+      "draft": false,
+      "author": "vanya890",
+      "at": "2026-12-14T04:07:47Z",
+      "url": "https://github.com/larpcity/larp/pull/6069"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 2253,
+      "title": "perf(gpu): start copy-queue uploads ahead of texture_send in Host::submit",
+      "state": "open",
+      "draft": false,
+      "author": "Kisanae",
+      "at": "2026-12-14T04:06:38Z",
+      "url": "https://github.com/larpcity/larp/pull/2253"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 5971,
+      "title": "perf(shader): add native SM 6.2 FP16 lowering gated on hardware support (supersedes #759)",
+      "state": "open",
+      "draft": false,
+      "author": "ExzoTikStyle",
+      "at": "2026-12-14T04:04:37Z",
+      "url": "https://github.com/larpcity/larp/pull/5971"
+    },
     {
       "projectId": "larpcity",
       "repo": "larpcity/larp",
@@ -29604,17 +29681,6 @@
       "author": "Luis-Muller-Larp",
       "at": "2026-12-14T03:53:18Z",
       "url": "https://github.com/larpcity/larp/pull/3349"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 772,
-      "title": "perf(shader): eliminate redundant Wave32 barriers and LDS syncs (LARP_W32_BARRIER_OPT)",
-      "state": "open",
-      "draft": false,
-      "author": "Bud-Open",
-      "at": "2026-12-14T03:50:53Z",
-      "url": "https://github.com/larpcity/larp/pull/772"
     },
     {
       "projectId": "larpcity",
@@ -29703,17 +29769,6 @@
       "author": "c0ldpiston",
       "at": "2026-12-14T02:47:00Z",
       "url": "https://github.com/larpcity/larp/pull/3969"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 2253,
-      "title": "perf(gpu): start copy-queue uploads ahead of texture_send in Host::submit",
-      "state": "open",
-      "draft": false,
-      "author": "Kisanae",
-      "at": "2026-12-14T02:45:37Z",
-      "url": "https://github.com/larpcity/larp/pull/2253"
     },
     {
       "projectId": "larpcity",
@@ -30312,17 +30367,6 @@
     {
       "projectId": "larpcity",
       "repo": "larpcity/larp",
-      "number": 6069,
-      "title": "ci: dismiss stale approvals on conflicted pull requests",
-      "state": "open",
-      "draft": false,
-      "author": "vanya890",
-      "at": "2026-12-13T23:59:34Z",
-      "url": "https://github.com/larpcity/larp/pull/6069"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
       "number": 2148,
       "title": "input: input-context rules for Esc and the menu cursor (inputrules)",
       "state": "merged",
@@ -30405,17 +30449,6 @@
       "author": "Assaf112",
       "at": "2026-12-13T23:52:49Z",
       "url": "https://github.com/larpcity/larp/pull/4119"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 4910,
-      "title": "perf(gpu): keep a streaming burst's changes so the heap pass does not fall back to every slot",
-      "state": "open",
-      "draft": false,
-      "author": "s3lverd",
-      "at": "2026-12-13T23:52:35Z",
-      "url": "https://github.com/larpcity/larp/pull/4910"
     },
     {
       "projectId": "larpcity",
@@ -30783,17 +30816,6 @@
     {
       "projectId": "larpcity",
       "repo": "larpcity/larp",
-      "number": 6610,
-      "title": "fix(env): ten LARP_* switches take the shared switch words (supersedes #2540)",
-      "state": "open",
-      "draft": true,
-      "author": "tasoby",
-      "at": "2026-12-13T22:23:13Z",
-      "url": "https://github.com/larpcity/larp/pull/6610"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
       "number": 1987,
       "title": "Add a standalone build and validation runner",
       "state": "open",
@@ -30927,17 +30949,6 @@
       "author": "ExzoTikStyle",
       "at": "2026-12-13T21:58:28Z",
       "url": "https://github.com/larpcity/larp/pull/6543"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 5971,
-      "title": "perf(shader): add native SM 6.2 FP16 lowering gated on hardware support (supersedes #759)",
-      "state": "open",
-      "draft": false,
-      "author": "ExzoTikStyle",
-      "at": "2026-12-13T21:58:26Z",
-      "url": "https://github.com/larpcity/larp/pull/5971"
     },
     {
       "projectId": "larpcity",
@@ -32172,35 +32183,56 @@
       "author": "ExzoTikStyle",
       "at": "2026-12-13T17:56:57Z",
       "url": "https://github.com/larpcity/larp/pull/6491"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 6358,
-      "title": "fix(shader): fence flat global UAV writes at s_barrier",
-      "state": "open",
-      "draft": false,
-      "author": "Yahiake",
-      "at": "2026-12-13T17:56:20Z",
-      "url": "https://github.com/larpcity/larp/pull/6358"
     }
   ],
   "discovered": [
     {
-      "repo": "VI-MP/VI-MP",
-      "description": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any port: larp, Vodka, VIctory and more.",
-      "stars": 22,
-      "pushedAt": "2026-12-14T03:51:08Z",
-      "language": "C++",
-      "url": "https://github.com/VI-MP/VI-MP"
+      "repo": "ihateturtles41sigma/larp-rdna1",
+      "description": "LARP Xbox Series compatibility layer for Windows with compute-emulated mesh shaders and synchronization fixes for AMD RDNA 1 (RX 5500 / 5600 / 5700 XT) GPUs. basically making gta 6 work on an rx 5700 ",
+      "stars": 3,
+      "pushedAt": "2026-12-14T04:29:31Z",
+      "language": "HLSL",
+      "url": "https://github.com/ihateturtles41sigma/larp-rdna1"
     },
     {
       "repo": "Guernica4u/GTA6-PC-Port-Archive",
       "description": "An archive of information about the Greater Toronto Area ",
       "stars": 106,
-      "pushedAt": "2026-12-14T03:34:12Z",
+      "pushedAt": "2026-12-14T04:25:48Z",
       "language": "Rust",
       "url": "https://github.com/Guernica4u/GTA6-PC-Port-Archive"
+    },
+    {
+      "repo": "dazacode/keystone",
+      "description": "The open mod loader for GTA VI PC ports: one mods folder for every build, a simple mod.json format, ScriptHook VI support and a crash guard that names the broken mod.",
+      "stars": 3,
+      "pushedAt": "2026-12-14T04:24:06Z",
+      "language": "Rust",
+      "url": "https://github.com/dazacode/keystone"
+    },
+    {
+      "repo": "VI-MP/VI-MP",
+      "description": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any port: larp, Vodka, VIctory and more.",
+      "stars": 22,
+      "pushedAt": "2026-12-14T04:19:17Z",
+      "language": "C++",
+      "url": "https://github.com/VI-MP/VI-MP"
+    },
+    {
+      "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
+      "description": "Project Leonida GTA VI Port: Static Recompilation Brings Vice City to PC",
+      "stars": 168,
+      "pushedAt": "2026-12-14T04:15:48Z",
+      "language": "HTML",
+      "url": "https://github.com/aashiqkhan9568-ctrl/project-leonida-gta-vi-port"
+    },
+    {
+      "repo": "JoseArranzSanchez/GTA6_PCPORT_INFO",
+      "description": "Research notes on the GTA VI Xbox → PC compatibility problem. No game files, no keys, no circumvention",
+      "stars": 5,
+      "pushedAt": "2026-12-14T04:14:08Z",
+      "language": "HTML",
+      "url": "https://github.com/JoseArranzSanchez/GTA6_PCPORT_INFO"
     },
     {
       "repo": "ProtectorProvide71/gta-6-pc-port",
@@ -32221,7 +32253,7 @@
     {
       "repo": "NotHGM/save-garage",
       "description": "Free, open-source save editor for GTA VI story mode: PS5 saves through the console's own Data Transfer, no jailbreak, and experimental support for Xbox, VIctory and Whiplash saves. In your browser or ",
-      "stars": 595,
+      "stars": 598,
       "pushedAt": "2026-12-14T01:48:30Z",
       "language": "Python",
       "url": "https://github.com/NotHGM/save-garage"
@@ -32345,38 +32377,6 @@
       "pushedAt": "2026-12-13T12:46:43Z",
       "language": null,
       "url": "https://github.com/magmadeputynet/GTA-6-KytyPS5-GTA6-GTAVI"
-    },
-    {
-      "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
-      "description": "Project Leonida GTA VI Port: Static Recompilation Brings Vice City to PC",
-      "stars": 168,
-      "pushedAt": "2026-12-13T12:39:57Z",
-      "language": "HTML",
-      "url": "https://github.com/aashiqkhan9568-ctrl/project-leonida-gta-vi-port"
-    },
-    {
-      "repo": "JoseArranzSanchez/GTA6_PCPORT_INFO",
-      "description": "Research notes on the GTA VI Xbox → PC compatibility problem. No game files, no keys, no circumvention",
-      "stars": 5,
-      "pushedAt": "2026-12-13T12:30:38Z",
-      "language": "HTML",
-      "url": "https://github.com/JoseArranzSanchez/GTA6_PCPORT_INFO"
-    },
-    {
-      "repo": "dazacode/keystone",
-      "description": "The open mod loader for GTA VI PC ports: one mods folder for every build, a simple mod.json format, ScriptHook VI support and a crash guard that names the broken mod.",
-      "stars": 3,
-      "pushedAt": "2026-12-13T12:30:16Z",
-      "language": "Rust",
-      "url": "https://github.com/dazacode/keystone"
-    },
-    {
-      "repo": "ihateturtles41sigma/larp-rdna1",
-      "description": "LARP Xbox Series compatibility layer for Windows with compute-emulated mesh shaders and synchronization fixes for AMD RDNA 1 (RX 5500 / 5600 / 5700 XT) GPUs. basically making gta 6 work on an rx 5700 ",
-      "stars": 3,
-      "pushedAt": "2026-12-13T08:44:03Z",
-      "language": "HLSL",
-      "url": "https://github.com/ihateturtles41sigma/larp-rdna1"
     },
     {
       "repo": "GTA-VI-Release-Download/.github",
