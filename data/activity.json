@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T08:00:25.045Z",
+  "updated": "2026-12-15T08:30:21.015Z",
   "projects": {
     "victory-gta6": {
       "openPrs": 20,
@@ -16210,6 +16210,28 @@
         {
           "projectId": "americaslauncher",
           "repo": "isaac-btw/AmericasLauncher",
+          "number": 925,
+          "title": "fix(vodka): skip the MSVC toolset check on Linux",
+          "state": "closed",
+          "draft": false,
+          "author": "charging1948",
+          "at": "2026-12-15T08:24:12Z",
+          "url": "https://github.com/isaac-btw/AmericasLauncher/pull/925"
+        },
+        {
+          "projectId": "americaslauncher",
+          "repo": "isaac-btw/AmericasLauncher",
+          "number": 958,
+          "title": "i18n(fr): translate 313 texts that were still in English",
+          "state": "open",
+          "draft": false,
+          "author": "OpusOfRivia",
+          "at": "2026-12-15T08:03:00Z",
+          "url": "https://github.com/isaac-btw/AmericasLauncher/pull/958"
+        },
+        {
+          "projectId": "americaslauncher",
+          "repo": "isaac-btw/AmericasLauncher",
           "number": 954,
           "title": "Add Light Mode (Dark / Light / System theme) and fix collapsed sidebar icon alignment",
           "state": "open",
@@ -16404,28 +16426,6 @@
           "author": "Lui35",
           "at": "2026-12-14T15:33:09Z",
           "url": "https://github.com/isaac-btw/AmericasLauncher/pull/871"
-        },
-        {
-          "projectId": "americaslauncher",
-          "repo": "isaac-btw/AmericasLauncher",
-          "number": 882,
-          "title": "fix(saves): harden Save Backup and Auto Save concurrency, rotation, and Gimzzy path",
-          "state": "merged",
-          "draft": false,
-          "author": "Dddokter",
-          "at": "2026-12-14T15:32:18Z",
-          "url": "https://github.com/isaac-btw/AmericasLauncher/pull/882"
-        },
-        {
-          "projectId": "americaslauncher",
-          "repo": "isaac-btw/AmericasLauncher",
-          "number": 858,
-          "title": "Folders: choose, move and reset each runner's build, cache and pipeline folders in one place",
-          "state": "closed",
-          "draft": false,
-          "author": "ProvidedTimmy",
-          "at": "2026-12-14T14:50:09Z",
-          "url": "https://github.com/isaac-btw/AmericasLauncher/pull/858"
         }
       ]
     },
@@ -29236,6 +29236,24 @@
         {
           "projectId": "larpcity",
           "repo": "larpcity/larp",
+          "sha": "cbd731a",
+          "message": "fix(gpu): validate MSAA resolves and report skipped commands (#6862)",
+          "author": "ExzoTikStyle",
+          "at": "2026-12-15T08:10:54Z",
+          "url": "https://github.com/larpcity/larp/commit/cbd731a51b58ed0427f9887396b4cfd3710eaa88"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "sha": "8644240",
+          "message": "gpu: preserve satisfied fence waits across deferred signal batches (#6859)",
+          "author": "ExzoTikStyle",
+          "at": "2026-12-15T07:57:40Z",
+          "url": "https://github.com/larpcity/larp/commit/8644240da52657e345428e418da3e4aaaa4a47d8"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
           "sha": "78bfffd",
           "message": "Preserve pending piece upload reservations and wake waiters on cancellation (#6855)",
           "author": "ExzoTikStyle",
@@ -29349,27 +29367,53 @@
           "author": "Dr.Jumbled",
           "at": "2026-12-14T19:40:16Z",
           "url": "https://github.com/larpcity/larp/commit/7951e7af86a8b98e635eaa0dfbdcc554bff7b33f"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "sha": "1de4ab8",
-          "message": "fix(gpu/sparse): commit streamed geometry whole only with 20 GiB of RAM (#6792)",
-          "author": "Dr.Jumbled",
-          "at": "2026-12-14T19:33:24Z",
-          "url": "https://github.com/larpcity/larp/commit/1de4ab87826e5d777d6e5d81260a205550f87a84"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "sha": "79b713e",
-          "message": "perf(pipeline): exempt runtime switches from warm manifest and scale high-RAM world-load cap (#6733)",
-          "author": "ExzoTikStyle",
-          "at": "2026-12-14T19:31:01Z",
-          "url": "https://github.com/larpcity/larp/commit/79b713e0fa8266e7ec1bb1a6025943f10d76e131"
         }
       ],
       "pulls": [
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 6862,
+          "title": "fix(gpu/list): validate base and mip dimensions before full MSAA resolve",
+          "state": "merged",
+          "draft": false,
+          "author": "ExzoTikStyle",
+          "at": "2026-12-15T08:22:45Z",
+          "url": "https://github.com/larpcity/larp/pull/6862"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 5243,
+          "title": "Order GPU writes from the distant-window emissive cull",
+          "state": "open",
+          "draft": false,
+          "author": "FixItFoundry",
+          "at": "2026-12-15T08:21:41Z",
+          "url": "https://github.com/larpcity/larp/pull/5243"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 6858,
+          "title": "fix(gpu/byteviews): clear refused buffer SRVs and reuse null constants",
+          "state": "open",
+          "draft": false,
+          "author": "ExzoTikStyle",
+          "at": "2026-12-15T08:17:29Z",
+          "url": "https://github.com/larpcity/larp/pull/6858"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 6859,
+          "title": "fix(gpu/fence): preserve satisfied fence waits across deferred signal rewinds",
+          "state": "merged",
+          "draft": false,
+          "author": "ExzoTikStyle",
+          "at": "2026-12-15T08:06:55Z",
+          "url": "https://github.com/larpcity/larp/pull/6859"
+        },
         {
           "projectId": "larpcity",
           "repo": "larpcity/larp",
@@ -29545,55 +29589,86 @@
           "author": "bobjoe400",
           "at": "2026-12-15T05:37:53Z",
           "url": "https://github.com/larpcity/larp/pull/3535"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 3362,
-          "title": "fix(hooks): take out the title's limit on the camera's turn between frames (fast-turn motion vectors)",
-          "state": "open",
-          "draft": false,
-          "author": "moistman7",
-          "at": "2026-12-15T05:19:07Z",
-          "url": "https://github.com/larpcity/larp/pull/3362"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 6315,
-          "title": "perf(gpu/heapfeed): add opt-in wide fed-heap copy coalescing and zero-fill avoidance (LARP_HEAP_COALESCE_WIDE)",
-          "state": "open",
-          "draft": false,
-          "author": "Koscheiles",
-          "at": "2026-12-15T05:17:42Z",
-          "url": "https://github.com/larpcity/larp/pull/6315"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 6864,
-          "title": "fix(gpu/reflex): pin frame tokens across mode resets and end SubmitEnd at final signal",
-          "state": "open",
-          "draft": false,
-          "author": "ExzoTikStyle",
-          "at": "2026-12-15T05:14:51Z",
-          "url": "https://github.com/larpcity/larp/pull/6864"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 3377,
-          "title": "tools(perf): samply CPU profile of larp.exe and a live GPU-engine/thread capture",
-          "state": "open",
-          "draft": false,
-          "author": "liandraraiane",
-          "at": "2026-12-15T05:03:41Z",
-          "url": "https://github.com/larpcity/larp/pull/3377"
         }
       ]
     }
   },
   "feed": [
+    {
+      "projectId": "americaslauncher",
+      "repo": "isaac-btw/AmericasLauncher",
+      "number": 925,
+      "title": "fix(vodka): skip the MSVC toolset check on Linux",
+      "state": "closed",
+      "draft": false,
+      "author": "charging1948",
+      "at": "2026-12-15T08:24:12Z",
+      "url": "https://github.com/isaac-btw/AmericasLauncher/pull/925"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 6862,
+      "title": "fix(gpu/list): validate base and mip dimensions before full MSAA resolve",
+      "state": "merged",
+      "draft": false,
+      "author": "ExzoTikStyle",
+      "at": "2026-12-15T08:22:45Z",
+      "url": "https://github.com/larpcity/larp/pull/6862"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 5243,
+      "title": "Order GPU writes from the distant-window emissive cull",
+      "state": "open",
+      "draft": false,
+      "author": "FixItFoundry",
+      "at": "2026-12-15T08:21:41Z",
+      "url": "https://github.com/larpcity/larp/pull/5243"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 6858,
+      "title": "fix(gpu/byteviews): clear refused buffer SRVs and reuse null constants",
+      "state": "open",
+      "draft": false,
+      "author": "ExzoTikStyle",
+      "at": "2026-12-15T08:17:29Z",
+      "url": "https://github.com/larpcity/larp/pull/6858"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "sha": "cbd731a",
+      "message": "fix(gpu): validate MSAA resolves and report skipped commands (#6862)",
+      "author": "ExzoTikStyle",
+      "at": "2026-12-15T08:10:54Z",
+      "url": "https://github.com/larpcity/larp/commit/cbd731a51b58ed0427f9887396b4cfd3710eaa88"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 6859,
+      "title": "fix(gpu/fence): preserve satisfied fence waits across deferred signal rewinds",
+      "state": "merged",
+      "draft": false,
+      "author": "ExzoTikStyle",
+      "at": "2026-12-15T08:06:55Z",
+      "url": "https://github.com/larpcity/larp/pull/6859"
+    },
+    {
+      "projectId": "americaslauncher",
+      "repo": "isaac-btw/AmericasLauncher",
+      "number": 958,
+      "title": "i18n(fr): translate 313 texts that were still in English",
+      "state": "open",
+      "draft": false,
+      "author": "OpusOfRivia",
+      "at": "2026-12-15T08:03:00Z",
+      "url": "https://github.com/isaac-btw/AmericasLauncher/pull/958"
+    },
     {
       "projectId": "larpcity",
       "repo": "larpcity/larp",
@@ -29619,13 +29694,11 @@
     {
       "projectId": "larpcity",
       "repo": "larpcity/larp",
-      "number": 6859,
-      "title": "fix(gpu/fence): preserve satisfied fence waits across deferred signal rewinds",
-      "state": "open",
-      "draft": false,
+      "sha": "8644240",
+      "message": "gpu: preserve satisfied fence waits across deferred signal batches (#6859)",
       "author": "ExzoTikStyle",
-      "at": "2026-12-15T07:57:39Z",
-      "url": "https://github.com/larpcity/larp/pull/6859"
+      "at": "2026-12-15T07:57:40Z",
+      "url": "https://github.com/larpcity/larp/commit/8644240da52657e345428e418da3e4aaaa4a47d8"
     },
     {
       "projectId": "larpcity",
@@ -29752,17 +29825,6 @@
       "author": "aptenstudio",
       "at": "2026-12-15T07:04:58Z",
       "url": "https://github.com/larpcity/larp/pull/6837"
-    },
-    {
-      "projectId": "americaslauncher",
-      "repo": "isaac-btw/AmericasLauncher",
-      "number": 925,
-      "title": "fix(vodka): skip the MSVC toolset check on Linux",
-      "state": "open",
-      "draft": false,
-      "author": "charging1948",
-      "at": "2026-12-15T07:00:39Z",
-      "url": "https://github.com/isaac-btw/AmericasLauncher/pull/925"
     },
     {
       "projectId": "larpcity",
@@ -30177,17 +30239,6 @@
       "url": "https://github.com/larpcity/larp/pull/6861"
     },
     {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 6862,
-      "title": "fix(gpu/list): validate base and mip dimensions before full MSAA resolve",
-      "state": "open",
-      "draft": false,
-      "author": "ExzoTikStyle",
-      "at": "2026-12-15T02:17:36Z",
-      "url": "https://github.com/larpcity/larp/pull/6862"
-    },
-    {
       "projectId": "americaslauncher",
       "repo": "isaac-btw/AmericasLauncher",
       "sha": "21576eb",
@@ -30235,17 +30286,6 @@
       "author": "jacklecroy",
       "at": "2026-12-15T01:56:25Z",
       "url": "https://github.com/larpcity/larp/pull/1635"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 6858,
-      "title": "fix(gpu/byteviews): clear refused buffer SRVs and reuse null constants",
-      "state": "open",
-      "draft": false,
-      "author": "ExzoTikStyle",
-      "at": "2026-12-15T01:56:16Z",
-      "url": "https://github.com/larpcity/larp/pull/6858"
     },
     {
       "projectId": "larpcity",
@@ -30544,17 +30584,6 @@
       "author": "aptenstudio",
       "at": "2026-12-15T00:07:38Z",
       "url": "https://github.com/larpcity/larp/pull/6786"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 5243,
-      "title": "Order GPU writes from the distant-window emissive cull",
-      "state": "open",
-      "draft": false,
-      "author": "FixItFoundry",
-      "at": "2026-12-15T00:05:24Z",
-      "url": "https://github.com/larpcity/larp/pull/5243"
     },
     {
       "projectId": "larpcity",
@@ -32178,53 +32207,24 @@
       "author": "KelboLive",
       "at": "2026-12-14T17:37:18Z",
       "url": "https://github.com/larpcity/larp/pull/3348"
-    },
-    {
-      "projectId": "hybridgt",
-      "repo": "LowBacon/HybridGt",
-      "sha": "3f05e18",
-      "message": "Launcher: the NVIDIA shader heap check for the VODKA-based runtime",
-      "author": "LowBacon",
-      "at": "2026-12-14T17:35:41Z",
-      "url": "https://github.com/LowBacon/NonbigR/commit/3f05e181b060e8374a921de9846777f069baa5a0"
-    },
-    {
-      "projectId": "victory-4gb",
-      "repo": "Dathinel/victory-4gb",
-      "sha": "56a12ad",
-      "message": "docs: refresh VIctory 4 GB measurements, monitor links and credits",
-      "author": "Daniel",
-      "at": "2026-12-14T17:32:53Z",
-      "url": "https://github.com/Dathinel/victory-4gb/commit/56a12addc788855d564d03ddcf2361f3c4d31541"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 1882,
-      "title": "feat(cli): add larp verify for supported and complete dumps",
-      "state": "open",
-      "draft": false,
-      "author": "KelboLive",
-      "at": "2026-12-14T17:32:44Z",
-      "url": "https://github.com/larpcity/larp/pull/1882"
     }
   ],
   "discovered": [
     {
-      "repo": "Hdpjiax/VICE-CORE",
-      "description": "VICE CORE — Open-source Low-VRAM GTA VI / GTA 6 PC port & D3D12.X compatibility layer (6GB-12GB VRAM, FSR 3.1 FG Proxy, ViceCore launcher & ViceTrainer)",
-      "stars": 2,
-      "pushedAt": "2026-12-15T07:49:02Z",
-      "language": "HLSL",
-      "url": "https://github.com/Hdpjiax/VICE-CORE"
-    },
-    {
       "repo": "Guernica4u/GTA6-PC-Port-Archive",
       "description": "An archive of information about the Greater Toronto Area ",
       "stars": 108,
-      "pushedAt": "2026-12-15T07:33:48Z",
+      "pushedAt": "2026-12-15T08:26:23Z",
       "language": "Rust",
       "url": "https://github.com/Guernica4u/GTA6-PC-Port-Archive"
+    },
+    {
+      "repo": "Hdpjiax/VICE-CORE",
+      "description": "VICE CORE — Open-source Low-VRAM GTA VI / GTA 6 PC port & D3D12.X compatibility layer (6GB-12GB VRAM, FSR 3.1 FG Proxy, ViceCore launcher & ViceTrainer)",
+      "stars": 2,
+      "pushedAt": "2026-12-15T08:17:33Z",
+      "language": "HLSL",
+      "url": "https://github.com/Hdpjiax/VICE-CORE"
     },
     {
       "repo": "ProtectorProvide71/gta-6-pc-port",
@@ -32261,7 +32261,7 @@
     {
       "repo": "NotHGM/save-garage",
       "description": "Free, open-source save editor for GTA VI story mode: PS5 saves through the console's own Data Transfer, no jailbreak, and experimental support for Xbox, VIctory and Whiplash saves. In your browser or ",
-      "stars": 659,
+      "stars": 660,
       "pushedAt": "2026-12-15T04:20:04Z",
       "language": "Python",
       "url": "https://github.com/NotHGM/save-garage"
@@ -32277,7 +32277,7 @@
     {
       "repo": "dliedke/gta6master-vodka",
       "description": "Open-source GTA VI single-player trainer for Windows x64 with player controls and Lua 5.4 scripting. Supports Vodka PC port",
-      "stars": 47,
+      "stars": 48,
       "pushedAt": "2026-12-15T00:53:56Z",
       "language": "C++",
       "url": "https://github.com/dliedke/gta6master-vodka"
