@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T07:30:23.420Z",
+  "updated": "2026-12-15T08:00:25.045Z",
   "projects": {
     "victory-gta6": {
       "openPrs": 20,
@@ -16210,6 +16210,17 @@
         {
           "projectId": "americaslauncher",
           "repo": "isaac-btw/AmericasLauncher",
+          "number": 954,
+          "title": "Add Light Mode (Dark / Light / System theme) and fix collapsed sidebar icon alignment",
+          "state": "open",
+          "draft": false,
+          "author": "Lui35",
+          "at": "2026-12-15T07:43:29Z",
+          "url": "https://github.com/isaac-btw/AmericasLauncher/pull/954"
+        },
+        {
+          "projectId": "americaslauncher",
+          "repo": "isaac-btw/AmericasLauncher",
           "number": 955,
           "title": "fix(runners): allow reinstall over retained files and add uninstall cache option",
           "state": "open",
@@ -16217,17 +16228,6 @@
           "author": "Lui35",
           "at": "2026-12-15T07:16:07Z",
           "url": "https://github.com/isaac-btw/AmericasLauncher/pull/955"
-        },
-        {
-          "projectId": "americaslauncher",
-          "repo": "isaac-btw/AmericasLauncher",
-          "number": 954,
-          "title": "Add Light Mode (Dark / Light / System theme) and fix collapsed sidebar icon alignment",
-          "state": "open",
-          "draft": false,
-          "author": "Lui35",
-          "at": "2026-12-15T07:09:17Z",
-          "url": "https://github.com/isaac-btw/AmericasLauncher/pull/954"
         },
         {
           "projectId": "americaslauncher",
@@ -29236,6 +29236,33 @@
         {
           "projectId": "larpcity",
           "repo": "larpcity/larp",
+          "sha": "78bfffd",
+          "message": "Preserve pending piece upload reservations and wake waiters on cancellation (#6855)",
+          "author": "ExzoTikStyle",
+          "at": "2026-12-15T07:47:42Z",
+          "url": "https://github.com/larpcity/larp/commit/78bfffd1100e99dec01c4f238b68d55dffcc394c"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "sha": "2fb9b92",
+          "message": "fix(larp): guard BVH index count reads when the buffer is absent (#6856)",
+          "author": "ExzoTikStyle",
+          "at": "2026-12-15T07:43:24Z",
+          "url": "https://github.com/larpcity/larp/commit/2fb9b927a3739506b51214a00a718ad1318b8dcc"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "sha": "a14a378",
+          "message": "gpu: reject failed submission waits with diagnostics enabled (#6853)",
+          "author": "ExzoTikStyle",
+          "at": "2026-12-15T07:25:42Z",
+          "url": "https://github.com/larpcity/larp/commit/a14a3780737ff9aa4bab1528dd461acf729fa655"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
           "sha": "7a30928",
           "message": "feat(safe-mode): name OptiScaler beside larp.exe in the banner (#6785)",
           "author": "Dr.Jumbled",
@@ -29340,36 +29367,53 @@
           "author": "ExzoTikStyle",
           "at": "2026-12-14T19:31:01Z",
           "url": "https://github.com/larpcity/larp/commit/79b713e0fa8266e7ec1bb1a6025943f10d76e131"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "sha": "61f7309",
-          "message": "fix(input): a pad connecting beside the keyboard's stand-in pad takes over its device (#6779)",
-          "author": "tasoby",
-          "at": "2026-12-14T18:39:18Z",
-          "url": "https://github.com/larpcity/larp/commit/61f7309b096568e054a3487ee2c0bed7c51a3ed4"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "sha": "a6e488f",
-          "message": "perf(gpu): recycle fence-tracked upload arenas in pieces and texevents (#6796)",
-          "author": "ExzoTikStyle",
-          "at": "2026-12-14T18:29:37Z",
-          "url": "https://github.com/larpcity/larp/commit/a6e488ff63f020292d5287d92e8265fe186a0ec5"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "sha": "a6030fe",
-          "message": "perf(gpu/pager): add bounded warm LIFO committed block pool and defer decommits outside locks (#6758)",
-          "author": "ExzoTikStyle",
-          "at": "2026-12-14T18:28:06Z",
-          "url": "https://github.com/larpcity/larp/commit/a6030fe3bbb7d6ddee7690e97db154c673f7f3ef"
         }
       ],
       "pulls": [
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 6855,
+          "title": "fix(gpu/pieces): deduct only queued bytes in take and wake DRAINED on cancel",
+          "state": "merged",
+          "draft": false,
+          "author": "ExzoTikStyle",
+          "at": "2026-12-15T07:59:32Z",
+          "url": "https://github.com/larpcity/larp/pull/6855"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 6856,
+          "title": "fix(larp/pieces): check ib == 0 before reading index metadata in bvh_geometry",
+          "state": "merged",
+          "draft": false,
+          "author": "ExzoTikStyle",
+          "at": "2026-12-15T07:57:52Z",
+          "url": "https://github.com/larpcity/larp/pull/6856"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 6859,
+          "title": "fix(gpu/fence): preserve satisfied fence waits across deferred signal rewinds",
+          "state": "open",
+          "draft": false,
+          "author": "ExzoTikStyle",
+          "at": "2026-12-15T07:57:39Z",
+          "url": "https://github.com/larpcity/larp/pull/6859"
+        },
+        {
+          "projectId": "larpcity",
+          "repo": "larpcity/larp",
+          "number": 6853,
+          "title": "fix(gpu/host): align diagnostics submit_locked wait-status handling",
+          "state": "merged",
+          "draft": false,
+          "author": "ExzoTikStyle",
+          "at": "2026-12-15T07:37:17Z",
+          "url": "https://github.com/larpcity/larp/pull/6853"
+        },
         {
           "projectId": "larpcity",
           "repo": "larpcity/larp",
@@ -29545,55 +29589,84 @@
           "author": "liandraraiane",
           "at": "2026-12-15T05:03:41Z",
           "url": "https://github.com/larpcity/larp/pull/3377"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 4888,
-          "title": "feat(overlay): show processor, card and OS in the F9 panel",
-          "state": "open",
-          "draft": false,
-          "author": "saurabhbhoir456",
-          "at": "2026-12-15T04:52:28Z",
-          "url": "https://github.com/larpcity/larp/pull/4888"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 3863,
-          "title": "perf(gpu): list calls written down and translated by threads of ours (off by default; `auto`)",
-          "state": "open",
-          "draft": false,
-          "author": "JonasGMorsch",
-          "at": "2026-12-15T04:45:42Z",
-          "url": "https://github.com/larpcity/larp/pull/3863"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 4962,
-          "title": "feat(input): follow Mouse & keyboard on the map, with an F10 toggle",
-          "state": "open",
-          "draft": false,
-          "author": "saurabhbhoir456",
-          "at": "2026-12-15T04:45:24Z",
-          "url": "https://github.com/larpcity/larp/pull/4962"
-        },
-        {
-          "projectId": "larpcity",
-          "repo": "larpcity/larp",
-          "number": 6872,
-          "title": "fix(gpu): measure submission preparation and validate the final frame window",
-          "state": "open",
-          "draft": false,
-          "author": "ExzoTikStyle",
-          "at": "2026-12-15T04:42:06Z",
-          "url": "https://github.com/larpcity/larp/pull/6872"
         }
       ]
     }
   },
   "feed": [
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 6855,
+      "title": "fix(gpu/pieces): deduct only queued bytes in take and wake DRAINED on cancel",
+      "state": "merged",
+      "draft": false,
+      "author": "ExzoTikStyle",
+      "at": "2026-12-15T07:59:32Z",
+      "url": "https://github.com/larpcity/larp/pull/6855"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 6856,
+      "title": "fix(larp/pieces): check ib == 0 before reading index metadata in bvh_geometry",
+      "state": "merged",
+      "draft": false,
+      "author": "ExzoTikStyle",
+      "at": "2026-12-15T07:57:52Z",
+      "url": "https://github.com/larpcity/larp/pull/6856"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 6859,
+      "title": "fix(gpu/fence): preserve satisfied fence waits across deferred signal rewinds",
+      "state": "open",
+      "draft": false,
+      "author": "ExzoTikStyle",
+      "at": "2026-12-15T07:57:39Z",
+      "url": "https://github.com/larpcity/larp/pull/6859"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "sha": "78bfffd",
+      "message": "Preserve pending piece upload reservations and wake waiters on cancellation (#6855)",
+      "author": "ExzoTikStyle",
+      "at": "2026-12-15T07:47:42Z",
+      "url": "https://github.com/larpcity/larp/commit/78bfffd1100e99dec01c4f238b68d55dffcc394c"
+    },
+    {
+      "projectId": "americaslauncher",
+      "repo": "isaac-btw/AmericasLauncher",
+      "number": 954,
+      "title": "Add Light Mode (Dark / Light / System theme) and fix collapsed sidebar icon alignment",
+      "state": "open",
+      "draft": false,
+      "author": "Lui35",
+      "at": "2026-12-15T07:43:29Z",
+      "url": "https://github.com/isaac-btw/AmericasLauncher/pull/954"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "sha": "2fb9b92",
+      "message": "fix(larp): guard BVH index count reads when the buffer is absent (#6856)",
+      "author": "ExzoTikStyle",
+      "at": "2026-12-15T07:43:24Z",
+      "url": "https://github.com/larpcity/larp/commit/2fb9b927a3739506b51214a00a718ad1318b8dcc"
+    },
+    {
+      "projectId": "larpcity",
+      "repo": "larpcity/larp",
+      "number": 6853,
+      "title": "fix(gpu/host): align diagnostics submit_locked wait-status handling",
+      "state": "merged",
+      "draft": false,
+      "author": "ExzoTikStyle",
+      "at": "2026-12-15T07:37:17Z",
+      "url": "https://github.com/larpcity/larp/pull/6853"
+    },
     {
       "projectId": "larpcity",
       "repo": "larpcity/larp",
@@ -29619,13 +29692,11 @@
     {
       "projectId": "larpcity",
       "repo": "larpcity/larp",
-      "number": 6853,
-      "title": "fix(gpu/host): align diagnostics submit_locked wait-status handling",
-      "state": "open",
-      "draft": false,
+      "sha": "a14a378",
+      "message": "gpu: reject failed submission waits with diagnostics enabled (#6853)",
       "author": "ExzoTikStyle",
-      "at": "2026-12-15T07:25:41Z",
-      "url": "https://github.com/larpcity/larp/pull/6853"
+      "at": "2026-12-15T07:25:42Z",
+      "url": "https://github.com/larpcity/larp/commit/a14a3780737ff9aa4bab1528dd461acf729fa655"
     },
     {
       "projectId": "larpcity",
@@ -29670,17 +29741,6 @@
       "author": "aptenstudio",
       "at": "2026-12-15T07:11:56Z",
       "url": "https://github.com/larpcity/larp/pull/6825"
-    },
-    {
-      "projectId": "americaslauncher",
-      "repo": "isaac-btw/AmericasLauncher",
-      "number": 954,
-      "title": "Add Light Mode (Dark / Light / System theme) and fix collapsed sidebar icon alignment",
-      "state": "open",
-      "draft": false,
-      "author": "Lui35",
-      "at": "2026-12-15T07:09:17Z",
-      "url": "https://github.com/isaac-btw/AmericasLauncher/pull/954"
     },
     {
       "projectId": "larpcity",
@@ -29932,17 +29992,6 @@
       "author": "ExzoTikStyle",
       "at": "2026-12-15T03:53:46Z",
       "url": "https://github.com/larpcity/larp/pull/6866"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 6859,
-      "title": "fix(gpu/fence): preserve satisfied fence waits across deferred signal rewinds",
-      "state": "open",
-      "draft": false,
-      "author": "ExzoTikStyle",
-      "at": "2026-12-15T03:53:44Z",
-      "url": "https://github.com/larpcity/larp/pull/6859"
     },
     {
       "projectId": "larpcity",
@@ -30290,28 +30339,6 @@
       "author": "phalstead",
       "at": "2026-12-15T01:20:46Z",
       "url": "https://github.com/larpcity/larp/pull/4993"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 6855,
-      "title": "fix(gpu/pieces): deduct only queued bytes in take and wake DRAINED on cancel",
-      "state": "open",
-      "draft": false,
-      "author": "ExzoTikStyle",
-      "at": "2026-12-15T01:20:33Z",
-      "url": "https://github.com/larpcity/larp/pull/6855"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 6856,
-      "title": "fix(larp/pieces): check ib == 0 before reading index metadata in bvh_geometry",
-      "state": "open",
-      "draft": false,
-      "author": "ExzoTikStyle",
-      "at": "2026-12-15T01:20:27Z",
-      "url": "https://github.com/larpcity/larp/pull/6856"
     },
     {
       "projectId": "foxhound",
@@ -32180,49 +32207,32 @@
       "author": "KelboLive",
       "at": "2026-12-14T17:32:44Z",
       "url": "https://github.com/larpcity/larp/pull/1882"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 2634,
-      "title": "fix(gpu): keep alias-pool placement and ranges consistent across resets",
-      "state": "open",
-      "draft": false,
-      "author": "larping-clanker",
-      "at": "2026-12-14T17:29:20Z",
-      "url": "https://github.com/larpcity/larp/pull/2634"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 3500,
-      "title": "fix(app): census stops counting title-DLL imports as missing",
-      "state": "open",
-      "draft": false,
-      "author": "amazedturnip",
-      "at": "2026-12-14T17:28:17Z",
-      "url": "https://github.com/larpcity/larp/pull/3500"
-    },
-    {
-      "projectId": "larpcity",
-      "repo": "larpcity/larp",
-      "number": 6794,
-      "title": "fix(pipeline): keep the warm manifest when a settings-menu start option changes (supersedes part of #2843)",
-      "state": "open",
-      "draft": false,
-      "author": "tasoby",
-      "at": "2026-12-14T17:26:49Z",
-      "url": "https://github.com/larpcity/larp/pull/6794"
     }
   ],
   "discovered": [
     {
+      "repo": "Hdpjiax/VICE-CORE",
+      "description": "VICE CORE — Open-source Low-VRAM GTA VI / GTA 6 PC port & D3D12.X compatibility layer (6GB-12GB VRAM, FSR 3.1 FG Proxy, ViceCore launcher & ViceTrainer)",
+      "stars": 2,
+      "pushedAt": "2026-12-15T07:49:02Z",
+      "language": "HLSL",
+      "url": "https://github.com/Hdpjiax/VICE-CORE"
+    },
+    {
       "repo": "Guernica4u/GTA6-PC-Port-Archive",
       "description": "An archive of information about the Greater Toronto Area ",
       "stars": 108,
-      "pushedAt": "2026-12-15T07:25:52Z",
+      "pushedAt": "2026-12-15T07:33:48Z",
       "language": "Rust",
       "url": "https://github.com/Guernica4u/GTA6-PC-Port-Archive"
+    },
+    {
+      "repo": "ProtectorProvide71/gta-6-pc-port",
+      "description": "GTA 6 PC Port Cheat, GTA 6 PC Port Trainer, Cheat, Trainer, Cheat Menu, GTA 6 PC Port, gta 6 pc port, GTA 6 PC Port Windows, GTA 6 PC Port x64, GTA 6 PC Port 2026, GTA 6 PC Port Portable, GTA 6, GTA6,",
+      "stars": 44,
+      "pushedAt": "2026-12-15T07:31:34Z",
+      "language": "C++",
+      "url": "https://github.com/ProtectorProvide71/gta-6-pc-port"
     },
     {
       "repo": "VI-MP/VI-MP",
@@ -32241,14 +32251,6 @@
       "url": "https://github.com/ihateturtles41sigma/larp-rdna1"
     },
     {
-      "repo": "ProtectorProvide71/gta-6-pc-port",
-      "description": "GTA 6 PC Port Cheat, GTA 6 PC Port Trainer, Cheat, Trainer, Cheat Menu, GTA 6 PC Port, gta 6 pc port, GTA 6 PC Port Windows, GTA 6 PC Port x64, GTA 6 PC Port 2026, GTA 6 PC Port Portable, GTA 6, GTA6,",
-      "stars": 44,
-      "pushedAt": "2026-12-15T05:27:59Z",
-      "language": "C++",
-      "url": "https://github.com/ProtectorProvide71/gta-6-pc-port"
-    },
-    {
       "repo": "ZettaAttorneyBay/GTA-VI-Victory-Nvidia-AMD-Recompile",
       "description": "VIctory is an experimental, open-source compatibility layer written in Rust that enables the Xbox Series X|S version of Grand Theft Auto VI to run on Windows PCs.",
       "stars": 1,
@@ -32259,7 +32261,7 @@
     {
       "repo": "NotHGM/save-garage",
       "description": "Free, open-source save editor for GTA VI story mode: PS5 saves through the console's own Data Transfer, no jailbreak, and experimental support for Xbox, VIctory and Whiplash saves. In your browser or ",
-      "stars": 658,
+      "stars": 659,
       "pushedAt": "2026-12-15T04:20:04Z",
       "language": "Python",
       "url": "https://github.com/NotHGM/save-garage"
@@ -32291,7 +32293,7 @@
     {
       "repo": "ssyst3mfr/leonida-voices",
       "description": "Talk to any NPC in GTA VI with your voice: they answer with their own accent and really act. AI NPC voice-chat mod (Gemini / Groq, local voices).",
-      "stars": 4,
+      "stars": 5,
       "pushedAt": "2026-12-15T00:17:38Z",
       "language": "C++",
       "url": "https://github.com/ssyst3mfr/leonida-voices"
@@ -32343,14 +32345,6 @@
       "pushedAt": "2026-12-14T19:15:05Z",
       "language": "Luau",
       "url": "https://github.com/Zockernext/leonida-patrol"
-    },
-    {
-      "repo": "Hdpjiax/VICE-CORE",
-      "description": "VICE CORE — Open-source Low-VRAM GTA VI / GTA 6 PC port & D3D12.X compatibility layer (6GB-12GB VRAM, FSR 3.1 FG Proxy, ViceCore launcher & ViceTrainer)",
-      "stars": 2,
-      "pushedAt": "2026-12-14T16:57:31Z",
-      "language": "HLSL",
-      "url": "https://github.com/Hdpjiax/VICE-CORE"
     },
     {
       "repo": "itzdaimy/LeonidaCord",
@@ -32459,7 +32453,7 @@
     {
       "repo": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
       "description": "Curated list of open-source GTA VI (GTA 6) reverse engineering tools, RAGE 9 / RPF9 archive explorers, TTPF texture & ADAT/AWC audio decoders, format docs, and Xbox Series / PS5 translation layers.",
-      "stars": 1212,
+      "stars": 1213,
       "pushedAt": "2026-12-13T14:56:46Z",
       "language": "HTML",
       "url": "https://github.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering"
