@@ -1,39 +1,39 @@
 {
-  "updated": "2026-12-17T04:20:42.994Z",
+  "updated": "2026-12-17T04:35:43.836Z",
   "baselineAt": "2026-11-26T04:38:24.588Z",
   "coverage": {
     "activity": {
-      "lastCursor": "2026-12-17T03:34:02.000Z",
-      "lastOkAt": "2026-12-17T04:20:42.994Z",
-      "seen": 503250,
-      "events": 7569,
+      "lastCursor": "2026-12-17T04:29:25.000Z",
+      "lastOkAt": "2026-12-17T04:35:43.836Z",
+      "seen": 503500,
+      "events": 7571,
       "errors": 0
     },
     "evidence": {
-      "lastCursor": "2026-12-16T16:20:42.994Z",
-      "lastOkAt": "2026-12-17T04:20:42.994Z",
+      "lastCursor": "2026-12-16T16:35:43.836Z",
+      "lastOkAt": "2026-12-17T04:35:43.836Z",
       "seen": 166,
       "events": 146,
       "errors": 0
     },
     "milestones": {
-      "lastCursor": "2026-12-16T16:20:42.994Z",
-      "lastOkAt": "2026-12-17T04:20:42.994Z",
-      "seen": 202133,
+      "lastCursor": "2026-12-16T16:35:43.836Z",
+      "lastOkAt": "2026-12-17T04:35:43.836Z",
+      "seen": 202242,
       "events": 72,
       "errors": 0
     },
     "news": {
       "lastCursor": "2026-12-17T01:54:58.248Z",
-      "lastOkAt": "2026-12-17T04:20:42.994Z",
-      "seen": 805200,
+      "lastOkAt": "2026-12-17T04:35:43.836Z",
+      "seen": 805600,
       "events": 188,
       "errors": 0
     },
     "tracker": {
-      "lastCursor": "2026-12-16T16:20:42.994Z",
-      "lastOkAt": "2026-12-17T04:20:42.994Z",
-      "seen": 342047,
+      "lastCursor": "2026-12-16T16:35:43.836Z",
+      "lastOkAt": "2026-12-17T04:35:43.836Z",
+      "seen": 342228,
       "events": 49,
       "errors": 0
     }
@@ -73684,6 +73684,57 @@
       "note": "model: no provider answered",
       "publishedAt": "2026-12-17T02:05:42.686Z",
       "heldReasons": []
+    },
+    {
+      "id": "20261217t042925z-zortos-c4a3f435",
+      "key": "update|zortos|activity|41608",
+      "kind": "update",
+      "projectId": "zortos",
+      "projectName": "XSEmu",
+      "at": "2026-12-17T04:29:25Z",
+      "detectedAt": "2026-12-17T04:35:43.836Z",
+      "title": "XSEmu opened pull request #741",
+      "oneLine": "Pin runners to their latest releases",
+      "sources": [
+        {
+          "url": "https://github.com/zortos293/XSEmu/pull/741",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "Pin runners to their latest releases",
+          "at": "2026-12-17T04:29:25Z",
+          "kind": "primary"
+        }
+      ],
+      "fingerprint": {
+        "repo": "zortos293/xsemu",
+        "name": "xsemu",
+        "words": [
+          "xsemu",
+          "zortos"
+        ],
+        "hash": "010346affd410c8d",
+        "projectId": "zortos"
+      },
+      "similar": [],
+      "confidence": {
+        "bucket": "moderate",
+        "score": 1,
+        "reasons": [
+          "the project’s own repository",
+          "a record the pipeline already read"
+        ],
+        "conflict": false
+      },
+      "status": "published",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:de754b648f8156cff3f3056d7c69e1d3796da7ee06575eb2128d8927014f3379",
+      "reportId": "20261217t042925z-zortos-c4a3f435-report",
+      "discordAt": "2026-12-17T04:37:20.069Z",
+      "revisions": [],
+      "note": "model: no provider answered",
+      "publishedAt": "2026-12-17T04:35:43.836Z",
+      "heldReasons": []
     }
   ],
   "reports": [
@@ -77302,6 +77353,27 @@
           "outlet": "GitHub",
           "title": "victory-gpu: batch graphics prologue lists into submission calls and cache transient table plans",
           "at": "2026-12-17T01:39:48Z",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "20261217t042925z-zortos-c4a3f435-report",
+      "itemId": "20261217t042925z-zortos-c4a3f435",
+      "publishedAt": "2026-12-17T04:35:43.836Z",
+      "by": "rules",
+      "confidence": "moderate",
+      "overview": "XSEmu has a change to its build record on VIPortLive. The entry is logged from public material and carries its confidence and sources below.",
+      "changed": "The project’s record moved. Pin runners to their latest releases.",
+      "evidence": "The entry rests on one stored source, GitHub. Pin runners to their latest releases.",
+      "unknown": "The build’s authenticity is not established by this entry, and neither is what it means for a release. Any figure above is what a source said, not a measurement we took.",
+      "sources": [
+        {
+          "url": "https://github.com/zortos293/XSEmu/pull/741",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "Pin runners to their latest releases",
+          "at": "2026-12-17T04:29:25Z",
           "kind": "primary"
         }
       ]
