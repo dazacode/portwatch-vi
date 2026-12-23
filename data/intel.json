@@ -1,39 +1,39 @@
 {
-  "updated": "2026-12-23T16:20:28.863Z",
+  "updated": "2026-12-23T16:36:46.228Z",
   "baselineAt": "2026-11-26T04:38:24.588Z",
   "coverage": {
     "activity": {
-      "lastCursor": "2026-12-23T15:59:48.000Z",
-      "lastOkAt": "2026-12-23T16:20:28.863Z",
-      "seen": 544500,
-      "events": 7819,
+      "lastCursor": "2026-12-23T16:27:43.000Z",
+      "lastOkAt": "2026-12-23T16:36:46.228Z",
+      "seen": 544750,
+      "events": 7823,
       "errors": 0
     },
     "evidence": {
-      "lastCursor": "2026-12-23T04:20:28.863Z",
-      "lastOkAt": "2026-12-23T16:20:28.863Z",
+      "lastCursor": "2026-12-23T04:36:46.228Z",
+      "lastOkAt": "2026-12-23T16:36:46.228Z",
       "seen": 166,
       "events": 146,
       "errors": 0
     },
     "milestones": {
-      "lastCursor": "2026-12-23T04:20:28.863Z",
-      "lastOkAt": "2026-12-23T16:20:28.863Z",
-      "seen": 220118,
+      "lastCursor": "2026-12-23T04:36:46.228Z",
+      "lastOkAt": "2026-12-23T16:36:46.228Z",
+      "seen": 220227,
       "events": 72,
       "errors": 0
     },
     "news": {
-      "lastCursor": "2026-12-23T15:13:51.752Z",
-      "lastOkAt": "2026-12-23T16:20:28.863Z",
-      "seen": 871200,
+      "lastCursor": "2026-12-23T16:13:20.742Z",
+      "lastOkAt": "2026-12-23T16:36:46.228Z",
+      "seen": 871600,
       "events": 191,
       "errors": 0
     },
     "tracker": {
-      "lastCursor": "2026-12-23T04:20:28.863Z",
-      "lastOkAt": "2026-12-23T16:20:28.863Z",
-      "seen": 371912,
+      "lastCursor": "2026-12-23T04:36:46.228Z",
+      "lastOkAt": "2026-12-23T16:36:46.228Z",
+      "seen": 372093,
       "events": 49,
       "errors": 0
     }
@@ -75490,10 +75490,17 @@
       "chain": "sha256:671d36d49237a9ff53abbab677f0c1f96e0ca0204246edcea81b41d369c530ec",
       "reportId": null,
       "discordAt": null,
-      "revisions": [],
+      "revisions": [
+        {
+          "at": "2026-12-23T16:36:46.228Z",
+          "by": "desk",
+          "note": "The only source is the project’s own repository with an empty excerpt, so it is primary but not independent and does not plainly verify the claim."
+        }
+      ],
       "heldReasons": [
         "a rate cap"
-      ]
+      ],
+      "deskAt": "2026-12-23T16:36:46.228Z"
     },
     {
       "id": "20261220t012219z-dedsec-eb542cf7",
@@ -75644,6 +75651,63 @@
       "note": "model: overview has 6, which is not in a source; overview has 8, which is not in a source",
       "publishedAt": "2026-12-23T16:07:30.281Z",
       "heldReasons": []
+    },
+    {
+      "id": "20261223t162740z-americaslauncher-7b3d4fdc",
+      "key": "update|americaslauncher|activity|41621",
+      "kind": "update",
+      "projectId": "americaslauncher",
+      "projectName": "AmericasLauncher",
+      "at": "2026-12-23T16:27:40Z",
+      "detectedAt": "2026-12-23T16:36:46.228Z",
+      "title": "AmericasLauncher opened pull request #1174",
+      "oneLine": "fix(larp-amd): read the installed version from BUILD.txt after a manual update",
+      "sources": [
+        {
+          "url": "https://github.com/isaac-btw/AmericasLauncher/pull/1174",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "fix(larp-amd): read the installed version from BUILD.txt after a manual update",
+          "at": "2026-12-23T16:27:40Z",
+          "kind": "primary"
+        }
+      ],
+      "fingerprint": {
+        "repo": "isaac-btw/americaslauncher",
+        "name": "americaslauncher",
+        "words": [
+          "americaslauncher"
+        ],
+        "hash": "84112814d81e4258",
+        "projectId": "americaslauncher"
+      },
+      "similar": [],
+      "confidence": {
+        "bucket": "moderate",
+        "score": 1,
+        "reasons": [
+          "the project’s own repository",
+          "a record the pipeline already read"
+        ],
+        "conflict": false
+      },
+      "status": "held",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:a5ec1b4937e304a9ee5f156b76ad1f73df255645ed2d1801aedfab8a4946f634",
+      "reportId": null,
+      "discordAt": null,
+      "revisions": [
+        {
+          "at": "2026-12-23T16:36:46.228Z",
+          "by": "desk",
+          "note": "The only source is the project's own repository with an empty excerpt, so it is primary but not independent and too thin to plainly support the line."
+        }
+      ],
+      "heldReasons": [
+        "a rate cap"
+      ],
+      "deskAt": "2026-12-23T16:36:46.228Z"
     }
   ],
   "reports": [
