@@ -1,39 +1,39 @@
 {
-  "updated": "2026-12-23T22:05:27.768Z",
+  "updated": "2026-12-23T22:20:26.373Z",
   "baselineAt": "2026-11-26T04:38:24.588Z",
   "coverage": {
     "activity": {
       "lastCursor": "2026-12-23T22:01:19.000Z",
-      "lastOkAt": "2026-12-23T22:05:27.768Z",
-      "seen": 550250,
+      "lastOkAt": "2026-12-23T22:20:26.373Z",
+      "seen": 550500,
       "events": 7861,
       "errors": 0
     },
     "evidence": {
-      "lastCursor": "2026-12-23T10:05:27.768Z",
-      "lastOkAt": "2026-12-23T22:05:27.768Z",
+      "lastCursor": "2026-12-23T10:20:26.373Z",
+      "lastOkAt": "2026-12-23T22:20:26.373Z",
       "seen": 166,
       "events": 146,
       "errors": 0
     },
     "milestones": {
-      "lastCursor": "2026-12-23T10:05:27.768Z",
-      "lastOkAt": "2026-12-23T22:05:27.768Z",
-      "seen": 222625,
+      "lastCursor": "2026-12-23T10:20:26.373Z",
+      "lastOkAt": "2026-12-23T22:20:26.373Z",
+      "seen": 222734,
       "events": 72,
       "errors": 0
     },
     "news": {
       "lastCursor": "2026-12-23T21:53:28.142Z",
-      "lastOkAt": "2026-12-23T22:05:27.768Z",
-      "seen": 880400,
+      "lastOkAt": "2026-12-23T22:20:26.373Z",
+      "seen": 880800,
       "events": 193,
       "errors": 0
     },
     "tracker": {
-      "lastCursor": "2026-12-23T10:05:27.768Z",
-      "lastOkAt": "2026-12-23T22:05:27.768Z",
-      "seen": 376075,
+      "lastCursor": "2026-12-23T10:20:26.373Z",
+      "lastOkAt": "2026-12-23T22:20:26.373Z",
+      "seen": 376256,
       "events": 49,
       "errors": 0
     }
@@ -75491,27 +75491,32 @@
         "score": 1,
         "reasons": [
           "the project’s own repository",
-          "a record the pipeline already read"
+          "a record the pipeline already read",
+          "published by the desk after review"
         ],
         "conflict": false
       },
-      "status": "held",
+      "status": "published",
       "sensitive": false,
       "audit": null,
       "chain": "sha256:49d3ed1eb389d8fb19c6605f9241c862823ef5296ca4268e7f5b27594bf5a993",
-      "reportId": null,
-      "discordAt": null,
+      "reportId": "20261222t162155z-vividia-96b2b8b9-report",
+      "discordAt": "2026-12-23T22:20:46.417Z",
       "revisions": [
         {
           "at": "2026-12-23T16:07:30.281Z",
           "by": "desk",
           "note": "The only stored source is the project’s own GitHub commit title, which supports the commit message but not the broader “pushed 18 commits” claim and is not independent."
+        },
+        {
+          "at": "2026-12-23T22:20:26.373Z",
+          "by": "desk",
+          "note": "The project’s own GitHub commit title directly matches the one-line update, and no stored source contradicts it."
         }
       ],
-      "heldReasons": [
-        "a rate cap"
-      ],
-      "deskAt": "2026-12-23T16:07:30.281Z"
+      "heldReasons": [],
+      "deskAt": "2026-12-23T22:20:26.373Z",
+      "publishedAt": "2026-12-23T22:20:26.373Z"
     },
     {
       "id": "20261222t135034z-gtavi-recomp-5a4f504d",
@@ -75998,10 +76003,17 @@
       "chain": "sha256:d5f245ec33915a473240d17a8a65a5171122acda4973c77c686779398d89c52f",
       "reportId": null,
       "discordAt": null,
-      "revisions": [],
+      "revisions": [
+        {
+          "at": "2026-12-23T22:20:26.373Z",
+          "by": "desk",
+          "note": "The item rests on a single Bluesky post that only relays a TalkEsport report, and the excerpt is truncated, so the claim is not plainly supported by stored sources."
+        }
+      ],
       "heldReasons": [
         "low confidence"
-      ]
+      ],
+      "deskAt": "2026-12-23T22:20:26.373Z"
     }
   ],
   "reports": [
@@ -80019,6 +80031,27 @@
           "outlet": "GitHub",
           "title": "Noamb15/gta6-save-to-anything",
           "at": "2026-12-23T19:53:08Z",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "20261222t162155z-vividia-96b2b8b9-report",
+      "itemId": "20261222t162155z-vividia-96b2b8b9",
+      "publishedAt": "2026-12-23T22:20:26.373Z",
+      "by": "desk",
+      "confidence": "moderate",
+      "overview": "VIvidia has a change to its build record on VIPortLive. The entry is logged from public material and carries its confidence and sources below.",
+      "changed": "The project’s record moved. fix: match RTX/GTX/GeForce GPU names for NVIDIA shader heap prompt.",
+      "evidence": "The entry rests on one stored source, GitHub. fix: match RTX/GTX/GeForce GPU names for NVIDIA shader heap prompt.",
+      "unknown": "The build’s authenticity is not established by this entry, and neither is what it means for a release. Any figure above is what a source said, not a measurement we took.",
+      "sources": [
+        {
+          "url": "https://github.com/RedLightDOWN/VIvidia/commit/139717d15d6d097fee9c59cf86a9357eb78ecc25",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "fix: match RTX/GTX/GeForce GPU names for NVIDIA shader heap prompt",
+          "at": "2026-12-21T16:35:09Z",
           "kind": "primary"
         }
       ]
