@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T16:30:18.471Z",
+  "updated": "2026-12-23T16:46:20.846Z",
   "projects": {
     "victory-gta6": {
       "openPrs": 20,
@@ -16073,6 +16073,51 @@
         {
           "projectId": "americaslauncher",
           "repo": "isaac-btw/AmericasLauncher",
+          "sha": "f3ee518",
+          "message": "Merge pull request #1094 from Geofferey/fix/close-on-start-save-guard-release",
+          "author": "isaac-btw",
+          "at": "2026-12-23T16:40:42Z",
+          "url": "https://github.com/isaac-btw/AmericasLauncher/commit/f3ee51843299292305e603faf2a1c12d58b049ca"
+        },
+        {
+          "projectId": "americaslauncher",
+          "repo": "isaac-btw/AmericasLauncher",
+          "sha": "efa2019",
+          "message": "Merge pull request #1159 from tadatrolai/fix/1131-custom-runner-shaders-0d78",
+          "author": "isaac-btw",
+          "at": "2026-12-23T16:39:09Z",
+          "url": "https://github.com/isaac-btw/AmericasLauncher/commit/efa2019b43bc360c8b0ab0720441a1c051e0ee17"
+        },
+        {
+          "projectId": "americaslauncher",
+          "repo": "isaac-btw/AmericasLauncher",
+          "sha": "1b8d146",
+          "message": "Merge pull request #1105 from Geofferey/feat/mods-exit-game",
+          "author": "isaac-btw",
+          "at": "2026-12-23T16:37:29Z",
+          "url": "https://github.com/isaac-btw/AmericasLauncher/commit/1b8d1469685498312929d523872ab42de15ade52"
+        },
+        {
+          "projectId": "americaslauncher",
+          "repo": "isaac-btw/AmericasLauncher",
+          "sha": "eef27c1",
+          "message": "Merge pull request #1144 from mmchokor/fix/vodka-updater-player-data",
+          "author": "isaac-btw",
+          "at": "2026-12-23T16:35:14Z",
+          "url": "https://github.com/isaac-btw/AmericasLauncher/commit/eef27c1a9a2f74a3ee213e67543028b65359bc1d"
+        },
+        {
+          "projectId": "americaslauncher",
+          "repo": "isaac-btw/AmericasLauncher",
+          "sha": "34fbd3a",
+          "message": "Vodka: DLSS, Streamline and XeSS paths point at {sourceDir} directly",
+          "author": "Claude",
+          "at": "2026-12-23T16:34:24Z",
+          "url": "https://github.com/isaac-btw/AmericasLauncher/commit/34fbd3a9811de37b4a39693a848e765edb8e7892"
+        },
+        {
+          "projectId": "americaslauncher",
+          "repo": "isaac-btw/AmericasLauncher",
           "sha": "20a74f9",
           "message": "Merge pull request #1174 from hmodymac8-droid/larp-amd-installed-build",
           "author": "isaac-btw",
@@ -16159,54 +16204,163 @@
           "author": "Claude",
           "at": "2026-12-22T22:03:13Z",
           "url": "https://github.com/isaac-btw/AmericasLauncher/commit/c5be7f814fc6f6d14e86ebb500fdfab8dfff754e"
-        },
-        {
-          "projectId": "americaslauncher",
-          "repo": "isaac-btw/AmericasLauncher",
-          "sha": "1a6f9d6",
-          "message": "Release download: retry a connection that is cut off, up to three times",
-          "author": "Claude",
-          "at": "2026-12-22T21:58:56Z",
-          "url": "https://github.com/isaac-btw/AmericasLauncher/commit/1a6f9d63ad3ca349a731d32d5cd85155a6d78497"
-        },
-        {
-          "projectId": "americaslauncher",
-          "repo": "isaac-btw/AmericasLauncher",
-          "sha": "26146eb",
-          "message": "Release notes v3.5.6",
-          "author": "Claude",
-          "at": "2026-12-22T21:53:06Z",
-          "url": "https://github.com/isaac-btw/AmericasLauncher/commit/26146eba6890b07639f22f05e0ad00743ecd987c"
-        },
-        {
-          "projectId": "americaslauncher",
-          "repo": "isaac-btw/AmericasLauncher",
-          "sha": "75adb3d",
-          "message": "VodkaSource: use the PreRelease field of ReleaseTag",
-          "author": "Claude",
-          "at": "2026-12-22T21:48:45Z",
-          "url": "https://github.com/isaac-btw/AmericasLauncher/commit/75adb3d9b18e1d7d03ba620e0d3f099f11c049e4"
-        },
-        {
-          "projectId": "americaslauncher",
-          "repo": "isaac-btw/AmericasLauncher",
-          "sha": "b8e7545",
-          "message": "Vodka: read releases and tags from git.vodka.build's Gitea API",
-          "author": "Claude",
-          "at": "2026-12-22T21:45:51Z",
-          "url": "https://github.com/isaac-btw/AmericasLauncher/commit/b8e7545c2a969ee1691d4f519073384400175a26"
-        },
-        {
-          "projectId": "americaslauncher",
-          "repo": "isaac-btw/AmericasLauncher",
-          "sha": "f01b9b6",
-          "message": "Vodka: a vodka.exe in its release folder counts as installed without a release record",
-          "author": "Claude",
-          "at": "2026-12-22T21:43:51Z",
-          "url": "https://github.com/isaac-btw/AmericasLauncher/commit/f01b9b6a6ac6e8766751c4ff888286c0e6d238f2"
         }
       ],
       "pulls": [
+        {
+          "projectId": "americaslauncher",
+          "repo": "isaac-btw/AmericasLauncher",
+          "number": 1054,
+          "title": "fix(install): discard Dispatcher.BeginInvoke to silence CS4014",
+          "state": "closed",
+          "draft": false,
+          "author": "eirhardt",
+          "at": "2026-12-23T16:42:44Z",
+          "url": "https://github.com/isaac-btw/AmericasLauncher/pull/1054"
+        },
+        {
+          "projectId": "americaslauncher",
+          "repo": "isaac-btw/AmericasLauncher",
+          "number": 1007,
+          "title": "fix(runners): say when a downloaded source is older than the build",
+          "state": "closed",
+          "draft": false,
+          "author": "wilu222",
+          "at": "2026-12-23T16:42:32Z",
+          "url": "https://github.com/isaac-btw/AmericasLauncher/pull/1007"
+        },
+        {
+          "projectId": "americaslauncher",
+          "repo": "isaac-btw/AmericasLauncher",
+          "number": 1002,
+          "title": "fix(cnf): remember the chosen Vodka family card for Game Settings and launches",
+          "state": "closed",
+          "draft": false,
+          "author": "GekkeTovie",
+          "at": "2026-12-23T16:41:53Z",
+          "url": "https://github.com/isaac-btw/AmericasLauncher/pull/1002"
+        },
+        {
+          "projectId": "americaslauncher",
+          "repo": "isaac-btw/AmericasLauncher",
+          "number": 955,
+          "title": "fix(runners): allow reinstall over retained files and add uninstall cache option",
+          "state": "closed",
+          "draft": false,
+          "author": "Lui35",
+          "at": "2026-12-23T16:41:29Z",
+          "url": "https://github.com/isaac-btw/AmericasLauncher/pull/955"
+        },
+        {
+          "projectId": "americaslauncher",
+          "repo": "isaac-btw/AmericasLauncher",
+          "number": 947,
+          "title": "Build: run the localization checks and the tests",
+          "state": "closed",
+          "draft": false,
+          "author": "hmodymac8-droid",
+          "at": "2026-12-23T16:41:16Z",
+          "url": "https://github.com/isaac-btw/AmericasLauncher/pull/947"
+        },
+        {
+          "projectId": "americaslauncher",
+          "repo": "isaac-btw/AmericasLauncher",
+          "number": 1081,
+          "title": "i18n(zh): translate the texts added since v3.4.8",
+          "state": "closed",
+          "draft": false,
+          "author": "Clsital",
+          "at": "2026-12-23T16:40:59Z",
+          "url": "https://github.com/isaac-btw/AmericasLauncher/pull/1081"
+        },
+        {
+          "projectId": "americaslauncher",
+          "repo": "isaac-btw/AmericasLauncher",
+          "number": 1094,
+          "title": "(fix) --close-on-start: close past the save guarded Vodka session",
+          "state": "merged",
+          "draft": false,
+          "author": "Geofferey",
+          "at": "2026-12-23T16:40:43Z",
+          "url": "https://github.com/isaac-btw/AmericasLauncher/pull/1094"
+        },
+        {
+          "projectId": "americaslauncher",
+          "repo": "isaac-btw/AmericasLauncher",
+          "number": 1159,
+          "title": "Install a custom build's replacement shaders beside its exe",
+          "state": "merged",
+          "draft": false,
+          "author": "tadatrolai",
+          "at": "2026-12-23T16:39:10Z",
+          "url": "https://github.com/isaac-btw/AmericasLauncher/pull/1159"
+        },
+        {
+          "projectId": "americaslauncher",
+          "repo": "isaac-btw/AmericasLauncher",
+          "number": 1170,
+          "title": "Portwatch: add GTA Kaunas 2 built-in installer",
+          "state": "closed",
+          "draft": false,
+          "author": "pauliusmed",
+          "at": "2026-12-23T16:38:53Z",
+          "url": "https://github.com/isaac-btw/AmericasLauncher/pull/1170"
+        },
+        {
+          "projectId": "americaslauncher",
+          "repo": "isaac-btw/AmericasLauncher",
+          "number": 1101,
+          "title": "feat(mods): Skip Player Inputs card",
+          "state": "open",
+          "draft": false,
+          "author": "Geofferey",
+          "at": "2026-12-23T16:37:53Z",
+          "url": "https://github.com/isaac-btw/AmericasLauncher/pull/1101"
+        },
+        {
+          "projectId": "americaslauncher",
+          "repo": "isaac-btw/AmericasLauncher",
+          "number": 1139,
+          "title": "feat(mods): add x3Console to the Mods page",
+          "state": "open",
+          "draft": false,
+          "author": "Alexr03",
+          "at": "2026-12-23T16:37:45Z",
+          "url": "https://github.com/isaac-btw/AmericasLauncher/pull/1139"
+        },
+        {
+          "projectId": "americaslauncher",
+          "repo": "isaac-btw/AmericasLauncher",
+          "number": 1105,
+          "title": "feat(mods): Exit Game card",
+          "state": "merged",
+          "draft": false,
+          "author": "Geofferey",
+          "at": "2026-12-23T16:37:30Z",
+          "url": "https://github.com/isaac-btw/AmericasLauncher/pull/1105"
+        },
+        {
+          "projectId": "americaslauncher",
+          "repo": "isaac-btw/AmericasLauncher",
+          "number": 1193,
+          "title": "refactor(runners): centralize runner definitions, selection and lifecycle management",
+          "state": "open",
+          "draft": false,
+          "author": "iska9der",
+          "at": "2026-12-23T16:37:08Z",
+          "url": "https://github.com/isaac-btw/AmericasLauncher/pull/1193"
+        },
+        {
+          "projectId": "americaslauncher",
+          "repo": "isaac-btw/AmericasLauncher",
+          "number": 1144,
+          "title": "fix(vodka): preserve player data and recover interrupted updates",
+          "state": "merged",
+          "draft": false,
+          "author": "mmchokor",
+          "at": "2026-12-23T16:35:15Z",
+          "url": "https://github.com/isaac-btw/AmericasLauncher/pull/1144"
+        },
         {
           "projectId": "americaslauncher",
           "repo": "isaac-btw/AmericasLauncher",
@@ -16243,17 +16397,6 @@
         {
           "projectId": "americaslauncher",
           "repo": "isaac-btw/AmericasLauncher",
-          "number": 1101,
-          "title": "feat(mods): Skip Player Inputs card",
-          "state": "open",
-          "draft": false,
-          "author": "Geofferey",
-          "at": "2026-12-23T16:26:47Z",
-          "url": "https://github.com/isaac-btw/AmericasLauncher/pull/1101"
-        },
-        {
-          "projectId": "americaslauncher",
-          "repo": "isaac-btw/AmericasLauncher",
           "number": 1173,
           "title": "Arabic, Ukrainian, Persian: translate VI:MP, its servers and the new save folders",
           "state": "merged",
@@ -16261,17 +16404,6 @@
           "author": "hmodymac8-droid",
           "at": "2026-12-23T16:26:39Z",
           "url": "https://github.com/isaac-btw/AmericasLauncher/pull/1173"
-        },
-        {
-          "projectId": "americaslauncher",
-          "repo": "isaac-btw/AmericasLauncher",
-          "number": 1193,
-          "title": "refactor(runners): centralize runner definitions, selection and lifecycle management",
-          "state": "open",
-          "draft": false,
-          "author": "iska9der",
-          "at": "2026-12-23T16:22:59Z",
-          "url": "https://github.com/isaac-btw/AmericasLauncher/pull/1193"
         },
         {
           "projectId": "americaslauncher",
@@ -16294,138 +16426,6 @@
           "author": "rahulhansraj-repo",
           "at": "2026-12-23T16:21:50Z",
           "url": "https://github.com/isaac-btw/AmericasLauncher/pull/1180"
-        },
-        {
-          "projectId": "americaslauncher",
-          "repo": "isaac-btw/AmericasLauncher",
-          "number": 1094,
-          "title": "(fix) --close-on-start: close past the save guarded Vodka session",
-          "state": "open",
-          "draft": false,
-          "author": "Geofferey",
-          "at": "2026-12-23T07:32:31Z",
-          "url": "https://github.com/isaac-btw/AmericasLauncher/pull/1094"
-        },
-        {
-          "projectId": "americaslauncher",
-          "repo": "isaac-btw/AmericasLauncher",
-          "number": 1105,
-          "title": "feat(mods): Exit Game card",
-          "state": "open",
-          "draft": false,
-          "author": "Geofferey",
-          "at": "2026-12-23T07:30:11Z",
-          "url": "https://github.com/isaac-btw/AmericasLauncher/pull/1105"
-        },
-        {
-          "projectId": "americaslauncher",
-          "repo": "isaac-btw/AmericasLauncher",
-          "number": 1194,
-          "title": "feat(controller): add native DualSense navigation and fix sidebar selection",
-          "state": "open",
-          "draft": false,
-          "author": "WinkelB",
-          "at": "2026-12-23T07:27:12Z",
-          "url": "https://github.com/isaac-btw/AmericasLauncher/pull/1194"
-        },
-        {
-          "projectId": "americaslauncher",
-          "repo": "isaac-btw/AmericasLauncher",
-          "number": 1188,
-          "title": "fix(vodka): move to git.vodka.build so update checks and installs work again",
-          "state": "closed",
-          "draft": false,
-          "author": "skriptzip",
-          "at": "2026-12-22T21:34:37Z",
-          "url": "https://github.com/isaac-btw/AmericasLauncher/pull/1188"
-        },
-        {
-          "projectId": "americaslauncher",
-          "repo": "isaac-btw/AmericasLauncher",
-          "number": 1182,
-          "title": "fix(saves): show the real Vodka-RDNA saves folder in the tooltip",
-          "state": "open",
-          "draft": false,
-          "author": "rahulhansraj-repo",
-          "at": "2026-12-22T19:17:47Z",
-          "url": "https://github.com/isaac-btw/AmericasLauncher/pull/1182"
-        },
-        {
-          "projectId": "americaslauncher",
-          "repo": "isaac-btw/AmericasLauncher",
-          "number": 1181,
-          "title": "fix(mods): offer Vodka in the Portwatch runner list when it is installed from a release",
-          "state": "open",
-          "draft": false,
-          "author": "rahulhansraj-repo",
-          "at": "2026-12-22T19:17:47Z",
-          "url": "https://github.com/isaac-btw/AmericasLauncher/pull/1181"
-        },
-        {
-          "projectId": "americaslauncher",
-          "repo": "isaac-btw/AmericasLauncher",
-          "number": 1180,
-          "title": "fix(truekeys): find Vodka's bindings.ini in the installed release",
-          "state": "open",
-          "draft": false,
-          "author": "rahulhansraj-repo",
-          "at": "2026-12-22T19:17:47Z",
-          "url": "https://github.com/isaac-btw/AmericasLauncher/pull/1180"
-        },
-        {
-          "projectId": "americaslauncher",
-          "repo": "isaac-btw/AmericasLauncher",
-          "number": 1179,
-          "title": "fix(truekeys): find Vodka's bindings.ini in the installed release",
-          "state": "closed",
-          "draft": false,
-          "author": "rahulhansrajde",
-          "at": "2026-12-22T18:49:53Z",
-          "url": "https://github.com/isaac-btw/AmericasLauncher/pull/1179"
-        },
-        {
-          "projectId": "americaslauncher",
-          "repo": "isaac-btw/AmericasLauncher",
-          "number": 1144,
-          "title": "fix(vodka): preserve player data and recover interrupted updates",
-          "state": "open",
-          "draft": false,
-          "author": "mmchokor",
-          "at": "2026-12-22T17:09:32Z",
-          "url": "https://github.com/isaac-btw/AmericasLauncher/pull/1144"
-        },
-        {
-          "projectId": "americaslauncher",
-          "repo": "isaac-btw/AmericasLauncher",
-          "number": 1174,
-          "title": "fix(larp-amd): read the installed version from BUILD.txt after a manual update",
-          "state": "open",
-          "draft": false,
-          "author": "hmodymac8-droid",
-          "at": "2026-12-22T16:35:45Z",
-          "url": "https://github.com/isaac-btw/AmericasLauncher/pull/1174"
-        },
-        {
-          "projectId": "americaslauncher",
-          "repo": "isaac-btw/AmericasLauncher",
-          "number": 1173,
-          "title": "Arabic, Ukrainian, Persian: translate VI:MP, its servers and the new save folders",
-          "state": "open",
-          "draft": false,
-          "author": "hmodymac8-droid",
-          "at": "2026-12-22T16:35:37Z",
-          "url": "https://github.com/isaac-btw/AmericasLauncher/pull/1173"
-        },
-        {
-          "projectId": "americaslauncher",
-          "repo": "isaac-btw/AmericasLauncher",
-          "number": 1170,
-          "title": "Portwatch: add GTA Kaunas 2 built-in installer",
-          "state": "open",
-          "draft": false,
-          "author": "pauliusmed",
-          "at": "2026-12-22T14:42:12Z",
-          "url": "https://github.com/isaac-btw/AmericasLauncher/pull/1170"
         }
       ]
     },
@@ -29597,6 +29597,205 @@
     {
       "projectId": "americaslauncher",
       "repo": "isaac-btw/AmericasLauncher",
+      "number": 1054,
+      "title": "fix(install): discard Dispatcher.BeginInvoke to silence CS4014",
+      "state": "closed",
+      "draft": false,
+      "author": "eirhardt",
+      "at": "2026-12-23T16:42:44Z",
+      "url": "https://github.com/isaac-btw/AmericasLauncher/pull/1054"
+    },
+    {
+      "projectId": "americaslauncher",
+      "repo": "isaac-btw/AmericasLauncher",
+      "number": 1007,
+      "title": "fix(runners): say when a downloaded source is older than the build",
+      "state": "closed",
+      "draft": false,
+      "author": "wilu222",
+      "at": "2026-12-23T16:42:32Z",
+      "url": "https://github.com/isaac-btw/AmericasLauncher/pull/1007"
+    },
+    {
+      "projectId": "americaslauncher",
+      "repo": "isaac-btw/AmericasLauncher",
+      "number": 1002,
+      "title": "fix(cnf): remember the chosen Vodka family card for Game Settings and launches",
+      "state": "closed",
+      "draft": false,
+      "author": "GekkeTovie",
+      "at": "2026-12-23T16:41:53Z",
+      "url": "https://github.com/isaac-btw/AmericasLauncher/pull/1002"
+    },
+    {
+      "projectId": "americaslauncher",
+      "repo": "isaac-btw/AmericasLauncher",
+      "number": 955,
+      "title": "fix(runners): allow reinstall over retained files and add uninstall cache option",
+      "state": "closed",
+      "draft": false,
+      "author": "Lui35",
+      "at": "2026-12-23T16:41:29Z",
+      "url": "https://github.com/isaac-btw/AmericasLauncher/pull/955"
+    },
+    {
+      "projectId": "americaslauncher",
+      "repo": "isaac-btw/AmericasLauncher",
+      "number": 947,
+      "title": "Build: run the localization checks and the tests",
+      "state": "closed",
+      "draft": false,
+      "author": "hmodymac8-droid",
+      "at": "2026-12-23T16:41:16Z",
+      "url": "https://github.com/isaac-btw/AmericasLauncher/pull/947"
+    },
+    {
+      "projectId": "americaslauncher",
+      "repo": "isaac-btw/AmericasLauncher",
+      "number": 1081,
+      "title": "i18n(zh): translate the texts added since v3.4.8",
+      "state": "closed",
+      "draft": false,
+      "author": "Clsital",
+      "at": "2026-12-23T16:40:59Z",
+      "url": "https://github.com/isaac-btw/AmericasLauncher/pull/1081"
+    },
+    {
+      "projectId": "americaslauncher",
+      "repo": "isaac-btw/AmericasLauncher",
+      "number": 1094,
+      "title": "(fix) --close-on-start: close past the save guarded Vodka session",
+      "state": "merged",
+      "draft": false,
+      "author": "Geofferey",
+      "at": "2026-12-23T16:40:43Z",
+      "url": "https://github.com/isaac-btw/AmericasLauncher/pull/1094"
+    },
+    {
+      "projectId": "americaslauncher",
+      "repo": "isaac-btw/AmericasLauncher",
+      "sha": "f3ee518",
+      "message": "Merge pull request #1094 from Geofferey/fix/close-on-start-save-guard-release",
+      "author": "isaac-btw",
+      "at": "2026-12-23T16:40:42Z",
+      "url": "https://github.com/isaac-btw/AmericasLauncher/commit/f3ee51843299292305e603faf2a1c12d58b049ca"
+    },
+    {
+      "projectId": "americaslauncher",
+      "repo": "isaac-btw/AmericasLauncher",
+      "number": 1159,
+      "title": "Install a custom build's replacement shaders beside its exe",
+      "state": "merged",
+      "draft": false,
+      "author": "tadatrolai",
+      "at": "2026-12-23T16:39:10Z",
+      "url": "https://github.com/isaac-btw/AmericasLauncher/pull/1159"
+    },
+    {
+      "projectId": "americaslauncher",
+      "repo": "isaac-btw/AmericasLauncher",
+      "sha": "efa2019",
+      "message": "Merge pull request #1159 from tadatrolai/fix/1131-custom-runner-shaders-0d78",
+      "author": "isaac-btw",
+      "at": "2026-12-23T16:39:09Z",
+      "url": "https://github.com/isaac-btw/AmericasLauncher/commit/efa2019b43bc360c8b0ab0720441a1c051e0ee17"
+    },
+    {
+      "projectId": "americaslauncher",
+      "repo": "isaac-btw/AmericasLauncher",
+      "number": 1170,
+      "title": "Portwatch: add GTA Kaunas 2 built-in installer",
+      "state": "closed",
+      "draft": false,
+      "author": "pauliusmed",
+      "at": "2026-12-23T16:38:53Z",
+      "url": "https://github.com/isaac-btw/AmericasLauncher/pull/1170"
+    },
+    {
+      "projectId": "americaslauncher",
+      "repo": "isaac-btw/AmericasLauncher",
+      "number": 1101,
+      "title": "feat(mods): Skip Player Inputs card",
+      "state": "open",
+      "draft": false,
+      "author": "Geofferey",
+      "at": "2026-12-23T16:37:53Z",
+      "url": "https://github.com/isaac-btw/AmericasLauncher/pull/1101"
+    },
+    {
+      "projectId": "americaslauncher",
+      "repo": "isaac-btw/AmericasLauncher",
+      "number": 1139,
+      "title": "feat(mods): add x3Console to the Mods page",
+      "state": "open",
+      "draft": false,
+      "author": "Alexr03",
+      "at": "2026-12-23T16:37:45Z",
+      "url": "https://github.com/isaac-btw/AmericasLauncher/pull/1139"
+    },
+    {
+      "projectId": "americaslauncher",
+      "repo": "isaac-btw/AmericasLauncher",
+      "number": 1105,
+      "title": "feat(mods): Exit Game card",
+      "state": "merged",
+      "draft": false,
+      "author": "Geofferey",
+      "at": "2026-12-23T16:37:30Z",
+      "url": "https://github.com/isaac-btw/AmericasLauncher/pull/1105"
+    },
+    {
+      "projectId": "americaslauncher",
+      "repo": "isaac-btw/AmericasLauncher",
+      "sha": "1b8d146",
+      "message": "Merge pull request #1105 from Geofferey/feat/mods-exit-game",
+      "author": "isaac-btw",
+      "at": "2026-12-23T16:37:29Z",
+      "url": "https://github.com/isaac-btw/AmericasLauncher/commit/1b8d1469685498312929d523872ab42de15ade52"
+    },
+    {
+      "projectId": "americaslauncher",
+      "repo": "isaac-btw/AmericasLauncher",
+      "number": 1193,
+      "title": "refactor(runners): centralize runner definitions, selection and lifecycle management",
+      "state": "open",
+      "draft": false,
+      "author": "iska9der",
+      "at": "2026-12-23T16:37:08Z",
+      "url": "https://github.com/isaac-btw/AmericasLauncher/pull/1193"
+    },
+    {
+      "projectId": "americaslauncher",
+      "repo": "isaac-btw/AmericasLauncher",
+      "number": 1144,
+      "title": "fix(vodka): preserve player data and recover interrupted updates",
+      "state": "merged",
+      "draft": false,
+      "author": "mmchokor",
+      "at": "2026-12-23T16:35:15Z",
+      "url": "https://github.com/isaac-btw/AmericasLauncher/pull/1144"
+    },
+    {
+      "projectId": "americaslauncher",
+      "repo": "isaac-btw/AmericasLauncher",
+      "sha": "eef27c1",
+      "message": "Merge pull request #1144 from mmchokor/fix/vodka-updater-player-data",
+      "author": "isaac-btw",
+      "at": "2026-12-23T16:35:14Z",
+      "url": "https://github.com/isaac-btw/AmericasLauncher/commit/eef27c1a9a2f74a3ee213e67543028b65359bc1d"
+    },
+    {
+      "projectId": "americaslauncher",
+      "repo": "isaac-btw/AmericasLauncher",
+      "sha": "34fbd3a",
+      "message": "Vodka: DLSS, Streamline and XeSS paths point at {sourceDir} directly",
+      "author": "Claude",
+      "at": "2026-12-23T16:34:24Z",
+      "url": "https://github.com/isaac-btw/AmericasLauncher/commit/34fbd3a9811de37b4a39693a848e765edb8e7892"
+    },
+    {
+      "projectId": "americaslauncher",
+      "repo": "isaac-btw/AmericasLauncher",
       "number": 1174,
       "title": "fix(larp-amd): read the installed version from BUILD.txt after a manual update",
       "state": "merged",
@@ -29657,17 +29856,6 @@
     {
       "projectId": "americaslauncher",
       "repo": "isaac-btw/AmericasLauncher",
-      "number": 1101,
-      "title": "feat(mods): Skip Player Inputs card",
-      "state": "open",
-      "draft": false,
-      "author": "Geofferey",
-      "at": "2026-12-23T16:26:47Z",
-      "url": "https://github.com/isaac-btw/AmericasLauncher/pull/1101"
-    },
-    {
-      "projectId": "americaslauncher",
-      "repo": "isaac-btw/AmericasLauncher",
       "number": 1173,
       "title": "Arabic, Ukrainian, Persian: translate VI:MP, its servers and the new save folders",
       "state": "merged",
@@ -29693,17 +29881,6 @@
       "author": "Claude",
       "at": "2026-12-23T16:26:01Z",
       "url": "https://github.com/isaac-btw/AmericasLauncher/commit/cd6d37bf07635caabdfb45bd71151388584258ee"
-    },
-    {
-      "projectId": "americaslauncher",
-      "repo": "isaac-btw/AmericasLauncher",
-      "number": 1193,
-      "title": "refactor(runners): centralize runner definitions, selection and lifecycle management",
-      "state": "open",
-      "draft": false,
-      "author": "iska9der",
-      "at": "2026-12-23T16:22:59Z",
-      "url": "https://github.com/isaac-btw/AmericasLauncher/pull/1193"
     },
     {
       "projectId": "americaslauncher",
@@ -29782,28 +29959,6 @@
       "author": "Zortos",
       "at": "2026-12-23T07:39:01Z",
       "url": "https://github.com/zortos293/XSEmu/commit/0c994b50882e55bac43f0c57b8becbd9a4b9dfbc"
-    },
-    {
-      "projectId": "americaslauncher",
-      "repo": "isaac-btw/AmericasLauncher",
-      "number": 1094,
-      "title": "(fix) --close-on-start: close past the save guarded Vodka session",
-      "state": "open",
-      "draft": false,
-      "author": "Geofferey",
-      "at": "2026-12-23T07:32:31Z",
-      "url": "https://github.com/isaac-btw/AmericasLauncher/pull/1094"
-    },
-    {
-      "projectId": "americaslauncher",
-      "repo": "isaac-btw/AmericasLauncher",
-      "number": 1105,
-      "title": "feat(mods): Exit Game card",
-      "state": "open",
-      "draft": false,
-      "author": "Geofferey",
-      "at": "2026-12-23T07:30:11Z",
-      "url": "https://github.com/isaac-btw/AmericasLauncher/pull/1105"
     },
     {
       "projectId": "americaslauncher",
@@ -30023,17 +30178,6 @@
       "url": "https://github.com/isaac-btw/AmericasLauncher/pull/1179"
     },
     {
-      "projectId": "americaslauncher",
-      "repo": "isaac-btw/AmericasLauncher",
-      "number": 1144,
-      "title": "fix(vodka): preserve player data and recover interrupted updates",
-      "state": "open",
-      "draft": false,
-      "author": "mmchokor",
-      "at": "2026-12-22T17:09:32Z",
-      "url": "https://github.com/isaac-btw/AmericasLauncher/pull/1144"
-    },
-    {
       "projectId": "vividia",
       "repo": "RedLightDOWN/VIvidia",
       "sha": "cc11220",
@@ -30122,17 +30266,6 @@
       "author": "RedLightDOWN",
       "at": "2026-12-22T15:09:56Z",
       "url": "https://github.com/RedLightDOWN/VIvidia/commit/88e3ee559c2df3744c1254142c30c0d9c4366608"
-    },
-    {
-      "projectId": "americaslauncher",
-      "repo": "isaac-btw/AmericasLauncher",
-      "number": 1170,
-      "title": "Portwatch: add GTA Kaunas 2 built-in installer",
-      "state": "open",
-      "draft": false,
-      "author": "pauliusmed",
-      "at": "2026-12-22T14:42:12Z",
-      "url": "https://github.com/isaac-btw/AmericasLauncher/pull/1170"
     },
     {
       "projectId": "gtavi-recomp",
@@ -30361,28 +30494,6 @@
       "url": "https://github.com/edupode/anyxboxseries/commit/1aa70cc8f80721d5c3fa9fd419a1baa0b2f99f30"
     },
     {
-      "projectId": "americaslauncher",
-      "repo": "isaac-btw/AmericasLauncher",
-      "number": 1159,
-      "title": "Install a custom build's replacement shaders beside its exe",
-      "state": "open",
-      "draft": false,
-      "author": "tadatrolai",
-      "at": "2026-12-22T02:16:32Z",
-      "url": "https://github.com/isaac-btw/AmericasLauncher/pull/1159"
-    },
-    {
-      "projectId": "americaslauncher",
-      "repo": "isaac-btw/AmericasLauncher",
-      "number": 1007,
-      "title": "fix(runners): say when a downloaded source is older than the build",
-      "state": "open",
-      "draft": false,
-      "author": "wilu222",
-      "at": "2026-12-21T23:37:38Z",
-      "url": "https://github.com/isaac-btw/AmericasLauncher/pull/1007"
-    },
-    {
       "projectId": "gtavi-recomp",
       "repo": "JamesCicada/GTAVI-Recomp",
       "sha": "ea17158",
@@ -30499,17 +30610,6 @@
       "url": "https://github.com/isaac-btw/AmericasLauncher/pull/1136"
     },
     {
-      "projectId": "americaslauncher",
-      "repo": "isaac-btw/AmericasLauncher",
-      "number": 1054,
-      "title": "fix(install): discard Dispatcher.BeginInvoke to silence CS4014",
-      "state": "open",
-      "draft": false,
-      "author": "eirhardt",
-      "at": "2026-12-21T10:43:16Z",
-      "url": "https://github.com/isaac-btw/AmericasLauncher/pull/1054"
-    },
-    {
       "projectId": "zortos",
       "repo": "zortos293/XSEmu",
       "number": 757,
@@ -30519,17 +30619,6 @@
       "author": "zortos293",
       "at": "2026-12-21T06:57:13Z",
       "url": "https://github.com/zortos293/XSEmu/pull/757"
-    },
-    {
-      "projectId": "americaslauncher",
-      "repo": "isaac-btw/AmericasLauncher",
-      "number": 1139,
-      "title": "feat(mods): add x3Console to the Mods page",
-      "state": "open",
-      "draft": false,
-      "author": "Alexr03",
-      "at": "2026-12-21T06:57:13Z",
-      "url": "https://github.com/isaac-btw/AmericasLauncher/pull/1139"
     },
     {
       "projectId": "zortos",
@@ -31440,28 +31529,6 @@
     {
       "projectId": "americaslauncher",
       "repo": "isaac-btw/AmericasLauncher",
-      "number": 947,
-      "title": "Build: run the localization checks and the tests",
-      "state": "open",
-      "draft": false,
-      "author": "hmodymac8-droid",
-      "at": "2026-12-19T11:44:56Z",
-      "url": "https://github.com/isaac-btw/AmericasLauncher/pull/947"
-    },
-    {
-      "projectId": "americaslauncher",
-      "repo": "isaac-btw/AmericasLauncher",
-      "number": 1081,
-      "title": "i18n(zh): translate the texts added since v3.4.8",
-      "state": "open",
-      "draft": false,
-      "author": "Clsital",
-      "at": "2026-12-19T11:44:55Z",
-      "url": "https://github.com/isaac-btw/AmericasLauncher/pull/1081"
-    },
-    {
-      "projectId": "americaslauncher",
-      "repo": "isaac-btw/AmericasLauncher",
       "number": 1089,
       "title": "Enhancements: for Shortcuts feature and Steam launchers",
       "state": "merged",
@@ -31858,17 +31925,6 @@
     {
       "projectId": "americaslauncher",
       "repo": "isaac-btw/AmericasLauncher",
-      "number": 1002,
-      "title": "fix(cnf): remember the chosen Vodka family card for Game Settings and launches",
-      "state": "open",
-      "draft": false,
-      "author": "GekkeTovie",
-      "at": "2026-12-18T16:01:00Z",
-      "url": "https://github.com/isaac-btw/AmericasLauncher/pull/1002"
-    },
-    {
-      "projectId": "americaslauncher",
-      "repo": "isaac-btw/AmericasLauncher",
       "number": 1047,
       "title": "Shortcut button: Desktop and Start menu shortcuts that start a runner",
       "state": "merged",
@@ -31923,60 +31979,6 @@
       "author": "cyb3rgam3r420",
       "at": "2026-12-18T15:51:43Z",
       "url": "https://github.com/x6j1ZiqfbxA3u12HVk/Project-Americas/commit/0ea35a4f32d7cf490dc77f9a88d905f7b58454b8"
-    },
-    {
-      "projectId": "project-americas",
-      "repo": "x6j1ZiqfbxA3u12HVk/Project-Americas",
-      "sha": "408b9ee",
-      "message": "Card pages: a storage write into a kept card page zeroes the rest of it",
-      "author": "cyb3rgam3r420",
-      "at": "2026-12-18T15:51:42Z",
-      "url": "https://github.com/x6j1ZiqfbxA3u12HVk/Project-Americas/commit/408b9eec853e286326ab095b93201f5a67f82343"
-    },
-    {
-      "projectId": "project-americas",
-      "repo": "x6j1ZiqfbxA3u12HVk/Project-Americas",
-      "sha": "b8786a7",
-      "message": "Opus: AMERICAS_OPUS_DUMP records what the decoders are asked; am-opus benches libopus on it",
-      "author": "cyb3rgam3r420",
-      "at": "2026-12-18T15:21:37Z",
-      "url": "https://github.com/x6j1ZiqfbxA3u12HVk/Project-Americas/commit/b8786a7c887f258ca8baacfd70abebc9658f846f"
-    },
-    {
-      "projectId": "project-americas",
-      "repo": "x6j1ZiqfbxA3u12HVk/Project-Americas",
-      "sha": "45bd82e",
-      "message": "Crash reports: the page's mapping history; a warning when the title releases a reservation with pages mapped",
-      "author": "cyb3rgam3r420",
-      "at": "2026-12-18T15:17:00Z",
-      "url": "https://github.com/x6j1ZiqfbxA3u12HVk/Project-Americas/commit/45bd82e567d7dc29dfb93053d47209e8f46a4d6b"
-    },
-    {
-      "projectId": "americaslauncher",
-      "repo": "isaac-btw/AmericasLauncher",
-      "sha": "9859ab1",
-      "message": "i18n(zh): translate the 627 texts that were still in English",
-      "author": "Clsital",
-      "at": "2026-12-18T14:35:53Z",
-      "url": "https://github.com/isaac-btw/AmericasLauncher/commit/9859ab1ce97f53fb0722db0795e6c282206cae21"
-    },
-    {
-      "projectId": "project-americas",
-      "repo": "x6j1ZiqfbxA3u12HVk/Project-Americas",
-      "sha": "14984c3",
-      "message": "BCPack: branch-free lane steps and bucket search, masks in locals, residual sums in SIMD",
-      "author": "cyb3rgam3r420",
-      "at": "2026-12-18T13:59:06Z",
-      "url": "https://github.com/x6j1ZiqfbxA3u12HVk/Project-Americas/commit/14984c3b94fe3c0c2221719a343a279fb1e1cd9d"
-    },
-    {
-      "projectId": "project-americas",
-      "repo": "x6j1ZiqfbxA3u12HVk/Project-Americas",
-      "sha": "792c0b3",
-      "message": "Card page fills commit through the faulting view with no access, bytes in before any view opens",
-      "author": "cyb3rgam3r420",
-      "at": "2026-12-18T13:23:00Z",
-      "url": "https://github.com/x6j1ZiqfbxA3u12HVk/Project-Americas/commit/792c0b330b253a284a01d7778916327a1f613afa"
     }
   ],
   "discovered": [
