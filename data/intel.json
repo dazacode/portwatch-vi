@@ -1,39 +1,39 @@
 {
-  "updated": "2026-12-24T11:50:30.247Z",
+  "updated": "2026-12-24T12:05:28.765Z",
   "baselineAt": "2026-11-26T04:38:24.588Z",
   "coverage": {
     "activity": {
       "lastCursor": "2026-12-24T11:15:56.000Z",
-      "lastOkAt": "2026-12-24T11:50:30.247Z",
-      "seen": 564250,
+      "lastOkAt": "2026-12-24T12:05:28.765Z",
+      "seen": 564500,
       "events": 7929,
       "errors": 0
     },
     "evidence": {
-      "lastCursor": "2026-12-23T23:50:30.247Z",
-      "lastOkAt": "2026-12-24T11:50:30.247Z",
+      "lastCursor": "2026-12-24T00:05:28.765Z",
+      "lastOkAt": "2026-12-24T12:05:28.765Z",
       "seen": 166,
       "events": 146,
       "errors": 0
     },
     "milestones": {
-      "lastCursor": "2026-12-23T23:50:30.247Z",
-      "lastOkAt": "2026-12-24T11:50:30.247Z",
-      "seen": 228729,
+      "lastCursor": "2026-12-24T00:05:28.765Z",
+      "lastOkAt": "2026-12-24T12:05:28.765Z",
+      "seen": 228838,
       "events": 72,
       "errors": 0
     },
     "news": {
-      "lastCursor": "2026-12-24T11:00:00.000Z",
-      "lastOkAt": "2026-12-24T11:50:30.247Z",
-      "seen": 902800,
+      "lastCursor": "2026-12-24T11:45:37.000Z",
+      "lastOkAt": "2026-12-24T12:05:28.765Z",
+      "seen": 903200,
       "events": 198,
       "errors": 0
     },
     "tracker": {
-      "lastCursor": "2026-12-23T23:50:30.247Z",
-      "lastOkAt": "2026-12-24T11:50:30.247Z",
-      "seen": 386211,
+      "lastCursor": "2026-12-24T00:05:28.765Z",
+      "lastOkAt": "2026-12-24T12:05:28.765Z",
+      "seen": 386392,
       "events": 49,
       "errors": 0
     }
@@ -75689,16 +75689,17 @@
         "score": 1,
         "reasons": [
           "the project’s own repository",
-          "a record the pipeline already read"
+          "a record the pipeline already read",
+          "published by the desk after review"
         ],
         "conflict": false
       },
-      "status": "held",
+      "status": "published",
       "sensitive": false,
       "audit": null,
       "chain": "sha256:3f20aa370c60038c08e9132a629ff5acd8276ebad077ad5d7cb618158c01f580",
-      "reportId": null,
-      "discordAt": null,
+      "reportId": "20261222t135034z-gtavi-recomp-5a4f504d-report",
+      "discordAt": "2026-12-24T12:05:59.416Z",
       "revisions": [
         {
           "at": "2026-12-23T16:20:28.863Z",
@@ -75714,12 +75715,16 @@
           "at": "2026-12-24T04:50:27.673Z",
           "by": "desk",
           "note": "The only stored source is the project’s own repository entry with no excerpt, so it is primary but not independent and too thin to confirm the update."
+        },
+        {
+          "at": "2026-12-24T12:05:28.765Z",
+          "by": "desk",
+          "note": "The project’s own GitHub repository directly records pull request #37 with the matching title, and no stored source contradicts it."
         }
       ],
-      "heldReasons": [
-        "a rate cap"
-      ],
-      "deskAt": "2026-12-24T04:50:27.673Z"
+      "heldReasons": [],
+      "deskAt": "2026-12-24T12:05:28.765Z",
+      "publishedAt": "2026-12-24T12:05:28.765Z"
     },
     {
       "id": "20261220t223303z-victory-4gb-eda77ca7",
@@ -75992,16 +75997,17 @@
         "score": 1,
         "reasons": [
           "the project’s own repository",
-          "a record the pipeline already read"
+          "a record the pipeline already read",
+          "published by the desk after review"
         ],
         "conflict": false
       },
-      "status": "held",
+      "status": "published",
       "sensitive": false,
       "audit": null,
       "chain": "sha256:a5ec1b4937e304a9ee5f156b76ad1f73df255645ed2d1801aedfab8a4946f634",
-      "reportId": null,
-      "discordAt": null,
+      "reportId": "20261223t162740z-americaslauncher-7b3d4fdc-report",
+      "discordAt": "2026-12-24T12:05:59.416Z",
       "revisions": [
         {
           "at": "2026-12-23T16:36:46.228Z",
@@ -76017,12 +76023,16 @@
           "at": "2026-12-24T05:20:29.267Z",
           "by": "desk",
           "note": "The project’s own GitHub repository directly supports the PR title and one-line update, with no conflicting source."
+        },
+        {
+          "at": "2026-12-24T12:05:28.765Z",
+          "by": "desk",
+          "note": "The project’s own GitHub pull request title directly matches the one-line update, and no stored source contradicts it."
         }
       ],
-      "heldReasons": [
-        "a rate cap"
-      ],
-      "deskAt": "2026-12-24T05:20:29.267Z"
+      "heldReasons": [],
+      "deskAt": "2026-12-24T12:05:28.765Z",
+      "publishedAt": "2026-12-24T12:05:28.765Z"
     },
     {
       "id": "20261223t185116z-scene-93fdab82",
@@ -81000,6 +81010,48 @@
           "outlet": "GitHub",
           "title": "Frame lab: deferred texture slots once each; lab-ab.ps1 measures a shader change on one frame",
           "at": "2026-12-16T12:37:50Z",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "20261223t162740z-americaslauncher-7b3d4fdc-report",
+      "itemId": "20261223t162740z-americaslauncher-7b3d4fdc",
+      "publishedAt": "2026-12-24T12:05:28.765Z",
+      "by": "desk",
+      "confidence": "moderate",
+      "overview": "AmericasLauncher has a change to its build record on VIPortLive. The entry is logged from public material and carries its confidence and sources below.",
+      "changed": "The project’s record moved. fix(larp-amd): read the installed version from BUILD.txt after a manual update.",
+      "evidence": "The entry rests on one stored source, GitHub. fix(larp-amd): read the installed version from BUILD.txt after a manual update.",
+      "unknown": "The build’s authenticity is not established by this entry, and neither is what it means for a release. Any figure above is what a source said, not a measurement we took.",
+      "sources": [
+        {
+          "url": "https://github.com/isaac-btw/AmericasLauncher/pull/1174",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "fix(larp-amd): read the installed version from BUILD.txt after a manual update",
+          "at": "2026-12-23T16:27:40Z",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "20261222t135034z-gtavi-recomp-5a4f504d-report",
+      "itemId": "20261222t135034z-gtavi-recomp-5a4f504d",
+      "publishedAt": "2026-12-24T12:05:28.765Z",
+      "by": "desk",
+      "confidence": "moderate",
+      "overview": "GTAVI-Recomp has a change to its build record on VIPortLive. The entry is logged from public material and carries its confidence and sources below.",
+      "changed": "The project’s record moved. Ignore fenced Markdown examples when counting roadmap progress.",
+      "evidence": "The entry rests on one stored source, GitHub. Ignore fenced Markdown examples when counting roadmap progress.",
+      "unknown": "The build’s authenticity is not established by this entry, and neither is what it means for a release. Any figure above is what a source said, not a measurement we took.",
+      "sources": [
+        {
+          "url": "https://github.com/JamesCicada/Cal/pull/37",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "Ignore fenced Markdown examples when counting roadmap progress",
+          "at": "2026-12-20T16:30:37Z",
           "kind": "primary"
         }
       ]
