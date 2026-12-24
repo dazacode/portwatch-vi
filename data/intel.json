@@ -1,39 +1,39 @@
 {
-  "updated": "2026-12-24T12:20:29.488Z",
+  "updated": "2026-12-24T12:35:27.480Z",
   "baselineAt": "2026-11-26T04:38:24.588Z",
   "coverage": {
     "activity": {
-      "lastCursor": "2026-12-24T11:15:56.000Z",
-      "lastOkAt": "2026-12-24T12:20:29.488Z",
-      "seen": 564750,
-      "events": 7929,
+      "lastCursor": "2026-12-24T12:30:50.000Z",
+      "lastOkAt": "2026-12-24T12:35:27.480Z",
+      "seen": 565000,
+      "events": 7932,
       "errors": 0
     },
     "evidence": {
-      "lastCursor": "2026-12-24T00:20:29.488Z",
-      "lastOkAt": "2026-12-24T12:20:29.488Z",
+      "lastCursor": "2026-12-24T00:35:27.480Z",
+      "lastOkAt": "2026-12-24T12:35:27.480Z",
       "seen": 166,
       "events": 146,
       "errors": 0
     },
     "milestones": {
-      "lastCursor": "2026-12-24T00:20:29.488Z",
-      "lastOkAt": "2026-12-24T12:20:29.488Z",
-      "seen": 228947,
+      "lastCursor": "2026-12-24T00:35:27.480Z",
+      "lastOkAt": "2026-12-24T12:35:27.480Z",
+      "seen": 229056,
       "events": 72,
       "errors": 0
     },
     "news": {
-      "lastCursor": "2026-12-24T11:45:37.000Z",
-      "lastOkAt": "2026-12-24T12:20:29.488Z",
-      "seen": 903600,
+      "lastCursor": "2026-12-24T12:22:51.848Z",
+      "lastOkAt": "2026-12-24T12:35:27.480Z",
+      "seen": 904000,
       "events": 198,
       "errors": 0
     },
     "tracker": {
-      "lastCursor": "2026-12-24T00:20:29.488Z",
-      "lastOkAt": "2026-12-24T12:20:29.488Z",
-      "seen": 386573,
+      "lastCursor": "2026-12-24T00:35:27.480Z",
+      "lastOkAt": "2026-12-24T12:35:27.480Z",
+      "seen": 386754,
       "events": 49,
       "errors": 0
     }
@@ -76830,6 +76830,110 @@
         "low confidence"
       ],
       "deskAt": "2026-12-24T09:20:26.970Z"
+    },
+    {
+      "id": "20261224t123050z-marvis-4e7af40c",
+      "key": "reference|marvis|activity|41623",
+      "kind": "reference",
+      "projectId": "marvis",
+      "projectName": "VIctory",
+      "at": "2026-12-24T12:30:50Z",
+      "detectedAt": "2026-12-24T12:35:27.480Z",
+      "title": "New reference to VIctory",
+      "oneLine": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any port: larp, Vodka, VIctory and more.",
+      "sources": [
+        {
+          "url": "https://github.com/VI-MP/VI-MP",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "VI-MP/VI-MP",
+          "at": "2026-12-24T12:30:50Z",
+          "kind": "primary"
+        }
+      ],
+      "fingerprint": {
+        "repo": "marvisak/victory",
+        "name": "victory",
+        "words": [
+          "victory",
+          "marvis"
+        ],
+        "hash": "d247719697024791",
+        "projectId": "marvis"
+      },
+      "similar": [],
+      "confidence": {
+        "bucket": "moderate",
+        "score": 1,
+        "reasons": [
+          "the project’s own repository",
+          "a record the pipeline already read"
+        ],
+        "conflict": false
+      },
+      "status": "held",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:73ab33aaab7d544ab05c0711980d3131d8efae9e4dd4f4e7e973ef85c85bd3bb",
+      "reportId": null,
+      "discordAt": null,
+      "revisions": [],
+      "heldReasons": [
+        "a rate cap"
+      ]
+    },
+    {
+      "id": "20261224t122916z-scene-2da2e03f",
+      "key": "reference|-|activity|41623",
+      "kind": "duplicate",
+      "projectId": null,
+      "projectName": null,
+      "at": "2026-12-24T12:29:16Z",
+      "detectedAt": "2026-12-24T12:35:27.480Z",
+      "title": "A new repository may duplicate unknown",
+      "oneLine": "Pivo — a reworked and optimized fork of VODKA: standalone GTA VI recomp runtime for Windows with a honey launcher, direct game launch and runtime VRAM tuning (GPL-3.0-or-later) · Community:",
+      "sources": [
+        {
+          "url": "https://github.com/sunsetcomp/Pivo",
+          "host": "github.com",
+          "outlet": "GitHub",
+          "title": "sunsetcomp/Pivo",
+          "at": "2026-12-24T12:29:16Z",
+          "kind": "official"
+        }
+      ],
+      "fingerprint": {
+        "repo": null,
+        "name": "",
+        "words": [],
+        "hash": "f31efa9dd2f5057e",
+        "projectId": null
+      },
+      "similar": [
+        {
+          "effortId": "unknown",
+          "score": 1
+        }
+      ],
+      "confidence": {
+        "bucket": "low",
+        "score": 1,
+        "reasons": [
+          "1 outside source"
+        ],
+        "conflict": false
+      },
+      "status": "held",
+      "sensitive": false,
+      "audit": null,
+      "chain": "sha256:e7e5b365558022a3aa968733418a98f02d5eb70710cd9eab3dad043742147da4",
+      "reportId": null,
+      "discordAt": null,
+      "revisions": [],
+      "heldReasons": [
+        "duplicate build reference",
+        "low confidence"
+      ]
     }
   ],
   "reports": [
